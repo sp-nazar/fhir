@@ -388,8 +388,12 @@ mixin _$Measure {
   List<MeasureSupplementalData>? get supplementalData =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this Measure to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MeasureCopyWith<Measure> get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -521,6 +525,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -911,6 +917,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     ) as $Val);
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -923,6 +931,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -935,6 +945,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -947,6 +959,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -959,6 +973,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -971,6 +987,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get versionElement {
@@ -983,6 +1001,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -995,6 +1015,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get titleElement {
@@ -1007,6 +1029,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get subtitleElement {
@@ -1019,6 +1043,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -1031,6 +1057,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get experimentalElement {
@@ -1043,6 +1071,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get subjectCodeableConcept {
@@ -1056,6 +1086,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get subjectReference {
@@ -1068,6 +1100,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dateElement {
@@ -1080,6 +1114,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get publisherElement {
@@ -1092,6 +1128,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -1104,6 +1142,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get purposeElement {
@@ -1116,6 +1156,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get usageElement {
@@ -1128,6 +1170,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get copyrightElement {
@@ -1140,6 +1184,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get approvalDateElement {
@@ -1152,6 +1198,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get lastReviewDateElement {
@@ -1164,6 +1212,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get effectivePeriod {
@@ -1176,6 +1226,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get disclaimerElement {
@@ -1188,6 +1240,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get scoring {
@@ -1200,6 +1254,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get compositeScoring {
@@ -1212,6 +1268,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get riskAdjustmentElement {
@@ -1224,6 +1282,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get rateAggregationElement {
@@ -1236,6 +1296,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get rationaleElement {
@@ -1248,6 +1310,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get clinicalRecommendationStatementElement {
@@ -1262,6 +1326,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get improvementNotation {
@@ -1274,6 +1340,8 @@ class _$MeasureCopyWithImpl<$Res, $Val extends Measure>
     });
   }
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get guidanceElement {
@@ -1446,6 +1514,8 @@ class __$$MeasureImplCopyWithImpl<$Res>
       _$MeasureImpl _value, $Res Function(_$MeasureImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2726,7 +2796,7 @@ class _$MeasureImpl extends _Measure {
             const DeepCollectionEquality().equals(other._supplementalData, _supplementalData));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -2808,7 +2878,9 @@ class _$MeasureImpl extends _Measure {
         const DeepCollectionEquality().hash(_supplementalData)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MeasureImplCopyWith<_$MeasureImpl> get copyWith =>
@@ -2912,40 +2984,39 @@ abstract class _Measure extends Measure {
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the resource.
   ///  Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   /// maintained by the infrastructure. Changes to the content might not always
   ///  be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when the
   /// resource was constructed, and which must be understood when processing the
   /// content. Often, this is a reference to an implementation guide that
   ///  defines the special rules along with other profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the resource
   /// and can be used to represent the content of the resource to a human. The
@@ -2953,15 +3024,15 @@ abstract class _Measure extends Measure {
   /// contain sufficient detail to make it "clinically safe" for a human to just
   /// read the narrative. Resource definitions may define what content should be
   ///  represented in the narrative to ensure clinical safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   /// from the resource that contains them - they cannot be identified
   /// independently, and nor can they have their own independent transaction
   ///  scope.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the resource. To make the use of
@@ -2969,9 +3040,9 @@ abstract class _Measure extends Measure {
   /// applied to the definition and use of extensions. Though any implementer
   /// can define an extension, there is a set of requirements that SHALL be met
   ///  as part of the definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the resource and that modifies the
@@ -2986,8 +3057,8 @@ abstract class _Measure extends Measure {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [url] An absolute URI that is used to identify this measure when it is
   /// referenced in a specification, model, design or an instance; also called
@@ -2996,19 +3067,19 @@ abstract class _Measure extends Measure {
   /// measure is (or will be) published. This URL can be the target of a
   /// canonical reference. It SHALL remain the same when the measure is stored
   ///  on different servers.
-  FhirUri? get url;
   @override
+  FhirUri? get url;
 
   /// [urlElement] Extensions for url
+  @override
   @JsonKey(name: '_url')
   Element? get urlElement;
-  @override
 
   /// [identifier] A formal identifier that is used to identify this measure
   /// when it is represented in other formats, or referenced in a specification,
   ///  model, design or an instance.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [version] The identifier that is used to identify this version of the
   /// measure when it is referenced in a specification, model, design or
@@ -3021,329 +3092,333 @@ abstract class _Measure extends Measure {
   /// information on versioning knowledge assets, refer to the Decision Support
   /// Service specification. Note that a version is required for
   ///  non-experimental active artifacts.
-  String? get version;
   @override
+  String? get version;
 
   /// [versionElement] Extensions for version
+  @override
   @JsonKey(name: '_version')
   Element? get versionElement;
-  @override
 
   /// [name] A natural language name identifying the measure. This name should
   /// be usable as an identifier for the module by machine processing
   ///  applications such as code generation.
-  String? get name;
   @override
+  String? get name;
 
   /// [nameElement] Extensions for name
+  @override
   @JsonKey(name: '_name')
   Element? get nameElement;
-  @override
 
   /// [title] A short, descriptive, user-friendly title for the measure.
-  String? get title;
   @override
+  String? get title;
 
   /// [titleElement] Extensions for title
+  @override
   @JsonKey(name: '_title')
   Element? get titleElement;
-  @override
 
   /// [subtitle] An explanatory or alternate title for the measure giving
   ///  additional information about its content.
-  String? get subtitle;
   @override
+  String? get subtitle;
 
   /// [subtitleElement] Extensions for subtitle
+  @override
   @JsonKey(name: '_subtitle')
   Element? get subtitleElement;
-  @override
 
   /// [status] The status of this measure. Enables tracking the life-cycle of
   ///  the content.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [experimental] A Boolean value to indicate that this measure is authored
   /// for testing purposes (or education/evaluation/marketing) and is not
   ///  intended to be used for genuine usage.
-  FhirBoolean? get experimental;
   @override
+  FhirBoolean? get experimental;
 
   /// [experimentalElement] Extensions for experimental
+  @override
   @JsonKey(name: '_experimental')
   Element? get experimentalElement;
-  @override
 
   /// [subjectCodeableConcept] The intended subjects for the measure. If this
   /// element is not provided, a Patient subject is assumed, but the subject of
   ///  the measure can be anything.
-  CodeableConcept? get subjectCodeableConcept;
   @override
+  CodeableConcept? get subjectCodeableConcept;
 
   /// [subjectReference] The intended subjects for the measure. If this element
   /// is not provided, a Patient subject is assumed, but the subject of the
   ///  measure can be anything.
-  Reference? get subjectReference;
   @override
+  Reference? get subjectReference;
 
   /// [date] The date  (and optionally time) when the measure was published.
   /// The date must change when the business version changes and it must change
   /// if the status code changes. In addition, it should change when the
   ///  substantive content of the measure changes.
-  FhirDateTime? get date;
   @override
+  FhirDateTime? get date;
 
   /// [dateElement] Extensions for date
+  @override
   @JsonKey(name: '_date')
   Element? get dateElement;
-  @override
 
   /// [publisher] The name of the organization or individual that published the
   ///  measure.
-  String? get publisher;
   @override
+  String? get publisher;
 
   /// [publisherElement] Extensions for publisher
+  @override
   @JsonKey(name: '_publisher')
   Element? get publisherElement;
-  @override
 
   /// [contact] Contact details to assist a user in finding and communicating
   ///  with the publisher.
-  List<ContactDetail>? get contact;
   @override
+  List<ContactDetail>? get contact;
 
   /// [description] A free text natural language description of the measure
   ///  from a consumer's perspective.
-  FhirMarkdown? get description;
   @override
+  FhirMarkdown? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [useContext] The content was developed with a focus and intent of
   /// supporting the contexts that are listed. These contexts may be general
   /// categories (gender, age, ...) or may be references to specific programs
   /// (insurance plans, studies, ...) and may be used to assist with indexing
   ///  and searching for appropriate measure instances.
-  List<UsageContext>? get useContext;
   @override
+  List<UsageContext>? get useContext;
 
   /// [jurisdiction] A legal or geographic region in which the measure is
   ///  intended to be used.
-  List<CodeableConcept>? get jurisdiction;
   @override
+  List<CodeableConcept>? get jurisdiction;
 
   /// [purpose] Explanation of why this measure is needed and why it has been
   ///  designed as it has.
-  FhirMarkdown? get purpose;
   @override
+  FhirMarkdown? get purpose;
 
   /// [purposeElement] Extensions for purpose
+  @override
   @JsonKey(name: '_purpose')
   Element? get purposeElement;
-  @override
 
   /// [usage] A detailed description, from a clinical perspective, of how the
   ///  measure is used.
-  String? get usage;
   @override
+  String? get usage;
 
   /// [usageElement] Extensions for usage
+  @override
   @JsonKey(name: '_usage')
   Element? get usageElement;
-  @override
 
   /// [copyright] A copyright statement relating to the measure and/or its
   /// contents. Copyright statements are generally legal restrictions on the use
   ///  and publishing of the measure.
-  FhirMarkdown? get copyright;
   @override
+  FhirMarkdown? get copyright;
 
   /// [copyrightElement] Extensions for copyright
+  @override
   @JsonKey(name: '_copyright')
   Element? get copyrightElement;
-  @override
 
   /// [approvalDate] The date on which the resource content was approved by the
   /// publisher. Approval happens once when the content is officially approved
   ///  for usage.
-  FhirDate? get approvalDate;
   @override
+  FhirDate? get approvalDate;
 
   /// [approvalDateElement] Extensions for approvalDate
+  @override
   @JsonKey(name: '_approvalDate')
   Element? get approvalDateElement;
-  @override
 
   /// [lastReviewDate] The date on which the resource content was last
   /// reviewed. Review happens periodically after approval but does not change
   ///  the original approval date.
-  FhirDate? get lastReviewDate;
   @override
+  FhirDate? get lastReviewDate;
 
   /// [lastReviewDateElement] Extensions for lastReviewDate
+  @override
   @JsonKey(name: '_lastReviewDate')
   Element? get lastReviewDateElement;
-  @override
 
   /// [effectivePeriod] The period during which the measure content was or is
   ///  planned to be in active use.
-  Period? get effectivePeriod;
   @override
+  Period? get effectivePeriod;
 
   /// [topic] Descriptive topics related to the content of the measure. Topics
   /// provide a high-level categorization grouping types of measures that can be
   ///  useful for filtering and searching.
-  List<CodeableConcept>? get topic;
   @override
+  List<CodeableConcept>? get topic;
 
   /// [author] An individiual or organization primarily involved in the
   ///  creation and maintenance of the content.
-  List<ContactDetail>? get author;
   @override
+  List<ContactDetail>? get author;
 
   /// [editor] An individual or organization primarily responsible for internal
   ///  coherence of the content.
-  List<ContactDetail>? get editor;
   @override
+  List<ContactDetail>? get editor;
 
   /// [reviewer] An individual or organization primarily responsible for review
   ///  of some aspect of the content.
-  List<ContactDetail>? get reviewer;
   @override
+  List<ContactDetail>? get reviewer;
 
   /// [endorser] An individual or organization responsible for officially
   ///  endorsing the content for use in some setting.
-  List<ContactDetail>? get endorser;
   @override
+  List<ContactDetail>? get endorser;
 
   /// [relatedArtifact] Related artifacts such as additional documentation,
   ///  justification, or bibliographic references.
-  List<RelatedArtifact>? get relatedArtifact;
   @override
+  List<RelatedArtifact>? get relatedArtifact;
 
   /// [library] A reference to a Library resource containing the formal logic
   ///  used by the measure.
+  @override
   @JsonKey(name: 'library')
   List<FhirCanonical>? get library_;
-  @override
 
   /// [disclaimer] Notices and disclaimers regarding the use of the measure or
   /// related to intellectual property (such as code systems) referenced by the
   ///  measure.
-  FhirMarkdown? get disclaimer;
   @override
+  FhirMarkdown? get disclaimer;
 
   /// [disclaimerElement] Extensions for disclaimer
+  @override
   @JsonKey(name: '_disclaimer')
   Element? get disclaimerElement;
-  @override
 
   /// [scoring] Indicates how the calculation is performed for the measure,
   /// including proportion, ratio, continuous-variable, and cohort. The value
   /// set is extensible, allowing additional measure scoring types to be
   ///  represented.
-  CodeableConcept? get scoring;
   @override
+  CodeableConcept? get scoring;
 
   /// [compositeScoring] If this is a composite measure, the scoring method
   ///  used to combine the component measures to determine the composite score.
-  CodeableConcept? get compositeScoring;
   @override
+  CodeableConcept? get compositeScoring;
 
   /// [type] Indicates whether the measure is used to examine a process, an
   /// outcome over time, a patient-reported outcome, or a structure measure such
   ///  as utilization.
-  List<CodeableConcept>? get type;
   @override
+  List<CodeableConcept>? get type;
 
   /// [riskAdjustment] A description of the risk adjustment factors that may
   /// impact the resulting score for the measure and how they may be accounted
   ///  for when computing and reporting measure results.
-  String? get riskAdjustment;
   @override
+  String? get riskAdjustment;
 
   /// [riskAdjustmentElement] Extensions for riskAdjustment
+  @override
   @JsonKey(name: '_riskAdjustment')
   Element? get riskAdjustmentElement;
-  @override
 
   /// [rateAggregation] Describes how to combine the information calculated,
   /// based on logic in each of several populations, into one summarized
   ///  result.
-  String? get rateAggregation;
   @override
+  String? get rateAggregation;
 
   /// [rateAggregationElement] Extensions for rateAggregation
+  @override
   @JsonKey(name: '_rateAggregation')
   Element? get rateAggregationElement;
-  @override
 
   /// [rationale] Provides a succinct statement of the need for the measure.
   /// Usually includes statements pertaining to importance criterion: impact,
   ///  gap in care, and evidence.
-  FhirMarkdown? get rationale;
   @override
+  FhirMarkdown? get rationale;
 
   /// [rationaleElement] Extensions for rationale
+  @override
   @JsonKey(name: '_rationale')
   Element? get rationaleElement;
-  @override
 
   /// [clinicalRecommendationStatement] Provides a summary of relevant clinical
   ///  guidelines or other clinical recommendations supporting the measure.
+  @override
   FhirMarkdown? get clinicalRecommendationStatement;
   @override
   @JsonKey(name: '_clinicalRecommendationStatement')
   Element? get clinicalRecommendationStatementElement;
-  @override
 
   /// [improvementNotation] Information on whether an increase or decrease in
   /// score is the preferred result (e.g., a higher score indicates better
   /// quality OR a lower score indicates better quality OR quality is within a
   ///  range).
-  CodeableConcept? get improvementNotation;
   @override
+  CodeableConcept? get improvementNotation;
 
   /// [definition] Provides a description of an individual term used within the
   ///  measure.
-  List<FhirMarkdown>? get definition;
   @override
+  List<FhirMarkdown>? get definition;
 
   /// [definitionElement] Extensions for definition
+  @override
   @JsonKey(name: '_definition')
   List<Element?>? get definitionElement;
-  @override
 
   /// [guidance] Additional guidance for the measure including how it can be
   ///  used in a clinical context, and the intent of the measure.
-  FhirMarkdown? get guidance;
   @override
+  FhirMarkdown? get guidance;
 
   /// [guidanceElement] Extensions for guidance
+  @override
   @JsonKey(name: '_guidance')
   Element? get guidanceElement;
-  @override
 
   /// [group] A group of population criteria for the measure.
-  List<MeasureGroup>? get group;
   @override
+  List<MeasureGroup>? get group;
 
   /// [supplementalData] The supplemental data criteria for the measure report,
   /// specified as either the name of a valid CQL expression within a referenced
   ///  library, or a valid FHIR Resource Path.
-  List<MeasureSupplementalData>? get supplementalData;
   @override
-  @JsonKey(ignore: true)
+  List<MeasureSupplementalData>? get supplementalData;
+
+  /// Create a copy of Measure
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MeasureImplCopyWith<_$MeasureImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3405,8 +3480,12 @@ mixin _$MeasureGroup {
   ///  library or a valid FHIR Resource Path.
   List<MeasureStratifier>? get stratifier => throw _privateConstructorUsedError;
 
+  /// Serializes this MeasureGroup to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MeasureGroup
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MeasureGroupCopyWith<MeasureGroup> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3441,6 +3520,8 @@ class _$MeasureGroupCopyWithImpl<$Res, $Val extends MeasureGroup>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MeasureGroup
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3489,6 +3570,8 @@ class _$MeasureGroupCopyWithImpl<$Res, $Val extends MeasureGroup>
     ) as $Val);
   }
 
+  /// Create a copy of MeasureGroup
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -3501,6 +3584,8 @@ class _$MeasureGroupCopyWithImpl<$Res, $Val extends MeasureGroup>
     });
   }
 
+  /// Create a copy of MeasureGroup
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -3546,6 +3631,8 @@ class __$$MeasureGroupImplCopyWithImpl<$Res>
       _$MeasureGroupImpl _value, $Res Function(_$MeasureGroupImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MeasureGroup
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3756,7 +3843,7 @@ class _$MeasureGroupImpl extends _MeasureGroup {
                 .equals(other._stratifier, _stratifier));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -3769,7 +3856,9 @@ class _$MeasureGroupImpl extends _MeasureGroup {
       const DeepCollectionEquality().hash(_population),
       const DeepCollectionEquality().hash(_stratifier));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MeasureGroup
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MeasureGroupImplCopyWith<_$MeasureGroupImpl> get copyWith =>
@@ -3798,13 +3887,11 @@ abstract class _MeasureGroup extends MeasureGroup {
   factory _MeasureGroup.fromJson(Map<String, dynamic> json) =
       _$MeasureGroupImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -3812,9 +3899,9 @@ abstract class _MeasureGroup extends MeasureGroup {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -3829,35 +3916,39 @@ abstract class _MeasureGroup extends MeasureGroup {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] Indicates a meaning for the group. This can be as simple as a
   /// unique identifier, or it can establish meaning in a broader context by
   /// drawing from a terminology, allowing groups to be correlated across
   ///  measures.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [description] The human readable description of this population group.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [population] A population criteria for the measure.
-  List<MeasurePopulation>? get population;
   @override
+  List<MeasurePopulation>? get population;
 
   /// [stratifier] The stratifier criteria for the measure report, specified as
   /// either the name of a valid CQL expression defined within a referenced
   ///  library or a valid FHIR Resource Path.
-  List<MeasureStratifier>? get stratifier;
   @override
-  @JsonKey(ignore: true)
+  List<MeasureStratifier>? get stratifier;
+
+  /// Create a copy of MeasureGroup
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MeasureGroupImplCopyWith<_$MeasureGroupImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3912,8 +4003,12 @@ mixin _$MeasurePopulation {
   ///  typically the name of an expression in a library.
   FhirExpression get criteria => throw _privateConstructorUsedError;
 
+  /// Serializes this MeasurePopulation to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MeasurePopulation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MeasurePopulationCopyWith<MeasurePopulation> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3948,6 +4043,8 @@ class _$MeasurePopulationCopyWithImpl<$Res, $Val extends MeasurePopulation>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MeasurePopulation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3991,6 +4088,8 @@ class _$MeasurePopulationCopyWithImpl<$Res, $Val extends MeasurePopulation>
     ) as $Val);
   }
 
+  /// Create a copy of MeasurePopulation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -4003,6 +4102,8 @@ class _$MeasurePopulationCopyWithImpl<$Res, $Val extends MeasurePopulation>
     });
   }
 
+  /// Create a copy of MeasurePopulation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -4015,6 +4116,8 @@ class _$MeasurePopulationCopyWithImpl<$Res, $Val extends MeasurePopulation>
     });
   }
 
+  /// Create a copy of MeasurePopulation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirExpressionCopyWith<$Res> get criteria {
@@ -4057,6 +4160,8 @@ class __$$MeasurePopulationImplCopyWithImpl<$Res>
       $Res Function(_$MeasurePopulationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MeasurePopulation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4229,7 +4334,7 @@ class _$MeasurePopulationImpl extends _MeasurePopulation {
                 other.criteria == criteria));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -4241,7 +4346,9 @@ class _$MeasurePopulationImpl extends _MeasurePopulation {
       descriptionElement,
       criteria);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MeasurePopulation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MeasurePopulationImplCopyWith<_$MeasurePopulationImpl> get copyWith =>
@@ -4270,13 +4377,11 @@ abstract class _MeasurePopulation extends MeasurePopulation {
   factory _MeasurePopulation.fromJson(Map<String, dynamic> json) =
       _$MeasurePopulationImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -4284,9 +4389,9 @@ abstract class _MeasurePopulation extends MeasurePopulation {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -4301,27 +4406,31 @@ abstract class _MeasurePopulation extends MeasurePopulation {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] The type of population criteria.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [description] The human readable description of this population criteria.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [criteria] An expression that specifies the criteria for the population,
   ///  typically the name of an expression in a library.
-  FhirExpression get criteria;
   @override
-  @JsonKey(ignore: true)
+  FhirExpression get criteria;
+
+  /// Create a copy of MeasurePopulation
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MeasurePopulationImplCopyWith<_$MeasurePopulationImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4385,8 +4494,12 @@ mixin _$MeasureStratifier {
   ///  within a referenced library or a valid FHIR Resource Path.
   List<MeasureComponent>? get component => throw _privateConstructorUsedError;
 
+  /// Serializes this MeasureStratifier to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MeasureStratifier
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MeasureStratifierCopyWith<MeasureStratifier> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4422,6 +4535,8 @@ class _$MeasureStratifierCopyWithImpl<$Res, $Val extends MeasureStratifier>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MeasureStratifier
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4470,6 +4585,8 @@ class _$MeasureStratifierCopyWithImpl<$Res, $Val extends MeasureStratifier>
     ) as $Val);
   }
 
+  /// Create a copy of MeasureStratifier
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -4482,6 +4599,8 @@ class _$MeasureStratifierCopyWithImpl<$Res, $Val extends MeasureStratifier>
     });
   }
 
+  /// Create a copy of MeasureStratifier
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -4494,6 +4613,8 @@ class _$MeasureStratifierCopyWithImpl<$Res, $Val extends MeasureStratifier>
     });
   }
 
+  /// Create a copy of MeasureStratifier
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirExpressionCopyWith<$Res>? get criteria {
@@ -4541,6 +4662,8 @@ class __$$MeasureStratifierImplCopyWithImpl<$Res>
       $Res Function(_$MeasureStratifierImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MeasureStratifier
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4743,7 +4866,7 @@ class _$MeasureStratifierImpl extends _MeasureStratifier {
                 .equals(other._component, _component));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -4756,7 +4879,9 @@ class _$MeasureStratifierImpl extends _MeasureStratifier {
       criteria,
       const DeepCollectionEquality().hash(_component));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MeasureStratifier
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MeasureStratifierImplCopyWith<_$MeasureStratifierImpl> get copyWith =>
@@ -4786,13 +4911,11 @@ abstract class _MeasureStratifier extends MeasureStratifier {
   factory _MeasureStratifier.fromJson(Map<String, dynamic> json) =
       _$MeasureStratifierImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -4800,9 +4923,9 @@ abstract class _MeasureStratifier extends MeasureStratifier {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -4817,37 +4940,41 @@ abstract class _MeasureStratifier extends MeasureStratifier {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] Indicates a meaning for the stratifier. This can be as simple as a
   /// unique identifier, or it can establish meaning in a broader context by
   /// drawing from a terminology, allowing stratifiers to be correlated across
   ///  measures.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [description] The human readable description of this stratifier criteria.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [criteria] An expression that specifies the criteria for the stratifier.
   /// This is typically the name of an expression defined within a referenced
   ///  library, but it may also be a path to a stratifier element.
-  FhirExpression? get criteria;
   @override
+  FhirExpression? get criteria;
 
   /// [component] A component of the stratifier criteria for the measure
   /// report, specified as either the name of a valid CQL expression defined
   ///  within a referenced library or a valid FHIR Resource Path.
-  List<MeasureComponent>? get component;
   @override
-  @JsonKey(ignore: true)
+  List<MeasureComponent>? get component;
+
+  /// Create a copy of MeasureStratifier
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MeasureStratifierImplCopyWith<_$MeasureStratifierImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4908,8 +5035,12 @@ mixin _$MeasureComponent {
   ///  element.
   FhirExpression get criteria => throw _privateConstructorUsedError;
 
+  /// Serializes this MeasureComponent to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MeasureComponent
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MeasureComponentCopyWith<MeasureComponent> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4944,6 +5075,8 @@ class _$MeasureComponentCopyWithImpl<$Res, $Val extends MeasureComponent>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MeasureComponent
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4987,6 +5120,8 @@ class _$MeasureComponentCopyWithImpl<$Res, $Val extends MeasureComponent>
     ) as $Val);
   }
 
+  /// Create a copy of MeasureComponent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -4999,6 +5134,8 @@ class _$MeasureComponentCopyWithImpl<$Res, $Val extends MeasureComponent>
     });
   }
 
+  /// Create a copy of MeasureComponent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -5011,6 +5148,8 @@ class _$MeasureComponentCopyWithImpl<$Res, $Val extends MeasureComponent>
     });
   }
 
+  /// Create a copy of MeasureComponent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirExpressionCopyWith<$Res> get criteria {
@@ -5053,6 +5192,8 @@ class __$$MeasureComponentImplCopyWithImpl<$Res>
       $Res Function(_$MeasureComponentImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MeasureComponent
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -5231,7 +5372,7 @@ class _$MeasureComponentImpl extends _MeasureComponent {
                 other.criteria == criteria));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -5243,7 +5384,9 @@ class _$MeasureComponentImpl extends _MeasureComponent {
       descriptionElement,
       criteria);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MeasureComponent
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MeasureComponentImplCopyWith<_$MeasureComponentImpl> get copyWith =>
@@ -5272,13 +5415,11 @@ abstract class _MeasureComponent extends MeasureComponent {
   factory _MeasureComponent.fromJson(Map<String, dynamic> json) =
       _$MeasureComponentImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -5286,9 +5427,9 @@ abstract class _MeasureComponent extends MeasureComponent {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -5303,33 +5444,37 @@ abstract class _MeasureComponent extends MeasureComponent {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] Indicates a meaning for the stratifier component. This can be as
   /// simple as a unique identifier, or it can establish meaning in a broader
   /// context by drawing from a terminology, allowing stratifiers to be
   ///  correlated across measures.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [description] The human readable description of this stratifier criteria
   ///  component.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [criteria] An expression that specifies the criteria for this component
   /// of the stratifier. This is typically the name of an expression defined
   /// within a referenced library, but it may also be a path to a stratifier
   ///  element.
-  FhirExpression get criteria;
   @override
-  @JsonKey(ignore: true)
+  FhirExpression get criteria;
+
+  /// Create a copy of MeasureComponent
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MeasureComponentImplCopyWith<_$MeasureComponentImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -5397,8 +5542,12 @@ mixin _$MeasureSupplementalData {
   ///  to be returned for this element.
   FhirExpression get criteria => throw _privateConstructorUsedError;
 
+  /// Serializes this MeasureSupplementalData to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MeasureSupplementalData
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MeasureSupplementalDataCopyWith<MeasureSupplementalData> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -5435,6 +5584,8 @@ class _$MeasureSupplementalDataCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MeasureSupplementalData
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -5483,6 +5634,8 @@ class _$MeasureSupplementalDataCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of MeasureSupplementalData
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -5495,6 +5648,8 @@ class _$MeasureSupplementalDataCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of MeasureSupplementalData
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -5507,6 +5662,8 @@ class _$MeasureSupplementalDataCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of MeasureSupplementalData
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirExpressionCopyWith<$Res> get criteria {
@@ -5553,6 +5710,8 @@ class __$$MeasureSupplementalDataImplCopyWithImpl<$Res>
       $Res Function(_$MeasureSupplementalDataImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MeasureSupplementalData
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -5759,7 +5918,7 @@ class _$MeasureSupplementalDataImpl extends _MeasureSupplementalData {
                 other.criteria == criteria));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -5772,7 +5931,9 @@ class _$MeasureSupplementalDataImpl extends _MeasureSupplementalData {
       descriptionElement,
       criteria);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MeasureSupplementalData
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MeasureSupplementalDataImplCopyWith<_$MeasureSupplementalDataImpl>
@@ -5802,13 +5963,11 @@ abstract class _MeasureSupplementalData extends MeasureSupplementalData {
   factory _MeasureSupplementalData.fromJson(Map<String, dynamic> json) =
       _$MeasureSupplementalDataImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -5816,9 +5975,9 @@ abstract class _MeasureSupplementalData extends MeasureSupplementalData {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -5833,40 +5992,44 @@ abstract class _MeasureSupplementalData extends MeasureSupplementalData {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] Indicates a meaning for the supplemental data. This can be as
   /// simple as a unique identifier, or it can establish meaning in a broader
   /// context by drawing from a terminology, allowing supplemental data to be
   ///  correlated across measures.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [usage] An indicator of the intended usage for the supplemental data
   /// element. Supplemental data indicates the data is additional information
   /// requested to augment the measure information. Risk adjustment factor
   /// indicates the data is additional information used to calculate risk
   ///  adjustment factors when applying a risk model to the measure calculation.
-  List<CodeableConcept>? get usage;
   @override
+  List<CodeableConcept>? get usage;
 
   /// [description] The human readable description of this supplemental data.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [criteria] The criteria for the supplemental data. This is typically the
   /// name of a valid expression defined within a referenced library, but it may
   /// also be a path to a specific data element. The criteria defines the data
   ///  to be returned for this element.
-  FhirExpression get criteria;
   @override
-  @JsonKey(ignore: true)
+  FhirExpression get criteria;
+
+  /// Create a copy of MeasureSupplementalData
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MeasureSupplementalDataImplCopyWith<_$MeasureSupplementalDataImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -6009,8 +6172,12 @@ mixin _$MeasureReport {
   ///  were used in the calculation of this measure.
   List<Reference>? get evaluatedResource => throw _privateConstructorUsedError;
 
+  /// Serializes this MeasureReport to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MeasureReportCopyWith<MeasureReport> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6073,6 +6240,8 @@ class _$MeasureReportCopyWithImpl<$Res, $Val extends MeasureReport>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6211,6 +6380,8 @@ class _$MeasureReportCopyWithImpl<$Res, $Val extends MeasureReport>
     ) as $Val);
   }
 
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -6223,6 +6394,8 @@ class _$MeasureReportCopyWithImpl<$Res, $Val extends MeasureReport>
     });
   }
 
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -6235,6 +6408,8 @@ class _$MeasureReportCopyWithImpl<$Res, $Val extends MeasureReport>
     });
   }
 
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -6247,6 +6422,8 @@ class _$MeasureReportCopyWithImpl<$Res, $Val extends MeasureReport>
     });
   }
 
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -6259,6 +6436,8 @@ class _$MeasureReportCopyWithImpl<$Res, $Val extends MeasureReport>
     });
   }
 
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -6271,6 +6450,8 @@ class _$MeasureReportCopyWithImpl<$Res, $Val extends MeasureReport>
     });
   }
 
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get typeElement {
@@ -6283,6 +6464,8 @@ class _$MeasureReportCopyWithImpl<$Res, $Val extends MeasureReport>
     });
   }
 
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get subject {
@@ -6295,6 +6478,8 @@ class _$MeasureReportCopyWithImpl<$Res, $Val extends MeasureReport>
     });
   }
 
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dateElement {
@@ -6307,6 +6492,8 @@ class _$MeasureReportCopyWithImpl<$Res, $Val extends MeasureReport>
     });
   }
 
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get reporter {
@@ -6319,6 +6506,8 @@ class _$MeasureReportCopyWithImpl<$Res, $Val extends MeasureReport>
     });
   }
 
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res> get period {
@@ -6327,6 +6516,8 @@ class _$MeasureReportCopyWithImpl<$Res, $Val extends MeasureReport>
     });
   }
 
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get improvementNotation {
@@ -6409,6 +6600,8 @@ class __$$MeasureReportImplCopyWithImpl<$Res>
       _$MeasureReportImpl _value, $Res Function(_$MeasureReportImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6879,7 +7072,7 @@ class _$MeasureReportImpl extends _MeasureReport {
                 .equals(other._evaluatedResource, _evaluatedResource));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -6911,7 +7104,9 @@ class _$MeasureReportImpl extends _MeasureReport {
         const DeepCollectionEquality().hash(_evaluatedResource)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MeasureReportImplCopyWith<_$MeasureReportImpl> get copyWith =>
@@ -6965,40 +7160,39 @@ abstract class _MeasureReport extends MeasureReport {
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the resource.
   ///  Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   /// maintained by the infrastructure. Changes to the content might not always
   ///  be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when the
   /// resource was constructed, and which must be understood when processing the
   /// content. Often, this is a reference to an implementation guide that
   ///  defines the special rules along with other profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the resource
   /// and can be used to represent the content of the resource to a human. The
@@ -7006,15 +7200,15 @@ abstract class _MeasureReport extends MeasureReport {
   /// contain sufficient detail to make it "clinically safe" for a human to just
   /// read the narrative. Resource definitions may define what content should be
   ///  represented in the narrative to ensure clinical safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   /// from the resource that contains them - they cannot be identified
   /// independently, and nor can they have their own independent transaction
   ///  scope.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the resource. To make the use of
@@ -7022,9 +7216,9 @@ abstract class _MeasureReport extends MeasureReport {
   /// applied to the definition and use of extensions. Though any implementer
   /// can define an extension, there is a set of requirements that SHALL be met
   ///  as part of the definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the resource and that modifies the
@@ -7039,24 +7233,24 @@ abstract class _MeasureReport extends MeasureReport {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] A formal identifier that is used to identify this
   /// MeasureReport when it is represented in other formats or referenced in a
   ///  specification, model, design or an instance.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [status] The MeasureReport status. No data will be available until the
   ///  MeasureReport status is complete.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [type] The type of measure report. This may be an individual report,
   /// which provides the score for the measure for an individual member of the
@@ -7065,57 +7259,61 @@ abstract class _MeasureReport extends MeasureReport {
   /// population count for each of the criteria in the measure; or a
   /// data-collection, which enables the MeasureReport to be used to exchange
   ///  the data-of-interest for a quality measure.
-  FhirCode? get type;
   @override
+  FhirCode? get type;
 
   /// [typeElement] Extensions for type
+  @override
   @JsonKey(name: '_type')
   Element? get typeElement;
-  @override
 
   /// [measure] A reference to the Measure that was calculated to produce this
   ///  report.
-  FhirCanonical get measure;
   @override
+  FhirCanonical get measure;
 
   /// [subject] Optional subject identifying the individual or individuals the
   ///  report is for.
-  Reference? get subject;
   @override
+  Reference? get subject;
 
   /// [date] The date this measure report was generated.
-  FhirDateTime? get date;
   @override
+  FhirDateTime? get date;
 
   /// [dateElement] Extensions for date
+  @override
   @JsonKey(name: '_date')
   Element? get dateElement;
-  @override
 
   /// [reporter] The individual, location, or organization that is reporting
   ///  the data.
-  Reference? get reporter;
   @override
+  Reference? get reporter;
 
   /// [period] The reporting period for which the report was calculated.
-  Period get period;
   @override
+  Period get period;
 
   /// [improvementNotation] Whether improvement in the measure is noted by an
   ///  increase or decrease in the measure score.
-  CodeableConcept? get improvementNotation;
   @override
+  CodeableConcept? get improvementNotation;
 
   /// [group] The results of the calculation, one for each population group in
   ///  the measure.
-  List<MeasureReportGroup>? get group;
   @override
+  List<MeasureReportGroup>? get group;
 
   /// [evaluatedResource] A reference to a Bundle containing the Resources that
   ///  were used in the calculation of this measure.
-  List<Reference>? get evaluatedResource;
   @override
-  @JsonKey(ignore: true)
+  List<Reference>? get evaluatedResource;
+
+  /// Create a copy of MeasureReport
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MeasureReportImplCopyWith<_$MeasureReportImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7175,8 +7373,12 @@ mixin _$MeasureReportGroup {
   List<MeasureReportStratifier>? get stratifier =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this MeasureReportGroup to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MeasureReportGroup
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MeasureReportGroupCopyWith<MeasureReportGroup> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7210,6 +7412,8 @@ class _$MeasureReportGroupCopyWithImpl<$Res, $Val extends MeasureReportGroup>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MeasureReportGroup
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7253,6 +7457,8 @@ class _$MeasureReportGroupCopyWithImpl<$Res, $Val extends MeasureReportGroup>
     ) as $Val);
   }
 
+  /// Create a copy of MeasureReportGroup
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -7265,6 +7471,8 @@ class _$MeasureReportGroupCopyWithImpl<$Res, $Val extends MeasureReportGroup>
     });
   }
 
+  /// Create a copy of MeasureReportGroup
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get measureScore {
@@ -7309,6 +7517,8 @@ class __$$MeasureReportGroupImplCopyWithImpl<$Res>
       $Res Function(_$MeasureReportGroupImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MeasureReportGroup
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7506,7 +7716,7 @@ class _$MeasureReportGroupImpl extends _MeasureReportGroup {
                 .equals(other._stratifier, _stratifier));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -7518,7 +7728,9 @@ class _$MeasureReportGroupImpl extends _MeasureReportGroup {
       measureScore,
       const DeepCollectionEquality().hash(_stratifier));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MeasureReportGroup
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MeasureReportGroupImplCopyWith<_$MeasureReportGroupImpl> get copyWith =>
@@ -7548,13 +7760,11 @@ abstract class _MeasureReportGroup extends MeasureReportGroup {
   factory _MeasureReportGroup.fromJson(Map<String, dynamic> json) =
       _$MeasureReportGroupImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -7562,9 +7772,9 @@ abstract class _MeasureReportGroup extends MeasureReportGroup {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -7579,30 +7789,34 @@ abstract class _MeasureReportGroup extends MeasureReportGroup {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] The meaning of the population group as defined in the measure
   ///  definition.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [population] The populations that make up the population group, one for
   ///  each type of population appropriate for the measure.
-  List<MeasureReportPopulation>? get population;
   @override
+  List<MeasureReportPopulation>? get population;
 
   /// [measureScore] The measure score for this population group, calculated as
   /// appropriate for the measure type and scoring method, and based on the
   ///  contents of the populations defined in the group.
-  Quantity? get measureScore;
   @override
+  Quantity? get measureScore;
 
   /// [stratifier] When a measure includes multiple stratifiers, there will be
   ///  a stratifier group for each stratifier defined by the measure.
-  List<MeasureReportStratifier>? get stratifier;
   @override
-  @JsonKey(ignore: true)
+  List<MeasureReportStratifier>? get stratifier;
+
+  /// Create a copy of MeasureReportGroup
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MeasureReportGroupImplCopyWith<_$MeasureReportGroupImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7658,8 +7872,12 @@ mixin _$MeasureReportPopulation {
   ///  MeasureReport resources, one for each subject in this population.
   Reference? get subjectResults => throw _privateConstructorUsedError;
 
+  /// Serializes this MeasureReportPopulation to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MeasureReportPopulation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MeasureReportPopulationCopyWith<MeasureReportPopulation> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7695,6 +7913,8 @@ class _$MeasureReportPopulationCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MeasureReportPopulation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7738,6 +7958,8 @@ class _$MeasureReportPopulationCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of MeasureReportPopulation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -7750,6 +7972,8 @@ class _$MeasureReportPopulationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of MeasureReportPopulation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get countElement {
@@ -7762,6 +7986,8 @@ class _$MeasureReportPopulationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of MeasureReportPopulation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get subjectResults {
@@ -7811,6 +8037,8 @@ class __$$MeasureReportPopulationImplCopyWithImpl<$Res>
       $Res Function(_$MeasureReportPopulationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MeasureReportPopulation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7982,7 +8210,7 @@ class _$MeasureReportPopulationImpl extends _MeasureReportPopulation {
                 other.subjectResults == subjectResults));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -7994,7 +8222,9 @@ class _$MeasureReportPopulationImpl extends _MeasureReportPopulation {
       countElement,
       subjectResults);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MeasureReportPopulation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MeasureReportPopulationImplCopyWith<_$MeasureReportPopulationImpl>
@@ -8023,13 +8253,11 @@ abstract class _MeasureReportPopulation extends MeasureReportPopulation {
   factory _MeasureReportPopulation.fromJson(Map<String, dynamic> json) =
       _$MeasureReportPopulationImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -8037,9 +8265,9 @@ abstract class _MeasureReportPopulation extends MeasureReportPopulation {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -8054,27 +8282,31 @@ abstract class _MeasureReportPopulation extends MeasureReportPopulation {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] The type of the population.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [count] The number of members of the population.
-  FhirInteger? get count;
   @override
+  FhirInteger? get count;
 
   /// [countElement] Extensions for count
+  @override
   @JsonKey(name: '_count')
   Element? get countElement;
-  @override
 
   /// [subjectResults] This element refers to a List of subject level
   ///  MeasureReport resources, one for each subject in this population.
-  Reference? get subjectResults;
   @override
-  @JsonKey(ignore: true)
+  Reference? get subjectResults;
+
+  /// Create a copy of MeasureReportPopulation
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MeasureReportPopulationImplCopyWith<_$MeasureReportPopulationImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -8125,8 +8357,12 @@ mixin _$MeasureReportStratifier {
   ///  there will be four strata, one for each possible gender value.
   List<MeasureReportStratum>? get stratum => throw _privateConstructorUsedError;
 
+  /// Serializes this MeasureReportStratifier to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MeasureReportStratifier
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MeasureReportStratifierCopyWith<MeasureReportStratifier> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8156,6 +8392,8 @@ class _$MeasureReportStratifierCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MeasureReportStratifier
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8217,6 +8455,8 @@ class __$$MeasureReportStratifierImplCopyWithImpl<$Res>
       $Res Function(_$MeasureReportStratifierImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MeasureReportStratifier
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8388,7 +8628,7 @@ class _$MeasureReportStratifierImpl extends _MeasureReportStratifier {
             const DeepCollectionEquality().equals(other._stratum, _stratum));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -8398,7 +8638,9 @@ class _$MeasureReportStratifierImpl extends _MeasureReportStratifier {
       const DeepCollectionEquality().hash(_code),
       const DeepCollectionEquality().hash(_stratum));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MeasureReportStratifier
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MeasureReportStratifierImplCopyWith<_$MeasureReportStratifierImpl>
@@ -8426,13 +8668,11 @@ abstract class _MeasureReportStratifier extends MeasureReportStratifier {
   factory _MeasureReportStratifier.fromJson(Map<String, dynamic> json) =
       _$MeasureReportStratifierImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -8440,9 +8680,9 @@ abstract class _MeasureReportStratifier extends MeasureReportStratifier {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -8457,20 +8697,24 @@ abstract class _MeasureReportStratifier extends MeasureReportStratifier {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] The meaning of this stratifier, as defined in the measure
   ///  definition.
-  List<CodeableConcept>? get code;
   @override
+  List<CodeableConcept>? get code;
 
   /// [stratum] This element contains the results for a single stratum within
   /// the stratifier. For example, when stratifying on administrative gender,
   ///  there will be four strata, one for each possible gender value.
-  List<MeasureReportStratum>? get stratum;
   @override
-  @JsonKey(ignore: true)
+  List<MeasureReportStratum>? get stratum;
+
+  /// Create a copy of MeasureReportStratifier
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MeasureReportStratifierImplCopyWith<_$MeasureReportStratifierImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -8530,8 +8774,12 @@ mixin _$MeasureReportStratum {
   ///  members of this stratum.
   Quantity? get measureScore => throw _privateConstructorUsedError;
 
+  /// Serializes this MeasureReportStratum to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MeasureReportStratum
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MeasureReportStratumCopyWith<MeasureReportStratum> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8566,6 +8814,8 @@ class _$MeasureReportStratumCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MeasureReportStratum
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8609,6 +8859,8 @@ class _$MeasureReportStratumCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of MeasureReportStratum
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get value {
@@ -8621,6 +8873,8 @@ class _$MeasureReportStratumCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of MeasureReportStratum
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get measureScore {
@@ -8665,6 +8919,8 @@ class __$$MeasureReportStratumImplCopyWithImpl<$Res>
       $Res Function(_$MeasureReportStratumImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MeasureReportStratum
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8861,7 +9117,7 @@ class _$MeasureReportStratumImpl extends _MeasureReportStratum {
                 other.measureScore == measureScore));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -8873,7 +9129,9 @@ class _$MeasureReportStratumImpl extends _MeasureReportStratum {
       const DeepCollectionEquality().hash(_population),
       measureScore);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MeasureReportStratum
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MeasureReportStratumImplCopyWith<_$MeasureReportStratumImpl>
@@ -8903,13 +9161,11 @@ abstract class _MeasureReportStratum extends MeasureReportStratum {
   factory _MeasureReportStratum.fromJson(Map<String, dynamic> json) =
       _$MeasureReportStratumImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -8917,9 +9173,9 @@ abstract class _MeasureReportStratum extends MeasureReportStratum {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -8934,30 +9190,34 @@ abstract class _MeasureReportStratum extends MeasureReportStratum {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [value] The value for this stratum, expressed as a CodeableConcept. When
   /// defining stratifiers on complex values, the value must be rendered such
   ///  that the value for each stratum within the stratifier is unique.
-  CodeableConcept? get value;
   @override
+  CodeableConcept? get value;
 
   /// [component] A stratifier component value.
-  List<MeasureReportComponent>? get component;
   @override
+  List<MeasureReportComponent>? get component;
 
   /// [population] The populations that make up the stratum, one for each type
   ///  of population appropriate to the measure.
-  List<MeasureReportPopulation1>? get population;
   @override
+  List<MeasureReportPopulation1>? get population;
 
   /// [measureScore] The measure score for this stratum, calculated as
   /// appropriate for the measure type and scoring method, and based on only the
   ///  members of this stratum.
-  Quantity? get measureScore;
   @override
-  @JsonKey(ignore: true)
+  Quantity? get measureScore;
+
+  /// Create a copy of MeasureReportStratum
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MeasureReportStratumImplCopyWith<_$MeasureReportStratumImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -9005,8 +9265,12 @@ mixin _$MeasureReportComponent {
   /// [value] The stratum component value.
   CodeableConcept get value => throw _privateConstructorUsedError;
 
+  /// Serializes this MeasureReportComponent to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MeasureReportComponent
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MeasureReportComponentCopyWith<MeasureReportComponent> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -9039,6 +9303,8 @@ class _$MeasureReportComponentCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MeasureReportComponent
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9072,6 +9338,8 @@ class _$MeasureReportComponentCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of MeasureReportComponent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get code {
@@ -9080,6 +9348,8 @@ class _$MeasureReportComponentCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of MeasureReportComponent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get value {
@@ -9121,6 +9391,8 @@ class __$$MeasureReportComponentImplCopyWithImpl<$Res>
       $Res Function(_$MeasureReportComponentImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MeasureReportComponent
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9266,7 +9538,7 @@ class _$MeasureReportComponentImpl extends _MeasureReportComponent {
             (identical(other.value, value) || other.value == value));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -9276,7 +9548,9 @@ class _$MeasureReportComponentImpl extends _MeasureReportComponent {
       code,
       value);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MeasureReportComponent
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MeasureReportComponentImplCopyWith<_$MeasureReportComponentImpl>
@@ -9303,13 +9577,11 @@ abstract class _MeasureReportComponent extends MeasureReportComponent {
   factory _MeasureReportComponent.fromJson(Map<String, dynamic> json) =
       _$MeasureReportComponentImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -9317,9 +9589,9 @@ abstract class _MeasureReportComponent extends MeasureReportComponent {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -9334,17 +9606,21 @@ abstract class _MeasureReportComponent extends MeasureReportComponent {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] The code for the stratum component value.
-  CodeableConcept get code;
   @override
+  CodeableConcept get code;
 
   /// [value] The stratum component value.
-  CodeableConcept get value;
   @override
-  @JsonKey(ignore: true)
+  CodeableConcept get value;
+
+  /// Create a copy of MeasureReportComponent
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MeasureReportComponentImplCopyWith<_$MeasureReportComponentImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -9401,8 +9677,12 @@ mixin _$MeasureReportPopulation1 {
   ///  stratum.
   Reference? get subjectResults => throw _privateConstructorUsedError;
 
+  /// Serializes this MeasureReportPopulation1 to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MeasureReportPopulation1
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MeasureReportPopulation1CopyWith<MeasureReportPopulation1> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -9438,6 +9718,8 @@ class _$MeasureReportPopulation1CopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MeasureReportPopulation1
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9481,6 +9763,8 @@ class _$MeasureReportPopulation1CopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of MeasureReportPopulation1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -9493,6 +9777,8 @@ class _$MeasureReportPopulation1CopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of MeasureReportPopulation1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get countElement {
@@ -9505,6 +9791,8 @@ class _$MeasureReportPopulation1CopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of MeasureReportPopulation1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get subjectResults {
@@ -9554,6 +9842,8 @@ class __$$MeasureReportPopulation1ImplCopyWithImpl<$Res>
       $Res Function(_$MeasureReportPopulation1Impl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MeasureReportPopulation1
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9726,7 +10016,7 @@ class _$MeasureReportPopulation1Impl extends _MeasureReportPopulation1 {
                 other.subjectResults == subjectResults));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -9738,7 +10028,9 @@ class _$MeasureReportPopulation1Impl extends _MeasureReportPopulation1 {
       countElement,
       subjectResults);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MeasureReportPopulation1
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MeasureReportPopulation1ImplCopyWith<_$MeasureReportPopulation1Impl>
@@ -9767,13 +10059,11 @@ abstract class _MeasureReportPopulation1 extends MeasureReportPopulation1 {
   factory _MeasureReportPopulation1.fromJson(Map<String, dynamic> json) =
       _$MeasureReportPopulation1Impl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -9781,9 +10071,9 @@ abstract class _MeasureReportPopulation1 extends MeasureReportPopulation1 {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -9798,28 +10088,32 @@ abstract class _MeasureReportPopulation1 extends MeasureReportPopulation1 {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] The type of the population.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [count] The number of members of the population in this stratum.
-  FhirInteger? get count;
   @override
+  FhirInteger? get count;
 
   /// [countElement] Extensions for count
+  @override
   @JsonKey(name: '_count')
   Element? get countElement;
-  @override
 
   /// [subjectResults] This element refers to a List of subject level
   /// MeasureReport resources, one for each subject in this population in this
   ///  stratum.
-  Reference? get subjectResults;
   @override
-  @JsonKey(ignore: true)
+  Reference? get subjectResults;
+
+  /// Create a copy of MeasureReportPopulation1
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MeasureReportPopulation1ImplCopyWith<_$MeasureReportPopulation1Impl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -9972,8 +10266,12 @@ mixin _$TestReport {
   ///  after all the tests were executed (successfully or otherwise).
   TestReportTeardown? get teardown => throw _privateConstructorUsedError;
 
+  /// Serializes this TestReport to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestReportCopyWith<TestReport> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -10043,6 +10341,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10201,6 +10501,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
     ) as $Val);
   }
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -10213,6 +10515,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
     });
   }
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -10225,6 +10529,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
     });
   }
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -10237,6 +10543,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
     });
   }
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -10249,6 +10557,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
     });
   }
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get identifier {
@@ -10261,6 +10571,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
     });
   }
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -10273,6 +10585,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
     });
   }
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -10285,6 +10599,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
     });
   }
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get testScript {
@@ -10293,6 +10609,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
     });
   }
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get resultElement {
@@ -10305,6 +10623,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
     });
   }
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get scoreElement {
@@ -10317,6 +10637,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
     });
   }
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get testerElement {
@@ -10329,6 +10651,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
     });
   }
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get issuedElement {
@@ -10341,6 +10665,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
     });
   }
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestReportSetupCopyWith<$Res>? get setup {
@@ -10353,6 +10679,8 @@ class _$TestReportCopyWithImpl<$Res, $Val extends TestReport>
     });
   }
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestReportTeardownCopyWith<$Res>? get teardown {
@@ -10445,6 +10773,8 @@ class __$$TestReportImplCopyWithImpl<$Res>
       _$TestReportImpl _value, $Res Function(_$TestReportImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10946,7 +11276,7 @@ class _$TestReportImpl extends _TestReport {
                 other.teardown == teardown));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -10982,7 +11312,9 @@ class _$TestReportImpl extends _TestReport {
         teardown
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestReportImplCopyWith<_$TestReportImpl> get copyWith =>
@@ -11040,40 +11372,39 @@ abstract class _TestReport extends TestReport {
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the resource.
   ///  Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   /// maintained by the infrastructure. Changes to the content might not always
   ///  be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when the
   /// resource was constructed, and which must be understood when processing the
   /// content. Often, this is a reference to an implementation guide that
   ///  defines the special rules along with other profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the resource
   /// and can be used to represent the content of the resource to a human. The
@@ -11081,15 +11412,15 @@ abstract class _TestReport extends TestReport {
   /// contain sufficient detail to make it "clinically safe" for a human to just
   /// read the narrative. Resource definitions may define what content should be
   ///  represented in the narrative to ensure clinical safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   /// from the resource that contains them - they cannot be identified
   /// independently, and nor can they have their own independent transaction
   ///  scope.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the resource. To make the use of
@@ -11097,9 +11428,9 @@ abstract class _TestReport extends TestReport {
   /// applied to the definition and use of extensions. Though any implementer
   /// can define an extension, there is a set of requirements that SHALL be met
   ///  as part of the definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the resource and that modifies the
@@ -11114,97 +11445,101 @@ abstract class _TestReport extends TestReport {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Identifier for the TestScript assigned for external purposes
   ///  outside the context of FHIR.
-  Identifier? get identifier;
   @override
+  Identifier? get identifier;
 
   /// [name] A free text natural language name identifying the executed
   ///  TestScript.
-  String? get name;
   @override
+  String? get name;
 
   /// [nameElement] Extensions for name
+  @override
   @JsonKey(name: '_name')
   Element? get nameElement;
-  @override
 
   /// [status] The current state of this test report.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [testScript] Ideally this is an absolute URL that is used to identify the
   /// version-specific TestScript that was executed, matching the
   ///  `TestScript.url`.
-  Reference get testScript;
   @override
+  Reference get testScript;
 
   /// [result] The overall result from the execution of the TestScript.
-  FhirCode? get result;
   @override
+  FhirCode? get result;
 
   /// [resultElement] Extensions for result
+  @override
   @JsonKey(name: '_result')
   Element? get resultElement;
-  @override
 
   /// [score] The final score (percentage of tests passed) resulting from the
   ///  execution of the TestScript.
-  FhirDecimal? get score;
   @override
+  FhirDecimal? get score;
 
   /// [scoreElement] Extensions for score
+  @override
   @JsonKey(name: '_score')
   Element? get scoreElement;
-  @override
 
   /// [tester] Name of the tester producing this report (Organization or
   ///  individual).
-  String? get tester;
   @override
+  String? get tester;
 
   /// [testerElement] Extensions for tester
+  @override
   @JsonKey(name: '_tester')
   Element? get testerElement;
-  @override
 
   /// [issued] When the TestScript was executed and this TestReport was
   ///  generated.
-  FhirDateTime? get issued;
   @override
+  FhirDateTime? get issued;
 
   /// [issuedElement] Extensions for issued
+  @override
   @JsonKey(name: '_issued')
   Element? get issuedElement;
-  @override
 
   /// [participant] A participant in the test execution, either the execution
   ///  engine, a client, or a server.
-  List<TestReportParticipant>? get participant;
   @override
+  List<TestReportParticipant>? get participant;
 
   /// [setup] The results of the series of required setup operations before the
   ///  tests were executed.
-  TestReportSetup? get setup;
   @override
+  TestReportSetup? get setup;
 
   /// [test] A test executed from the test script.
-  List<TestReportTest>? get test;
   @override
+  List<TestReportTest>? get test;
 
   /// [teardown] The results of the series of operations required to clean up
   ///  after all the tests were executed (successfully or otherwise).
-  TestReportTeardown? get teardown;
   @override
-  @JsonKey(ignore: true)
+  TestReportTeardown? get teardown;
+
+  /// Create a copy of TestReport
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestReportImplCopyWith<_$TestReportImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -11267,8 +11602,12 @@ mixin _$TestReportParticipant {
   @JsonKey(name: '_display')
   Element? get displayElement => throw _privateConstructorUsedError;
 
+  /// Serializes this TestReportParticipant to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestReportParticipant
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestReportParticipantCopyWith<TestReportParticipant> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -11306,6 +11645,8 @@ class _$TestReportParticipantCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestReportParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11359,6 +11700,8 @@ class _$TestReportParticipantCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of TestReportParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get typeElement {
@@ -11371,6 +11714,8 @@ class _$TestReportParticipantCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of TestReportParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get uriElement {
@@ -11383,6 +11728,8 @@ class _$TestReportParticipantCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of TestReportParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get displayElement {
@@ -11433,6 +11780,8 @@ class __$$TestReportParticipantImplCopyWithImpl<$Res>
       $Res Function(_$TestReportParticipantImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestReportParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11628,7 +11977,7 @@ class _$TestReportParticipantImpl extends _TestReportParticipant {
                 other.displayElement == displayElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -11642,7 +11991,9 @@ class _$TestReportParticipantImpl extends _TestReportParticipant {
       display,
       displayElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestReportParticipant
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestReportParticipantImplCopyWith<_$TestReportParticipantImpl>
@@ -11674,13 +12025,11 @@ abstract class _TestReportParticipant extends TestReportParticipant {
   factory _TestReportParticipant.fromJson(Map<String, dynamic> json) =
       _$TestReportParticipantImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -11688,9 +12037,9 @@ abstract class _TestReportParticipant extends TestReportParticipant {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -11705,36 +12054,40 @@ abstract class _TestReportParticipant extends TestReportParticipant {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [type] The type of participant.
-  FhirCode? get type;
   @override
+  FhirCode? get type;
 
   /// [typeElement] Extensions for type
+  @override
   @JsonKey(name: '_type')
   Element? get typeElement;
-  @override
 
   /// [uri] The uri of the participant. An absolute URL is preferred.
-  FhirUri? get uri;
   @override
+  FhirUri? get uri;
 
   /// [uriElement] Extensions for uri
+  @override
   @JsonKey(name: '_uri')
   Element? get uriElement;
-  @override
 
   /// [display] The display name of the participant.
-  String? get display;
   @override
+  String? get display;
 
   /// [displayElement] Extensions for display
+  @override
   @JsonKey(name: '_display')
   Element? get displayElement;
+
+  /// Create a copy of TestReportParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestReportParticipantImplCopyWith<_$TestReportParticipantImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -11778,8 +12131,12 @@ mixin _$TestReportSetup {
   /// [action] Action would contain either an operation or an assertion.
   List<TestReportAction> get action => throw _privateConstructorUsedError;
 
+  /// Serializes this TestReportSetup to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestReportSetup
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestReportSetupCopyWith<TestReportSetup> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -11807,6 +12164,8 @@ class _$TestReportSetupCopyWithImpl<$Res, $Val extends TestReportSetup>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestReportSetup
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11859,6 +12218,8 @@ class __$$TestReportSetupImplCopyWithImpl<$Res>
       _$TestReportSetupImpl _value, $Res Function(_$TestReportSetupImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestReportSetup
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12001,7 +12362,7 @@ class _$TestReportSetupImpl extends _TestReportSetup {
             const DeepCollectionEquality().equals(other._action, _action));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -12010,7 +12371,9 @@ class _$TestReportSetupImpl extends _TestReportSetup {
       const DeepCollectionEquality().hash(_modifierExtension),
       const DeepCollectionEquality().hash(_action));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestReportSetup
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestReportSetupImplCopyWith<_$TestReportSetupImpl> get copyWith =>
@@ -12036,13 +12399,11 @@ abstract class _TestReportSetup extends TestReportSetup {
   factory _TestReportSetup.fromJson(Map<String, dynamic> json) =
       _$TestReportSetupImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -12050,9 +12411,9 @@ abstract class _TestReportSetup extends TestReportSetup {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -12067,13 +12428,17 @@ abstract class _TestReportSetup extends TestReportSetup {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [action] Action would contain either an operation or an assertion.
-  List<TestReportAction> get action;
   @override
-  @JsonKey(ignore: true)
+  List<TestReportAction> get action;
+
+  /// Create a copy of TestReportSetup
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestReportSetupImplCopyWith<_$TestReportSetupImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12122,8 +12487,12 @@ mixin _$TestReportAction {
   @JsonKey(name: 'assert')
   TestReportAssert? get assert_ => throw _privateConstructorUsedError;
 
+  /// Serializes this TestReportAction to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestReportAction
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestReportActionCopyWith<TestReportAction> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12155,6 +12524,8 @@ class _$TestReportActionCopyWithImpl<$Res, $Val extends TestReportAction>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestReportAction
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12188,6 +12559,8 @@ class _$TestReportActionCopyWithImpl<$Res, $Val extends TestReportAction>
     ) as $Val);
   }
 
+  /// Create a copy of TestReportAction
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestReportOperationCopyWith<$Res>? get operation {
@@ -12200,6 +12573,8 @@ class _$TestReportActionCopyWithImpl<$Res, $Val extends TestReportAction>
     });
   }
 
+  /// Create a copy of TestReportAction
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestReportAssertCopyWith<$Res>? get assert_ {
@@ -12242,6 +12617,8 @@ class __$$TestReportActionImplCopyWithImpl<$Res>
       $Res Function(_$TestReportActionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestReportAction
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12390,7 +12767,7 @@ class _$TestReportActionImpl extends _TestReportAction {
             (identical(other.assert_, assert_) || other.assert_ == assert_));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -12400,7 +12777,9 @@ class _$TestReportActionImpl extends _TestReportAction {
       operation,
       assert_);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestReportAction
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestReportActionImplCopyWith<_$TestReportActionImpl> get copyWith =>
@@ -12428,13 +12807,11 @@ abstract class _TestReportAction extends TestReportAction {
   factory _TestReportAction.fromJson(Map<String, dynamic> json) =
       _$TestReportActionImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -12442,9 +12819,9 @@ abstract class _TestReportAction extends TestReportAction {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -12459,19 +12836,23 @@ abstract class _TestReportAction extends TestReportAction {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [operation] The operation performed.
-  TestReportOperation? get operation;
   @override
+  TestReportOperation? get operation;
 
   /// [assert] The results of the assertion performed on the previous
   ///  operations.
+  @override
   @JsonKey(name: 'assert')
   TestReportAssert? get assert_;
+
+  /// Create a copy of TestReportAction
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestReportActionImplCopyWith<_$TestReportActionImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12533,8 +12914,12 @@ mixin _$TestReportOperation {
   @JsonKey(name: '_detail')
   Element? get detailElement => throw _privateConstructorUsedError;
 
+  /// Serializes this TestReportOperation to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestReportOperation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestReportOperationCopyWith<TestReportOperation> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12571,6 +12956,8 @@ class _$TestReportOperationCopyWithImpl<$Res, $Val extends TestReportOperation>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestReportOperation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12624,6 +13011,8 @@ class _$TestReportOperationCopyWithImpl<$Res, $Val extends TestReportOperation>
     ) as $Val);
   }
 
+  /// Create a copy of TestReportOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get resultElement {
@@ -12636,6 +13025,8 @@ class _$TestReportOperationCopyWithImpl<$Res, $Val extends TestReportOperation>
     });
   }
 
+  /// Create a copy of TestReportOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get messageElement {
@@ -12648,6 +13039,8 @@ class _$TestReportOperationCopyWithImpl<$Res, $Val extends TestReportOperation>
     });
   }
 
+  /// Create a copy of TestReportOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get detailElement {
@@ -12696,6 +13089,8 @@ class __$$TestReportOperationImplCopyWithImpl<$Res>
       $Res Function(_$TestReportOperationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestReportOperation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12891,7 +13286,7 @@ class _$TestReportOperationImpl extends _TestReportOperation {
                 other.detailElement == detailElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -12905,7 +13300,9 @@ class _$TestReportOperationImpl extends _TestReportOperation {
       detail,
       detailElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestReportOperation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestReportOperationImplCopyWith<_$TestReportOperationImpl> get copyWith =>
@@ -12937,13 +13334,11 @@ abstract class _TestReportOperation extends TestReportOperation {
   factory _TestReportOperation.fromJson(Map<String, dynamic> json) =
       _$TestReportOperationImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -12951,9 +13346,9 @@ abstract class _TestReportOperation extends TestReportOperation {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -12968,36 +13363,40 @@ abstract class _TestReportOperation extends TestReportOperation {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [result] The result of this operation.
-  FhirCode? get result;
   @override
+  FhirCode? get result;
 
   /// [resultElement] Extensions for result
+  @override
   @JsonKey(name: '_result')
   Element? get resultElement;
-  @override
 
   /// [message] An explanatory message associated with the result.
-  FhirMarkdown? get message;
   @override
+  FhirMarkdown? get message;
 
   /// [messageElement] Extensions for message
+  @override
   @JsonKey(name: '_message')
   Element? get messageElement;
-  @override
 
   /// [detail] A link to further details on the result.
-  FhirUri? get detail;
   @override
+  FhirUri? get detail;
 
   /// [detailElement] Extensions for detail
+  @override
   @JsonKey(name: '_detail')
   Element? get detailElement;
+
+  /// Create a copy of TestReportOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestReportOperationImplCopyWith<_$TestReportOperationImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -13059,8 +13458,12 @@ mixin _$TestReportAssert {
   @JsonKey(name: '_detail')
   Element? get detailElement => throw _privateConstructorUsedError;
 
+  /// Serializes this TestReportAssert to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestReportAssert
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestReportAssertCopyWith<TestReportAssert> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -13097,6 +13500,8 @@ class _$TestReportAssertCopyWithImpl<$Res, $Val extends TestReportAssert>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestReportAssert
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -13150,6 +13555,8 @@ class _$TestReportAssertCopyWithImpl<$Res, $Val extends TestReportAssert>
     ) as $Val);
   }
 
+  /// Create a copy of TestReportAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get resultElement {
@@ -13162,6 +13569,8 @@ class _$TestReportAssertCopyWithImpl<$Res, $Val extends TestReportAssert>
     });
   }
 
+  /// Create a copy of TestReportAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get messageElement {
@@ -13174,6 +13583,8 @@ class _$TestReportAssertCopyWithImpl<$Res, $Val extends TestReportAssert>
     });
   }
 
+  /// Create a copy of TestReportAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get detailElement {
@@ -13222,6 +13633,8 @@ class __$$TestReportAssertImplCopyWithImpl<$Res>
       $Res Function(_$TestReportAssertImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestReportAssert
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -13417,7 +13830,7 @@ class _$TestReportAssertImpl extends _TestReportAssert {
                 other.detailElement == detailElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -13431,7 +13844,9 @@ class _$TestReportAssertImpl extends _TestReportAssert {
       detail,
       detailElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestReportAssert
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestReportAssertImplCopyWith<_$TestReportAssertImpl> get copyWith =>
@@ -13463,13 +13878,11 @@ abstract class _TestReportAssert extends TestReportAssert {
   factory _TestReportAssert.fromJson(Map<String, dynamic> json) =
       _$TestReportAssertImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -13477,9 +13890,9 @@ abstract class _TestReportAssert extends TestReportAssert {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -13494,36 +13907,40 @@ abstract class _TestReportAssert extends TestReportAssert {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [result] The result of this assertion.
-  FhirCode? get result;
   @override
+  FhirCode? get result;
 
   /// [resultElement] Extensions for result
+  @override
   @JsonKey(name: '_result')
   Element? get resultElement;
-  @override
 
   /// [message] An explanatory message associated with the result.
-  FhirMarkdown? get message;
   @override
+  FhirMarkdown? get message;
 
   /// [messageElement] Extensions for message
+  @override
   @JsonKey(name: '_message')
   Element? get messageElement;
-  @override
 
   /// [detail] A link to further details on the result.
-  String? get detail;
   @override
+  String? get detail;
 
   /// [detailElement] Extensions for detail
+  @override
   @JsonKey(name: '_detail')
   Element? get detailElement;
+
+  /// Create a copy of TestReportAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestReportAssertImplCopyWith<_$TestReportAssertImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -13583,8 +14000,12 @@ mixin _$TestReportTest {
   /// [action] Action would contain either an operation or an assertion.
   List<TestReportAction1> get action => throw _privateConstructorUsedError;
 
+  /// Serializes this TestReportTest to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestReportTest
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestReportTestCopyWith<TestReportTest> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -13619,6 +14040,8 @@ class _$TestReportTestCopyWithImpl<$Res, $Val extends TestReportTest>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestReportTest
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -13667,6 +14090,8 @@ class _$TestReportTestCopyWithImpl<$Res, $Val extends TestReportTest>
     ) as $Val);
   }
 
+  /// Create a copy of TestReportTest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -13679,6 +14104,8 @@ class _$TestReportTestCopyWithImpl<$Res, $Val extends TestReportTest>
     });
   }
 
+  /// Create a copy of TestReportTest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -13724,6 +14151,8 @@ class __$$TestReportTestImplCopyWithImpl<$Res>
       _$TestReportTestImpl _value, $Res Function(_$TestReportTestImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestReportTest
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -13917,7 +14346,7 @@ class _$TestReportTestImpl extends _TestReportTest {
             const DeepCollectionEquality().equals(other._action, _action));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -13930,7 +14359,9 @@ class _$TestReportTestImpl extends _TestReportTest {
       descriptionElement,
       const DeepCollectionEquality().hash(_action));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestReportTest
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestReportTestImplCopyWith<_$TestReportTestImpl> get copyWith =>
@@ -13960,13 +14391,11 @@ abstract class _TestReportTest extends TestReportTest {
   factory _TestReportTest.fromJson(Map<String, dynamic> json) =
       _$TestReportTestImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -13974,9 +14403,9 @@ abstract class _TestReportTest extends TestReportTest {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -13991,33 +14420,37 @@ abstract class _TestReportTest extends TestReportTest {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [name] The name of this test used for tracking/logging purposes by test
   ///  engines.
-  String? get name;
   @override
+  String? get name;
 
   /// [nameElement] Extensions for name
+  @override
   @JsonKey(name: '_name')
   Element? get nameElement;
-  @override
 
   /// [description] A short description of the test used by test engines for
   ///  tracking and reporting purposes.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [action] Action would contain either an operation or an assertion.
-  List<TestReportAction1> get action;
   @override
-  @JsonKey(ignore: true)
+  List<TestReportAction1> get action;
+
+  /// Create a copy of TestReportTest
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestReportTestImplCopyWith<_$TestReportTestImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -14066,8 +14499,12 @@ mixin _$TestReportAction1 {
   @JsonKey(name: 'assert')
   TestReportAssert? get assert_ => throw _privateConstructorUsedError;
 
+  /// Serializes this TestReportAction1 to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestReportAction1
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestReportAction1CopyWith<TestReportAction1> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -14099,6 +14536,8 @@ class _$TestReportAction1CopyWithImpl<$Res, $Val extends TestReportAction1>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestReportAction1
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14132,6 +14571,8 @@ class _$TestReportAction1CopyWithImpl<$Res, $Val extends TestReportAction1>
     ) as $Val);
   }
 
+  /// Create a copy of TestReportAction1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestReportOperationCopyWith<$Res>? get operation {
@@ -14144,6 +14585,8 @@ class _$TestReportAction1CopyWithImpl<$Res, $Val extends TestReportAction1>
     });
   }
 
+  /// Create a copy of TestReportAction1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestReportAssertCopyWith<$Res>? get assert_ {
@@ -14186,6 +14629,8 @@ class __$$TestReportAction1ImplCopyWithImpl<$Res>
       $Res Function(_$TestReportAction1Impl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestReportAction1
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14334,7 +14779,7 @@ class _$TestReportAction1Impl extends _TestReportAction1 {
             (identical(other.assert_, assert_) || other.assert_ == assert_));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -14344,7 +14789,9 @@ class _$TestReportAction1Impl extends _TestReportAction1 {
       operation,
       assert_);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestReportAction1
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestReportAction1ImplCopyWith<_$TestReportAction1Impl> get copyWith =>
@@ -14372,13 +14819,11 @@ abstract class _TestReportAction1 extends TestReportAction1 {
   factory _TestReportAction1.fromJson(Map<String, dynamic> json) =
       _$TestReportAction1Impl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -14386,9 +14831,9 @@ abstract class _TestReportAction1 extends TestReportAction1 {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -14403,19 +14848,23 @@ abstract class _TestReportAction1 extends TestReportAction1 {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [operation] An operation would involve a REST request to a server.
-  TestReportOperation? get operation;
   @override
+  TestReportOperation? get operation;
 
   /// [assert] The results of the assertion performed on the previous
   ///  operations.
+  @override
   @JsonKey(name: 'assert')
   TestReportAssert? get assert_;
+
+  /// Create a copy of TestReportAction1
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestReportAction1ImplCopyWith<_$TestReportAction1Impl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -14459,8 +14908,12 @@ mixin _$TestReportTeardown {
   /// [action] The teardown action will only contain an operation.
   List<TestReportAction2> get action => throw _privateConstructorUsedError;
 
+  /// Serializes this TestReportTeardown to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestReportTeardown
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestReportTeardownCopyWith<TestReportTeardown> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -14488,6 +14941,8 @@ class _$TestReportTeardownCopyWithImpl<$Res, $Val extends TestReportTeardown>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestReportTeardown
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14540,6 +14995,8 @@ class __$$TestReportTeardownImplCopyWithImpl<$Res>
       $Res Function(_$TestReportTeardownImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestReportTeardown
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14682,7 +15139,7 @@ class _$TestReportTeardownImpl extends _TestReportTeardown {
             const DeepCollectionEquality().equals(other._action, _action));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -14691,7 +15148,9 @@ class _$TestReportTeardownImpl extends _TestReportTeardown {
       const DeepCollectionEquality().hash(_modifierExtension),
       const DeepCollectionEquality().hash(_action));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestReportTeardown
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestReportTeardownImplCopyWith<_$TestReportTeardownImpl> get copyWith =>
@@ -14718,13 +15177,11 @@ abstract class _TestReportTeardown extends TestReportTeardown {
   factory _TestReportTeardown.fromJson(Map<String, dynamic> json) =
       _$TestReportTeardownImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -14732,9 +15189,9 @@ abstract class _TestReportTeardown extends TestReportTeardown {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -14749,13 +15206,17 @@ abstract class _TestReportTeardown extends TestReportTeardown {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [action] The teardown action will only contain an operation.
-  List<TestReportAction2> get action;
   @override
-  @JsonKey(ignore: true)
+  List<TestReportAction2> get action;
+
+  /// Create a copy of TestReportTeardown
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestReportTeardownImplCopyWith<_$TestReportTeardownImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -14799,8 +15260,12 @@ mixin _$TestReportAction2 {
   /// [operation] An operation would involve a REST request to a server.
   TestReportOperation get operation => throw _privateConstructorUsedError;
 
+  /// Serializes this TestReportAction2 to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestReportAction2
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestReportAction2CopyWith<TestReportAction2> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -14830,6 +15295,8 @@ class _$TestReportAction2CopyWithImpl<$Res, $Val extends TestReportAction2>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestReportAction2
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14858,6 +15325,8 @@ class _$TestReportAction2CopyWithImpl<$Res, $Val extends TestReportAction2>
     ) as $Val);
   }
 
+  /// Create a copy of TestReportAction2
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestReportOperationCopyWith<$Res> get operation {
@@ -14893,6 +15362,8 @@ class __$$TestReportAction2ImplCopyWithImpl<$Res>
       $Res Function(_$TestReportAction2Impl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestReportAction2
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -15028,7 +15499,7 @@ class _$TestReportAction2Impl extends _TestReportAction2 {
                 other.operation == operation));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -15037,7 +15508,9 @@ class _$TestReportAction2Impl extends _TestReportAction2 {
       const DeepCollectionEquality().hash(_modifierExtension),
       operation);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestReportAction2
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestReportAction2ImplCopyWith<_$TestReportAction2Impl> get copyWith =>
@@ -15063,13 +15536,11 @@ abstract class _TestReportAction2 extends TestReportAction2 {
   factory _TestReportAction2.fromJson(Map<String, dynamic> json) =
       _$TestReportAction2Impl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -15077,9 +15548,9 @@ abstract class _TestReportAction2 extends TestReportAction2 {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -15094,13 +15565,17 @@ abstract class _TestReportAction2 extends TestReportAction2 {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [operation] An operation would involve a REST request to a server.
-  TestReportOperation get operation;
   @override
-  @JsonKey(ignore: true)
+  TestReportOperation get operation;
+
+  /// Create a copy of TestReportAction2
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestReportAction2ImplCopyWith<_$TestReportAction2Impl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -15338,8 +15813,12 @@ mixin _$TestScript {
   ///  tests are executed (successfully or otherwise).
   TestScriptTeardown? get teardown => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScript to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptCopyWith<TestScript> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -15431,6 +15910,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -15674,6 +16155,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     ) as $Val);
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -15686,6 +16169,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -15698,6 +16183,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -15710,6 +16197,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -15722,6 +16211,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -15734,6 +16225,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get identifier {
@@ -15746,6 +16239,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get versionElement {
@@ -15758,6 +16253,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -15770,6 +16267,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get titleElement {
@@ -15782,6 +16281,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -15794,6 +16295,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get experimentalElement {
@@ -15806,6 +16309,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dateElement {
@@ -15818,6 +16323,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get publisherElement {
@@ -15830,6 +16337,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -15842,6 +16351,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get purposeElement {
@@ -15854,6 +16365,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get copyrightElement {
@@ -15866,6 +16379,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestScriptMetadataCopyWith<$Res>? get metadata {
@@ -15878,6 +16393,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestScriptSetupCopyWith<$Res>? get setup {
@@ -15890,6 +16407,8 @@ class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
     });
   }
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestScriptTeardownCopyWith<$Res>? get teardown {
@@ -16009,6 +16528,8 @@ class __$$TestScriptImplCopyWithImpl<$Res>
       _$TestScriptImpl _value, $Res Function(_$TestScriptImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -16821,7 +17342,7 @@ class _$TestScriptImpl extends _TestScript {
                 other.teardown == teardown));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -16874,7 +17395,9 @@ class _$TestScriptImpl extends _TestScript {
         teardown
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptImplCopyWith<_$TestScriptImpl> get copyWith =>
@@ -16949,40 +17472,39 @@ abstract class _TestScript extends TestScript {
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the resource.
   ///  Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   /// maintained by the infrastructure. Changes to the content might not always
   ///  be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when the
   /// resource was constructed, and which must be understood when processing the
   /// content. Often, this is a reference to an implementation guide that
   ///  defines the special rules along with other profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the resource
   /// and can be used to represent the content of the resource to a human. The
@@ -16990,15 +17512,15 @@ abstract class _TestScript extends TestScript {
   /// contain sufficient detail to make it "clinically safe" for a human to just
   /// read the narrative. Resource definitions may define what content should be
   ///  represented in the narrative to ensure clinical safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   /// from the resource that contains them - they cannot be identified
   /// independently, and nor can they have their own independent transaction
   ///  scope.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the resource. To make the use of
@@ -17006,9 +17528,9 @@ abstract class _TestScript extends TestScript {
   /// applied to the definition and use of extensions. Though any implementer
   /// can define an extension, there is a set of requirements that SHALL be met
   ///  as part of the definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the resource and that modifies the
@@ -17023,8 +17545,8 @@ abstract class _TestScript extends TestScript {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [url] An absolute URI that is used to identify this test script when it
   /// is referenced in a specification, model, design or an instance; also
@@ -17033,19 +17555,19 @@ abstract class _TestScript extends TestScript {
   /// test script is (or will be) published. This URL can be the target of a
   /// canonical reference. It SHALL remain the same when the test script is
   ///  stored on different servers.
-  FhirUri? get url;
   @override
+  FhirUri? get url;
 
   /// [urlElement] Extensions for url
+  @override
   @JsonKey(name: '_url')
   Element? get urlElement;
-  @override
 
   /// [identifier] A formal identifier that is used to identify this test
   /// script when it is represented in other formats, or referenced in a
   ///  specification, model, design or an instance.
-  Identifier? get identifier;
   @override
+  Identifier? get identifier;
 
   /// [version] The identifier that is used to identify this version of the
   /// test script when it is referenced in a specification, model, design or
@@ -17054,168 +17576,172 @@ abstract class _TestScript extends TestScript {
   /// timestamp (e.g. yyyymmdd) if a managed version is not available. There is
   /// also no expectation that versions can be placed in a lexicographical
   ///  sequence.
-  String? get version;
   @override
+  String? get version;
 
   /// [versionElement] Extensions for version
+  @override
   @JsonKey(name: '_version')
   Element? get versionElement;
-  @override
 
   /// [name] A natural language name identifying the test script. This name
   /// should be usable as an identifier for the module by machine processing
   ///  applications such as code generation.
-  String? get name;
   @override
+  String? get name;
 
   /// [nameElement] Extensions for name
+  @override
   @JsonKey(name: '_name')
   Element? get nameElement;
-  @override
 
   /// [title] A short, descriptive, user-friendly title for the test script.
-  String? get title;
   @override
+  String? get title;
 
   /// [titleElement] Extensions for title
+  @override
   @JsonKey(name: '_title')
   Element? get titleElement;
-  @override
 
   /// [status] The status of this test script. Enables tracking the life-cycle
   ///  of the content.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [experimental] A Boolean value to indicate that this test script is
   /// authored for testing purposes (or education/evaluation/marketing) and is
   ///  not intended to be used for genuine usage.
-  FhirBoolean? get experimental;
   @override
+  FhirBoolean? get experimental;
 
   /// [experimentalElement] Extensions for experimental
+  @override
   @JsonKey(name: '_experimental')
   Element? get experimentalElement;
-  @override
 
   /// [date] The date  (and optionally time) when the test script was
   /// published. The date must change when the business version changes and it
   /// must change if the status code changes. In addition, it should change when
   ///  the substantive content of the test script changes.
-  FhirDateTime? get date;
   @override
+  FhirDateTime? get date;
 
   /// [dateElement] Extensions for date
+  @override
   @JsonKey(name: '_date')
   Element? get dateElement;
-  @override
 
   /// [publisher] The name of the organization or individual that published the
   ///  test script.
-  String? get publisher;
   @override
+  String? get publisher;
 
   /// [publisherElement] Extensions for publisher
+  @override
   @JsonKey(name: '_publisher')
   Element? get publisherElement;
-  @override
 
   /// [contact] Contact details to assist a user in finding and communicating
   ///  with the publisher.
-  List<ContactDetail>? get contact;
   @override
+  List<ContactDetail>? get contact;
 
   /// [description] A free text natural language description of the test script
   ///  from a consumer's perspective.
-  FhirMarkdown? get description;
   @override
+  FhirMarkdown? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [useContext] The content was developed with a focus and intent of
   /// supporting the contexts that are listed. These contexts may be general
   /// categories (gender, age, ...) or may be references to specific programs
   /// (insurance plans, studies, ...) and may be used to assist with indexing
   ///  and searching for appropriate test script instances.
-  List<UsageContext>? get useContext;
   @override
+  List<UsageContext>? get useContext;
 
   /// [jurisdiction] A legal or geographic region in which the test script is
   ///  intended to be used.
-  List<CodeableConcept>? get jurisdiction;
   @override
+  List<CodeableConcept>? get jurisdiction;
 
   /// [purpose] Explanation of why this test script is needed and why it has
   ///  been designed as it has.
-  FhirMarkdown? get purpose;
   @override
+  FhirMarkdown? get purpose;
 
   /// [purposeElement] Extensions for purpose
+  @override
   @JsonKey(name: '_purpose')
   Element? get purposeElement;
-  @override
 
   /// [copyright] A copyright statement relating to the test script and/or its
   /// contents. Copyright statements are generally legal restrictions on the use
   ///  and publishing of the test script.
-  FhirMarkdown? get copyright;
   @override
+  FhirMarkdown? get copyright;
 
   /// [copyrightElement] Extensions for copyright
+  @override
   @JsonKey(name: '_copyright')
   Element? get copyrightElement;
-  @override
 
   /// [origin] An abstract server used in operations within this test script in
   ///  the origin element.
-  List<TestScriptOrigin>? get origin;
   @override
+  List<TestScriptOrigin>? get origin;
 
   /// [destination] An abstract server used in operations within this test
   ///  script in the destination element.
-  List<TestScriptDestination>? get destination;
   @override
+  List<TestScriptDestination>? get destination;
 
   /// [metadata] The required capability must exist and are assumed to function
   ///  correctly on the FHIR server being tested.
-  TestScriptMetadata? get metadata;
   @override
+  TestScriptMetadata? get metadata;
 
   /// [fixture] Fixture in the test script - by reference (uri). All fixtures
   ///  are required for the test script to execute.
-  List<TestScriptFixture>? get fixture;
   @override
+  List<TestScriptFixture>? get fixture;
 
   /// [profile] Reference to the profile to be used for validation.
-  List<Reference>? get profile;
   @override
+  List<Reference>? get profile;
 
   /// [variable] Variable is set based either on element value in response body
   ///  or on header field value in the response headers.
-  List<TestScriptVariable>? get variable;
   @override
+  List<TestScriptVariable>? get variable;
 
   /// [setup] A series of required setup operations before tests are executed.
-  TestScriptSetup? get setup;
   @override
+  TestScriptSetup? get setup;
 
   /// [test] A test in this script.
-  List<TestScriptTest>? get test;
   @override
+  List<TestScriptTest>? get test;
 
   /// [teardown] A series of operations required to clean up after all the
   ///  tests are executed (successfully or otherwise).
-  TestScriptTeardown? get teardown;
   @override
-  @JsonKey(ignore: true)
+  TestScriptTeardown? get teardown;
+
+  /// Create a copy of TestScript
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptImplCopyWith<_$TestScriptImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -17267,8 +17793,12 @@ mixin _$TestScriptOrigin {
   /// [profile] The type of origin profile the test system supports.
   Coding get profile => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptOrigin to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptOrigin
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptOriginCopyWith<TestScriptOrigin> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -17301,6 +17831,8 @@ class _$TestScriptOriginCopyWithImpl<$Res, $Val extends TestScriptOrigin>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptOrigin
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -17339,6 +17871,8 @@ class _$TestScriptOriginCopyWithImpl<$Res, $Val extends TestScriptOrigin>
     ) as $Val);
   }
 
+  /// Create a copy of TestScriptOrigin
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get indexElement {
@@ -17351,6 +17885,8 @@ class _$TestScriptOriginCopyWithImpl<$Res, $Val extends TestScriptOrigin>
     });
   }
 
+  /// Create a copy of TestScriptOrigin
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodingCopyWith<$Res> get profile {
@@ -17390,6 +17926,8 @@ class __$$TestScriptOriginImplCopyWithImpl<$Res>
       $Res Function(_$TestScriptOriginImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptOrigin
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -17549,7 +18087,7 @@ class _$TestScriptOriginImpl extends _TestScriptOrigin {
             (identical(other.profile, profile) || other.profile == profile));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -17560,7 +18098,9 @@ class _$TestScriptOriginImpl extends _TestScriptOrigin {
       indexElement,
       profile);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptOrigin
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptOriginImplCopyWith<_$TestScriptOriginImpl> get copyWith =>
@@ -17588,13 +18128,11 @@ abstract class _TestScriptOrigin extends TestScriptOrigin {
   factory _TestScriptOrigin.fromJson(Map<String, dynamic> json) =
       _$TestScriptOriginImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -17602,9 +18140,9 @@ abstract class _TestScriptOrigin extends TestScriptOrigin {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -17619,23 +18157,27 @@ abstract class _TestScriptOrigin extends TestScriptOrigin {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [index] Abstract name given to an origin server in this test script.  The
   ///  name is provided as a number starting at 1.
-  FhirInteger? get index;
   @override
+  FhirInteger? get index;
 
   /// [indexElement] Extensions for index
+  @override
   @JsonKey(name: '_index')
   Element? get indexElement;
-  @override
 
   /// [profile] The type of origin profile the test system supports.
-  Coding get profile;
   @override
-  @JsonKey(ignore: true)
+  Coding get profile;
+
+  /// Create a copy of TestScriptOrigin
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptOriginImplCopyWith<_$TestScriptOriginImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -17688,8 +18230,12 @@ mixin _$TestScriptDestination {
   /// [profile] The type of destination profile the test system supports.
   Coding get profile => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptDestination to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptDestination
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptDestinationCopyWith<TestScriptDestination> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -17723,6 +18269,8 @@ class _$TestScriptDestinationCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptDestination
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -17761,6 +18309,8 @@ class _$TestScriptDestinationCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of TestScriptDestination
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get indexElement {
@@ -17773,6 +18323,8 @@ class _$TestScriptDestinationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of TestScriptDestination
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodingCopyWith<$Res> get profile {
@@ -17814,6 +18366,8 @@ class __$$TestScriptDestinationImplCopyWithImpl<$Res>
       $Res Function(_$TestScriptDestinationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptDestination
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -17973,7 +18527,7 @@ class _$TestScriptDestinationImpl extends _TestScriptDestination {
             (identical(other.profile, profile) || other.profile == profile));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -17984,7 +18538,9 @@ class _$TestScriptDestinationImpl extends _TestScriptDestination {
       indexElement,
       profile);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptDestination
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptDestinationImplCopyWith<_$TestScriptDestinationImpl>
@@ -18012,13 +18568,11 @@ abstract class _TestScriptDestination extends TestScriptDestination {
   factory _TestScriptDestination.fromJson(Map<String, dynamic> json) =
       _$TestScriptDestinationImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -18026,9 +18580,9 @@ abstract class _TestScriptDestination extends TestScriptDestination {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -18043,23 +18597,27 @@ abstract class _TestScriptDestination extends TestScriptDestination {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [index] Abstract name given to a destination server in this test script.
   ///  The name is provided as a number starting at 1.
-  FhirInteger? get index;
   @override
+  FhirInteger? get index;
 
   /// [indexElement] Extensions for index
+  @override
   @JsonKey(name: '_index')
   Element? get indexElement;
-  @override
 
   /// [profile] The type of destination profile the test system supports.
-  Coding get profile;
   @override
-  @JsonKey(ignore: true)
+  Coding get profile;
+
+  /// Create a copy of TestScriptDestination
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptDestinationImplCopyWith<_$TestScriptDestinationImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -18108,8 +18666,12 @@ mixin _$TestScriptMetadata {
   List<TestScriptCapability> get capability =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptMetadata to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptMetadata
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptMetadataCopyWith<TestScriptMetadata> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -18138,6 +18700,8 @@ class _$TestScriptMetadataCopyWithImpl<$Res, $Val extends TestScriptMetadata>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptMetadata
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18196,6 +18760,8 @@ class __$$TestScriptMetadataImplCopyWithImpl<$Res>
       $Res Function(_$TestScriptMetadataImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptMetadata
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18362,7 +18928,7 @@ class _$TestScriptMetadataImpl extends _TestScriptMetadata {
                 .equals(other._capability, _capability));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -18372,7 +18938,9 @@ class _$TestScriptMetadataImpl extends _TestScriptMetadata {
       const DeepCollectionEquality().hash(_link),
       const DeepCollectionEquality().hash(_capability));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptMetadata
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptMetadataImplCopyWith<_$TestScriptMetadataImpl> get copyWith =>
@@ -18400,13 +18968,11 @@ abstract class _TestScriptMetadata extends TestScriptMetadata {
   factory _TestScriptMetadata.fromJson(Map<String, dynamic> json) =
       _$TestScriptMetadataImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -18414,9 +18980,9 @@ abstract class _TestScriptMetadata extends TestScriptMetadata {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -18431,18 +18997,22 @@ abstract class _TestScriptMetadata extends TestScriptMetadata {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [link] A link to the FHIR specification that this test is covering.
-  List<TestScriptLink>? get link;
   @override
+  List<TestScriptLink>? get link;
 
   /// [capability] Capabilities that must exist and are assumed to function
   ///  correctly on the FHIR server being tested.
-  List<TestScriptCapability> get capability;
   @override
-  @JsonKey(ignore: true)
+  List<TestScriptCapability> get capability;
+
+  /// Create a copy of TestScriptMetadata
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptMetadataImplCopyWith<_$TestScriptMetadataImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -18498,8 +19068,12 @@ mixin _$TestScriptLink {
   @JsonKey(name: '_description')
   Element? get descriptionElement => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptLink to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptLink
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptLinkCopyWith<TestScriptLink> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -18533,6 +19107,8 @@ class _$TestScriptLinkCopyWithImpl<$Res, $Val extends TestScriptLink>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptLink
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18576,6 +19152,8 @@ class _$TestScriptLinkCopyWithImpl<$Res, $Val extends TestScriptLink>
     ) as $Val);
   }
 
+  /// Create a copy of TestScriptLink
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -18588,6 +19166,8 @@ class _$TestScriptLinkCopyWithImpl<$Res, $Val extends TestScriptLink>
     });
   }
 
+  /// Create a copy of TestScriptLink
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -18632,6 +19212,8 @@ class __$$TestScriptLinkImplCopyWithImpl<$Res>
       _$TestScriptLinkImpl _value, $Res Function(_$TestScriptLinkImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptLink
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18805,7 +19387,7 @@ class _$TestScriptLinkImpl extends _TestScriptLink {
                 other.descriptionElement == descriptionElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -18817,7 +19399,9 @@ class _$TestScriptLinkImpl extends _TestScriptLink {
       description,
       descriptionElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptLink
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptLinkImplCopyWith<_$TestScriptLinkImpl> get copyWith =>
@@ -18847,13 +19431,11 @@ abstract class _TestScriptLink extends TestScriptLink {
   factory _TestScriptLink.fromJson(Map<String, dynamic> json) =
       _$TestScriptLinkImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -18861,9 +19443,9 @@ abstract class _TestScriptLink extends TestScriptLink {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -18878,28 +19460,32 @@ abstract class _TestScriptLink extends TestScriptLink {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [url] URL to a particular requirement or feature within the FHIR
   ///  specification.
-  FhirUri? get url;
   @override
+  FhirUri? get url;
 
   /// [urlElement] Extensions for url
+  @override
   @JsonKey(name: '_url')
   Element? get urlElement;
-  @override
 
   /// [description] Short description of the link.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
+
+  /// Create a copy of TestScriptLink
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptLinkImplCopyWith<_$TestScriptLinkImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -18993,8 +19579,12 @@ mixin _$TestScriptCapability {
   ///  skipped.
   FhirCanonical get capabilities => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptCapability to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptCapability
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptCapabilityCopyWith<TestScriptCapability> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -19040,6 +19630,8 @@ class _$TestScriptCapabilityCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptCapability
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -19128,6 +19720,8 @@ class _$TestScriptCapabilityCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of TestScriptCapability
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get requiredElement {
@@ -19140,6 +19734,8 @@ class _$TestScriptCapabilityCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of TestScriptCapability
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get validatedElement {
@@ -19152,6 +19748,8 @@ class _$TestScriptCapabilityCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of TestScriptCapability
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -19164,6 +19762,8 @@ class _$TestScriptCapabilityCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of TestScriptCapability
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get destinationElement {
@@ -19221,6 +19821,8 @@ class __$$TestScriptCapabilityImplCopyWithImpl<$Res>
       $Res Function(_$TestScriptCapabilityImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptCapability
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -19553,7 +20155,7 @@ class _$TestScriptCapabilityImpl extends _TestScriptCapability {
                 other.capabilities == capabilities));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -19574,7 +20176,9 @@ class _$TestScriptCapabilityImpl extends _TestScriptCapability {
       const DeepCollectionEquality().hash(_linkElement),
       capabilities);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptCapability
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptCapabilityImplCopyWith<_$TestScriptCapabilityImpl>
@@ -19613,13 +20217,11 @@ abstract class _TestScriptCapability extends TestScriptCapability {
   factory _TestScriptCapability.fromJson(Map<String, dynamic> json) =
       _$TestScriptCapabilityImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -19627,9 +20229,9 @@ abstract class _TestScriptCapability extends TestScriptCapability {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -19644,75 +20246,79 @@ abstract class _TestScriptCapability extends TestScriptCapability {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [required] Whether or not the test execution will require the given
   ///  capabilities of the server in order for this test script to execute.
+  @override
   @JsonKey(name: 'required')
   FhirBoolean? get required_;
-  @override
 
   /// [requiredElement] Extensions for required
+  @override
   @JsonKey(name: '_required')
   Element? get requiredElement;
-  @override
 
   /// [validated] Whether or not the test execution will validate the given
   ///  capabilities of the server in order for this test script to execute.
-  FhirBoolean? get validated;
   @override
+  FhirBoolean? get validated;
 
   /// [validatedElement] Extensions for validated
+  @override
   @JsonKey(name: '_validated')
   Element? get validatedElement;
-  @override
 
   /// [description] Description of the capabilities that this test script is
   ///  requiring the server to support.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [origin] Which origin server these requirements apply to.
-  List<FhirInteger>? get origin;
   @override
+  List<FhirInteger>? get origin;
 
   /// [originElement] Extensions for origin
+  @override
   @JsonKey(name: '_origin')
   List<Element?>? get originElement;
-  @override
 
   /// [destination] Which server these requirements apply to.
-  FhirInteger? get destination;
   @override
+  FhirInteger? get destination;
 
   /// [destinationElement] Extensions for destination
+  @override
   @JsonKey(name: '_destination')
   Element? get destinationElement;
-  @override
 
   /// [link] Links to the FHIR specification that describes this interaction
   ///  and the resources involved in more detail.
-  List<FhirUri>? get link;
   @override
+  List<FhirUri>? get link;
 
   /// [linkElement] Extensions for link
+  @override
   @JsonKey(name: '_link')
   List<Element?>? get linkElement;
-  @override
 
   /// [capabilities] Minimum capabilities required of server for test script to
   /// execute successfully.   If server does not meet at a minimum the
   /// referenced capability statement, then all tests in this script are
   ///  skipped.
-  FhirCanonical get capabilities;
   @override
-  @JsonKey(ignore: true)
+  FhirCanonical get capabilities;
+
+  /// Create a copy of TestScriptCapability
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptCapabilityImplCopyWith<_$TestScriptCapabilityImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -19777,8 +20383,12 @@ mixin _$TestScriptFixture {
   ///  resource needed for operations).
   Reference? get resource => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptFixture to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptFixture
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptFixtureCopyWith<TestScriptFixture> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -19814,6 +20424,8 @@ class _$TestScriptFixtureCopyWithImpl<$Res, $Val extends TestScriptFixture>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptFixture
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -19862,6 +20474,8 @@ class _$TestScriptFixtureCopyWithImpl<$Res, $Val extends TestScriptFixture>
     ) as $Val);
   }
 
+  /// Create a copy of TestScriptFixture
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get autocreateElement {
@@ -19874,6 +20488,8 @@ class _$TestScriptFixtureCopyWithImpl<$Res, $Val extends TestScriptFixture>
     });
   }
 
+  /// Create a copy of TestScriptFixture
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get autodeleteElement {
@@ -19886,6 +20502,8 @@ class _$TestScriptFixtureCopyWithImpl<$Res, $Val extends TestScriptFixture>
     });
   }
 
+  /// Create a copy of TestScriptFixture
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get resource {
@@ -19933,6 +20551,8 @@ class __$$TestScriptFixtureImplCopyWithImpl<$Res>
       $Res Function(_$TestScriptFixtureImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptFixture
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -20125,7 +20745,7 @@ class _$TestScriptFixtureImpl extends _TestScriptFixture {
                 other.resource == resource));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -20138,7 +20758,9 @@ class _$TestScriptFixtureImpl extends _TestScriptFixture {
       autodeleteElement,
       resource);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptFixture
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptFixtureImplCopyWith<_$TestScriptFixtureImpl> get copyWith =>
@@ -20168,13 +20790,11 @@ abstract class _TestScriptFixture extends TestScriptFixture {
   factory _TestScriptFixture.fromJson(Map<String, dynamic> json) =
       _$TestScriptFixtureImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -20182,9 +20802,9 @@ abstract class _TestScriptFixture extends TestScriptFixture {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -20199,38 +20819,42 @@ abstract class _TestScriptFixture extends TestScriptFixture {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [autocreate] Whether or not to implicitly create the fixture during
   /// setup. If true, the fixture is automatically created on each server being
   /// tested during setup, therefore no create operation is required for this
   ///  fixture in the TestScript.setup section.
-  FhirBoolean? get autocreate;
   @override
+  FhirBoolean? get autocreate;
 
   /// [autocreateElement] Extensions for autocreate
+  @override
   @JsonKey(name: '_autocreate')
   Element? get autocreateElement;
-  @override
 
   /// [autodelete] Whether or not to implicitly delete the fixture during
   /// teardown. If true, the fixture is automatically deleted on each server
   /// being tested during teardown, therefore no delete operation is required
   ///  for this fixture in the TestScript.teardown section.
-  FhirBoolean? get autodelete;
   @override
+  FhirBoolean? get autodelete;
 
   /// [autodeleteElement] Extensions for autodelete
+  @override
   @JsonKey(name: '_autodelete')
   Element? get autodeleteElement;
-  @override
 
   /// [resource] Reference to the resource (containing the contents of the
   ///  resource needed for operations).
-  Reference? get resource;
   @override
-  @JsonKey(ignore: true)
+  Reference? get resource;
+
+  /// Create a copy of TestScriptFixture
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptFixtureImplCopyWith<_$TestScriptFixtureImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -20336,8 +20960,12 @@ mixin _$TestScriptVariable {
   @JsonKey(name: '_sourceId')
   Element? get sourceIdElement => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptVariable to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptVariable
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptVariableCopyWith<TestScriptVariable> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -20389,6 +21017,8 @@ class _$TestScriptVariableCopyWithImpl<$Res, $Val extends TestScriptVariable>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptVariable
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -20492,6 +21122,8 @@ class _$TestScriptVariableCopyWithImpl<$Res, $Val extends TestScriptVariable>
     ) as $Val);
   }
 
+  /// Create a copy of TestScriptVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -20504,6 +21136,8 @@ class _$TestScriptVariableCopyWithImpl<$Res, $Val extends TestScriptVariable>
     });
   }
 
+  /// Create a copy of TestScriptVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueElement {
@@ -20516,6 +21150,8 @@ class _$TestScriptVariableCopyWithImpl<$Res, $Val extends TestScriptVariable>
     });
   }
 
+  /// Create a copy of TestScriptVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -20528,6 +21164,8 @@ class _$TestScriptVariableCopyWithImpl<$Res, $Val extends TestScriptVariable>
     });
   }
 
+  /// Create a copy of TestScriptVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get expressionElement {
@@ -20540,6 +21178,8 @@ class _$TestScriptVariableCopyWithImpl<$Res, $Val extends TestScriptVariable>
     });
   }
 
+  /// Create a copy of TestScriptVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get headerFieldElement {
@@ -20552,6 +21192,8 @@ class _$TestScriptVariableCopyWithImpl<$Res, $Val extends TestScriptVariable>
     });
   }
 
+  /// Create a copy of TestScriptVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get hintElement {
@@ -20564,6 +21206,8 @@ class _$TestScriptVariableCopyWithImpl<$Res, $Val extends TestScriptVariable>
     });
   }
 
+  /// Create a copy of TestScriptVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get pathElement {
@@ -20576,6 +21220,8 @@ class _$TestScriptVariableCopyWithImpl<$Res, $Val extends TestScriptVariable>
     });
   }
 
+  /// Create a copy of TestScriptVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get sourceIdElement {
@@ -20644,6 +21290,8 @@ class __$$TestScriptVariableImplCopyWithImpl<$Res>
       $Res Function(_$TestScriptVariableImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptVariable
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -20973,7 +21621,7 @@ class _$TestScriptVariableImpl extends _TestScriptVariable {
                 other.sourceIdElement == sourceIdElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -20998,7 +21646,9 @@ class _$TestScriptVariableImpl extends _TestScriptVariable {
         sourceIdElement
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptVariable
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptVariableImplCopyWith<_$TestScriptVariableImpl> get copyWith =>
@@ -21040,13 +21690,11 @@ abstract class _TestScriptVariable extends TestScriptVariable {
   factory _TestScriptVariable.fromJson(Map<String, dynamic> json) =
       _$TestScriptVariableImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -21054,9 +21702,9 @@ abstract class _TestScriptVariable extends TestScriptVariable {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -21071,90 +21719,94 @@ abstract class _TestScriptVariable extends TestScriptVariable {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [name] Descriptive name for this variable.
-  String? get name;
   @override
+  String? get name;
 
   /// [nameElement] Extensions for name
+  @override
   @JsonKey(name: '_name')
   Element? get nameElement;
-  @override
 
   /// [defaultValue] A default, hard-coded, or user-defined value for this
   ///  variable.
-  String? get defaultValue;
   @override
+  String? get defaultValue;
 
   /// [defaultValueElement] Extensions for defaultValue
+  @override
   @JsonKey(name: '_defaultValue')
   Element? get defaultValueElement;
-  @override
 
   /// [description] A free text natural language description of the variable
   ///  and its purpose.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [expression] The FHIRPath expression to evaluate against the fixture
   /// body. When variables are defined, only one of either expression,
   ///  headerField or path must be specified.
-  String? get expression;
   @override
+  String? get expression;
 
   /// [expressionElement] Extensions for expression
+  @override
   @JsonKey(name: '_expression')
   Element? get expressionElement;
-  @override
 
   /// [headerField] Will be used to grab the HTTP header field value from the
   ///  headers that sourceId is pointing to.
-  String? get headerField;
   @override
+  String? get headerField;
 
   /// [headerFieldElement] Extensions for headerField
+  @override
   @JsonKey(name: '_headerField')
   Element? get headerFieldElement;
-  @override
 
   /// [hint] Displayable text string with hint help information to the user
   ///  when entering a default value.
-  String? get hint;
   @override
+  String? get hint;
 
   /// [hintElement] Extensions for hint
+  @override
   @JsonKey(name: '_hint')
   Element? get hintElement;
-  @override
 
   /// [path] XPath or JSONPath to evaluate against the fixture body.  When
   /// variables are defined, only one of either expression, headerField or path
   ///  must be specified.
-  String? get path;
   @override
+  String? get path;
 
   /// [pathElement] Extensions for path
+  @override
   @JsonKey(name: '_path')
   Element? get pathElement;
-  @override
 
   /// [sourceId] Fixture to evaluate the XPath/JSONPath expression or the
   ///  headerField  against within this variable.
-  FhirId? get sourceId;
   @override
+  FhirId? get sourceId;
 
   /// [sourceIdElement] Extensions for sourceId
+  @override
   @JsonKey(name: '_sourceId')
   Element? get sourceIdElement;
+
+  /// Create a copy of TestScriptVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptVariableImplCopyWith<_$TestScriptVariableImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -21198,8 +21850,12 @@ mixin _$TestScriptSetup {
   /// [action] Action would contain either an operation or an assertion.
   List<TestScriptAction> get action => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptSetup to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptSetup
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptSetupCopyWith<TestScriptSetup> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -21227,6 +21883,8 @@ class _$TestScriptSetupCopyWithImpl<$Res, $Val extends TestScriptSetup>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptSetup
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -21279,6 +21937,8 @@ class __$$TestScriptSetupImplCopyWithImpl<$Res>
       _$TestScriptSetupImpl _value, $Res Function(_$TestScriptSetupImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptSetup
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -21421,7 +22081,7 @@ class _$TestScriptSetupImpl extends _TestScriptSetup {
             const DeepCollectionEquality().equals(other._action, _action));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -21430,7 +22090,9 @@ class _$TestScriptSetupImpl extends _TestScriptSetup {
       const DeepCollectionEquality().hash(_modifierExtension),
       const DeepCollectionEquality().hash(_action));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptSetup
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptSetupImplCopyWith<_$TestScriptSetupImpl> get copyWith =>
@@ -21456,13 +22118,11 @@ abstract class _TestScriptSetup extends TestScriptSetup {
   factory _TestScriptSetup.fromJson(Map<String, dynamic> json) =
       _$TestScriptSetupImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -21470,9 +22130,9 @@ abstract class _TestScriptSetup extends TestScriptSetup {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -21487,13 +22147,17 @@ abstract class _TestScriptSetup extends TestScriptSetup {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [action] Action would contain either an operation or an assertion.
-  List<TestScriptAction> get action;
   @override
-  @JsonKey(ignore: true)
+  List<TestScriptAction> get action;
+
+  /// Create a copy of TestScriptSetup
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptSetupImplCopyWith<_$TestScriptSetupImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -21542,8 +22206,12 @@ mixin _$TestScriptAction {
   @JsonKey(name: 'assert')
   TestScriptAssert? get assert_ => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptAction to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptAction
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptActionCopyWith<TestScriptAction> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -21575,6 +22243,8 @@ class _$TestScriptActionCopyWithImpl<$Res, $Val extends TestScriptAction>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptAction
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -21608,6 +22278,8 @@ class _$TestScriptActionCopyWithImpl<$Res, $Val extends TestScriptAction>
     ) as $Val);
   }
 
+  /// Create a copy of TestScriptAction
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestScriptOperationCopyWith<$Res>? get operation {
@@ -21620,6 +22292,8 @@ class _$TestScriptActionCopyWithImpl<$Res, $Val extends TestScriptAction>
     });
   }
 
+  /// Create a copy of TestScriptAction
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestScriptAssertCopyWith<$Res>? get assert_ {
@@ -21662,6 +22336,8 @@ class __$$TestScriptActionImplCopyWithImpl<$Res>
       $Res Function(_$TestScriptActionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptAction
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -21810,7 +22486,7 @@ class _$TestScriptActionImpl extends _TestScriptAction {
             (identical(other.assert_, assert_) || other.assert_ == assert_));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -21820,7 +22496,9 @@ class _$TestScriptActionImpl extends _TestScriptAction {
       operation,
       assert_);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptAction
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptActionImplCopyWith<_$TestScriptActionImpl> get copyWith =>
@@ -21848,13 +22526,11 @@ abstract class _TestScriptAction extends TestScriptAction {
   factory _TestScriptAction.fromJson(Map<String, dynamic> json) =
       _$TestScriptActionImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -21862,9 +22538,9 @@ abstract class _TestScriptAction extends TestScriptAction {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -21879,19 +22555,23 @@ abstract class _TestScriptAction extends TestScriptAction {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [operation] The operation to perform.
-  TestScriptOperation? get operation;
   @override
+  TestScriptOperation? get operation;
 
   /// [assert] Evaluates the results of previous operations to determine if the
   ///  server under test behaves appropriately.
+  @override
   @JsonKey(name: 'assert')
   TestScriptAssert? get assert_;
+
+  /// Create a copy of TestScriptAction
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptActionImplCopyWith<_$TestScriptActionImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -22058,8 +22738,12 @@ mixin _$TestScriptOperation {
   @JsonKey(name: '_url')
   Element? get urlElement => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptOperation to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptOperationCopyWith<TestScriptOperation> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -22135,6 +22819,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -22318,6 +23004,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     ) as $Val);
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodingCopyWith<$Res>? get type {
@@ -22330,6 +23018,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get resourceElement {
@@ -22342,6 +23032,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get labelElement {
@@ -22354,6 +23046,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -22366,6 +23060,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get acceptElement {
@@ -22378,6 +23074,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get contentTypeElement {
@@ -22390,6 +23088,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get destinationElement {
@@ -22402,6 +23102,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get encodeRequestUrlElement {
@@ -22414,6 +23116,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get methodElement {
@@ -22426,6 +23130,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get originElement {
@@ -22438,6 +23144,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get paramsElement {
@@ -22450,6 +23158,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get requestIdElement {
@@ -22462,6 +23172,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get responseIdElement {
@@ -22474,6 +23186,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get sourceIdElement {
@@ -22486,6 +23200,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get targetIdElement {
@@ -22498,6 +23214,8 @@ class _$TestScriptOperationCopyWithImpl<$Res, $Val extends TestScriptOperation>
     });
   }
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -22598,6 +23316,8 @@ class __$$TestScriptOperationImplCopyWithImpl<$Res>
       $Res Function(_$TestScriptOperationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -23138,7 +23858,7 @@ class _$TestScriptOperationImpl extends _TestScriptOperation {
                 other.urlElement == urlElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -23179,7 +23899,9 @@ class _$TestScriptOperationImpl extends _TestScriptOperation {
         urlElement
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptOperationImplCopyWith<_$TestScriptOperationImpl> get copyWith =>
@@ -23238,13 +23960,11 @@ abstract class _TestScriptOperation extends TestScriptOperation {
   factory _TestScriptOperation.fromJson(Map<String, dynamic> json) =
       _$TestScriptOperationImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -23252,9 +23972,9 @@ abstract class _TestScriptOperation extends TestScriptOperation {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -23269,166 +23989,170 @@ abstract class _TestScriptOperation extends TestScriptOperation {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [type] Server interaction or operation type.
-  Coding? get type;
   @override
+  Coding? get type;
 
   /// [resource] The type of the resource.  See
   ///  http://build.fhir.org/resourcelist.html.
-  FhirCode? get resource;
   @override
+  FhirCode? get resource;
 
   /// [resourceElement] Extensions for resource
+  @override
   @JsonKey(name: '_resource')
   Element? get resourceElement;
-  @override
 
   /// [label] The label would be used for tracking/logging purposes by test
   ///  engines.
-  String? get label;
   @override
+  String? get label;
 
   /// [labelElement] Extensions for label
+  @override
   @JsonKey(name: '_label')
   Element? get labelElement;
-  @override
 
   /// [description] The description would be used by test engines for tracking
   ///  and reporting purposes.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [accept] The mime-type to use for RESTful operation in the 'Accept'
   ///  header.
-  FhirCode? get accept;
   @override
+  FhirCode? get accept;
 
   /// [acceptElement] Extensions for accept
+  @override
   @JsonKey(name: '_accept')
   Element? get acceptElement;
-  @override
 
   /// [contentType] The mime-type to use for RESTful operation in the
   ///  'Content-Type' header.
-  FhirCode? get contentType;
   @override
+  FhirCode? get contentType;
 
   /// [contentTypeElement] Extensions for contentType
+  @override
   @JsonKey(name: '_contentType')
   Element? get contentTypeElement;
-  @override
 
   /// [destination] The server where the request message is destined for.  Must
   ///  be one of the server numbers listed in TestScript.destination section.
-  FhirInteger? get destination;
   @override
+  FhirInteger? get destination;
 
   /// [destinationElement] Extensions for destination
+  @override
   @JsonKey(name: '_destination')
   Element? get destinationElement;
-  @override
 
   /// [encodeRequestUrl] Whether or not to implicitly send the request url in
   /// encoded format. The default is true to match the standard RESTful client
   /// behavior. Set to false when communicating with a server that does not
   ///  support encoded url paths.
-  FhirBoolean? get encodeRequestUrl;
   @override
+  FhirBoolean? get encodeRequestUrl;
 
   /// [encodeRequestUrlElement] Extensions for encodeRequestUrl
+  @override
   @JsonKey(name: '_encodeRequestUrl')
   Element? get encodeRequestUrlElement;
-  @override
 
   /// [method] The HTTP method the test engine MUST use for this operation
   ///  regardless of any other operation details.
-  FhirCode? get method;
   @override
+  FhirCode? get method;
 
   /// [methodElement] Extensions for method
+  @override
   @JsonKey(name: '_method')
   Element? get methodElement;
-  @override
 
   /// [origin] The server where the request message originates from.  Must be
   ///  one of the server numbers listed in TestScript.origin section.
-  FhirInteger? get origin;
   @override
+  FhirInteger? get origin;
 
   /// [originElement] Extensions for origin
+  @override
   @JsonKey(name: '_origin')
   Element? get originElement;
-  @override
 
   /// [params] Path plus parameters after [type].  Used to set parts of the
   ///  request URL explicitly.
-  String? get params;
   @override
+  String? get params;
 
   /// [paramsElement] Extensions for params
+  @override
   @JsonKey(name: '_params')
   Element? get paramsElement;
-  @override
 
   /// [requestHeader] Header elements would be used to set HTTP headers.
-  List<TestScriptRequestHeader>? get requestHeader;
   @override
+  List<TestScriptRequestHeader>? get requestHeader;
 
   /// [requestId] The fixture id (maybe new) to map to the request.
-  FhirId? get requestId;
   @override
+  FhirId? get requestId;
 
   /// [requestIdElement] Extensions for requestId
+  @override
   @JsonKey(name: '_requestId')
   Element? get requestIdElement;
-  @override
 
   /// [responseId] The fixture id (maybe new) to map to the response.
-  FhirId? get responseId;
   @override
+  FhirId? get responseId;
 
   /// [responseIdElement] Extensions for responseId
+  @override
   @JsonKey(name: '_responseId')
   Element? get responseIdElement;
-  @override
 
   /// [sourceId] The id of the fixture used as the body of a PUT or POST
   ///  request.
-  FhirId? get sourceId;
   @override
+  FhirId? get sourceId;
 
   /// [sourceIdElement] Extensions for sourceId
+  @override
   @JsonKey(name: '_sourceId')
   Element? get sourceIdElement;
-  @override
 
   /// [targetId] Id of fixture used for extracting the [id],  [type], and [vid]
   ///  for GET requests.
-  FhirId? get targetId;
   @override
+  FhirId? get targetId;
 
   /// [targetIdElement] Extensions for targetId
+  @override
   @JsonKey(name: '_targetId')
   Element? get targetIdElement;
-  @override
 
   /// [url] Complete request URL.
-  String? get url;
   @override
+  String? get url;
 
   /// [urlElement] Extensions for url
+  @override
   @JsonKey(name: '_url')
   Element? get urlElement;
+
+  /// Create a copy of TestScriptOperation
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptOperationImplCopyWith<_$TestScriptOperationImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -23484,8 +24208,12 @@ mixin _$TestScriptRequestHeader {
   @JsonKey(name: '_value')
   Element? get valueElement => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptRequestHeader to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptRequestHeader
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptRequestHeaderCopyWith<TestScriptRequestHeader> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -23520,6 +24248,8 @@ class _$TestScriptRequestHeaderCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptRequestHeader
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -23563,6 +24293,8 @@ class _$TestScriptRequestHeaderCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of TestScriptRequestHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fieldElement {
@@ -23575,6 +24307,8 @@ class _$TestScriptRequestHeaderCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of TestScriptRequestHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueElement {
@@ -23622,6 +24356,8 @@ class __$$TestScriptRequestHeaderImplCopyWithImpl<$Res>
       $Res Function(_$TestScriptRequestHeaderImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptRequestHeader
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -23793,7 +24529,7 @@ class _$TestScriptRequestHeaderImpl extends _TestScriptRequestHeader {
                 other.valueElement == valueElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -23805,7 +24541,9 @@ class _$TestScriptRequestHeaderImpl extends _TestScriptRequestHeader {
       value,
       valueElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptRequestHeader
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptRequestHeaderImplCopyWith<_$TestScriptRequestHeaderImpl>
@@ -23835,13 +24573,11 @@ abstract class _TestScriptRequestHeader extends TestScriptRequestHeader {
   factory _TestScriptRequestHeader.fromJson(Map<String, dynamic> json) =
       _$TestScriptRequestHeaderImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -23849,9 +24585,9 @@ abstract class _TestScriptRequestHeader extends TestScriptRequestHeader {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -23866,27 +24602,31 @@ abstract class _TestScriptRequestHeader extends TestScriptRequestHeader {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [field] The HTTP header field e.g. "Accept".
-  String? get field;
   @override
+  String? get field;
 
   /// [fieldElement] Extensions for field
+  @override
   @JsonKey(name: '_field')
   Element? get fieldElement;
-  @override
 
   /// [value] The value of the header e.g. "application/fhir+xml".
-  String? get value;
   @override
+  String? get value;
 
   /// [valueElement] Extensions for value
+  @override
   @JsonKey(name: '_value')
   Element? get valueElement;
+
+  /// Create a copy of TestScriptRequestHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptRequestHeaderImplCopyWith<_$TestScriptRequestHeaderImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -24104,8 +24844,12 @@ mixin _$TestScriptAssert {
   @JsonKey(name: '_warningOnly')
   Element? get warningOnlyElement => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptAssert to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptAssertCopyWith<TestScriptAssert> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -24201,6 +24945,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -24445,6 +25191,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     ) as $Val);
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get labelElement {
@@ -24457,6 +25205,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -24469,6 +25219,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get directionElement {
@@ -24481,6 +25233,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get compareToSourceIdElement {
@@ -24493,6 +25247,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get compareToSourceExpressionElement {
@@ -24507,6 +25263,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get compareToSourcePathElement {
@@ -24519,6 +25277,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get contentTypeElement {
@@ -24531,6 +25291,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get expressionElement {
@@ -24543,6 +25305,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get headerFieldElement {
@@ -24555,6 +25319,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get minimumIdElement {
@@ -24567,6 +25333,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get navigationLinksElement {
@@ -24579,6 +25347,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get operatorElement {
@@ -24591,6 +25361,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get pathElement {
@@ -24603,6 +25375,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get requestMethodElement {
@@ -24615,6 +25389,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get requestURLElement {
@@ -24627,6 +25403,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get resourceElement {
@@ -24639,6 +25417,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get responseElement {
@@ -24651,6 +25431,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get responseCodeElement {
@@ -24663,6 +25445,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get sourceIdElement {
@@ -24675,6 +25459,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get validateProfileIdElement {
@@ -24687,6 +25473,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueElement {
@@ -24699,6 +25487,8 @@ class _$TestScriptAssertCopyWithImpl<$Res, $Val extends TestScriptAssert>
     });
   }
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get warningOnlyElement {
@@ -24825,6 +25615,8 @@ class __$$TestScriptAssertImplCopyWithImpl<$Res>
       $Res Function(_$TestScriptAssertImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -25502,7 +26294,7 @@ class _$TestScriptAssertImpl extends _TestScriptAssert {
             (identical(other.warningOnlyElement, warningOnlyElement) || other.warningOnlyElement == warningOnlyElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -25555,7 +26347,9 @@ class _$TestScriptAssertImpl extends _TestScriptAssert {
         warningOnlyElement
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptAssertImplCopyWith<_$TestScriptAssertImpl> get copyWith =>
@@ -25629,13 +26423,11 @@ abstract class _TestScriptAssert extends TestScriptAssert {
   factory _TestScriptAssert.fromJson(Map<String, dynamic> json) =
       _$TestScriptAssertImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -25643,9 +26435,9 @@ abstract class _TestScriptAssert extends TestScriptAssert {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -25660,229 +26452,233 @@ abstract class _TestScriptAssert extends TestScriptAssert {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [label] The label would be used for tracking/logging purposes by test
   ///  engines.
-  String? get label;
   @override
+  String? get label;
 
   /// [labelElement] Extensions for label
+  @override
   @JsonKey(name: '_label')
   Element? get labelElement;
-  @override
 
   /// [description] The description would be used by test engines for tracking
   ///  and reporting purposes.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [direction] The direction to use for the assertion.
-  FhirCode? get direction;
   @override
+  FhirCode? get direction;
 
   /// [directionElement] Extensions for direction
+  @override
   @JsonKey(name: '_direction')
   Element? get directionElement;
-  @override
 
   /// [compareToSourceId] Id of the source fixture used as the contents to be
   /// evaluated by either the "source/expression" or "sourceId/path"
   ///  definition.
-  String? get compareToSourceId;
   @override
+  String? get compareToSourceId;
 
   /// [compareToSourceIdElement] Extensions for compareToSourceId
+  @override
   @JsonKey(name: '_compareToSourceId')
   Element? get compareToSourceIdElement;
-  @override
 
   /// [compareToSourceExpression] The FHIRPath expression to evaluate against
   /// the source fixture. When compareToSourceId is defined, either
   /// compareToSourceExpression or compareToSourcePath must be defined, but not
   ///  both.
+  @override
   String? get compareToSourceExpression;
   @override
   @JsonKey(name: '_compareToSourceExpression')
   Element? get compareToSourceExpressionElement;
-  @override
 
   /// [compareToSourcePath] XPath or JSONPath expression to evaluate against
   /// the source fixture. When compareToSourceId is defined, either
   /// compareToSourceExpression or compareToSourcePath must be defined, but not
   ///  both.
-  String? get compareToSourcePath;
   @override
+  String? get compareToSourcePath;
 
   /// [compareToSourcePathElement] Extensions for compareToSourcePath
+  @override
   @JsonKey(name: '_compareToSourcePath')
   Element? get compareToSourcePathElement;
-  @override
 
   /// [contentType] The mime-type contents to compare against the request or
   ///  response message 'Content-Type' header.
-  FhirCode? get contentType;
   @override
+  FhirCode? get contentType;
 
   /// [contentTypeElement] Extensions for contentType
+  @override
   @JsonKey(name: '_contentType')
   Element? get contentTypeElement;
-  @override
 
   /// [expression] The FHIRPath expression to be evaluated against the request
   ///  or response message contents - HTTP headers and payload.
-  String? get expression;
   @override
+  String? get expression;
 
   /// [expressionElement] Extensions for expression
+  @override
   @JsonKey(name: '_expression')
   Element? get expressionElement;
-  @override
 
   /// [headerField] The HTTP header field name e.g. 'Location'.
-  String? get headerField;
   @override
+  String? get headerField;
 
   /// [headerFieldElement] Extensions for headerField
+  @override
   @JsonKey(name: '_headerField')
   Element? get headerFieldElement;
-  @override
 
   /// [minimumId] The ID of a fixture.  Asserts that the response contains at a
   ///  minimum the fixture specified by minimumId.
-  String? get minimumId;
   @override
+  String? get minimumId;
 
   /// [minimumIdElement] Extensions for minimumId
+  @override
   @JsonKey(name: '_minimumId')
   Element? get minimumIdElement;
-  @override
 
   /// [navigationLinks] Whether or not the test execution performs validation
   ///  on the bundle navigation links.
-  FhirBoolean? get navigationLinks;
   @override
+  FhirBoolean? get navigationLinks;
 
   /// [navigationLinksElement] Extensions for navigationLinks
+  @override
   @JsonKey(name: '_navigationLinks')
   Element? get navigationLinksElement;
-  @override
 
   /// [operator] The operator type defines the conditional behavior of the
   ///  assert. If not defined, the default is equals.
+  @override
   @JsonKey(name: 'operator')
   FhirCode? get operator_;
-  @override
 
   /// [operatorElement] Extensions for operator
+  @override
   @JsonKey(name: '_operator')
   Element? get operatorElement;
-  @override
 
   /// [path] The XPath or JSONPath expression to be evaluated against the
   ///  fixture representing the response received from server.
-  String? get path;
   @override
+  String? get path;
 
   /// [pathElement] Extensions for path
+  @override
   @JsonKey(name: '_path')
   Element? get pathElement;
-  @override
 
   /// [requestMethod] The request method or HTTP operation code to compare
   ///  against that used by the client system under test.
-  FhirCode? get requestMethod;
   @override
+  FhirCode? get requestMethod;
 
   /// [requestMethodElement] Extensions for requestMethod
+  @override
   @JsonKey(name: '_requestMethod')
   Element? get requestMethodElement;
-  @override
 
   /// [requestURL] The value to use in a comparison against the request URL
   ///  path string.
-  String? get requestURL;
   @override
+  String? get requestURL;
 
   /// [requestURLElement] Extensions for requestURL
+  @override
   @JsonKey(name: '_requestURL')
   Element? get requestURLElement;
-  @override
 
   /// [resource] The type of the resource.  See
   ///  http://build.fhir.org/resourcelist.html.
-  FhirCode? get resource;
   @override
+  FhirCode? get resource;
 
   /// [resourceElement] Extensions for resource
+  @override
   @JsonKey(name: '_resource')
   Element? get resourceElement;
-  @override
 
   /// [response] okay | created | noContent | notModified | bad | forbidden |
   /// notFound | methodNotAllowed | conflict | gone | preconditionFailed |
   ///  unprocessable.
-  FhirCode? get response;
   @override
+  FhirCode? get response;
 
   /// [responseElement] Extensions for response
+  @override
   @JsonKey(name: '_response')
   Element? get responseElement;
-  @override
 
   /// [responseCode] The value of the HTTP response code to be tested.
-  String? get responseCode;
   @override
+  String? get responseCode;
 
   /// [responseCodeElement] Extensions for responseCode
+  @override
   @JsonKey(name: '_responseCode')
   Element? get responseCodeElement;
-  @override
 
   /// [sourceId] Fixture to evaluate the XPath/JSONPath expression or the
   ///  headerField  against.
-  FhirId? get sourceId;
   @override
+  FhirId? get sourceId;
 
   /// [sourceIdElement] Extensions for sourceId
+  @override
   @JsonKey(name: '_sourceId')
   Element? get sourceIdElement;
-  @override
 
   /// [validateProfileId] The ID of the Profile to validate against.
-  FhirId? get validateProfileId;
   @override
+  FhirId? get validateProfileId;
 
   /// [validateProfileIdElement] Extensions for validateProfileId
+  @override
   @JsonKey(name: '_validateProfileId')
   Element? get validateProfileIdElement;
-  @override
 
   /// [value] The value to compare to.
-  String? get value;
   @override
+  String? get value;
 
   /// [valueElement] Extensions for value
+  @override
   @JsonKey(name: '_value')
   Element? get valueElement;
-  @override
 
   /// [warningOnly] Whether or not the test execution will produce a warning
   ///  only on error for this assert.
-  FhirBoolean? get warningOnly;
   @override
+  FhirBoolean? get warningOnly;
 
   /// [warningOnlyElement] Extensions for warningOnly
+  @override
   @JsonKey(name: '_warningOnly')
   Element? get warningOnlyElement;
+
+  /// Create a copy of TestScriptAssert
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptAssertImplCopyWith<_$TestScriptAssertImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -25942,8 +26738,12 @@ mixin _$TestScriptTest {
   /// [action] Action would contain either an operation or an assertion.
   List<TestScriptAction1> get action => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptTest to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptTest
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptTestCopyWith<TestScriptTest> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -25978,6 +26778,8 @@ class _$TestScriptTestCopyWithImpl<$Res, $Val extends TestScriptTest>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptTest
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -26026,6 +26828,8 @@ class _$TestScriptTestCopyWithImpl<$Res, $Val extends TestScriptTest>
     ) as $Val);
   }
 
+  /// Create a copy of TestScriptTest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -26038,6 +26842,8 @@ class _$TestScriptTestCopyWithImpl<$Res, $Val extends TestScriptTest>
     });
   }
 
+  /// Create a copy of TestScriptTest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -26083,6 +26889,8 @@ class __$$TestScriptTestImplCopyWithImpl<$Res>
       _$TestScriptTestImpl _value, $Res Function(_$TestScriptTestImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptTest
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -26276,7 +27084,7 @@ class _$TestScriptTestImpl extends _TestScriptTest {
             const DeepCollectionEquality().equals(other._action, _action));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -26289,7 +27097,9 @@ class _$TestScriptTestImpl extends _TestScriptTest {
       descriptionElement,
       const DeepCollectionEquality().hash(_action));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptTest
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptTestImplCopyWith<_$TestScriptTestImpl> get copyWith =>
@@ -26319,13 +27129,11 @@ abstract class _TestScriptTest extends TestScriptTest {
   factory _TestScriptTest.fromJson(Map<String, dynamic> json) =
       _$TestScriptTestImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -26333,9 +27141,9 @@ abstract class _TestScriptTest extends TestScriptTest {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -26350,33 +27158,37 @@ abstract class _TestScriptTest extends TestScriptTest {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [name] The name of this test used for tracking/logging purposes by test
   ///  engines.
-  String? get name;
   @override
+  String? get name;
 
   /// [nameElement] Extensions for name
+  @override
   @JsonKey(name: '_name')
   Element? get nameElement;
-  @override
 
   /// [description] A short description of the test used by test engines for
   ///  tracking and reporting purposes.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [action] Action would contain either an operation or an assertion.
-  List<TestScriptAction1> get action;
   @override
-  @JsonKey(ignore: true)
+  List<TestScriptAction1> get action;
+
+  /// Create a copy of TestScriptTest
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptTestImplCopyWith<_$TestScriptTestImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -26425,8 +27237,12 @@ mixin _$TestScriptAction1 {
   @JsonKey(name: 'assert')
   TestScriptAssert? get assert_ => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptAction1 to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptAction1
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptAction1CopyWith<TestScriptAction1> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -26458,6 +27274,8 @@ class _$TestScriptAction1CopyWithImpl<$Res, $Val extends TestScriptAction1>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptAction1
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -26491,6 +27309,8 @@ class _$TestScriptAction1CopyWithImpl<$Res, $Val extends TestScriptAction1>
     ) as $Val);
   }
 
+  /// Create a copy of TestScriptAction1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestScriptOperationCopyWith<$Res>? get operation {
@@ -26503,6 +27323,8 @@ class _$TestScriptAction1CopyWithImpl<$Res, $Val extends TestScriptAction1>
     });
   }
 
+  /// Create a copy of TestScriptAction1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestScriptAssertCopyWith<$Res>? get assert_ {
@@ -26545,6 +27367,8 @@ class __$$TestScriptAction1ImplCopyWithImpl<$Res>
       $Res Function(_$TestScriptAction1Impl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptAction1
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -26693,7 +27517,7 @@ class _$TestScriptAction1Impl extends _TestScriptAction1 {
             (identical(other.assert_, assert_) || other.assert_ == assert_));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -26703,7 +27527,9 @@ class _$TestScriptAction1Impl extends _TestScriptAction1 {
       operation,
       assert_);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptAction1
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptAction1ImplCopyWith<_$TestScriptAction1Impl> get copyWith =>
@@ -26731,13 +27557,11 @@ abstract class _TestScriptAction1 extends TestScriptAction1 {
   factory _TestScriptAction1.fromJson(Map<String, dynamic> json) =
       _$TestScriptAction1Impl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -26745,9 +27569,9 @@ abstract class _TestScriptAction1 extends TestScriptAction1 {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -26762,19 +27586,23 @@ abstract class _TestScriptAction1 extends TestScriptAction1 {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [operation] An operation would involve a REST request to a server.
-  TestScriptOperation? get operation;
   @override
+  TestScriptOperation? get operation;
 
   /// [assert] Evaluates the results of previous operations to determine if the
   ///  server under test behaves appropriately.
+  @override
   @JsonKey(name: 'assert')
   TestScriptAssert? get assert_;
+
+  /// Create a copy of TestScriptAction1
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptAction1ImplCopyWith<_$TestScriptAction1Impl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -26818,8 +27646,12 @@ mixin _$TestScriptTeardown {
   /// [action] The teardown action will only contain an operation.
   List<TestScriptAction2> get action => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptTeardown to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptTeardown
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptTeardownCopyWith<TestScriptTeardown> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -26847,6 +27679,8 @@ class _$TestScriptTeardownCopyWithImpl<$Res, $Val extends TestScriptTeardown>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptTeardown
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -26899,6 +27733,8 @@ class __$$TestScriptTeardownImplCopyWithImpl<$Res>
       $Res Function(_$TestScriptTeardownImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptTeardown
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -27041,7 +27877,7 @@ class _$TestScriptTeardownImpl extends _TestScriptTeardown {
             const DeepCollectionEquality().equals(other._action, _action));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -27050,7 +27886,9 @@ class _$TestScriptTeardownImpl extends _TestScriptTeardown {
       const DeepCollectionEquality().hash(_modifierExtension),
       const DeepCollectionEquality().hash(_action));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptTeardown
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptTeardownImplCopyWith<_$TestScriptTeardownImpl> get copyWith =>
@@ -27077,13 +27915,11 @@ abstract class _TestScriptTeardown extends TestScriptTeardown {
   factory _TestScriptTeardown.fromJson(Map<String, dynamic> json) =
       _$TestScriptTeardownImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -27091,9 +27927,9 @@ abstract class _TestScriptTeardown extends TestScriptTeardown {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -27108,13 +27944,17 @@ abstract class _TestScriptTeardown extends TestScriptTeardown {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [action] The teardown action will only contain an operation.
-  List<TestScriptAction2> get action;
   @override
-  @JsonKey(ignore: true)
+  List<TestScriptAction2> get action;
+
+  /// Create a copy of TestScriptTeardown
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptTeardownImplCopyWith<_$TestScriptTeardownImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -27158,8 +27998,12 @@ mixin _$TestScriptAction2 {
   /// [operation] An operation would involve a REST request to a server.
   TestScriptOperation get operation => throw _privateConstructorUsedError;
 
+  /// Serializes this TestScriptAction2 to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of TestScriptAction2
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $TestScriptAction2CopyWith<TestScriptAction2> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -27189,6 +28033,8 @@ class _$TestScriptAction2CopyWithImpl<$Res, $Val extends TestScriptAction2>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of TestScriptAction2
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -27217,6 +28063,8 @@ class _$TestScriptAction2CopyWithImpl<$Res, $Val extends TestScriptAction2>
     ) as $Val);
   }
 
+  /// Create a copy of TestScriptAction2
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TestScriptOperationCopyWith<$Res> get operation {
@@ -27252,6 +28100,8 @@ class __$$TestScriptAction2ImplCopyWithImpl<$Res>
       $Res Function(_$TestScriptAction2Impl) _then)
       : super(_value, _then);
 
+  /// Create a copy of TestScriptAction2
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -27387,7 +28237,7 @@ class _$TestScriptAction2Impl extends _TestScriptAction2 {
                 other.operation == operation));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -27396,7 +28246,9 @@ class _$TestScriptAction2Impl extends _TestScriptAction2 {
       const DeepCollectionEquality().hash(_modifierExtension),
       operation);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of TestScriptAction2
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$TestScriptAction2ImplCopyWith<_$TestScriptAction2Impl> get copyWith =>
@@ -27422,13 +28274,11 @@ abstract class _TestScriptAction2 extends TestScriptAction2 {
   factory _TestScriptAction2.fromJson(Map<String, dynamic> json) =
       _$TestScriptAction2Impl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -27436,9 +28286,9 @@ abstract class _TestScriptAction2 extends TestScriptAction2 {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -27453,13 +28303,17 @@ abstract class _TestScriptAction2 extends TestScriptAction2 {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [operation] An operation would involve a REST request to a server.
-  TestScriptOperation get operation;
   @override
-  @JsonKey(ignore: true)
+  TestScriptOperation get operation;
+
+  /// Create a copy of TestScriptAction2
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$TestScriptAction2ImplCopyWith<_$TestScriptAction2Impl> get copyWith =>
       throw _privateConstructorUsedError;
 }

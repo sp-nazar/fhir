@@ -171,8 +171,12 @@ mixin _$AuditEvent {
   /// [entity] Specific instances of data or objects that have been accessed.
   List<AuditEventEntity>? get entity => throw _privateConstructorUsedError;
 
+  /// Serializes this AuditEvent to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AuditEventCopyWith<AuditEvent> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -243,6 +247,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -406,6 +412,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
     ) as $Val);
   }
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -418,6 +426,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
     });
   }
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -430,6 +440,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
     });
   }
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -442,6 +454,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
     });
   }
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -454,6 +468,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
     });
   }
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get code {
@@ -462,6 +478,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
     });
   }
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get actionElement {
@@ -474,6 +492,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
     });
   }
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get severityElement {
@@ -486,6 +506,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
     });
   }
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get occurredPeriod {
@@ -498,6 +520,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
     });
   }
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get occurredDateTimeElement {
@@ -510,6 +534,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
     });
   }
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get recordedElement {
@@ -522,6 +548,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
     });
   }
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AuditEventOutcomeCopyWith<$Res>? get outcome {
@@ -534,6 +562,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
     });
   }
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get patient {
@@ -546,6 +576,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
     });
   }
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get encounter {
@@ -558,6 +590,8 @@ class _$AuditEventCopyWithImpl<$Res, $Val extends AuditEvent>
     });
   }
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AuditEventSourceCopyWith<$Res> get source {
@@ -647,6 +681,8 @@ class __$$AuditEventImplCopyWithImpl<$Res>
       _$AuditEventImpl _value, $Res Function(_$AuditEventImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1198,7 +1234,7 @@ class _$AuditEventImpl extends _AuditEvent {
             const DeepCollectionEquality().equals(other._entity, _entity));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -1235,7 +1271,9 @@ class _$AuditEventImpl extends _AuditEvent {
         const DeepCollectionEquality().hash(_entity)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AuditEventImplCopyWith<_$AuditEventImpl> get copyWith =>
@@ -1289,49 +1327,47 @@ abstract class _AuditEvent extends AuditEvent {
   factory _AuditEvent.fromJson(Map<String, dynamic> json) =
       _$AuditEventImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a AuditEvent resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.AuditEvent)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -1340,16 +1376,16 @@ abstract class _AuditEvent extends AuditEvent {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -1358,9 +1394,9 @@ abstract class _AuditEvent extends AuditEvent {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -1375,102 +1411,106 @@ abstract class _AuditEvent extends AuditEvent {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [category] Classification of the type of event.
-  List<CodeableConcept>? get category;
   @override
+  List<CodeableConcept>? get category;
 
   /// [code] Describes what happened. The most specific code for the event.
-  CodeableConcept get code;
   @override
+  CodeableConcept get code;
 
   /// [action] Indicator for type of action performed during the event that
   ///  generated the audit.
-  FhirCode? get action;
   @override
+  FhirCode? get action;
 
   /// [actionElement] ("_action") Extensions for action
+  @override
   @JsonKey(name: '_action')
   Element? get actionElement;
-  @override
 
   /// [severity] Indicates and enables segmentation of various severity
   ///  including debugging from critical.
-  FhirCode? get severity;
   @override
+  FhirCode? get severity;
 
   /// [severityElement] ("_severity") Extensions for severity
+  @override
   @JsonKey(name: '_severity')
   Element? get severityElement;
-  @override
 
   /// [occurredPeriod] The time or period during which the activity occurred.
-  Period? get occurredPeriod;
   @override
+  Period? get occurredPeriod;
 
   /// [occurredDateTime] The time or period during which the activity
   ///  occurred.
-  FhirDateTime? get occurredDateTime;
   @override
+  FhirDateTime? get occurredDateTime;
 
   /// [occurredDateTimeElement] ("_occurredDateTime") Extensions for
   ///  occurredDateTime
+  @override
   @JsonKey(name: '_occurredDateTime')
   Element? get occurredDateTimeElement;
-  @override
 
   /// [recorded] The time when the event was recorded.
-  FhirInstant? get recorded;
   @override
+  FhirInstant? get recorded;
 
   /// [recordedElement] ("_recorded") Extensions for recorded
+  @override
   @JsonKey(name: '_recorded')
   Element? get recordedElement;
-  @override
 
   /// [outcome] Indicates whether the event succeeded or failed. A free text
   ///  descripiton can be given in outcome.text.
-  AuditEventOutcome? get outcome;
   @override
+  AuditEventOutcome? get outcome;
 
   /// [authorization] The authorization (e.g., PurposeOfUse) that was used
   ///  during the event being recorded.
-  List<CodeableConcept>? get authorization;
   @override
+  List<CodeableConcept>? get authorization;
 
   /// [basedOn] Allows tracing of authorizatino for the events and tracking
   ///  whether proposals/recommendations were acted upon.
-  List<Reference>? get basedOn;
   @override
+  List<Reference>? get basedOn;
 
   /// [patient] The patient element is available to enable deterministic
   ///  tracking of activities that involve the patient as the subject of the
   ///  data used in an activity.
-  Reference? get patient;
   @override
+  Reference? get patient;
 
   /// [encounter] This will typically be the encounter the event occurred,
   ///  but some events may be initiated prior to or after the official
   ///  completion of an encounter but still be tied to the context of the
   ///  encounter (e.g. pre-admission lab tests).
-  Reference? get encounter;
   @override
+  Reference? get encounter;
 
   /// [agent] An actor taking an active role in the event or activity that is
   ///  logged.
-  List<AuditEventAgent> get agent;
   @override
+  List<AuditEventAgent> get agent;
 
   /// [source] The actor that is reporting the event.
-  AuditEventSource get source;
   @override
+  AuditEventSource get source;
 
   /// [entity] Specific instances of data or objects that have been accessed.
-  List<AuditEventEntity>? get entity;
   @override
-  @JsonKey(ignore: true)
+  List<AuditEventEntity>? get entity;
+
+  /// Create a copy of AuditEvent
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AuditEventImplCopyWith<_$AuditEventImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1519,8 +1559,12 @@ mixin _$AuditEventOutcome {
   ///  description of the error or a system code that identifies the error.
   List<CodeableConcept>? get detail => throw _privateConstructorUsedError;
 
+  /// Serializes this AuditEventOutcome to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AuditEventOutcome
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AuditEventOutcomeCopyWith<AuditEventOutcome> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1551,6 +1595,8 @@ class _$AuditEventOutcomeCopyWithImpl<$Res, $Val extends AuditEventOutcome>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AuditEventOutcome
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1584,6 +1630,8 @@ class _$AuditEventOutcomeCopyWithImpl<$Res, $Val extends AuditEventOutcome>
     ) as $Val);
   }
 
+  /// Create a copy of AuditEventOutcome
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodingCopyWith<$Res> get code {
@@ -1620,6 +1668,8 @@ class __$$AuditEventOutcomeImplCopyWithImpl<$Res>
       $Res Function(_$AuditEventOutcomeImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AuditEventOutcome
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1779,7 +1829,7 @@ class _$AuditEventOutcomeImpl extends _AuditEventOutcome {
             const DeepCollectionEquality().equals(other._detail, _detail));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -1789,7 +1839,9 @@ class _$AuditEventOutcomeImpl extends _AuditEventOutcome {
       code,
       const DeepCollectionEquality().hash(_detail));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AuditEventOutcome
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AuditEventOutcomeImplCopyWith<_$AuditEventOutcomeImpl> get copyWith =>
@@ -1816,13 +1868,11 @@ abstract class _AuditEventOutcome extends AuditEventOutcome {
   factory _AuditEventOutcome.fromJson(Map<String, dynamic> json) =
       _$AuditEventOutcomeImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -1831,9 +1881,9 @@ abstract class _AuditEventOutcome extends AuditEventOutcome {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -1848,18 +1898,22 @@ abstract class _AuditEventOutcome extends AuditEventOutcome {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] Indicates whether the event succeeded or failed.
-  Coding get code;
   @override
+  Coding get code;
 
   /// [detail] Additional details about the error. This may be a text
   ///  description of the error or a system code that identifies the error.
-  List<CodeableConcept>? get detail;
   @override
-  @JsonKey(ignore: true)
+  List<CodeableConcept>? get detail;
+
+  /// Create a copy of AuditEventOutcome
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AuditEventOutcomeImplCopyWith<_$AuditEventOutcomeImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1962,8 +2016,12 @@ mixin _$AuditEventAgent {
   List<CodeableConcept>? get authorization =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this AuditEventAgent to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AuditEventAgent
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AuditEventAgentCopyWith<AuditEventAgent> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2012,6 +2070,8 @@ class _$AuditEventAgentCopyWithImpl<$Res, $Val extends AuditEventAgent>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AuditEventAgent
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2105,6 +2165,8 @@ class _$AuditEventAgentCopyWithImpl<$Res, $Val extends AuditEventAgent>
     ) as $Val);
   }
 
+  /// Create a copy of AuditEventAgent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -2117,6 +2179,8 @@ class _$AuditEventAgentCopyWithImpl<$Res, $Val extends AuditEventAgent>
     });
   }
 
+  /// Create a copy of AuditEventAgent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get who {
@@ -2125,6 +2189,8 @@ class _$AuditEventAgentCopyWithImpl<$Res, $Val extends AuditEventAgent>
     });
   }
 
+  /// Create a copy of AuditEventAgent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get requestorElement {
@@ -2137,6 +2203,8 @@ class _$AuditEventAgentCopyWithImpl<$Res, $Val extends AuditEventAgent>
     });
   }
 
+  /// Create a copy of AuditEventAgent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get location {
@@ -2149,6 +2217,8 @@ class _$AuditEventAgentCopyWithImpl<$Res, $Val extends AuditEventAgent>
     });
   }
 
+  /// Create a copy of AuditEventAgent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get networkReference {
@@ -2161,6 +2231,8 @@ class _$AuditEventAgentCopyWithImpl<$Res, $Val extends AuditEventAgent>
     });
   }
 
+  /// Create a copy of AuditEventAgent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get networkUriElement {
@@ -2173,6 +2245,8 @@ class _$AuditEventAgentCopyWithImpl<$Res, $Val extends AuditEventAgent>
     });
   }
 
+  /// Create a copy of AuditEventAgent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get networkStringElement {
@@ -2237,6 +2311,8 @@ class __$$AuditEventAgentImplCopyWithImpl<$Res>
       _$AuditEventAgentImpl _value, $Res Function(_$AuditEventAgentImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AuditEventAgent
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2590,7 +2666,7 @@ class _$AuditEventAgentImpl extends _AuditEventAgent {
                 .equals(other._authorization, _authorization));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -2612,7 +2688,9 @@ class _$AuditEventAgentImpl extends _AuditEventAgent {
       networkStringElement,
       const DeepCollectionEquality().hash(_authorization));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AuditEventAgent
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AuditEventAgentImplCopyWith<_$AuditEventAgentImpl> get copyWith =>
@@ -2651,13 +2729,11 @@ abstract class _AuditEventAgent extends AuditEventAgent {
   factory _AuditEventAgent.fromJson(Map<String, dynamic> json) =
       _$AuditEventAgentImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -2666,9 +2742,9 @@ abstract class _AuditEventAgent extends AuditEventAgent {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -2683,83 +2759,87 @@ abstract class _AuditEventAgent extends AuditEventAgent {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [type] The Functional Role of the user when performing the event.
-  CodeableConcept? get type;
   @override
+  CodeableConcept? get type;
 
   /// [role] The structural roles of the agent indicating the agent's
   ///  competency. The security role enabling the agent with respect to the
   ///  activity.
-  List<CodeableConcept>? get role;
   @override
+  List<CodeableConcept>? get role;
 
   /// [who] Reference to who this agent is that was involved in the event.
-  Reference get who;
   @override
+  Reference get who;
 
   /// [requestor] Indicator that the user is or is not the requestor, or
   ///  initiator, for the event being audited.
-  FhirBoolean? get requestor;
   @override
+  FhirBoolean? get requestor;
 
   /// [requestorElement] ("_requestor") Extensions for requestor
+  @override
   @JsonKey(name: '_requestor')
   Element? get requestorElement;
-  @override
 
   /// [location] Where the agent location is known, the agent location when
   ///  the event occurred.
-  Reference? get location;
   @override
+  Reference? get location;
 
   /// [policy] Where the policy(ies) are known that authorized the agent
   ///  participation in the event. Typically, a single activity may have
   ///  multiple applicable policies, such as patient consent, guarantor
   ///  funding, etc. The policy would also indicate the security token used.
-  List<FhirUri>? get policy;
   @override
+  List<FhirUri>? get policy;
 
   /// [policyElement] ("_policy") Extensions for policy
+  @override
   @JsonKey(name: '_policy')
   List<Element>? get policyElement;
-  @override
 
   /// [networkReference] When the event utilizes a network there should be an
   ///  agent describing the local system, and an agent describing remote
   ///  system, with the network interface details.
-  Reference? get networkReference;
   @override
+  Reference? get networkReference;
 
   /// [networkUri] When the event utilizes a network there should be an agent
   ///  describing the local system, and an agent describing remote system,
   ///  with the network interface details.
-  FhirUri? get networkUri;
   @override
+  FhirUri? get networkUri;
 
   /// [networkUriElement] ("_networkUri") Extensions for networkUri
+  @override
   @JsonKey(name: '_networkUri')
   Element? get networkUriElement;
-  @override
 
   /// [networkString] When the event utilizes a network there should be an
   ///  agent describing the local system, and an agent describing remote
   ///  system, with the network interface details.
-  String? get networkString;
   @override
+  String? get networkString;
 
   /// [networkStringElement] ("_networkString") Extensions for networkString
+  @override
   @JsonKey(name: '_networkString')
   Element? get networkStringElement;
-  @override
 
   /// [authorization] The authorization (e.g., PurposeOfUse) that was used
   ///  during the event being recorded.
-  List<CodeableConcept>? get authorization;
   @override
-  @JsonKey(ignore: true)
+  List<CodeableConcept>? get authorization;
+
+  /// Create a copy of AuditEventAgent
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AuditEventAgentImplCopyWith<_$AuditEventAgentImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2812,8 +2892,12 @@ mixin _$AuditEventSource {
   /// [type] Code specifying the type of source where event originated.
   List<CodeableConcept>? get type => throw _privateConstructorUsedError;
 
+  /// Serializes this AuditEventSource to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AuditEventSource
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AuditEventSourceCopyWith<AuditEventSource> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2846,6 +2930,8 @@ class _$AuditEventSourceCopyWithImpl<$Res, $Val extends AuditEventSource>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AuditEventSource
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2884,6 +2970,8 @@ class _$AuditEventSourceCopyWithImpl<$Res, $Val extends AuditEventSource>
     ) as $Val);
   }
 
+  /// Create a copy of AuditEventSource
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get site {
@@ -2896,6 +2984,8 @@ class _$AuditEventSourceCopyWithImpl<$Res, $Val extends AuditEventSource>
     });
   }
 
+  /// Create a copy of AuditEventSource
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get observer {
@@ -2935,6 +3025,8 @@ class __$$AuditEventSourceImplCopyWithImpl<$Res>
       $Res Function(_$AuditEventSourceImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AuditEventSource
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3106,7 +3198,7 @@ class _$AuditEventSourceImpl extends _AuditEventSource {
             const DeepCollectionEquality().equals(other._type, _type));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -3117,7 +3209,9 @@ class _$AuditEventSourceImpl extends _AuditEventSource {
       observer,
       const DeepCollectionEquality().hash(_type));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AuditEventSource
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AuditEventSourceImplCopyWith<_$AuditEventSourceImpl> get copyWith =>
@@ -3145,13 +3239,11 @@ abstract class _AuditEventSource extends AuditEventSource {
   factory _AuditEventSource.fromJson(Map<String, dynamic> json) =
       _$AuditEventSourceImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -3160,9 +3252,9 @@ abstract class _AuditEventSource extends AuditEventSource {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -3177,23 +3269,27 @@ abstract class _AuditEventSource extends AuditEventSource {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [site] Logical source location within the healthcare enterprise
   ///  network.  For example, a hospital or other provider location within a
   ///  multi-entity provider group.
-  Reference? get site;
   @override
+  Reference? get site;
 
   /// [observer] Identifier of the source where the event was detected.
-  Reference get observer;
   @override
+  Reference get observer;
 
   /// [type] Code specifying the type of source where event originated.
-  List<CodeableConcept>? get type;
   @override
-  @JsonKey(ignore: true)
+  List<CodeableConcept>? get type;
+
+  /// Create a copy of AuditEventSource
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AuditEventSourceImplCopyWith<_$AuditEventSourceImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3267,8 +3363,12 @@ mixin _$AuditEventEntity {
   ///  would be indicated as the entity.agent.
   List<AuditEventAgent>? get agent => throw _privateConstructorUsedError;
 
+  /// Serializes this AuditEventEntity to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AuditEventEntity
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AuditEventEntityCopyWith<AuditEventEntity> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3306,6 +3406,8 @@ class _$AuditEventEntityCopyWithImpl<$Res, $Val extends AuditEventEntity>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AuditEventEntity
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3364,6 +3466,8 @@ class _$AuditEventEntityCopyWithImpl<$Res, $Val extends AuditEventEntity>
     ) as $Val);
   }
 
+  /// Create a copy of AuditEventEntity
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get what {
@@ -3376,6 +3480,8 @@ class _$AuditEventEntityCopyWithImpl<$Res, $Val extends AuditEventEntity>
     });
   }
 
+  /// Create a copy of AuditEventEntity
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get role {
@@ -3388,6 +3494,8 @@ class _$AuditEventEntityCopyWithImpl<$Res, $Val extends AuditEventEntity>
     });
   }
 
+  /// Create a copy of AuditEventEntity
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get queryElement {
@@ -3437,6 +3545,8 @@ class __$$AuditEventEntityImplCopyWithImpl<$Res>
       $Res Function(_$AuditEventEntityImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AuditEventEntity
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3687,7 +3797,7 @@ class _$AuditEventEntityImpl extends _AuditEventEntity {
             const DeepCollectionEquality().equals(other._agent, _agent));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -3702,7 +3812,9 @@ class _$AuditEventEntityImpl extends _AuditEventEntity {
       const DeepCollectionEquality().hash(_detail),
       const DeepCollectionEquality().hash(_agent));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AuditEventEntity
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AuditEventEntityImplCopyWith<_$AuditEventEntityImpl> get copyWith =>
@@ -3734,13 +3846,11 @@ abstract class _AuditEventEntity extends AuditEventEntity {
   factory _AuditEventEntity.fromJson(Map<String, dynamic> json) =
       _$AuditEventEntityImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -3749,9 +3859,9 @@ abstract class _AuditEventEntity extends AuditEventEntity {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -3766,37 +3876,37 @@ abstract class _AuditEventEntity extends AuditEventEntity {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [what] Identifies a specific instance of the entity. The reference
   ///  should be version specific. This is allowed to be a Parameters
   ///  resource.
-  Reference? get what;
   @override
+  Reference? get what;
 
   /// [role] Code representing the role the entity played in the event being
   ///  audited.
-  CodeableConcept? get role;
   @override
+  CodeableConcept? get role;
 
   /// [securityLabel] Security labels for the identified entity.
-  List<CodeableConcept>? get securityLabel;
   @override
+  List<CodeableConcept>? get securityLabel;
 
   /// [query] The query parameters for a query-type entities.
-  FhirBase64Binary? get query;
   @override
+  FhirBase64Binary? get query;
 
   /// [queryElement] ("_query") Extensions for query
+  @override
   @JsonKey(name: '_query')
   Element? get queryElement;
-  @override
 
   /// [detail] Tagged value pairs for conveying additional information about
   ///  the entity.
-  List<AuditEventDetail>? get detail;
   @override
+  List<AuditEventDetail>? get detail;
 
   /// [agent] The entity is attributed to an agent to express the agent's
   ///  responsibility for that entity in the activity. This is most used to
@@ -3804,9 +3914,13 @@ abstract class _AuditEventEntity extends AuditEventEntity {
   ///  example when importing data from a device, the device would be
   ///  described in an entity, and the user importing data from that media
   ///  would be indicated as the entity.agent.
-  List<AuditEventAgent>? get agent;
   @override
-  @JsonKey(ignore: true)
+  List<AuditEventAgent>? get agent;
+
+  /// Create a copy of AuditEventEntity
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AuditEventEntityImplCopyWith<_$AuditEventEntityImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3910,8 +4024,12 @@ mixin _$AuditEventDetail {
   @JsonKey(name: '_valueBase64Binary')
   Element? get valueBase64BinaryElement => throw _privateConstructorUsedError;
 
+  /// Serializes this AuditEventDetail to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AuditEventDetailCopyWith<AuditEventDetail> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3969,6 +4087,8 @@ class _$AuditEventDetailCopyWithImpl<$Res, $Val extends AuditEventDetail>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4082,6 +4202,8 @@ class _$AuditEventDetailCopyWithImpl<$Res, $Val extends AuditEventDetail>
     ) as $Val);
   }
 
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get type {
@@ -4090,6 +4212,8 @@ class _$AuditEventDetailCopyWithImpl<$Res, $Val extends AuditEventDetail>
     });
   }
 
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get valueQuantity {
@@ -4102,6 +4226,8 @@ class _$AuditEventDetailCopyWithImpl<$Res, $Val extends AuditEventDetail>
     });
   }
 
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get valueCodeableConcept {
@@ -4115,6 +4241,8 @@ class _$AuditEventDetailCopyWithImpl<$Res, $Val extends AuditEventDetail>
     });
   }
 
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueStringElement {
@@ -4127,6 +4255,8 @@ class _$AuditEventDetailCopyWithImpl<$Res, $Val extends AuditEventDetail>
     });
   }
 
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueBooleanElement {
@@ -4139,6 +4269,8 @@ class _$AuditEventDetailCopyWithImpl<$Res, $Val extends AuditEventDetail>
     });
   }
 
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueIntegerElement {
@@ -4151,6 +4283,8 @@ class _$AuditEventDetailCopyWithImpl<$Res, $Val extends AuditEventDetail>
     });
   }
 
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get valueRange {
@@ -4163,6 +4297,8 @@ class _$AuditEventDetailCopyWithImpl<$Res, $Val extends AuditEventDetail>
     });
   }
 
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioCopyWith<$Res>? get valueRatio {
@@ -4175,6 +4311,8 @@ class _$AuditEventDetailCopyWithImpl<$Res, $Val extends AuditEventDetail>
     });
   }
 
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueTimeElement {
@@ -4187,6 +4325,8 @@ class _$AuditEventDetailCopyWithImpl<$Res, $Val extends AuditEventDetail>
     });
   }
 
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueDateTimeElement {
@@ -4199,6 +4339,8 @@ class _$AuditEventDetailCopyWithImpl<$Res, $Val extends AuditEventDetail>
     });
   }
 
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get valuePeriod {
@@ -4211,6 +4353,8 @@ class _$AuditEventDetailCopyWithImpl<$Res, $Val extends AuditEventDetail>
     });
   }
 
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueBase64BinaryElement {
@@ -4289,6 +4433,8 @@ class __$$AuditEventDetailImplCopyWithImpl<$Res>
       $Res Function(_$AuditEventDetailImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4637,7 +4783,7 @@ class _$AuditEventDetailImpl extends _AuditEventDetail {
                 other.valueBase64BinaryElement == valueBase64BinaryElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -4664,7 +4810,9 @@ class _$AuditEventDetailImpl extends _AuditEventDetail {
         valueBase64BinaryElement
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AuditEventDetailImplCopyWith<_$AuditEventDetailImpl> get copyWith =>
@@ -4708,13 +4856,11 @@ abstract class _AuditEventDetail extends AuditEventDetail {
   factory _AuditEventDetail.fromJson(Map<String, dynamic> json) =
       _$AuditEventDetailImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -4723,9 +4869,9 @@ abstract class _AuditEventDetail extends AuditEventDetail {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -4740,88 +4886,92 @@ abstract class _AuditEventDetail extends AuditEventDetail {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [type] The type of extra detail provided in the value.
-  CodeableConcept get type;
   @override
+  CodeableConcept get type;
 
   /// [valueQuantity] The  value of the extra detail.
-  Quantity? get valueQuantity;
   @override
+  Quantity? get valueQuantity;
 
   /// [valueCodeableConcept] The  value of the extra detail.
-  CodeableConcept? get valueCodeableConcept;
   @override
+  CodeableConcept? get valueCodeableConcept;
 
   /// [valueString] The  value of the extra detail.
-  String? get valueString;
   @override
+  String? get valueString;
 
   /// [valueStringElement] ("_valueString") Extensions for valueString
+  @override
   @JsonKey(name: '_valueString')
   Element? get valueStringElement;
-  @override
 
   /// [valueBoolean] The  value of the extra detail.
-  FhirBoolean? get valueBoolean;
   @override
+  FhirBoolean? get valueBoolean;
 
   /// [valueBooleanElement] ("_valueBoolean") Extensions for valueBoolean
+  @override
   @JsonKey(name: '_valueBoolean')
   Element? get valueBooleanElement;
-  @override
 
   /// [valueInteger] The  value of the extra detail.
-  FhirInteger? get valueInteger;
   @override
+  FhirInteger? get valueInteger;
 
   /// [valueIntegerElement] ("_valueInteger") Extensions for valueInteger
+  @override
   @JsonKey(name: '_valueInteger')
   Element? get valueIntegerElement;
-  @override
 
   /// [valueRange] The  value of the extra detail.
-  Range? get valueRange;
   @override
+  Range? get valueRange;
 
   /// [valueRatio] The  value of the extra detail.
-  Ratio? get valueRatio;
   @override
+  Ratio? get valueRatio;
 
   /// [valueTime] The  value of the extra detail.
-  FhirTime? get valueTime;
   @override
+  FhirTime? get valueTime;
 
   /// [valueTimeElement] ("_valueTime") Extensions for valueTime
+  @override
   @JsonKey(name: '_valueTime')
   Element? get valueTimeElement;
-  @override
 
   /// [valueDateTime] The  value of the extra detail.
-  FhirDateTime? get valueDateTime;
   @override
+  FhirDateTime? get valueDateTime;
 
   /// [valueDateTimeElement] ("_valueDateTime") Extensions for valueDateTime
+  @override
   @JsonKey(name: '_valueDateTime')
   Element? get valueDateTimeElement;
-  @override
 
   /// [valuePeriod] The  value of the extra detail.
-  Period? get valuePeriod;
   @override
+  Period? get valuePeriod;
 
   /// [valueBase64Binary] The  value of the extra detail.
-  FhirBase64Binary? get valueBase64Binary;
   @override
+  FhirBase64Binary? get valueBase64Binary;
 
   /// [valueBase64BinaryElement] ("_valueBase64Binary") Extensions for
   ///  valueBase64Binary
+  @override
   @JsonKey(name: '_valueBase64Binary')
   Element? get valueBase64BinaryElement;
+
+  /// Create a copy of AuditEventDetail
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AuditEventDetailImplCopyWith<_$AuditEventDetailImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4995,8 +5145,12 @@ mixin _$Consent {
   ///  exception can be an addition or removal of access permissions.
   List<ConsentProvision>? get provision => throw _privateConstructorUsedError;
 
+  /// Serializes this Consent to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ConsentCopyWith<Consent> get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -5063,6 +5217,8 @@ class _$ConsentCopyWithImpl<$Res, $Val extends Consent>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -5236,6 +5392,8 @@ class _$ConsentCopyWithImpl<$Res, $Val extends Consent>
     ) as $Val);
   }
 
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -5248,6 +5406,8 @@ class _$ConsentCopyWithImpl<$Res, $Val extends Consent>
     });
   }
 
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -5260,6 +5420,8 @@ class _$ConsentCopyWithImpl<$Res, $Val extends Consent>
     });
   }
 
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -5272,6 +5434,8 @@ class _$ConsentCopyWithImpl<$Res, $Val extends Consent>
     });
   }
 
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -5284,6 +5448,8 @@ class _$ConsentCopyWithImpl<$Res, $Val extends Consent>
     });
   }
 
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -5296,6 +5462,8 @@ class _$ConsentCopyWithImpl<$Res, $Val extends Consent>
     });
   }
 
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get subject {
@@ -5308,6 +5476,8 @@ class _$ConsentCopyWithImpl<$Res, $Val extends Consent>
     });
   }
 
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dateElement {
@@ -5320,6 +5490,8 @@ class _$ConsentCopyWithImpl<$Res, $Val extends Consent>
     });
   }
 
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get period {
@@ -5332,6 +5504,8 @@ class _$ConsentCopyWithImpl<$Res, $Val extends Consent>
     });
   }
 
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ConsentPolicyBasisCopyWith<$Res>? get policyBasis {
@@ -5344,6 +5518,8 @@ class _$ConsentCopyWithImpl<$Res, $Val extends Consent>
     });
   }
 
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get decisionElement {
@@ -5430,6 +5606,8 @@ class __$$ConsentImplCopyWithImpl<$Res>
       _$ConsentImpl _value, $Res Function(_$ConsentImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6094,7 +6272,7 @@ class _$ConsentImpl extends _Consent {
                 .equals(other._provision, _provision));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -6133,7 +6311,9 @@ class _$ConsentImpl extends _Consent {
         const DeepCollectionEquality().hash(_provision)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ConsentImplCopyWith<_$ConsentImpl> get copyWith =>
@@ -6187,49 +6367,47 @@ abstract class _Consent extends Consent {
 
   factory _Consent.fromJson(Map<String, dynamic> json) = _$ConsentImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a Consent resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.Consent)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -6238,16 +6416,16 @@ abstract class _Consent extends Consent {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -6256,9 +6434,9 @@ abstract class _Consent extends Consent {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -6273,115 +6451,119 @@ abstract class _Consent extends Consent {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Unique identifier for this copy of the Consent Statement.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [status] Indicates the current state of this Consent resource.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] ("_status") Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [category] A classification of the type of consents found in the
   ///  statement. This element supports indexing and retrieval of consent
   ///  statements.
-  List<CodeableConcept>? get category;
   @override
+  List<CodeableConcept>? get category;
 
   /// [subject] The patient/healthcare practitioner or group of persons to
   ///  whom this consent applies.
-  Reference? get subject;
   @override
+  Reference? get subject;
 
   /// [date] Date the consent instance was agreed to.
-  FhirDate? get date;
   @override
+  FhirDate? get date;
 
   /// [dateElement] ("_date") Extensions for date
+  @override
   @JsonKey(name: '_date')
   Element? get dateElement;
-  @override
 
   /// [period] Effective period for this Consent Resource and all provisions
   ///  unless specified in that provision.
-  Period? get period;
   @override
+  Period? get period;
 
   /// [grantor] The entity responsible for granting the rights listed in a
   ///  Consent Directive.
-  List<Reference>? get grantor;
   @override
+  List<Reference>? get grantor;
 
   /// [grantee] The entity responsible for complying with the Consent
   ///  Directive, including any obligations or limitations on authorizations
   ///  and enforcement of prohibitions.
-  List<Reference>? get grantee;
   @override
+  List<Reference>? get grantee;
 
   /// [manager] The actor that manages the consent through its lifecycle.
-  List<Reference>? get manager;
   @override
+  List<Reference>? get manager;
 
   /// [controller] The actor that controls/enforces the access according to
   ///  the consent.
-  List<Reference>? get controller;
   @override
+  List<Reference>? get controller;
 
   /// [sourceAttachment] The source on which this consent statement is based.
   ///  The source might be a scanned original paper form.
-  List<Attachment>? get sourceAttachment;
   @override
+  List<Attachment>? get sourceAttachment;
 
   /// [sourceReference] A reference to a consent that links back to such a
   ///  source, a reference to a document repository (e.g. XDS) that stores
   ///  the original consent document.
-  List<Reference>? get sourceReference;
   @override
+  List<Reference>? get sourceReference;
 
   /// [regulatoryBasis] A set of codes that indicate the regulatory basis (if
   ///  any) that this consent supports.
-  List<CodeableConcept>? get regulatoryBasis;
   @override
+  List<CodeableConcept>? get regulatoryBasis;
 
   /// [policyBasis] A Reference or URL used to uniquely identify the policy
   ///  the organization will enforce for this Consent. This Reference or URL
   ///  should be specific to the version of the policy and should be
   ///  dereferencable to a computable policy of some form.
-  ConsentPolicyBasis? get policyBasis;
   @override
+  ConsentPolicyBasis? get policyBasis;
 
   /// [policyText] A Reference to the human readable policy explaining the
   ///  basis for the Consent.
-  List<Reference>? get policyText;
   @override
+  List<Reference>? get policyText;
 
   /// [verification] Whether a treatment instruction (e.g. artificial
   ///  respiration: yes or no) was verified with the patient, his/her family
   ///  or another authorized person.
-  List<ConsentVerification>? get verification;
   @override
+  List<ConsentVerification>? get verification;
 
   /// [decision] Action to take - permit or deny - as default.
-  FhirCode? get decision;
   @override
+  FhirCode? get decision;
 
   /// [decisionElement] ("_decision") Extensions for decision
+  @override
   @JsonKey(name: '_decision')
   Element? get decisionElement;
-  @override
 
   /// [provision] An exception to the base policy of this consent. An
   ///  exception can be an addition or removal of access permissions.
-  List<ConsentProvision>? get provision;
   @override
-  @JsonKey(ignore: true)
+  List<ConsentProvision>? get provision;
+
+  /// Create a copy of Consent
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ConsentImplCopyWith<_$ConsentImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6435,8 +6617,12 @@ mixin _$ConsentPolicyBasis {
   @JsonKey(name: '_url')
   Element? get urlElement => throw _privateConstructorUsedError;
 
+  /// Serializes this ConsentPolicyBasis to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ConsentPolicyBasis
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ConsentPolicyBasisCopyWith<ConsentPolicyBasis> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6469,6 +6655,8 @@ class _$ConsentPolicyBasisCopyWithImpl<$Res, $Val extends ConsentPolicyBasis>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ConsentPolicyBasis
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6507,6 +6695,8 @@ class _$ConsentPolicyBasisCopyWithImpl<$Res, $Val extends ConsentPolicyBasis>
     ) as $Val);
   }
 
+  /// Create a copy of ConsentPolicyBasis
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get reference {
@@ -6519,6 +6709,8 @@ class _$ConsentPolicyBasisCopyWithImpl<$Res, $Val extends ConsentPolicyBasis>
     });
   }
 
+  /// Create a copy of ConsentPolicyBasis
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -6562,6 +6754,8 @@ class __$$ConsentPolicyBasisImplCopyWithImpl<$Res>
       $Res Function(_$ConsentPolicyBasisImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ConsentPolicyBasis
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6725,7 +6919,7 @@ class _$ConsentPolicyBasisImpl extends _ConsentPolicyBasis {
                 other.urlElement == urlElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -6736,7 +6930,9 @@ class _$ConsentPolicyBasisImpl extends _ConsentPolicyBasis {
       url,
       urlElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ConsentPolicyBasis
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ConsentPolicyBasisImplCopyWith<_$ConsentPolicyBasisImpl> get copyWith =>
@@ -6765,13 +6961,11 @@ abstract class _ConsentPolicyBasis extends ConsentPolicyBasis {
   factory _ConsentPolicyBasis.fromJson(Map<String, dynamic> json) =
       _$ConsentPolicyBasisImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -6780,9 +6974,9 @@ abstract class _ConsentPolicyBasis extends ConsentPolicyBasis {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -6797,24 +6991,28 @@ abstract class _ConsentPolicyBasis extends ConsentPolicyBasis {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [reference] A Reference that identifies the policy the organization
   ///  will enforce for this Consent.
-  Reference? get reference;
   @override
+  Reference? get reference;
 
   /// [url] A URL that links to a computable version of the policy the
   ///  organization will enforce for this Consent.
-  FhirUrl? get url;
   @override
+  FhirUrl? get url;
 
   /// [urlElement] ("_url") Extensions for url
+  @override
   @JsonKey(name: '_url')
   Element? get urlElement;
+
+  /// Create a copy of ConsentPolicyBasis
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ConsentPolicyBasisImplCopyWith<_$ConsentPolicyBasisImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6885,8 +7083,12 @@ mixin _$ConsentVerification {
   List<Element>? get verificationDateElement =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this ConsentVerification to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ConsentVerification
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ConsentVerificationCopyWith<ConsentVerification> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6926,6 +7128,8 @@ class _$ConsentVerificationCopyWithImpl<$Res, $Val extends ConsentVerification>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ConsentVerification
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6984,6 +7188,8 @@ class _$ConsentVerificationCopyWithImpl<$Res, $Val extends ConsentVerification>
     ) as $Val);
   }
 
+  /// Create a copy of ConsentVerification
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get verifiedElement {
@@ -6996,6 +7202,8 @@ class _$ConsentVerificationCopyWithImpl<$Res, $Val extends ConsentVerification>
     });
   }
 
+  /// Create a copy of ConsentVerification
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get verificationType {
@@ -7008,6 +7216,8 @@ class _$ConsentVerificationCopyWithImpl<$Res, $Val extends ConsentVerification>
     });
   }
 
+  /// Create a copy of ConsentVerification
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get verifiedBy {
@@ -7020,6 +7230,8 @@ class _$ConsentVerificationCopyWithImpl<$Res, $Val extends ConsentVerification>
     });
   }
 
+  /// Create a copy of ConsentVerification
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get verifiedWith {
@@ -7072,6 +7284,8 @@ class __$$ConsentVerificationImplCopyWithImpl<$Res>
       $Res Function(_$ConsentVerificationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ConsentVerification
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7311,7 +7525,7 @@ class _$ConsentVerificationImpl extends _ConsentVerification {
                 other._verificationDateElement, _verificationDateElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -7326,7 +7540,9 @@ class _$ConsentVerificationImpl extends _ConsentVerification {
       const DeepCollectionEquality().hash(_verificationDate),
       const DeepCollectionEquality().hash(_verificationDateElement));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ConsentVerification
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ConsentVerificationImplCopyWith<_$ConsentVerificationImpl> get copyWith =>
@@ -7360,13 +7576,11 @@ abstract class _ConsentVerification extends ConsentVerification {
   factory _ConsentVerification.fromJson(Map<String, dynamic> json) =
       _$ConsentVerificationImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -7375,9 +7589,9 @@ abstract class _ConsentVerification extends ConsentVerification {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -7392,43 +7606,47 @@ abstract class _ConsentVerification extends ConsentVerification {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [verified] Has the instruction been verified.
-  FhirBoolean? get verified;
   @override
+  FhirBoolean? get verified;
 
   /// [verifiedElement] ("_verified") Extensions for verified
+  @override
   @JsonKey(name: '_verified')
   Element? get verifiedElement;
-  @override
 
   /// [verificationType] Extensible list of verification type starting with
   ///  verification and re-validation.
-  CodeableConcept? get verificationType;
   @override
+  CodeableConcept? get verificationType;
 
   /// [verifiedBy] The person who conducted the verification/validation of
   ///  the Grantor decision.
-  Reference? get verifiedBy;
   @override
+  Reference? get verifiedBy;
 
   /// [verifiedWith] Who verified the instruction (Patient, Relative or other
   ///  Authorized Person).
-  Reference? get verifiedWith;
   @override
+  Reference? get verifiedWith;
 
   /// [verificationDate] Date(s) verification was collected.
-  List<FhirDateTime>? get verificationDate;
   @override
+  List<FhirDateTime>? get verificationDate;
 
   /// [verificationDateElement] ("_verificationDate") Extensions for
   ///  verificationDate
+  @override
   @JsonKey(name: '_verificationDate')
   List<Element>? get verificationDateElement;
+
+  /// Create a copy of ConsentVerification
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ConsentVerificationImplCopyWith<_$ConsentVerificationImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7519,8 +7737,12 @@ mixin _$ConsentProvision {
   ///  or subprovisions.
   List<ConsentProvision>? get provision => throw _privateConstructorUsedError;
 
+  /// Serializes this ConsentProvision to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ConsentProvision
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ConsentProvisionCopyWith<ConsentProvision> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7563,6 +7785,8 @@ class _$ConsentProvisionCopyWithImpl<$Res, $Val extends ConsentProvision>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ConsentProvision
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7646,6 +7870,8 @@ class _$ConsentProvisionCopyWithImpl<$Res, $Val extends ConsentProvision>
     ) as $Val);
   }
 
+  /// Create a copy of ConsentProvision
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get period {
@@ -7658,6 +7884,8 @@ class _$ConsentProvisionCopyWithImpl<$Res, $Val extends ConsentProvision>
     });
   }
 
+  /// Create a copy of ConsentProvision
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get dataPeriod {
@@ -7670,6 +7898,8 @@ class _$ConsentProvisionCopyWithImpl<$Res, $Val extends ConsentProvision>
     });
   }
 
+  /// Create a copy of ConsentProvision
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirExpressionCopyWith<$Res>? get expression {
@@ -7724,6 +7954,8 @@ class __$$ConsentProvisionImplCopyWithImpl<$Res>
       $Res Function(_$ConsentProvisionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ConsentProvision
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8101,7 +8333,7 @@ class _$ConsentProvisionImpl extends _ConsentProvision {
                 .equals(other._provision, _provision));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -8121,7 +8353,9 @@ class _$ConsentProvisionImpl extends _ConsentProvision {
       expression,
       const DeepCollectionEquality().hash(_provision));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ConsentProvision
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ConsentProvisionImplCopyWith<_$ConsentProvisionImpl> get copyWith =>
@@ -8158,13 +8392,11 @@ abstract class _ConsentProvision extends ConsentProvision {
   factory _ConsentProvision.fromJson(Map<String, dynamic> json) =
       _$ConsentProvisionImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -8173,9 +8405,9 @@ abstract class _ConsentProvision extends ConsentProvision {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -8190,70 +8422,74 @@ abstract class _ConsentProvision extends ConsentProvision {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [period] Timeframe for this provision.
-  Period? get period;
   @override
+  Period? get period;
 
   /// [actor] Who or what is controlled by this provision. Use group to
   ///  identify a set of actors by some property they share (e.g. 'admitting
   ///  officers').
-  List<ConsentActor>? get actor;
   @override
+  List<ConsentActor>? get actor;
 
   /// [action] Actions controlled by this provision.
-  List<CodeableConcept>? get action;
   @override
+  List<CodeableConcept>? get action;
 
   /// [securityLabel] A security label, comprised of 0..* security label
   ///  fields (Privacy tags), which define which resources are controlled by
   ///  this exception.
-  List<Coding>? get securityLabel;
   @override
+  List<Coding>? get securityLabel;
 
   /// [purpose] The context of the activities a user is taking - why the user
   ///  is accessing the data - that are controlled by this provision.
-  List<Coding>? get purpose;
   @override
+  List<Coding>? get purpose;
 
   /// [documentType] The documentType(s) covered by this provision. The type
   ///  can be a CDA document, or some other type that indicates what sort of
   ///  information the consent relates to.
-  List<Coding>? get documentType;
   @override
+  List<Coding>? get documentType;
 
   /// [resourceType] The resourceType(s) covered by this provision. The type
   ///  can be a FHIR resource type or a profile on a type that indicates what
   ///  information the consent relates to.
-  List<Coding>? get resourceType;
   @override
+  List<Coding>? get resourceType;
 
   /// [code] If this code is found in an instance, then the provision applies.
-  List<CodeableConcept>? get code;
   @override
+  List<CodeableConcept>? get code;
 
   /// [dataPeriod] Clinical or Operational Relevant period of time that
   ///  bounds the data controlled by this provision.
-  Period? get dataPeriod;
   @override
+  Period? get dataPeriod;
 
   /// [data] The resources controlled by this provision if specific resources
   ///  are referenced.
-  List<ConsentData>? get data;
   @override
+  List<ConsentData>? get data;
 
   /// [expression] A computable (FHIRPath or other) definition of what is
   ///  controlled by this consent.
-  FhirExpression? get expression;
   @override
+  FhirExpression? get expression;
 
   /// [provision] Provisions which provide exceptions to the base provision
   ///  or subprovisions.
-  List<ConsentProvision>? get provision;
   @override
-  @JsonKey(ignore: true)
+  List<ConsentProvision>? get provision;
+
+  /// Create a copy of ConsentProvision
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ConsentProvisionImplCopyWith<_$ConsentProvisionImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8304,8 +8540,12 @@ mixin _$ConsentActor {
   ///  share (e.g. 'admitting officers').
   Reference? get reference => throw _privateConstructorUsedError;
 
+  /// Serializes this ConsentActor to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ConsentActor
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ConsentActorCopyWith<ConsentActor> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8337,6 +8577,8 @@ class _$ConsentActorCopyWithImpl<$Res, $Val extends ConsentActor>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ConsentActor
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8370,6 +8612,8 @@ class _$ConsentActorCopyWithImpl<$Res, $Val extends ConsentActor>
     ) as $Val);
   }
 
+  /// Create a copy of ConsentActor
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get role {
@@ -8382,6 +8626,8 @@ class _$ConsentActorCopyWithImpl<$Res, $Val extends ConsentActor>
     });
   }
 
+  /// Create a copy of ConsentActor
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get reference {
@@ -8424,6 +8670,8 @@ class __$$ConsentActorImplCopyWithImpl<$Res>
       _$ConsentActorImpl _value, $Res Function(_$ConsentActorImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ConsentActor
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8575,7 +8823,7 @@ class _$ConsentActorImpl extends _ConsentActor {
                 other.reference == reference));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -8585,7 +8833,9 @@ class _$ConsentActorImpl extends _ConsentActor {
       role,
       reference);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ConsentActor
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ConsentActorImplCopyWith<_$ConsentActorImpl> get copyWith =>
@@ -8611,13 +8861,11 @@ abstract class _ConsentActor extends ConsentActor {
   factory _ConsentActor.fromJson(Map<String, dynamic> json) =
       _$ConsentActorImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -8626,9 +8874,9 @@ abstract class _ConsentActor extends ConsentActor {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -8643,20 +8891,24 @@ abstract class _ConsentActor extends ConsentActor {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [role] How the individual is involved in the resources content that is
   ///  described in the exception.
-  CodeableConcept? get role;
   @override
+  CodeableConcept? get role;
 
   /// [reference] The resource that identifies the actor. To identify actors
   ///  by type, use group to identify a set of actors by some property they
   ///  share (e.g. 'admitting officers').
-  Reference? get reference;
   @override
-  @JsonKey(ignore: true)
+  Reference? get reference;
+
+  /// Create a copy of ConsentActor
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ConsentActorImplCopyWith<_$ConsentActorImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8710,8 +8962,12 @@ mixin _$ConsentData {
   ///  resources are covered by this consent.
   Reference get reference => throw _privateConstructorUsedError;
 
+  /// Serializes this ConsentData to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ConsentData
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ConsentDataCopyWith<ConsentData> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8744,6 +9000,8 @@ class _$ConsentDataCopyWithImpl<$Res, $Val extends ConsentData>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ConsentData
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8782,6 +9040,8 @@ class _$ConsentDataCopyWithImpl<$Res, $Val extends ConsentData>
     ) as $Val);
   }
 
+  /// Create a copy of ConsentData
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get meaningElement {
@@ -8794,6 +9054,8 @@ class _$ConsentDataCopyWithImpl<$Res, $Val extends ConsentData>
     });
   }
 
+  /// Create a copy of ConsentData
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get reference {
@@ -8833,6 +9095,8 @@ class __$$ConsentDataImplCopyWithImpl<$Res>
       _$ConsentDataImpl _value, $Res Function(_$ConsentDataImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ConsentData
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8996,7 +9260,7 @@ class _$ConsentDataImpl extends _ConsentData {
                 other.reference == reference));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -9007,7 +9271,9 @@ class _$ConsentDataImpl extends _ConsentData {
       meaningElement,
       reference);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ConsentData
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ConsentDataImplCopyWith<_$ConsentDataImpl> get copyWith =>
@@ -9034,13 +9300,11 @@ abstract class _ConsentData extends ConsentData {
   factory _ConsentData.fromJson(Map<String, dynamic> json) =
       _$ConsentDataImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -9049,9 +9313,9 @@ abstract class _ConsentData extends ConsentData {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -9066,24 +9330,28 @@ abstract class _ConsentData extends ConsentData {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [meaning] How the resource reference is interpreted when testing
   ///  consent restrictions.
-  FhirCode? get meaning;
   @override
+  FhirCode? get meaning;
 
   /// [meaningElement] ("_meaning") Extensions for meaning
+  @override
   @JsonKey(name: '_meaning')
   Element? get meaningElement;
-  @override
 
   /// [reference] A reference to a specific resource that defines which
   ///  resources are covered by this consent.
-  Reference get reference;
   @override
-  @JsonKey(ignore: true)
+  Reference get reference;
+
+  /// Create a copy of ConsentData
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ConsentDataImplCopyWith<_$ConsentDataImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -9205,8 +9473,12 @@ mixin _$Permission {
   /// [rule] A set of rules.
   List<PermissionRule>? get rule => throw _privateConstructorUsedError;
 
+  /// Serializes this Permission to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Permission
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $PermissionCopyWith<Permission> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -9263,6 +9535,8 @@ class _$PermissionCopyWithImpl<$Res, $Val extends Permission>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Permission
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9381,6 +9655,8 @@ class _$PermissionCopyWithImpl<$Res, $Val extends Permission>
     ) as $Val);
   }
 
+  /// Create a copy of Permission
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -9393,6 +9669,8 @@ class _$PermissionCopyWithImpl<$Res, $Val extends Permission>
     });
   }
 
+  /// Create a copy of Permission
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -9405,6 +9683,8 @@ class _$PermissionCopyWithImpl<$Res, $Val extends Permission>
     });
   }
 
+  /// Create a copy of Permission
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -9417,6 +9697,8 @@ class _$PermissionCopyWithImpl<$Res, $Val extends Permission>
     });
   }
 
+  /// Create a copy of Permission
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -9429,6 +9711,8 @@ class _$PermissionCopyWithImpl<$Res, $Val extends Permission>
     });
   }
 
+  /// Create a copy of Permission
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -9441,6 +9725,8 @@ class _$PermissionCopyWithImpl<$Res, $Val extends Permission>
     });
   }
 
+  /// Create a copy of Permission
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get asserter {
@@ -9453,6 +9739,8 @@ class _$PermissionCopyWithImpl<$Res, $Val extends Permission>
     });
   }
 
+  /// Create a copy of Permission
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get validity {
@@ -9465,6 +9753,8 @@ class _$PermissionCopyWithImpl<$Res, $Val extends Permission>
     });
   }
 
+  /// Create a copy of Permission
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PermissionJustificationCopyWith<$Res>? get justification {
@@ -9478,6 +9768,8 @@ class _$PermissionCopyWithImpl<$Res, $Val extends Permission>
     });
   }
 
+  /// Create a copy of Permission
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get combiningElement {
@@ -9552,6 +9844,8 @@ class __$$PermissionImplCopyWithImpl<$Res>
       _$PermissionImpl _value, $Res Function(_$PermissionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Permission
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9966,7 +10260,7 @@ class _$PermissionImpl extends _Permission {
             const DeepCollectionEquality().equals(other._rule, _rule));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -9994,7 +10288,9 @@ class _$PermissionImpl extends _Permission {
         const DeepCollectionEquality().hash(_rule)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Permission
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$PermissionImplCopyWith<_$PermissionImpl> get copyWith =>
@@ -10038,49 +10334,47 @@ abstract class _Permission extends Permission {
   factory _Permission.fromJson(Map<String, dynamic> json) =
       _$PermissionImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a Permission resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.Permission)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -10089,16 +10383,16 @@ abstract class _Permission extends Permission {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -10107,9 +10401,9 @@ abstract class _Permission extends Permission {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -10124,53 +10418,57 @@ abstract class _Permission extends Permission {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [status] Status.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] ("_status") Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [asserter] The person or entity that asserts the permission.
-  Reference? get asserter;
   @override
+  Reference? get asserter;
 
   /// [date] The date that permission was asserted.
-  List<FhirDateTime>? get date;
   @override
+  List<FhirDateTime>? get date;
 
   /// [dateElement] ("_date") Extensions for date
+  @override
   @JsonKey(name: '_date')
   List<Element>? get dateElement;
-  @override
 
   /// [validity] The period in which the permission is active.
-  Period? get validity;
   @override
+  Period? get validity;
 
   /// [justification] The asserted justification for using the data.
-  PermissionJustification? get justification;
   @override
+  PermissionJustification? get justification;
 
   /// [combining] Defines a procedure for arriving at an access decision
   ///  given the set of rules.
-  FhirCode? get combining;
   @override
+  FhirCode? get combining;
 
   /// [combiningElement] ("_combining") Extensions for combining
+  @override
   @JsonKey(name: '_combining')
   Element? get combiningElement;
-  @override
 
   /// [rule] A set of rules.
-  List<PermissionRule>? get rule;
   @override
-  @JsonKey(ignore: true)
+  List<PermissionRule>? get rule;
+
+  /// Create a copy of Permission
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$PermissionImplCopyWith<_$PermissionImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -10220,8 +10518,12 @@ mixin _$PermissionJustification {
   /// [evidence] Justifing rational.
   List<Reference>? get evidence => throw _privateConstructorUsedError;
 
+  /// Serializes this PermissionJustification to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of PermissionJustification
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $PermissionJustificationCopyWith<PermissionJustification> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -10251,6 +10553,8 @@ class _$PermissionJustificationCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of PermissionJustification
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10312,6 +10616,8 @@ class __$$PermissionJustificationImplCopyWithImpl<$Res>
       $Res Function(_$PermissionJustificationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of PermissionJustification
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10481,7 +10787,7 @@ class _$PermissionJustificationImpl extends _PermissionJustification {
             const DeepCollectionEquality().equals(other._evidence, _evidence));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -10491,7 +10797,9 @@ class _$PermissionJustificationImpl extends _PermissionJustification {
       const DeepCollectionEquality().hash(_basis),
       const DeepCollectionEquality().hash(_evidence));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of PermissionJustification
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$PermissionJustificationImplCopyWith<_$PermissionJustificationImpl>
@@ -10518,13 +10826,11 @@ abstract class _PermissionJustification extends PermissionJustification {
   factory _PermissionJustification.fromJson(Map<String, dynamic> json) =
       _$PermissionJustificationImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -10533,9 +10839,9 @@ abstract class _PermissionJustification extends PermissionJustification {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -10550,18 +10856,22 @@ abstract class _PermissionJustification extends PermissionJustification {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [basis] This would be a codeableconcept, or a coding, which can be
   ///  constrained to , for example, the 6 grounds for processing in GDPR.
-  List<CodeableConcept>? get basis;
   @override
+  List<CodeableConcept>? get basis;
 
   /// [evidence] Justifing rational.
-  List<Reference>? get evidence;
   @override
-  @JsonKey(ignore: true)
+  List<Reference>? get evidence;
+
+  /// Create a copy of PermissionJustification
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$PermissionJustificationImplCopyWith<_$PermissionJustificationImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -10621,8 +10931,12 @@ mixin _$PermissionRule {
   /// [limit] What limits apply to the use of the data.
   List<CodeableConcept>? get limit => throw _privateConstructorUsedError;
 
+  /// Serializes this PermissionRule to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of PermissionRule
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $PermissionRuleCopyWith<PermissionRule> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -10656,6 +10970,8 @@ class _$PermissionRuleCopyWithImpl<$Res, $Val extends PermissionRule>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of PermissionRule
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10704,6 +11020,8 @@ class _$PermissionRuleCopyWithImpl<$Res, $Val extends PermissionRule>
     ) as $Val);
   }
 
+  /// Create a copy of PermissionRule
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get typeElement {
@@ -10747,6 +11065,8 @@ class __$$PermissionRuleImplCopyWithImpl<$Res>
       _$PermissionRuleImpl _value, $Res Function(_$PermissionRuleImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of PermissionRule
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10963,7 +11283,7 @@ class _$PermissionRuleImpl extends _PermissionRule {
             const DeepCollectionEquality().equals(other._limit, _limit));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -10976,7 +11296,9 @@ class _$PermissionRuleImpl extends _PermissionRule {
       const DeepCollectionEquality().hash(_activity),
       const DeepCollectionEquality().hash(_limit));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of PermissionRule
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$PermissionRuleImplCopyWith<_$PermissionRuleImpl> get copyWith =>
@@ -11006,13 +11328,11 @@ abstract class _PermissionRule extends PermissionRule {
   factory _PermissionRule.fromJson(Map<String, dynamic> json) =
       _$PermissionRuleImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -11021,9 +11341,9 @@ abstract class _PermissionRule extends PermissionRule {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -11038,32 +11358,36 @@ abstract class _PermissionRule extends PermissionRule {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [type] deny | permit.
-  FhirCode? get type;
   @override
+  FhirCode? get type;
 
   /// [typeElement] ("_type") Extensions for type
+  @override
   @JsonKey(name: '_type')
   Element? get typeElement;
-  @override
 
   /// [data] A description or definition of which activities are allowed to
   ///  be done on the data.
-  List<PermissionData>? get data;
   @override
+  List<PermissionData>? get data;
 
   /// [activity] A description or definition of which activities are allowed
   ///  to be done on the data.
-  List<PermissionActivity>? get activity;
   @override
+  List<PermissionActivity>? get activity;
 
   /// [limit] What limits apply to the use of the data.
-  List<CodeableConcept>? get limit;
   @override
-  @JsonKey(ignore: true)
+  List<CodeableConcept>? get limit;
+
+  /// Create a copy of PermissionRule
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$PermissionRuleImplCopyWith<_$PermissionRuleImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -11119,8 +11443,12 @@ mixin _$PermissionData {
   /// [expression] Used when other data selection elements are insufficient.
   FhirExpression? get expression => throw _privateConstructorUsedError;
 
+  /// Serializes this PermissionData to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of PermissionData
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $PermissionDataCopyWith<PermissionData> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -11153,6 +11481,8 @@ class _$PermissionDataCopyWithImpl<$Res, $Val extends PermissionData>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of PermissionData
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11196,6 +11526,8 @@ class _$PermissionDataCopyWithImpl<$Res, $Val extends PermissionData>
     ) as $Val);
   }
 
+  /// Create a copy of PermissionData
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirExpressionCopyWith<$Res>? get expression {
@@ -11238,6 +11570,8 @@ class __$$PermissionDataImplCopyWithImpl<$Res>
       _$PermissionDataImpl _value, $Res Function(_$PermissionDataImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of PermissionData
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11442,7 +11776,7 @@ class _$PermissionDataImpl extends _PermissionData {
                 other.expression == expression));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -11454,7 +11788,9 @@ class _$PermissionDataImpl extends _PermissionData {
       const DeepCollectionEquality().hash(_period),
       expression);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of PermissionData
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$PermissionDataImplCopyWith<_$PermissionDataImpl> get copyWith =>
@@ -11483,13 +11819,11 @@ abstract class _PermissionData extends PermissionData {
   factory _PermissionData.fromJson(Map<String, dynamic> json) =
       _$PermissionDataImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -11498,9 +11832,9 @@ abstract class _PermissionData extends PermissionData {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -11515,27 +11849,31 @@ abstract class _PermissionData extends PermissionData {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [resource] Explicit FHIR Resource references.
-  List<PermissionResource>? get resource;
   @override
+  List<PermissionResource>? get resource;
 
   /// [security] The data in scope are those with the given codes present in
   ///  that data .meta.security element.
-  List<Coding>? get security;
   @override
+  List<Coding>? get security;
 
   /// [period] Clinical or Operational Relevant period of time that bounds
   ///  the data controlled by this rule.
-  List<Period>? get period;
   @override
+  List<Period>? get period;
 
   /// [expression] Used when other data selection elements are insufficient.
-  FhirExpression? get expression;
   @override
-  @JsonKey(ignore: true)
+  FhirExpression? get expression;
+
+  /// Create a copy of PermissionData
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$PermissionDataImplCopyWith<_$PermissionDataImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -11589,8 +11927,12 @@ mixin _$PermissionResource {
   ///  resources are covered by this consent.
   Reference get reference => throw _privateConstructorUsedError;
 
+  /// Serializes this PermissionResource to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of PermissionResource
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $PermissionResourceCopyWith<PermissionResource> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -11623,6 +11965,8 @@ class _$PermissionResourceCopyWithImpl<$Res, $Val extends PermissionResource>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of PermissionResource
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11661,6 +12005,8 @@ class _$PermissionResourceCopyWithImpl<$Res, $Val extends PermissionResource>
     ) as $Val);
   }
 
+  /// Create a copy of PermissionResource
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get meaningElement {
@@ -11673,6 +12019,8 @@ class _$PermissionResourceCopyWithImpl<$Res, $Val extends PermissionResource>
     });
   }
 
+  /// Create a copy of PermissionResource
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get reference {
@@ -11712,6 +12060,8 @@ class __$$PermissionResourceImplCopyWithImpl<$Res>
       $Res Function(_$PermissionResourceImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of PermissionResource
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11875,7 +12225,7 @@ class _$PermissionResourceImpl extends _PermissionResource {
                 other.reference == reference));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -11886,7 +12236,9 @@ class _$PermissionResourceImpl extends _PermissionResource {
       meaningElement,
       reference);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of PermissionResource
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$PermissionResourceImplCopyWith<_$PermissionResourceImpl> get copyWith =>
@@ -11914,13 +12266,11 @@ abstract class _PermissionResource extends PermissionResource {
   factory _PermissionResource.fromJson(Map<String, dynamic> json) =
       _$PermissionResourceImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -11929,9 +12279,9 @@ abstract class _PermissionResource extends PermissionResource {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -11946,24 +12296,28 @@ abstract class _PermissionResource extends PermissionResource {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [meaning] How the resource reference is interpreted when testing
   ///  consent restrictions.
-  FhirCode? get meaning;
   @override
+  FhirCode? get meaning;
 
   /// [meaningElement] ("_meaning") Extensions for meaning
+  @override
   @JsonKey(name: '_meaning')
   Element? get meaningElement;
-  @override
 
   /// [reference] A reference to a specific resource that defines which
   ///  resources are covered by this consent.
-  Reference get reference;
   @override
-  @JsonKey(ignore: true)
+  Reference get reference;
+
+  /// Create a copy of PermissionResource
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$PermissionResourceImplCopyWith<_$PermissionResourceImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12014,8 +12368,12 @@ mixin _$PermissionActivity {
   /// [purpose] The purpose for which the permission is given.
   List<CodeableConcept>? get purpose => throw _privateConstructorUsedError;
 
+  /// Serializes this PermissionActivity to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of PermissionActivity
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $PermissionActivityCopyWith<PermissionActivity> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12045,6 +12403,8 @@ class _$PermissionActivityCopyWithImpl<$Res, $Val extends PermissionActivity>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of PermissionActivity
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12109,6 +12469,8 @@ class __$$PermissionActivityImplCopyWithImpl<$Res>
       $Res Function(_$PermissionActivityImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of PermissionActivity
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12297,7 +12659,7 @@ class _$PermissionActivityImpl extends _PermissionActivity {
             const DeepCollectionEquality().equals(other._purpose, _purpose));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -12308,7 +12670,9 @@ class _$PermissionActivityImpl extends _PermissionActivity {
       const DeepCollectionEquality().hash(_action),
       const DeepCollectionEquality().hash(_purpose));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of PermissionActivity
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$PermissionActivityImplCopyWith<_$PermissionActivityImpl> get copyWith =>
@@ -12336,13 +12700,11 @@ abstract class _PermissionActivity extends PermissionActivity {
   factory _PermissionActivity.fromJson(Map<String, dynamic> json) =
       _$PermissionActivityImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -12351,9 +12713,9 @@ abstract class _PermissionActivity extends PermissionActivity {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -12368,21 +12730,25 @@ abstract class _PermissionActivity extends PermissionActivity {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [actor] The actor(s) authorized for the defined activity.
-  List<Reference>? get actor;
   @override
+  List<Reference>? get actor;
 
   /// [action] Actions controlled by this Rule.
-  List<CodeableConcept>? get action;
   @override
+  List<CodeableConcept>? get action;
 
   /// [purpose] The purpose for which the permission is given.
-  List<CodeableConcept>? get purpose;
   @override
-  @JsonKey(ignore: true)
+  List<CodeableConcept>? get purpose;
+
+  /// Create a copy of PermissionActivity
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$PermissionActivityImplCopyWith<_$PermissionActivityImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12542,8 +12908,12 @@ mixin _$Provenance {
   ///  indicated.
   List<Signature>? get signature => throw _privateConstructorUsedError;
 
+  /// Serializes this Provenance to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ProvenanceCopyWith<Provenance> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12609,6 +12979,8 @@ class _$ProvenanceCopyWithImpl<$Res, $Val extends Provenance>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12762,6 +13134,8 @@ class _$ProvenanceCopyWithImpl<$Res, $Val extends Provenance>
     ) as $Val);
   }
 
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -12774,6 +13148,8 @@ class _$ProvenanceCopyWithImpl<$Res, $Val extends Provenance>
     });
   }
 
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -12786,6 +13162,8 @@ class _$ProvenanceCopyWithImpl<$Res, $Val extends Provenance>
     });
   }
 
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -12798,6 +13176,8 @@ class _$ProvenanceCopyWithImpl<$Res, $Val extends Provenance>
     });
   }
 
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -12810,6 +13190,8 @@ class _$ProvenanceCopyWithImpl<$Res, $Val extends Provenance>
     });
   }
 
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get occurredPeriod {
@@ -12822,6 +13204,8 @@ class _$ProvenanceCopyWithImpl<$Res, $Val extends Provenance>
     });
   }
 
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get occurredDateTimeElement {
@@ -12834,6 +13218,8 @@ class _$ProvenanceCopyWithImpl<$Res, $Val extends Provenance>
     });
   }
 
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get recordedElement {
@@ -12846,6 +13232,8 @@ class _$ProvenanceCopyWithImpl<$Res, $Val extends Provenance>
     });
   }
 
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get location {
@@ -12858,6 +13246,8 @@ class _$ProvenanceCopyWithImpl<$Res, $Val extends Provenance>
     });
   }
 
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get activity {
@@ -12870,6 +13260,8 @@ class _$ProvenanceCopyWithImpl<$Res, $Val extends Provenance>
     });
   }
 
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get patient {
@@ -12882,6 +13274,8 @@ class _$ProvenanceCopyWithImpl<$Res, $Val extends Provenance>
     });
   }
 
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get encounter {
@@ -12967,6 +13361,8 @@ class __$$ProvenanceImplCopyWithImpl<$Res>
       _$ProvenanceImpl _value, $Res Function(_$ProvenanceImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -13536,7 +13932,7 @@ class _$ProvenanceImpl extends _Provenance {
                 .equals(other._signature, _signature));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -13571,7 +13967,9 @@ class _$ProvenanceImpl extends _Provenance {
         const DeepCollectionEquality().hash(_signature)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ProvenanceImplCopyWith<_$ProvenanceImpl> get copyWith =>
@@ -13623,49 +14021,47 @@ abstract class _Provenance extends Provenance {
   factory _Provenance.fromJson(Map<String, dynamic> json) =
       _$ProvenanceImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a Provenance resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.Provenance)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -13674,16 +14070,16 @@ abstract class _Provenance extends Provenance {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -13692,9 +14088,9 @@ abstract class _Provenance extends Provenance {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -13709,98 +14105,102 @@ abstract class _Provenance extends Provenance {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [target] The Reference(s) that were generated or updated by  the
   ///  activity described in this resource. A provenance can point to more
   ///  than one target if multiple resources were created/updated by the same
   ///  activity.
-  List<Reference> get target;
   @override
+  List<Reference> get target;
 
   /// [occurredPeriod] The period during which the activity occurred.
-  Period? get occurredPeriod;
   @override
+  Period? get occurredPeriod;
 
   /// [occurredDateTime] The period during which the activity occurred.
-  FhirDateTime? get occurredDateTime;
   @override
+  FhirDateTime? get occurredDateTime;
 
   /// [occurredDateTimeElement] ("_occurredDateTime") Extensions for
   ///  occurredDateTime
+  @override
   @JsonKey(name: '_occurredDateTime')
   Element? get occurredDateTimeElement;
-  @override
 
   /// [recorded] The instant of time at which the activity was recorded.
-  FhirInstant? get recorded;
   @override
+  FhirInstant? get recorded;
 
   /// [recordedElement] ("_recorded") Extensions for recorded
+  @override
   @JsonKey(name: '_recorded')
   Element? get recordedElement;
-  @override
 
   /// [policy] Policy or plan the activity was defined by. Typically, a
   ///  single activity may have multiple applicable policy documents, such as
   ///  patient consent, guarantor funding, etc.
-  List<FhirUri>? get policy;
   @override
+  List<FhirUri>? get policy;
 
   /// [policyElement] ("_policy") Extensions for policy
+  @override
   @JsonKey(name: '_policy')
   List<Element>? get policyElement;
-  @override
 
   /// [location] Where the activity occurred, if relevant.
-  Reference? get location;
   @override
+  Reference? get location;
 
   /// [authorization] The authorization (e.g., PurposeOfUse) that was used
   ///  during the event being recorded.
-  List<CodeableReference>? get authorization;
   @override
+  List<CodeableReference>? get authorization;
 
   /// [activity] An activity is something that occurs over a period of time
   ///  and acts upon or with entities; it may include consuming, processing,
   ///  transforming, modifying, relocating, using, or generating entities.
-  CodeableConcept? get activity;
   @override
+  CodeableConcept? get activity;
 
   /// [basedOn] Allows tracing of authorizatino for the events and tracking
   ///  whether proposals/recommendations were acted upon.
-  List<Reference>? get basedOn;
   @override
+  List<Reference>? get basedOn;
 
   /// [patient] The patient element is available to enable deterministic
   ///  tracking of activities that involve the patient as the subject of the
   ///  data used in an activity.
-  Reference? get patient;
   @override
+  Reference? get patient;
 
   /// [encounter] This will typically be the encounter the event occurred,
   ///  but some events may be initiated prior to or after the official
   ///  completion of an encounter but still be tied to the context of the
   ///  encounter (e.g. pre-admission lab tests).
-  Reference? get encounter;
   @override
+  Reference? get encounter;
 
   /// [agent] An actor taking a role in an activity  for which it can be
   ///  assigned some degree of responsibility for the activity taking place.
-  List<ProvenanceAgent> get agent;
   @override
+  List<ProvenanceAgent> get agent;
 
   /// [entity] An entity used in this activity.
-  List<ProvenanceEntity>? get entity;
   @override
+  List<ProvenanceEntity>? get entity;
 
   /// [signature] A digital signature on the target Reference(s). The signer
   ///  should match a Provenance.agent. The purpose of the signature is
   ///  indicated.
-  List<Signature>? get signature;
   @override
-  @JsonKey(ignore: true)
+  List<Signature>? get signature;
+
+  /// Create a copy of Provenance
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ProvenanceImplCopyWith<_$ProvenanceImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -13857,8 +14257,12 @@ mixin _$ProvenanceAgent {
   ///  performed by the agent.who element.
   Reference? get onBehalfOf => throw _privateConstructorUsedError;
 
+  /// Serializes this ProvenanceAgent to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ProvenanceAgent
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ProvenanceAgentCopyWith<ProvenanceAgent> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -13893,6 +14297,8 @@ class _$ProvenanceAgentCopyWithImpl<$Res, $Val extends ProvenanceAgent>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ProvenanceAgent
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -13936,6 +14342,8 @@ class _$ProvenanceAgentCopyWithImpl<$Res, $Val extends ProvenanceAgent>
     ) as $Val);
   }
 
+  /// Create a copy of ProvenanceAgent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -13948,6 +14356,8 @@ class _$ProvenanceAgentCopyWithImpl<$Res, $Val extends ProvenanceAgent>
     });
   }
 
+  /// Create a copy of ProvenanceAgent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get who {
@@ -13956,6 +14366,8 @@ class _$ProvenanceAgentCopyWithImpl<$Res, $Val extends ProvenanceAgent>
     });
   }
 
+  /// Create a copy of ProvenanceAgent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get onBehalfOf {
@@ -14002,6 +14414,8 @@ class __$$ProvenanceAgentImplCopyWithImpl<$Res>
       _$ProvenanceAgentImpl _value, $Res Function(_$ProvenanceAgentImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ProvenanceAgent
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14187,7 +14601,7 @@ class _$ProvenanceAgentImpl extends _ProvenanceAgent {
                 other.onBehalfOf == onBehalfOf));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -14199,7 +14613,9 @@ class _$ProvenanceAgentImpl extends _ProvenanceAgent {
       who,
       onBehalfOf);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ProvenanceAgent
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ProvenanceAgentImplCopyWith<_$ProvenanceAgentImpl> get copyWith =>
@@ -14228,13 +14644,11 @@ abstract class _ProvenanceAgent extends ProvenanceAgent {
   factory _ProvenanceAgent.fromJson(Map<String, dynamic> json) =
       _$ProvenanceAgentImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -14243,9 +14657,9 @@ abstract class _ProvenanceAgent extends ProvenanceAgent {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -14260,28 +14674,32 @@ abstract class _ProvenanceAgent extends ProvenanceAgent {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [type] The Functional Role of the agent with respect to the activity.
-  CodeableConcept? get type;
   @override
+  CodeableConcept? get type;
 
   /// [role] The structural roles of the agent indicating the agent's
   ///  competency. The security role enabling the agent with respect to the
   ///  activity.
-  List<CodeableConcept>? get role;
   @override
+  List<CodeableConcept>? get role;
 
   /// [who] Indicates who or what performed in the event.
-  Reference get who;
   @override
+  Reference get who;
 
   /// [onBehalfOf] The agent that delegated authority to perform the activity
   ///  performed by the agent.who element.
-  Reference? get onBehalfOf;
   @override
-  @JsonKey(ignore: true)
+  Reference? get onBehalfOf;
+
+  /// Create a copy of ProvenanceAgent
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ProvenanceAgentImplCopyWith<_$ProvenanceAgentImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -14340,8 +14758,12 @@ mixin _$ProvenanceEntity {
   ///  was responsible for the activity which used the entity.
   List<ProvenanceAgent>? get agent => throw _privateConstructorUsedError;
 
+  /// Serializes this ProvenanceEntity to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ProvenanceEntity
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ProvenanceEntityCopyWith<ProvenanceEntity> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -14375,6 +14797,8 @@ class _$ProvenanceEntityCopyWithImpl<$Res, $Val extends ProvenanceEntity>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ProvenanceEntity
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14418,6 +14842,8 @@ class _$ProvenanceEntityCopyWithImpl<$Res, $Val extends ProvenanceEntity>
     ) as $Val);
   }
 
+  /// Create a copy of ProvenanceEntity
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get roleElement {
@@ -14430,6 +14856,8 @@ class _$ProvenanceEntityCopyWithImpl<$Res, $Val extends ProvenanceEntity>
     });
   }
 
+  /// Create a copy of ProvenanceEntity
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get what {
@@ -14470,6 +14898,8 @@ class __$$ProvenanceEntityImplCopyWithImpl<$Res>
       $Res Function(_$ProvenanceEntityImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ProvenanceEntity
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14658,7 +15088,7 @@ class _$ProvenanceEntityImpl extends _ProvenanceEntity {
             const DeepCollectionEquality().equals(other._agent, _agent));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -14670,7 +15100,9 @@ class _$ProvenanceEntityImpl extends _ProvenanceEntity {
       what,
       const DeepCollectionEquality().hash(_agent));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ProvenanceEntity
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ProvenanceEntityImplCopyWith<_$ProvenanceEntityImpl> get copyWith =>
@@ -14699,13 +15131,11 @@ abstract class _ProvenanceEntity extends ProvenanceEntity {
   factory _ProvenanceEntity.fromJson(Map<String, dynamic> json) =
       _$ProvenanceEntityImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -14714,9 +15144,9 @@ abstract class _ProvenanceEntity extends ProvenanceEntity {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -14731,30 +15161,34 @@ abstract class _ProvenanceEntity extends ProvenanceEntity {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [role] How the entity was used during the activity.
-  FhirCode? get role;
   @override
+  FhirCode? get role;
 
   /// [roleElement] ("_role") Extensions for role
+  @override
   @JsonKey(name: '_role')
   Element? get roleElement;
-  @override
 
   /// [what] Identity of the  Entity used. May be a logical or physical uri
   ///  and maybe absolute or relative.
-  Reference get what;
   @override
+  Reference get what;
 
   /// [agent] The entity is attributed to an agent to express the agent's
   ///  responsibility for that entity, possibly along with other agents. This
   ///  description can be understood as shorthand for saying that the agent
   ///  was responsible for the activity which used the entity.
-  List<ProvenanceAgent>? get agent;
   @override
-  @JsonKey(ignore: true)
+  List<ProvenanceAgent>? get agent;
+
+  /// Create a copy of ProvenanceEntity
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ProvenanceEntityImplCopyWith<_$ProvenanceEntityImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

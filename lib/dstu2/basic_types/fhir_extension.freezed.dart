@@ -95,8 +95,12 @@ mixin _$FhirExtension {
   Reference? get valueReference => throw _privateConstructorUsedError;
   FhirMeta? get valueMeta => throw _privateConstructorUsedError;
 
+  /// Serializes this FhirExtension to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $FhirExtensionCopyWith<FhirExtension> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -207,6 +211,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -480,6 +486,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     ) as $Val);
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -492,6 +500,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueBooleanElement {
@@ -504,6 +514,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueIntegerElement {
@@ -516,6 +528,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueDecimalElement {
@@ -528,6 +542,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueBase64BinaryElement {
@@ -540,6 +556,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueInstantElement {
@@ -552,6 +570,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueStringElement {
@@ -564,6 +584,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueUriElement {
@@ -576,6 +598,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueDateElement {
@@ -588,6 +612,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueDateTimeElement {
@@ -600,6 +626,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueTimeElement {
@@ -612,6 +640,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueCodeElement {
@@ -624,6 +654,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueOidElement {
@@ -636,6 +668,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueIdElement {
@@ -648,6 +682,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueUnsignedIntElement {
@@ -660,6 +696,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valuePositiveIntElement {
@@ -672,6 +710,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueMarkdownElement {
@@ -684,6 +724,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AnnotationCopyWith<$Res>? get valueAnnotation {
@@ -696,6 +738,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AttachmentCopyWith<$Res>? get valueAttachment {
@@ -708,6 +752,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get valueIdentifier {
@@ -720,6 +766,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get valueCodeableConcept {
@@ -733,6 +781,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodingCopyWith<$Res>? get valueCoding {
@@ -745,6 +795,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get valueQuantity {
@@ -757,6 +809,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get valueRange {
@@ -769,6 +823,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get valuePeriod {
@@ -781,6 +837,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioCopyWith<$Res>? get valueRatio {
@@ -793,6 +851,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SampledDataCopyWith<$Res>? get valueSampledData {
@@ -805,6 +865,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $HumanNameCopyWith<$Res>? get valueHumanName {
@@ -817,6 +879,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AddressCopyWith<$Res>? get valueAddress {
@@ -829,6 +893,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContactPointCopyWith<$Res>? get valueContactPoint {
@@ -841,6 +907,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get valueTiming {
@@ -853,6 +921,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get valueReference {
@@ -865,6 +935,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get valueMeta {
@@ -1017,6 +1089,8 @@ class __$$FhirExtensionImplCopyWithImpl<$Res>
       _$FhirExtensionImpl _value, $Res Function(_$FhirExtensionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1598,7 +1672,7 @@ class _$FhirExtensionImpl extends _FhirExtension {
             (identical(other.valueMeta, valueMeta) || other.valueMeta == valueMeta));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -1657,7 +1731,9 @@ class _$FhirExtensionImpl extends _FhirExtension {
         valueMeta
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$FhirExtensionImplCopyWith<_$FhirExtensionImpl> get copyWith =>
@@ -1860,8 +1936,11 @@ abstract class _FhirExtension extends FhirExtension {
   Reference? get valueReference;
   @override
   FhirMeta? get valueMeta;
+
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$FhirExtensionImplCopyWith<_$FhirExtensionImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

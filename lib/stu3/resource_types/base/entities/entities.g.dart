@@ -11,7 +11,7 @@ _$DeviceImpl _$$DeviceImplFromJson(Map<String, dynamic> json) => _$DeviceImpl(
               _$Stu3ResourceTypeEnumMap, json['resourceType'],
               unknownValue: Stu3ResourceType.Device) ??
           Stu3ResourceType.Device,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       meta: json['meta'] == null
           ? null
@@ -104,58 +104,66 @@ _$DeviceImpl _$$DeviceImplFromJson(Map<String, dynamic> json) => _$DeviceImpl(
           .toList(),
     );
 
-Map<String, dynamic> _$$DeviceImplToJson(_$DeviceImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'identifier', instance.identifier?.map((e) => e.toJson()).toList());
-  writeNotNull('udi', instance.udi?.toJson());
-  writeNotNull('status', _$DeviceStatusEnumMap[instance.status]);
-  writeNotNull('_status', instance.statusElement?.toJson());
-  writeNotNull('type', instance.type?.toJson());
-  writeNotNull('lotNumber', instance.lotNumber);
-  writeNotNull('_lotNumber', instance.lotNumberElement?.toJson());
-  writeNotNull('manufacturer', instance.manufacturer);
-  writeNotNull('_manufacturer', instance.manufacturerElement?.toJson());
-  writeNotNull('manufactureDate', instance.manufactureDate?.toJson());
-  writeNotNull('_manufactureDate', instance.manufactureDateElement?.toJson());
-  writeNotNull('expirationDate', instance.expirationDate?.toJson());
-  writeNotNull('_expirationDate', instance.expirationDateElement?.toJson());
-  writeNotNull('model', instance.model);
-  writeNotNull('_model', instance.modelElement?.toJson());
-  writeNotNull('version', instance.version);
-  writeNotNull('_version', instance.versionElement?.toJson());
-  writeNotNull('patient', instance.patient?.toJson());
-  writeNotNull('owner', instance.owner?.toJson());
-  writeNotNull('contact', instance.contact?.map((e) => e.toJson()).toList());
-  writeNotNull('location', instance.location?.toJson());
-  writeNotNull('url', instance.url);
-  writeNotNull('_url', instance.urlElement?.toJson());
-  writeNotNull('note', instance.note?.map((e) => e.toJson()).toList());
-  writeNotNull('safety', instance.safety?.map((e) => e.toJson()).toList());
-  return val;
-}
+Map<String, dynamic> _$$DeviceImplToJson(_$DeviceImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.identifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'identifier': value,
+      if (instance.udi?.toJson() case final value?) 'udi': value,
+      if (_$DeviceStatusEnumMap[instance.status] case final value?)
+        'status': value,
+      if (instance.statusElement?.toJson() case final value?) '_status': value,
+      if (instance.type?.toJson() case final value?) 'type': value,
+      if (instance.lotNumber case final value?) 'lotNumber': value,
+      if (instance.lotNumberElement?.toJson() case final value?)
+        '_lotNumber': value,
+      if (instance.manufacturer case final value?) 'manufacturer': value,
+      if (instance.manufacturerElement?.toJson() case final value?)
+        '_manufacturer': value,
+      if (instance.manufactureDate?.toJson() case final value?)
+        'manufactureDate': value,
+      if (instance.manufactureDateElement?.toJson() case final value?)
+        '_manufactureDate': value,
+      if (instance.expirationDate?.toJson() case final value?)
+        'expirationDate': value,
+      if (instance.expirationDateElement?.toJson() case final value?)
+        '_expirationDate': value,
+      if (instance.model case final value?) 'model': value,
+      if (instance.modelElement?.toJson() case final value?) '_model': value,
+      if (instance.version case final value?) 'version': value,
+      if (instance.versionElement?.toJson() case final value?)
+        '_version': value,
+      if (instance.patient?.toJson() case final value?) 'patient': value,
+      if (instance.owner?.toJson() case final value?) 'owner': value,
+      if (instance.contact?.map((e) => e.toJson()).toList() case final value?)
+        'contact': value,
+      if (instance.location?.toJson() case final value?) 'location': value,
+      if (instance.url case final value?) 'url': value,
+      if (instance.urlElement?.toJson() case final value?) '_url': value,
+      if (instance.note?.map((e) => e.toJson()).toList() case final value?)
+        'note': value,
+      if (instance.safety?.map((e) => e.toJson()).toList() case final value?)
+        'safety': value,
+    };
 
 const _$Stu3ResourceTypeEnumMap = {
   Stu3ResourceType.Account: 'Account',
@@ -317,31 +325,30 @@ _$DeviceUdiImpl _$$DeviceUdiImplFromJson(Map<String, dynamic> json) =>
           : Element.fromJson(json['_entryType'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$DeviceUdiImplToJson(_$DeviceUdiImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('deviceIdentifier', instance.deviceIdentifier);
-  writeNotNull('_deviceIdentifier', instance.deviceIdentifierElement?.toJson());
-  writeNotNull('name', instance.name);
-  writeNotNull('_name', instance.nameElement?.toJson());
-  writeNotNull('jurisdiction', instance.jurisdiction);
-  writeNotNull('_jurisdiction', instance.jurisdictionElement?.toJson());
-  writeNotNull('carrierHRF', instance.carrierHRF);
-  writeNotNull('_carrierHRF', instance.carrierHRFElement?.toJson());
-  writeNotNull('carrierAIDC', instance.carrierAIDC);
-  writeNotNull('_carrierAIDC', instance.carrierAIDCElement?.toJson());
-  writeNotNull('issuer', instance.issuer);
-  writeNotNull('_issuer', instance.issuerElement?.toJson());
-  writeNotNull('entryType', _$DeviceUdiEntryTypeEnumMap[instance.entryType]);
-  writeNotNull('_entryType', instance.entryTypeElement?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$DeviceUdiImplToJson(_$DeviceUdiImpl instance) =>
+    <String, dynamic>{
+      if (instance.deviceIdentifier case final value?)
+        'deviceIdentifier': value,
+      if (instance.deviceIdentifierElement?.toJson() case final value?)
+        '_deviceIdentifier': value,
+      if (instance.name case final value?) 'name': value,
+      if (instance.nameElement?.toJson() case final value?) '_name': value,
+      if (instance.jurisdiction case final value?) 'jurisdiction': value,
+      if (instance.jurisdictionElement?.toJson() case final value?)
+        '_jurisdiction': value,
+      if (instance.carrierHRF case final value?) 'carrierHRF': value,
+      if (instance.carrierHRFElement?.toJson() case final value?)
+        '_carrierHRF': value,
+      if (instance.carrierAIDC case final value?) 'carrierAIDC': value,
+      if (instance.carrierAIDCElement?.toJson() case final value?)
+        '_carrierAIDC': value,
+      if (instance.issuer case final value?) 'issuer': value,
+      if (instance.issuerElement?.toJson() case final value?) '_issuer': value,
+      if (_$DeviceUdiEntryTypeEnumMap[instance.entryType] case final value?)
+        'entryType': value,
+      if (instance.entryTypeElement?.toJson() case final value?)
+        '_entryType': value,
+    };
 
 const _$DeviceUdiEntryTypeEnumMap = {
   DeviceUdiEntryType.barcode: 'barcode',
@@ -359,7 +366,7 @@ _$DeviceComponentImpl _$$DeviceComponentImplFromJson(
               _$Stu3ResourceTypeEnumMap, json['resourceType'],
               unknownValue: Stu3ResourceType.DeviceComponent) ??
           Stu3ResourceType.DeviceComponent,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       meta: json['meta'] == null
           ? null
@@ -426,50 +433,52 @@ _$DeviceComponentImpl _$$DeviceComponentImplFromJson(
     );
 
 Map<String, dynamic> _$$DeviceComponentImplToJson(
-    _$DeviceComponentImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  val['identifier'] = instance.identifier.toJson();
-  val['type'] = instance.type.toJson();
-  writeNotNull('lastSystemChange', instance.lastSystemChange);
-  writeNotNull('_lastSystemChange', instance.lastSystemChangeElement?.toJson());
-  writeNotNull('source', instance.source?.toJson());
-  writeNotNull('parent', instance.parent?.toJson());
-  writeNotNull('operationalStatus',
-      instance.operationalStatus?.map((e) => e.toJson()).toList());
-  writeNotNull('parameterGroup', instance.parameterGroup?.toJson());
-  writeNotNull(
-      'measurementPrinciple',
-      _$DeviceComponentMeasurementPrincipleEnumMap[
-          instance.measurementPrinciple]);
-  writeNotNull(
-      '_measurementPrinciple', instance.measurementPrincipleElement?.toJson());
-  writeNotNull('productionSpecification',
-      instance.productionSpecification?.map((e) => e.toJson()).toList());
-  writeNotNull('languageCode', instance.languageCode?.toJson());
-  return val;
-}
+        _$DeviceComponentImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      'identifier': instance.identifier.toJson(),
+      'type': instance.type.toJson(),
+      if (instance.lastSystemChange case final value?)
+        'lastSystemChange': value,
+      if (instance.lastSystemChangeElement?.toJson() case final value?)
+        '_lastSystemChange': value,
+      if (instance.source?.toJson() case final value?) 'source': value,
+      if (instance.parent?.toJson() case final value?) 'parent': value,
+      if (instance.operationalStatus?.map((e) => e.toJson()).toList()
+          case final value?)
+        'operationalStatus': value,
+      if (instance.parameterGroup?.toJson() case final value?)
+        'parameterGroup': value,
+      if (_$DeviceComponentMeasurementPrincipleEnumMap[
+              instance.measurementPrinciple]
+          case final value?)
+        'measurementPrinciple': value,
+      if (instance.measurementPrincipleElement?.toJson() case final value?)
+        '_measurementPrinciple': value,
+      if (instance.productionSpecification?.map((e) => e.toJson()).toList()
+          case final value?)
+        'productionSpecification': value,
+      if (instance.languageCode?.toJson() case final value?)
+        'languageCode': value,
+    };
 
 const _$DeviceComponentMeasurementPrincipleEnumMap = {
   DeviceComponentMeasurementPrinciple.other: 'other',
@@ -506,21 +515,15 @@ _$DeviceComponentProductionSpecificationImpl
         );
 
 Map<String, dynamic> _$$DeviceComponentProductionSpecificationImplToJson(
-    _$DeviceComponentProductionSpecificationImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('specType', instance.specType?.toJson());
-  writeNotNull('componentId', instance.componentId?.toJson());
-  writeNotNull('productionSpec', instance.productionSpec);
-  writeNotNull('_productionSpec', instance.productionSpecElement?.toJson());
-  return val;
-}
+        _$DeviceComponentProductionSpecificationImpl instance) =>
+    <String, dynamic>{
+      if (instance.specType?.toJson() case final value?) 'specType': value,
+      if (instance.componentId?.toJson() case final value?)
+        'componentId': value,
+      if (instance.productionSpec case final value?) 'productionSpec': value,
+      if (instance.productionSpecElement?.toJson() case final value?)
+        '_productionSpec': value,
+    };
 
 _$DeviceMetricImpl _$$DeviceMetricImplFromJson(Map<String, dynamic> json) =>
     _$DeviceMetricImpl(
@@ -528,7 +531,7 @@ _$DeviceMetricImpl _$$DeviceMetricImplFromJson(Map<String, dynamic> json) =>
               _$Stu3ResourceTypeEnumMap, json['resourceType'],
               unknownValue: Stu3ResourceType.DeviceMetric) ??
           Stu3ResourceType.DeviceMetric,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       meta: json['meta'] == null
           ? null
@@ -592,48 +595,50 @@ _$DeviceMetricImpl _$$DeviceMetricImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$DeviceMetricImplToJson(_$DeviceMetricImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  val['identifier'] = instance.identifier.toJson();
-  val['type'] = instance.type.toJson();
-  writeNotNull('unit', instance.unit?.toJson());
-  writeNotNull('source', instance.source?.toJson());
-  writeNotNull('parent', instance.parent?.toJson());
-  writeNotNull('operationalStatus',
-      _$DeviceMetricOperationalStatusEnumMap[instance.operationalStatus]);
-  writeNotNull(
-      '_operationalStatus', instance.operationalStatusElement?.toJson());
-  writeNotNull('color', _$DeviceMetricColorEnumMap[instance.color]);
-  writeNotNull('_color', instance.colorElement?.toJson());
-  writeNotNull('category', _$DeviceMetricCategoryEnumMap[instance.category]);
-  writeNotNull('_category', instance.categoryElement?.toJson());
-  writeNotNull('measurementPeriod', instance.measurementPeriod?.toJson());
-  writeNotNull(
-      'calibration', instance.calibration?.map((e) => e.toJson()).toList());
-  return val;
-}
+Map<String, dynamic> _$$DeviceMetricImplToJson(_$DeviceMetricImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      'identifier': instance.identifier.toJson(),
+      'type': instance.type.toJson(),
+      if (instance.unit?.toJson() case final value?) 'unit': value,
+      if (instance.source?.toJson() case final value?) 'source': value,
+      if (instance.parent?.toJson() case final value?) 'parent': value,
+      if (_$DeviceMetricOperationalStatusEnumMap[instance.operationalStatus]
+          case final value?)
+        'operationalStatus': value,
+      if (instance.operationalStatusElement?.toJson() case final value?)
+        '_operationalStatus': value,
+      if (_$DeviceMetricColorEnumMap[instance.color] case final value?)
+        'color': value,
+      if (instance.colorElement?.toJson() case final value?) '_color': value,
+      if (_$DeviceMetricCategoryEnumMap[instance.category] case final value?)
+        'category': value,
+      if (instance.categoryElement?.toJson() case final value?)
+        '_category': value,
+      if (instance.measurementPeriod?.toJson() case final value?)
+        'measurementPeriod': value,
+      if (instance.calibration?.map((e) => e.toJson()).toList()
+          case final value?)
+        'calibration': value,
+    };
 
 const _$DeviceMetricOperationalStatusEnumMap = {
   DeviceMetricOperationalStatus.on_: 'on',
@@ -683,23 +688,18 @@ _$DeviceMetricCalibrationImpl _$$DeviceMetricCalibrationImplFromJson(
     );
 
 Map<String, dynamic> _$$DeviceMetricCalibrationImplToJson(
-    _$DeviceMetricCalibrationImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('type', _$DeviceMetricCalibrationTypeEnumMap[instance.type]);
-  writeNotNull('_type', instance.typeElement?.toJson());
-  writeNotNull('state', _$DeviceMetricCalibrationStateEnumMap[instance.state]);
-  writeNotNull('_state', instance.stateElement?.toJson());
-  writeNotNull('time', instance.time);
-  writeNotNull('_time', instance.timeElement?.toJson());
-  return val;
-}
+        _$DeviceMetricCalibrationImpl instance) =>
+    <String, dynamic>{
+      if (_$DeviceMetricCalibrationTypeEnumMap[instance.type] case final value?)
+        'type': value,
+      if (instance.typeElement?.toJson() case final value?) '_type': value,
+      if (_$DeviceMetricCalibrationStateEnumMap[instance.state]
+          case final value?)
+        'state': value,
+      if (instance.stateElement?.toJson() case final value?) '_state': value,
+      if (instance.time case final value?) 'time': value,
+      if (instance.timeElement?.toJson() case final value?) '_time': value,
+    };
 
 const _$DeviceMetricCalibrationTypeEnumMap = {
   DeviceMetricCalibrationType.unspecified: 'unspecified',
@@ -723,7 +723,7 @@ _$FhirEndpointImpl _$$FhirEndpointImplFromJson(Map<String, dynamic> json) =>
               _$Stu3ResourceTypeEnumMap, json['resourceType'],
               unknownValue: Stu3ResourceType.Endpoint) ??
           Stu3ResourceType.Endpoint,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       meta: json['meta'] == null
           ? null
@@ -796,51 +796,54 @@ _$FhirEndpointImpl _$$FhirEndpointImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$FhirEndpointImplToJson(_$FhirEndpointImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'identifier', instance.identifier?.map((e) => e.toJson()).toList());
-  writeNotNull('status', _$FhirEndpointStatusEnumMap[instance.status]);
-  writeNotNull('_status', instance.statusElement?.toJson());
-  val['connectionType'] = instance.connectionType.toJson();
-  writeNotNull('name', instance.name);
-  writeNotNull('_name', instance.nameElement?.toJson());
-  writeNotNull('managingOrganization', instance.managingOrganization?.toJson());
-  writeNotNull('contact', instance.contact?.map((e) => e.toJson()).toList());
-  writeNotNull('period', instance.period?.toJson());
-  val['payloadType'] = instance.payloadType.map((e) => e.toJson()).toList();
-  writeNotNull('payloadMimeType', instance.payloadMimeType);
-  writeNotNull('_payloadMimeType',
-      instance.payloadMimeTypeElement?.map((e) => e?.toJson()).toList());
-  writeNotNull('address', instance.address);
-  writeNotNull('_address', instance.addressElement?.toJson());
-  writeNotNull('header', instance.header);
-  writeNotNull(
-      '_header', instance.headerElement?.map((e) => e?.toJson()).toList());
-  return val;
-}
+Map<String, dynamic> _$$FhirEndpointImplToJson(_$FhirEndpointImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.identifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'identifier': value,
+      if (_$FhirEndpointStatusEnumMap[instance.status] case final value?)
+        'status': value,
+      if (instance.statusElement?.toJson() case final value?) '_status': value,
+      'connectionType': instance.connectionType.toJson(),
+      if (instance.name case final value?) 'name': value,
+      if (instance.nameElement?.toJson() case final value?) '_name': value,
+      if (instance.managingOrganization?.toJson() case final value?)
+        'managingOrganization': value,
+      if (instance.contact?.map((e) => e.toJson()).toList() case final value?)
+        'contact': value,
+      if (instance.period?.toJson() case final value?) 'period': value,
+      'payloadType': instance.payloadType.map((e) => e.toJson()).toList(),
+      if (instance.payloadMimeType case final value?) 'payloadMimeType': value,
+      if (instance.payloadMimeTypeElement?.map((e) => e?.toJson()).toList()
+          case final value?)
+        '_payloadMimeType': value,
+      if (instance.address case final value?) 'address': value,
+      if (instance.addressElement?.toJson() case final value?)
+        '_address': value,
+      if (instance.header case final value?) 'header': value,
+      if (instance.headerElement?.map((e) => e?.toJson()).toList()
+          case final value?)
+        '_header': value,
+    };
 
 const _$FhirEndpointStatusEnumMap = {
   FhirEndpointStatus.active: 'active',
@@ -859,7 +862,7 @@ _$HealthcareServiceImpl _$$HealthcareServiceImplFromJson(
               _$Stu3ResourceTypeEnumMap, json['resourceType'],
               unknownValue: Stu3ResourceType.HealthcareService) ??
           Stu3ResourceType.HealthcareService,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       meta: json['meta'] == null
           ? null
@@ -981,75 +984,89 @@ _$HealthcareServiceImpl _$$HealthcareServiceImplFromJson(
     );
 
 Map<String, dynamic> _$$HealthcareServiceImplToJson(
-    _$HealthcareServiceImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'identifier', instance.identifier?.map((e) => e.toJson()).toList());
-  writeNotNull('active', instance.active?.toJson());
-  writeNotNull('_active', instance.activeElement?.toJson());
-  writeNotNull('providedBy', instance.providedBy?.toJson());
-  writeNotNull('category', instance.category?.toJson());
-  writeNotNull('type', instance.type?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'specialty', instance.specialty?.map((e) => e.toJson()).toList());
-  writeNotNull('location', instance.location?.map((e) => e.toJson()).toList());
-  writeNotNull('name', instance.name);
-  writeNotNull('_name', instance.nameElement?.toJson());
-  writeNotNull('comment', instance.comment);
-  writeNotNull('_comment', instance.commentElement?.toJson());
-  writeNotNull('extraDetails', instance.extraDetails);
-  writeNotNull('_extraDetails', instance.extraDetailsElement?.toJson());
-  writeNotNull('photo', instance.photo?.toJson());
-  writeNotNull('telecom', instance.telecom?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'coverageArea', instance.coverageArea?.map((e) => e.toJson()).toList());
-  writeNotNull('serviceProvisionCode',
-      instance.serviceProvisionCode?.map((e) => e.toJson()).toList());
-  writeNotNull('eligibility', instance.eligibility?.toJson());
-  writeNotNull('eligibilityNote', instance.eligibilityNote);
-  writeNotNull('_eligibilityNote', instance.eligibilityNoteElement?.toJson());
-  writeNotNull('programName', instance.programName);
-  writeNotNull('_programName',
-      instance.programNameElement?.map((e) => e?.toJson()).toList());
-  writeNotNull('characteristic',
-      instance.characteristic?.map((e) => e.toJson()).toList());
-  writeNotNull('referralMethod',
-      instance.referralMethod?.map((e) => e.toJson()).toList());
-  writeNotNull('appointmentRequired', instance.appointmentRequired?.toJson());
-  writeNotNull(
-      '_appointmentRequired', instance.appointmentRequiredElement?.toJson());
-  writeNotNull(
-      'availableTime', instance.availableTime?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'notAvailable', instance.notAvailable?.map((e) => e.toJson()).toList());
-  writeNotNull('availabilityExceptions', instance.availabilityExceptions);
-  writeNotNull('_availabilityExceptions',
-      instance.availabilityExceptionsElement?.toJson());
-  writeNotNull('endpoint', instance.endpoint?.map((e) => e.toJson()).toList());
-  return val;
-}
+        _$HealthcareServiceImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.identifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'identifier': value,
+      if (instance.active?.toJson() case final value?) 'active': value,
+      if (instance.activeElement?.toJson() case final value?) '_active': value,
+      if (instance.providedBy?.toJson() case final value?) 'providedBy': value,
+      if (instance.category?.toJson() case final value?) 'category': value,
+      if (instance.type?.map((e) => e.toJson()).toList() case final value?)
+        'type': value,
+      if (instance.specialty?.map((e) => e.toJson()).toList() case final value?)
+        'specialty': value,
+      if (instance.location?.map((e) => e.toJson()).toList() case final value?)
+        'location': value,
+      if (instance.name case final value?) 'name': value,
+      if (instance.nameElement?.toJson() case final value?) '_name': value,
+      if (instance.comment case final value?) 'comment': value,
+      if (instance.commentElement?.toJson() case final value?)
+        '_comment': value,
+      if (instance.extraDetails case final value?) 'extraDetails': value,
+      if (instance.extraDetailsElement?.toJson() case final value?)
+        '_extraDetails': value,
+      if (instance.photo?.toJson() case final value?) 'photo': value,
+      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
+        'telecom': value,
+      if (instance.coverageArea?.map((e) => e.toJson()).toList()
+          case final value?)
+        'coverageArea': value,
+      if (instance.serviceProvisionCode?.map((e) => e.toJson()).toList()
+          case final value?)
+        'serviceProvisionCode': value,
+      if (instance.eligibility?.toJson() case final value?)
+        'eligibility': value,
+      if (instance.eligibilityNote case final value?) 'eligibilityNote': value,
+      if (instance.eligibilityNoteElement?.toJson() case final value?)
+        '_eligibilityNote': value,
+      if (instance.programName case final value?) 'programName': value,
+      if (instance.programNameElement?.map((e) => e?.toJson()).toList()
+          case final value?)
+        '_programName': value,
+      if (instance.characteristic?.map((e) => e.toJson()).toList()
+          case final value?)
+        'characteristic': value,
+      if (instance.referralMethod?.map((e) => e.toJson()).toList()
+          case final value?)
+        'referralMethod': value,
+      if (instance.appointmentRequired?.toJson() case final value?)
+        'appointmentRequired': value,
+      if (instance.appointmentRequiredElement?.toJson() case final value?)
+        '_appointmentRequired': value,
+      if (instance.availableTime?.map((e) => e.toJson()).toList()
+          case final value?)
+        'availableTime': value,
+      if (instance.notAvailable?.map((e) => e.toJson()).toList()
+          case final value?)
+        'notAvailable': value,
+      if (instance.availabilityExceptions case final value?)
+        'availabilityExceptions': value,
+      if (instance.availabilityExceptionsElement?.toJson() case final value?)
+        '_availabilityExceptions': value,
+      if (instance.endpoint?.map((e) => e.toJson()).toList() case final value?)
+        'endpoint': value,
+    };
 
 _$HealthcareServiceAvailableTimeImpl
     _$$HealthcareServiceAvailableTimeImplFromJson(Map<String, dynamic> json) =>
@@ -1086,31 +1103,28 @@ _$HealthcareServiceAvailableTimeImpl
         );
 
 Map<String, dynamic> _$$HealthcareServiceAvailableTimeImplToJson(
-    _$HealthcareServiceAvailableTimeImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull(
-      'daysOfWeek',
-      instance.daysOfWeek
-          ?.map((e) => _$HealthcareServiceAvailableTimeDaysOfWeekEnumMap[e]!)
-          .toList());
-  writeNotNull('_daysOfWeek',
-      instance.daysOfWeekElement?.map((e) => e?.toJson()).toList());
-  writeNotNull('allDay', instance.allDay?.toJson());
-  writeNotNull('_allDay', instance.allDayElement?.toJson());
-  writeNotNull('availableStartTime', instance.availableStartTime?.toJson());
-  writeNotNull(
-      '_availableStartTime', instance.availableStartTimeElement?.toJson());
-  writeNotNull('availableEndTime', instance.availableEndTime?.toJson());
-  writeNotNull('_availableEndTime', instance.availableEndTimeElement?.toJson());
-  return val;
-}
+        _$HealthcareServiceAvailableTimeImpl instance) =>
+    <String, dynamic>{
+      if (instance.daysOfWeek
+              ?.map(
+                  (e) => _$HealthcareServiceAvailableTimeDaysOfWeekEnumMap[e]!)
+              .toList()
+          case final value?)
+        'daysOfWeek': value,
+      if (instance.daysOfWeekElement?.map((e) => e?.toJson()).toList()
+          case final value?)
+        '_daysOfWeek': value,
+      if (instance.allDay?.toJson() case final value?) 'allDay': value,
+      if (instance.allDayElement?.toJson() case final value?) '_allDay': value,
+      if (instance.availableStartTime?.toJson() case final value?)
+        'availableStartTime': value,
+      if (instance.availableStartTimeElement?.toJson() case final value?)
+        '_availableStartTime': value,
+      if (instance.availableEndTime?.toJson() case final value?)
+        'availableEndTime': value,
+      if (instance.availableEndTimeElement?.toJson() case final value?)
+        '_availableEndTime': value,
+    };
 
 const _$HealthcareServiceAvailableTimeDaysOfWeekEnumMap = {
   HealthcareServiceAvailableTimeDaysOfWeek.mon: 'mon',
@@ -1136,20 +1150,13 @@ _$HealthcareServiceNotAvailableImpl
         );
 
 Map<String, dynamic> _$$HealthcareServiceNotAvailableImplToJson(
-    _$HealthcareServiceNotAvailableImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('description', instance.description);
-  writeNotNull('_description', instance.descriptionElement?.toJson());
-  writeNotNull('during', instance.during?.toJson());
-  return val;
-}
+        _$HealthcareServiceNotAvailableImpl instance) =>
+    <String, dynamic>{
+      if (instance.description case final value?) 'description': value,
+      if (instance.descriptionElement?.toJson() case final value?)
+        '_description': value,
+      if (instance.during?.toJson() case final value?) 'during': value,
+    };
 
 _$LocationImpl _$$LocationImplFromJson(Map<String, dynamic> json) =>
     _$LocationImpl(
@@ -1157,7 +1164,7 @@ _$LocationImpl _$$LocationImplFromJson(Map<String, dynamic> json) =>
               _$Stu3ResourceTypeEnumMap, json['resourceType'],
               unknownValue: Stu3ResourceType.Location) ??
           Stu3ResourceType.Location,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       meta: json['meta'] == null
           ? null
@@ -1241,54 +1248,59 @@ _$LocationImpl _$$LocationImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$LocationImplToJson(_$LocationImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'identifier', instance.identifier?.map((e) => e.toJson()).toList());
-  writeNotNull('status', _$LocationStatusEnumMap[instance.status]);
-  writeNotNull('_status', instance.statusElement?.toJson());
-  writeNotNull('operationalStatus', instance.operationalStatus?.toJson());
-  writeNotNull('name', instance.name);
-  writeNotNull('_name', instance.nameElement?.toJson());
-  writeNotNull('alias', instance.alias);
-  writeNotNull(
-      '_alias', instance.aliasElement?.map((e) => e?.toJson()).toList());
-  writeNotNull('description', instance.description);
-  writeNotNull('_description', instance.descriptionElement?.toJson());
-  writeNotNull('mode', _$LocationModeEnumMap[instance.mode]);
-  writeNotNull('_mode', instance.modeElement?.toJson());
-  writeNotNull('type', instance.type?.toJson());
-  writeNotNull('telecom', instance.telecom?.map((e) => e.toJson()).toList());
-  writeNotNull('address', instance.address?.toJson());
-  writeNotNull('physicalType', instance.physicalType?.toJson());
-  writeNotNull('position', instance.position?.toJson());
-  writeNotNull('managingOrganization', instance.managingOrganization?.toJson());
-  writeNotNull('partOf', instance.partOf?.toJson());
-  writeNotNull('endpoint', instance.endpoint?.map((e) => e.toJson()).toList());
-  return val;
-}
+Map<String, dynamic> _$$LocationImplToJson(_$LocationImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.identifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'identifier': value,
+      if (_$LocationStatusEnumMap[instance.status] case final value?)
+        'status': value,
+      if (instance.statusElement?.toJson() case final value?) '_status': value,
+      if (instance.operationalStatus?.toJson() case final value?)
+        'operationalStatus': value,
+      if (instance.name case final value?) 'name': value,
+      if (instance.nameElement?.toJson() case final value?) '_name': value,
+      if (instance.alias case final value?) 'alias': value,
+      if (instance.aliasElement?.map((e) => e?.toJson()).toList()
+          case final value?)
+        '_alias': value,
+      if (instance.description case final value?) 'description': value,
+      if (instance.descriptionElement?.toJson() case final value?)
+        '_description': value,
+      if (_$LocationModeEnumMap[instance.mode] case final value?) 'mode': value,
+      if (instance.modeElement?.toJson() case final value?) '_mode': value,
+      if (instance.type?.toJson() case final value?) 'type': value,
+      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
+        'telecom': value,
+      if (instance.address?.toJson() case final value?) 'address': value,
+      if (instance.physicalType?.toJson() case final value?)
+        'physicalType': value,
+      if (instance.position?.toJson() case final value?) 'position': value,
+      if (instance.managingOrganization?.toJson() case final value?)
+        'managingOrganization': value,
+      if (instance.partOf?.toJson() case final value?) 'partOf': value,
+      if (instance.endpoint?.map((e) => e.toJson()).toList() case final value?)
+        'endpoint': value,
+    };
 
 const _$LocationStatusEnumMap = {
   LocationStatus.active: 'active',
@@ -1327,23 +1339,18 @@ _$LocationPositionImpl _$$LocationPositionImplFromJson(
     );
 
 Map<String, dynamic> _$$LocationPositionImplToJson(
-    _$LocationPositionImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('longitude', instance.longitude?.toJson());
-  writeNotNull('_longitude', instance.longitudeElement?.toJson());
-  writeNotNull('latitude', instance.latitude?.toJson());
-  writeNotNull('_latitude', instance.latitudeElement?.toJson());
-  writeNotNull('altitude', instance.altitude?.toJson());
-  writeNotNull('_altitude', instance.altitudeElement?.toJson());
-  return val;
-}
+        _$LocationPositionImpl instance) =>
+    <String, dynamic>{
+      if (instance.longitude?.toJson() case final value?) 'longitude': value,
+      if (instance.longitudeElement?.toJson() case final value?)
+        '_longitude': value,
+      if (instance.latitude?.toJson() case final value?) 'latitude': value,
+      if (instance.latitudeElement?.toJson() case final value?)
+        '_latitude': value,
+      if (instance.altitude?.toJson() case final value?) 'altitude': value,
+      if (instance.altitudeElement?.toJson() case final value?)
+        '_altitude': value,
+    };
 
 _$OrganizationImpl _$$OrganizationImplFromJson(Map<String, dynamic> json) =>
     _$OrganizationImpl(
@@ -1351,7 +1358,7 @@ _$OrganizationImpl _$$OrganizationImplFromJson(Map<String, dynamic> json) =>
               _$Stu3ResourceTypeEnumMap, json['resourceType'],
               unknownValue: Stu3ResourceType.Organization) ??
           Stu3ResourceType.Organization,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       meta: json['meta'] == null
           ? null
@@ -1417,47 +1424,50 @@ _$OrganizationImpl _$$OrganizationImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$OrganizationImplToJson(_$OrganizationImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'identifier', instance.identifier?.map((e) => e.toJson()).toList());
-  writeNotNull('active', instance.active?.toJson());
-  writeNotNull('_active', instance.activeElement?.toJson());
-  writeNotNull('type', instance.type?.map((e) => e.toJson()).toList());
-  writeNotNull('name', instance.name);
-  writeNotNull('_name', instance.nameElement?.toJson());
-  writeNotNull('alias', instance.alias);
-  writeNotNull(
-      '_alias', instance.aliasElement?.map((e) => e?.toJson()).toList());
-  writeNotNull('telecom', instance.telecom?.map((e) => e.toJson()).toList());
-  writeNotNull('address', instance.address?.map((e) => e.toJson()).toList());
-  writeNotNull('partOf', instance.partOf?.toJson());
-  writeNotNull('contact', instance.contact?.map((e) => e.toJson()).toList());
-  writeNotNull('endpoint', instance.endpoint?.map((e) => e.toJson()).toList());
-  return val;
-}
+Map<String, dynamic> _$$OrganizationImplToJson(_$OrganizationImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.identifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'identifier': value,
+      if (instance.active?.toJson() case final value?) 'active': value,
+      if (instance.activeElement?.toJson() case final value?) '_active': value,
+      if (instance.type?.map((e) => e.toJson()).toList() case final value?)
+        'type': value,
+      if (instance.name case final value?) 'name': value,
+      if (instance.nameElement?.toJson() case final value?) '_name': value,
+      if (instance.alias case final value?) 'alias': value,
+      if (instance.aliasElement?.map((e) => e?.toJson()).toList()
+          case final value?)
+        '_alias': value,
+      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
+        'telecom': value,
+      if (instance.address?.map((e) => e.toJson()).toList() case final value?)
+        'address': value,
+      if (instance.partOf?.toJson() case final value?) 'partOf': value,
+      if (instance.contact?.map((e) => e.toJson()).toList() case final value?)
+        'contact': value,
+      if (instance.endpoint?.map((e) => e.toJson()).toList() case final value?)
+        'endpoint': value,
+    };
 
 _$OrganizationContactImpl _$$OrganizationContactImplFromJson(
         Map<String, dynamic> json) =>
@@ -1477,21 +1487,14 @@ _$OrganizationContactImpl _$$OrganizationContactImplFromJson(
     );
 
 Map<String, dynamic> _$$OrganizationContactImplToJson(
-    _$OrganizationContactImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('purpose', instance.purpose?.toJson());
-  writeNotNull('name', instance.name?.toJson());
-  writeNotNull('telecom', instance.telecom?.map((e) => e.toJson()).toList());
-  writeNotNull('address', instance.address?.toJson());
-  return val;
-}
+        _$OrganizationContactImpl instance) =>
+    <String, dynamic>{
+      if (instance.purpose?.toJson() case final value?) 'purpose': value,
+      if (instance.name?.toJson() case final value?) 'name': value,
+      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
+        'telecom': value,
+      if (instance.address?.toJson() case final value?) 'address': value,
+    };
 
 _$SubstanceImpl _$$SubstanceImplFromJson(Map<String, dynamic> json) =>
     _$SubstanceImpl(
@@ -1499,7 +1502,7 @@ _$SubstanceImpl _$$SubstanceImplFromJson(Map<String, dynamic> json) =>
               _$Stu3ResourceTypeEnumMap, json['resourceType'],
               unknownValue: Stu3ResourceType.Substance) ??
           Stu3ResourceType.Substance,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       meta: json['meta'] == null
           ? null
@@ -1550,43 +1553,45 @@ _$SubstanceImpl _$$SubstanceImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$SubstanceImplToJson(_$SubstanceImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'identifier', instance.identifier?.map((e) => e.toJson()).toList());
-  writeNotNull('status', _$SubstanceStatusEnumMap[instance.status]);
-  writeNotNull('_status', instance.statusElement?.toJson());
-  writeNotNull('category', instance.category?.map((e) => e.toJson()).toList());
-  val['code'] = instance.code.toJson();
-  writeNotNull('description', instance.description);
-  writeNotNull('_description', instance.descriptionElement?.toJson());
-  writeNotNull('instance', instance.instance?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'ingredient', instance.ingredient?.map((e) => e.toJson()).toList());
-  return val;
-}
+Map<String, dynamic> _$$SubstanceImplToJson(_$SubstanceImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.identifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'identifier': value,
+      if (_$SubstanceStatusEnumMap[instance.status] case final value?)
+        'status': value,
+      if (instance.statusElement?.toJson() case final value?) '_status': value,
+      if (instance.category?.map((e) => e.toJson()).toList() case final value?)
+        'category': value,
+      'code': instance.code.toJson(),
+      if (instance.description case final value?) 'description': value,
+      if (instance.descriptionElement?.toJson() case final value?)
+        '_description': value,
+      if (instance.instance?.map((e) => e.toJson()).toList() case final value?)
+        'instance': value,
+      if (instance.ingredient?.map((e) => e.toJson()).toList()
+          case final value?)
+        'ingredient': value,
+    };
 
 const _$SubstanceStatusEnumMap = {
   SubstanceStatus.active: 'active',
@@ -1611,21 +1616,13 @@ _$SubstanceInstanceImpl _$$SubstanceInstanceImplFromJson(
     );
 
 Map<String, dynamic> _$$SubstanceInstanceImplToJson(
-    _$SubstanceInstanceImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('identifier', instance.identifier?.toJson());
-  writeNotNull('expiry', instance.expiry);
-  writeNotNull('_expiry', instance.expiryElement?.toJson());
-  writeNotNull('quantity', instance.quantity?.toJson());
-  return val;
-}
+        _$SubstanceInstanceImpl instance) =>
+    <String, dynamic>{
+      if (instance.identifier?.toJson() case final value?) 'identifier': value,
+      if (instance.expiry case final value?) 'expiry': value,
+      if (instance.expiryElement?.toJson() case final value?) '_expiry': value,
+      if (instance.quantity?.toJson() case final value?) 'quantity': value,
+    };
 
 _$SubstanceIngredientImpl _$$SubstanceIngredientImplFromJson(
         Map<String, dynamic> json) =>
@@ -1644,18 +1641,11 @@ _$SubstanceIngredientImpl _$$SubstanceIngredientImplFromJson(
     );
 
 Map<String, dynamic> _$$SubstanceIngredientImplToJson(
-    _$SubstanceIngredientImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('quantity', instance.quantity?.toJson());
-  writeNotNull(
-      'substanceCodeableConcept', instance.substanceCodeableConcept?.toJson());
-  writeNotNull('substanceReference', instance.substanceReference?.toJson());
-  return val;
-}
+        _$SubstanceIngredientImpl instance) =>
+    <String, dynamic>{
+      if (instance.quantity?.toJson() case final value?) 'quantity': value,
+      if (instance.substanceCodeableConcept?.toJson() case final value?)
+        'substanceCodeableConcept': value,
+      if (instance.substanceReference?.toJson() case final value?)
+        'substanceReference': value,
+    };

@@ -99,8 +99,12 @@ mixin _$Citation {
   CitationCitedArtifact? get citedArtifact =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this Citation to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationCopyWith<Citation> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -197,6 +201,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -475,6 +481,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     ) as $Val);
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -487,6 +495,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -499,6 +509,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -511,6 +523,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -523,6 +537,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -535,6 +551,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get versionElement {
@@ -547,6 +565,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -559,6 +579,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get titleElement {
@@ -571,6 +593,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -583,6 +607,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get experimentalElement {
@@ -595,6 +621,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dateElement {
@@ -607,6 +635,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get publisherElement {
@@ -619,6 +649,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -631,6 +663,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get purposeElement {
@@ -643,6 +677,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get copyrightElement {
@@ -655,6 +691,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get approvalDateElement {
@@ -667,6 +705,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get lastReviewDateElement {
@@ -679,6 +719,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get effectivePeriod {
@@ -691,6 +733,8 @@ class _$CitationCopyWithImpl<$Res, $Val extends Citation>
     });
   }
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CitationCitedArtifactCopyWith<$Res>? get citedArtifact {
@@ -816,6 +860,8 @@ class __$$CitationImplCopyWithImpl<$Res>
       _$CitationImpl _value, $Res Function(_$CitationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1546,7 +1592,7 @@ class _$CitationImpl extends _Citation {
                 other.citedArtifact == citedArtifact));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -1606,7 +1652,9 @@ class _$CitationImpl extends _Citation {
         citedArtifact
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationImplCopyWith<_$CitationImpl> get copyWith =>
@@ -1784,16 +1832,16 @@ abstract class _Citation extends Citation {
   @JsonKey(name: '_lastReviewDate')
   Element? get lastReviewDateElement;
   @override
-  Period? get effectivePeriod;
-  @override // List<CodeableConcept>? topic,
+  Period? get effectivePeriod; // List<CodeableConcept>? topic,
+  @override
   List<ContactDetail>? get author;
   @override
   List<ContactDetail>? get editor;
   @override
   List<ContactDetail>? get reviewer;
   @override
-  List<ContactDetail>? get endorser;
-  @override // List<RelatedArtifact>? relatedArtifact,
+  List<ContactDetail>? get endorser; // List<RelatedArtifact>? relatedArtifact,
+  @override
   List<CitationSummary>? get summary;
   @override
   List<CitationClassification>? get classification;
@@ -1807,8 +1855,11 @@ abstract class _Citation extends Citation {
   List<CitationRelatesTo>? get relatesTo;
   @override
   CitationCitedArtifact? get citedArtifact;
+
+  /// Create a copy of Citation
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationImplCopyWith<_$CitationImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1830,8 +1881,12 @@ mixin _$CitationSummary {
   @JsonKey(name: '_text')
   Element? get textElement => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationSummary to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationSummary
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationSummaryCopyWith<CitationSummary> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1864,6 +1919,8 @@ class _$CitationSummaryCopyWithImpl<$Res, $Val extends CitationSummary>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationSummary
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1902,6 +1959,8 @@ class _$CitationSummaryCopyWithImpl<$Res, $Val extends CitationSummary>
     ) as $Val);
   }
 
+  /// Create a copy of CitationSummary
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get style {
@@ -1914,6 +1973,8 @@ class _$CitationSummaryCopyWithImpl<$Res, $Val extends CitationSummary>
     });
   }
 
+  /// Create a copy of CitationSummary
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get textElement {
@@ -1957,6 +2018,8 @@ class __$$CitationSummaryImplCopyWithImpl<$Res>
       _$CitationSummaryImpl _value, $Res Function(_$CitationSummaryImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationSummary
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2067,7 +2130,7 @@ class _$CitationSummaryImpl extends _CitationSummary {
                 other.textElement == textElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -2078,7 +2141,9 @@ class _$CitationSummaryImpl extends _CitationSummary {
       text,
       textElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationSummary
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationSummaryImplCopyWith<_$CitationSummaryImpl> get copyWith =>
@@ -2122,8 +2187,11 @@ abstract class _CitationSummary extends CitationSummary {
   @override
   @JsonKey(name: '_text')
   Element? get textElement;
+
+  /// Create a copy of CitationSummary
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationSummaryImplCopyWith<_$CitationSummaryImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2144,8 +2212,12 @@ mixin _$CitationClassification {
   CodeableConcept? get type => throw _privateConstructorUsedError;
   List<CodeableConcept>? get classifier => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationClassification to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationClassification
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationClassificationCopyWith<CitationClassification> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2177,6 +2249,8 @@ class _$CitationClassificationCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationClassification
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2210,6 +2284,8 @@ class _$CitationClassificationCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of CitationClassification
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -2253,6 +2329,8 @@ class __$$CitationClassificationImplCopyWithImpl<$Res>
       $Res Function(_$CitationClassificationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationClassification
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2361,7 +2439,7 @@ class _$CitationClassificationImpl extends _CitationClassification {
                 .equals(other._classifier, _classifier));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -2371,7 +2449,9 @@ class _$CitationClassificationImpl extends _CitationClassification {
       type,
       const DeepCollectionEquality().hash(_classifier));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationClassification
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationClassificationImplCopyWith<_$CitationClassificationImpl>
@@ -2410,8 +2490,11 @@ abstract class _CitationClassification extends CitationClassification {
   CodeableConcept? get type;
   @override
   List<CodeableConcept>? get classifier;
+
+  /// Create a copy of CitationClassification
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationClassificationImplCopyWith<_$CitationClassificationImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -2434,8 +2517,12 @@ mixin _$CitationStatusDate {
   Element? get actualElement => throw _privateConstructorUsedError;
   Period get period => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationStatusDate to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationStatusDate
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationStatusDateCopyWith<CitationStatusDate> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2470,6 +2557,8 @@ class _$CitationStatusDateCopyWithImpl<$Res, $Val extends CitationStatusDate>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationStatusDate
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2513,6 +2602,8 @@ class _$CitationStatusDateCopyWithImpl<$Res, $Val extends CitationStatusDate>
     ) as $Val);
   }
 
+  /// Create a copy of CitationStatusDate
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get activity {
@@ -2521,6 +2612,8 @@ class _$CitationStatusDateCopyWithImpl<$Res, $Val extends CitationStatusDate>
     });
   }
 
+  /// Create a copy of CitationStatusDate
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get actualElement {
@@ -2533,6 +2626,8 @@ class _$CitationStatusDateCopyWithImpl<$Res, $Val extends CitationStatusDate>
     });
   }
 
+  /// Create a copy of CitationStatusDate
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res> get period {
@@ -2575,6 +2670,8 @@ class __$$CitationStatusDateImplCopyWithImpl<$Res>
       $Res Function(_$CitationStatusDateImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationStatusDate
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2695,7 +2792,7 @@ class _$CitationStatusDateImpl extends _CitationStatusDate {
             (identical(other.period, period) || other.period == period));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -2707,7 +2804,9 @@ class _$CitationStatusDateImpl extends _CitationStatusDate {
       actualElement,
       period);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationStatusDate
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationStatusDateImplCopyWith<_$CitationStatusDateImpl> get copyWith =>
@@ -2753,8 +2852,11 @@ abstract class _CitationStatusDate extends CitationStatusDate {
   Element? get actualElement;
   @override
   Period get period;
+
+  /// Create a copy of CitationStatusDate
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationStatusDateImplCopyWith<_$CitationStatusDateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2781,8 +2883,12 @@ mixin _$CitationRelatesTo {
   Reference? get targetReference => throw _privateConstructorUsedError;
   Attachment? get targetAttachment => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationRelatesTo to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationRelatesToCopyWith<CitationRelatesTo> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2822,6 +2928,8 @@ class _$CitationRelatesToCopyWithImpl<$Res, $Val extends CitationRelatesTo>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2880,6 +2988,8 @@ class _$CitationRelatesToCopyWithImpl<$Res, $Val extends CitationRelatesTo>
     ) as $Val);
   }
 
+  /// Create a copy of CitationRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get relationshipType {
@@ -2888,6 +2998,8 @@ class _$CitationRelatesToCopyWithImpl<$Res, $Val extends CitationRelatesTo>
     });
   }
 
+  /// Create a copy of CitationRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get targetUriElement {
@@ -2900,6 +3012,8 @@ class _$CitationRelatesToCopyWithImpl<$Res, $Val extends CitationRelatesTo>
     });
   }
 
+  /// Create a copy of CitationRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get targetIdentifier {
@@ -2912,6 +3026,8 @@ class _$CitationRelatesToCopyWithImpl<$Res, $Val extends CitationRelatesTo>
     });
   }
 
+  /// Create a copy of CitationRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get targetReference {
@@ -2924,6 +3040,8 @@ class _$CitationRelatesToCopyWithImpl<$Res, $Val extends CitationRelatesTo>
     });
   }
 
+  /// Create a copy of CitationRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AttachmentCopyWith<$Res>? get targetAttachment {
@@ -2977,6 +3095,8 @@ class __$$CitationRelatesToImplCopyWithImpl<$Res>
       $Res Function(_$CitationRelatesToImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3139,7 +3259,7 @@ class _$CitationRelatesToImpl extends _CitationRelatesTo {
                 other.targetAttachment == targetAttachment));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -3154,7 +3274,9 @@ class _$CitationRelatesToImpl extends _CitationRelatesTo {
       targetReference,
       targetAttachment);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationRelatesToImplCopyWith<_$CitationRelatesToImpl> get copyWith =>
@@ -3209,8 +3331,11 @@ abstract class _CitationRelatesTo extends CitationRelatesTo {
   Reference? get targetReference;
   @override
   Attachment? get targetAttachment;
+
+  /// Create a copy of CitationRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationRelatesToImplCopyWith<_$CitationRelatesToImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3253,8 +3378,12 @@ mixin _$CitationCitedArtifact {
       throw _privateConstructorUsedError;
   List<Annotation>? get note => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationCitedArtifact to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationCitedArtifact
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationCitedArtifactCopyWith<CitationCitedArtifact> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3303,6 +3432,8 @@ class _$CitationCitedArtifactCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationCitedArtifact
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3406,6 +3537,8 @@ class _$CitationCitedArtifactCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of CitationCitedArtifact
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dateAccessedElement {
@@ -3418,6 +3551,8 @@ class _$CitationCitedArtifactCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationCitedArtifact
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CitationVersionCopyWith<$Res>? get version {
@@ -3430,6 +3565,8 @@ class _$CitationCitedArtifactCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationCitedArtifact
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CitationPartCopyWith<$Res>? get part_ {
@@ -3442,6 +3579,8 @@ class _$CitationCitedArtifactCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationCitedArtifact
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CitationContributorshipCopyWith<$Res>? get contributorship {
@@ -3505,6 +3644,8 @@ class __$$CitationCitedArtifactImplCopyWithImpl<$Res>
       $Res Function(_$CitationCitedArtifactImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationCitedArtifact
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3844,7 +3985,7 @@ class _$CitationCitedArtifactImpl extends _CitationCitedArtifact {
             const DeepCollectionEquality().equals(other._note, _note));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -3869,7 +4010,9 @@ class _$CitationCitedArtifactImpl extends _CitationCitedArtifact {
         const DeepCollectionEquality().hash(_note)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationCitedArtifact
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationCitedArtifactImplCopyWith<_$CitationCitedArtifactImpl>
@@ -3953,8 +4096,11 @@ abstract class _CitationCitedArtifact extends CitationCitedArtifact {
   CitationContributorship? get contributorship;
   @override
   List<Annotation>? get note;
+
+  /// Create a copy of CitationCitedArtifact
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationCitedArtifactImplCopyWith<_$CitationCitedArtifactImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -3976,8 +4122,12 @@ mixin _$CitationVersion {
   Element? get valueElement => throw _privateConstructorUsedError;
   Reference? get baseCitation => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationVersion to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationVersion
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationVersionCopyWith<CitationVersion> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4010,6 +4160,8 @@ class _$CitationVersionCopyWithImpl<$Res, $Val extends CitationVersion>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationVersion
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4048,6 +4200,8 @@ class _$CitationVersionCopyWithImpl<$Res, $Val extends CitationVersion>
     ) as $Val);
   }
 
+  /// Create a copy of CitationVersion
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueElement {
@@ -4060,6 +4214,8 @@ class _$CitationVersionCopyWithImpl<$Res, $Val extends CitationVersion>
     });
   }
 
+  /// Create a copy of CitationVersion
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get baseCitation {
@@ -4103,6 +4259,8 @@ class __$$CitationVersionImplCopyWithImpl<$Res>
       _$CitationVersionImpl _value, $Res Function(_$CitationVersionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationVersion
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4214,7 +4372,7 @@ class _$CitationVersionImpl extends _CitationVersion {
                 other.baseCitation == baseCitation));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -4225,7 +4383,9 @@ class _$CitationVersionImpl extends _CitationVersion {
       valueElement,
       baseCitation);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationVersion
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationVersionImplCopyWith<_$CitationVersionImpl> get copyWith =>
@@ -4268,8 +4428,11 @@ abstract class _CitationVersion extends CitationVersion {
   Element? get valueElement;
   @override
   Reference? get baseCitation;
+
+  /// Create a copy of CitationVersion
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationVersionImplCopyWith<_$CitationVersionImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4292,8 +4455,12 @@ mixin _$CitationStatusDate1 {
   Element? get actualElement => throw _privateConstructorUsedError;
   Period get period => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationStatusDate1 to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationStatusDate1
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationStatusDate1CopyWith<CitationStatusDate1> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4328,6 +4495,8 @@ class _$CitationStatusDate1CopyWithImpl<$Res, $Val extends CitationStatusDate1>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationStatusDate1
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4371,6 +4540,8 @@ class _$CitationStatusDate1CopyWithImpl<$Res, $Val extends CitationStatusDate1>
     ) as $Val);
   }
 
+  /// Create a copy of CitationStatusDate1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get activity {
@@ -4379,6 +4550,8 @@ class _$CitationStatusDate1CopyWithImpl<$Res, $Val extends CitationStatusDate1>
     });
   }
 
+  /// Create a copy of CitationStatusDate1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get actualElement {
@@ -4391,6 +4564,8 @@ class _$CitationStatusDate1CopyWithImpl<$Res, $Val extends CitationStatusDate1>
     });
   }
 
+  /// Create a copy of CitationStatusDate1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res> get period {
@@ -4433,6 +4608,8 @@ class __$$CitationStatusDate1ImplCopyWithImpl<$Res>
       $Res Function(_$CitationStatusDate1Impl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationStatusDate1
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4553,7 +4730,7 @@ class _$CitationStatusDate1Impl extends _CitationStatusDate1 {
             (identical(other.period, period) || other.period == period));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -4565,7 +4742,9 @@ class _$CitationStatusDate1Impl extends _CitationStatusDate1 {
       actualElement,
       period);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationStatusDate1
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationStatusDate1ImplCopyWith<_$CitationStatusDate1Impl> get copyWith =>
@@ -4611,8 +4790,11 @@ abstract class _CitationStatusDate1 extends CitationStatusDate1 {
   Element? get actualElement;
   @override
   Period get period;
+
+  /// Create a copy of CitationStatusDate1
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationStatusDate1ImplCopyWith<_$CitationStatusDate1Impl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4635,8 +4817,12 @@ mixin _$CitationTitle {
   @JsonKey(name: '_text')
   Element? get textElement => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationTitle to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationTitle
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationTitleCopyWith<CitationTitle> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4670,6 +4856,8 @@ class _$CitationTitleCopyWithImpl<$Res, $Val extends CitationTitle>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationTitle
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4713,6 +4901,8 @@ class _$CitationTitleCopyWithImpl<$Res, $Val extends CitationTitle>
     ) as $Val);
   }
 
+  /// Create a copy of CitationTitle
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get language {
@@ -4725,6 +4915,8 @@ class _$CitationTitleCopyWithImpl<$Res, $Val extends CitationTitle>
     });
   }
 
+  /// Create a copy of CitationTitle
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get textElement {
@@ -4769,6 +4961,8 @@ class __$$CitationTitleImplCopyWithImpl<$Res>
       _$CitationTitleImpl _value, $Res Function(_$CitationTitleImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationTitle
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4898,7 +5092,7 @@ class _$CitationTitleImpl extends _CitationTitle {
                 other.textElement == textElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -4910,7 +5104,9 @@ class _$CitationTitleImpl extends _CitationTitle {
       text,
       textElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationTitle
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationTitleImplCopyWith<_$CitationTitleImpl> get copyWith =>
@@ -4956,8 +5152,11 @@ abstract class _CitationTitle extends CitationTitle {
   @override
   @JsonKey(name: '_text')
   Element? get textElement;
+
+  /// Create a copy of CitationTitle
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationTitleImplCopyWith<_$CitationTitleImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4983,8 +5182,12 @@ mixin _$CitationAbstract {
   @JsonKey(name: '_copyright')
   Element? get copyrightElement => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationAbstract to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationAbstract
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationAbstractCopyWith<CitationAbstract> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -5022,6 +5225,8 @@ class _$CitationAbstractCopyWithImpl<$Res, $Val extends CitationAbstract>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationAbstract
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -5075,6 +5280,8 @@ class _$CitationAbstractCopyWithImpl<$Res, $Val extends CitationAbstract>
     ) as $Val);
   }
 
+  /// Create a copy of CitationAbstract
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -5087,6 +5294,8 @@ class _$CitationAbstractCopyWithImpl<$Res, $Val extends CitationAbstract>
     });
   }
 
+  /// Create a copy of CitationAbstract
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get language {
@@ -5099,6 +5308,8 @@ class _$CitationAbstractCopyWithImpl<$Res, $Val extends CitationAbstract>
     });
   }
 
+  /// Create a copy of CitationAbstract
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get textElement {
@@ -5111,6 +5322,8 @@ class _$CitationAbstractCopyWithImpl<$Res, $Val extends CitationAbstract>
     });
   }
 
+  /// Create a copy of CitationAbstract
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get copyrightElement {
@@ -5161,6 +5374,8 @@ class __$$CitationAbstractImplCopyWithImpl<$Res>
       $Res Function(_$CitationAbstractImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationAbstract
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -5302,7 +5517,7 @@ class _$CitationAbstractImpl extends _CitationAbstract {
                 other.copyrightElement == copyrightElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -5316,7 +5531,9 @@ class _$CitationAbstractImpl extends _CitationAbstract {
       copyright,
       copyrightElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationAbstract
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationAbstractImplCopyWith<_$CitationAbstractImpl> get copyWith =>
@@ -5370,8 +5587,11 @@ abstract class _CitationAbstract extends CitationAbstract {
   @override
   @JsonKey(name: '_copyright')
   Element? get copyrightElement;
+
+  /// Create a copy of CitationAbstract
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationAbstractImplCopyWith<_$CitationAbstractImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -5394,8 +5614,12 @@ mixin _$CitationPart {
   Element? get valueElement => throw _privateConstructorUsedError;
   Reference? get baseCitation => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationPart to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationPart
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationPartCopyWith<CitationPart> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -5430,6 +5654,8 @@ class _$CitationPartCopyWithImpl<$Res, $Val extends CitationPart>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationPart
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -5473,6 +5699,8 @@ class _$CitationPartCopyWithImpl<$Res, $Val extends CitationPart>
     ) as $Val);
   }
 
+  /// Create a copy of CitationPart
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -5485,6 +5713,8 @@ class _$CitationPartCopyWithImpl<$Res, $Val extends CitationPart>
     });
   }
 
+  /// Create a copy of CitationPart
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueElement {
@@ -5497,6 +5727,8 @@ class _$CitationPartCopyWithImpl<$Res, $Val extends CitationPart>
     });
   }
 
+  /// Create a copy of CitationPart
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get baseCitation {
@@ -5543,6 +5775,8 @@ class __$$CitationPartImplCopyWithImpl<$Res>
       _$CitationPartImpl _value, $Res Function(_$CitationPartImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationPart
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -5663,7 +5897,7 @@ class _$CitationPartImpl extends _CitationPart {
                 other.baseCitation == baseCitation));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -5675,7 +5909,9 @@ class _$CitationPartImpl extends _CitationPart {
       valueElement,
       baseCitation);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationPart
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationPartImplCopyWith<_$CitationPartImpl> get copyWith =>
@@ -5720,8 +5956,11 @@ abstract class _CitationPart extends CitationPart {
   Element? get valueElement;
   @override
   Reference? get baseCitation;
+
+  /// Create a copy of CitationPart
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationPartImplCopyWith<_$CitationPartImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -5748,8 +5987,12 @@ mixin _$CitationRelatesTo1 {
   Reference? get targetReference => throw _privateConstructorUsedError;
   Attachment? get targetAttachment => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationRelatesTo1 to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationRelatesTo1
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationRelatesTo1CopyWith<CitationRelatesTo1> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -5789,6 +6032,8 @@ class _$CitationRelatesTo1CopyWithImpl<$Res, $Val extends CitationRelatesTo1>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationRelatesTo1
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -5847,6 +6092,8 @@ class _$CitationRelatesTo1CopyWithImpl<$Res, $Val extends CitationRelatesTo1>
     ) as $Val);
   }
 
+  /// Create a copy of CitationRelatesTo1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get relationshipType {
@@ -5855,6 +6102,8 @@ class _$CitationRelatesTo1CopyWithImpl<$Res, $Val extends CitationRelatesTo1>
     });
   }
 
+  /// Create a copy of CitationRelatesTo1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get targetUriElement {
@@ -5867,6 +6116,8 @@ class _$CitationRelatesTo1CopyWithImpl<$Res, $Val extends CitationRelatesTo1>
     });
   }
 
+  /// Create a copy of CitationRelatesTo1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get targetIdentifier {
@@ -5879,6 +6130,8 @@ class _$CitationRelatesTo1CopyWithImpl<$Res, $Val extends CitationRelatesTo1>
     });
   }
 
+  /// Create a copy of CitationRelatesTo1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get targetReference {
@@ -5891,6 +6144,8 @@ class _$CitationRelatesTo1CopyWithImpl<$Res, $Val extends CitationRelatesTo1>
     });
   }
 
+  /// Create a copy of CitationRelatesTo1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AttachmentCopyWith<$Res>? get targetAttachment {
@@ -5944,6 +6199,8 @@ class __$$CitationRelatesTo1ImplCopyWithImpl<$Res>
       $Res Function(_$CitationRelatesTo1Impl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationRelatesTo1
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6106,7 +6363,7 @@ class _$CitationRelatesTo1Impl extends _CitationRelatesTo1 {
                 other.targetAttachment == targetAttachment));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -6121,7 +6378,9 @@ class _$CitationRelatesTo1Impl extends _CitationRelatesTo1 {
       targetReference,
       targetAttachment);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationRelatesTo1
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationRelatesTo1ImplCopyWith<_$CitationRelatesTo1Impl> get copyWith =>
@@ -6176,8 +6435,11 @@ abstract class _CitationRelatesTo1 extends CitationRelatesTo1 {
   Reference? get targetReference;
   @override
   Attachment? get targetAttachment;
+
+  /// Create a copy of CitationRelatesTo1
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationRelatesTo1ImplCopyWith<_$CitationRelatesTo1Impl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6224,8 +6486,12 @@ mixin _$CitationPublicationForm {
   @JsonKey(name: '_copyright')
   Element? get copyrightElement => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationPublicationForm to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationPublicationFormCopyWith<CitationPublicationForm> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6283,6 +6549,8 @@ class _$CitationPublicationFormCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6401,6 +6669,8 @@ class _$CitationPublicationFormCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CitationPublishedInCopyWith<$Res>? get publishedIn {
@@ -6413,6 +6683,8 @@ class _$CitationPublicationFormCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CitationPeriodicReleaseCopyWith<$Res>? get periodicRelease {
@@ -6426,6 +6698,8 @@ class _$CitationPublicationFormCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get articleDateElement {
@@ -6438,6 +6712,8 @@ class _$CitationPublicationFormCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get lastRevisionDateElement {
@@ -6450,6 +6726,8 @@ class _$CitationPublicationFormCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get accessionNumberElement {
@@ -6462,6 +6740,8 @@ class _$CitationPublicationFormCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get pageStringElement {
@@ -6474,6 +6754,8 @@ class _$CitationPublicationFormCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get firstPageElement {
@@ -6486,6 +6768,8 @@ class _$CitationPublicationFormCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get lastPageElement {
@@ -6498,6 +6782,8 @@ class _$CitationPublicationFormCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get pageCountElement {
@@ -6510,6 +6796,8 @@ class _$CitationPublicationFormCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get copyrightElement {
@@ -6588,6 +6876,8 @@ class __$$CitationPublicationFormImplCopyWithImpl<$Res>
       $Res Function(_$CitationPublicationFormImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6876,7 +7166,7 @@ class _$CitationPublicationFormImpl extends _CitationPublicationForm {
                 other.copyrightElement == copyrightElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -6904,7 +7194,9 @@ class _$CitationPublicationFormImpl extends _CitationPublicationForm {
         copyrightElement
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationPublicationFormImplCopyWith<_$CitationPublicationFormImpl>
@@ -7004,8 +7296,11 @@ abstract class _CitationPublicationForm extends CitationPublicationForm {
   @override
   @JsonKey(name: '_copyright')
   Element? get copyrightElement;
+
+  /// Create a copy of CitationPublicationForm
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationPublicationFormImplCopyWith<_$CitationPublicationFormImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -7032,8 +7327,12 @@ mixin _$CitationPublishedIn {
   @JsonKey(name: '_publisherLocation')
   Element? get publisherLocationElement => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationPublishedIn to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationPublishedIn
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationPublishedInCopyWith<CitationPublishedIn> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7072,6 +7371,8 @@ class _$CitationPublishedInCopyWithImpl<$Res, $Val extends CitationPublishedIn>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationPublishedIn
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7130,6 +7431,8 @@ class _$CitationPublishedInCopyWithImpl<$Res, $Val extends CitationPublishedIn>
     ) as $Val);
   }
 
+  /// Create a copy of CitationPublishedIn
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -7142,6 +7445,8 @@ class _$CitationPublishedInCopyWithImpl<$Res, $Val extends CitationPublishedIn>
     });
   }
 
+  /// Create a copy of CitationPublishedIn
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get titleElement {
@@ -7154,6 +7459,8 @@ class _$CitationPublishedInCopyWithImpl<$Res, $Val extends CitationPublishedIn>
     });
   }
 
+  /// Create a copy of CitationPublishedIn
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get publisher {
@@ -7166,6 +7473,8 @@ class _$CitationPublishedInCopyWithImpl<$Res, $Val extends CitationPublishedIn>
     });
   }
 
+  /// Create a copy of CitationPublishedIn
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get publisherLocationElement {
@@ -7217,6 +7526,8 @@ class __$$CitationPublishedInImplCopyWithImpl<$Res>
       $Res Function(_$CitationPublishedInImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationPublishedIn
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7378,7 +7689,7 @@ class _$CitationPublishedInImpl extends _CitationPublishedIn {
                 other.publisherLocationElement == publisherLocationElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -7393,7 +7704,9 @@ class _$CitationPublishedInImpl extends _CitationPublishedIn {
       publisherLocation,
       publisherLocationElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationPublishedIn
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationPublishedInImplCopyWith<_$CitationPublishedInImpl> get copyWith =>
@@ -7450,8 +7763,11 @@ abstract class _CitationPublishedIn extends CitationPublishedIn {
   @override
   @JsonKey(name: '_publisherLocation')
   Element? get publisherLocationElement;
+
+  /// Create a copy of CitationPublishedIn
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationPublishedInImplCopyWith<_$CitationPublishedInImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7479,8 +7795,12 @@ mixin _$CitationPeriodicRelease {
   CitationDateOfPublication? get dateOfPublication =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this CitationPeriodicRelease to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationPeriodicRelease
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationPeriodicReleaseCopyWith<CitationPeriodicRelease> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7519,6 +7839,8 @@ class _$CitationPeriodicReleaseCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationPeriodicRelease
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7572,6 +7894,8 @@ class _$CitationPeriodicReleaseCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of CitationPeriodicRelease
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get citedMedium {
@@ -7584,6 +7908,8 @@ class _$CitationPeriodicReleaseCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationPeriodicRelease
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get volumeElement {
@@ -7596,6 +7922,8 @@ class _$CitationPeriodicReleaseCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationPeriodicRelease
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get issueElement {
@@ -7608,6 +7936,8 @@ class _$CitationPeriodicReleaseCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationPeriodicRelease
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CitationDateOfPublicationCopyWith<$Res>? get dateOfPublication {
@@ -7662,6 +7992,8 @@ class __$$CitationPeriodicReleaseImplCopyWithImpl<$Res>
       $Res Function(_$CitationPeriodicReleaseImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationPeriodicRelease
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7803,7 +8135,7 @@ class _$CitationPeriodicReleaseImpl extends _CitationPeriodicRelease {
                 other.dateOfPublication == dateOfPublication));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -7817,7 +8149,9 @@ class _$CitationPeriodicReleaseImpl extends _CitationPeriodicRelease {
       issueElement,
       dateOfPublication);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationPeriodicRelease
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationPeriodicReleaseImplCopyWith<_$CitationPeriodicReleaseImpl>
@@ -7871,8 +8205,11 @@ abstract class _CitationPeriodicRelease extends CitationPeriodicRelease {
   Element? get issueElement;
   @override
   CitationDateOfPublication? get dateOfPublication;
+
+  /// Create a copy of CitationPeriodicRelease
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationPeriodicReleaseImplCopyWith<_$CitationPeriodicReleaseImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -7909,8 +8246,12 @@ mixin _$CitationDateOfPublication {
   @JsonKey(name: '_text')
   Element? get textElement => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationDateOfPublication to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationDateOfPublication
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationDateOfPublicationCopyWith<CitationDateOfPublication> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7957,6 +8298,8 @@ class _$CitationDateOfPublicationCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationDateOfPublication
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8040,6 +8383,8 @@ class _$CitationDateOfPublicationCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of CitationDateOfPublication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dateElement {
@@ -8052,6 +8397,8 @@ class _$CitationDateOfPublicationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationDateOfPublication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get yearElement {
@@ -8064,6 +8411,8 @@ class _$CitationDateOfPublicationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationDateOfPublication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get monthElement {
@@ -8076,6 +8425,8 @@ class _$CitationDateOfPublicationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationDateOfPublication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dayElement {
@@ -8088,6 +8439,8 @@ class _$CitationDateOfPublicationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationDateOfPublication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get seasonElement {
@@ -8100,6 +8453,8 @@ class _$CitationDateOfPublicationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationDateOfPublication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get textElement {
@@ -8163,6 +8518,8 @@ class __$$CitationDateOfPublicationImplCopyWithImpl<$Res>
       $Res Function(_$CitationDateOfPublicationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationDateOfPublication
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8364,7 +8721,7 @@ class _$CitationDateOfPublicationImpl extends _CitationDateOfPublication {
                 other.textElement == textElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -8384,7 +8741,9 @@ class _$CitationDateOfPublicationImpl extends _CitationDateOfPublication {
       text,
       textElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationDateOfPublication
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationDateOfPublicationImplCopyWith<_$CitationDateOfPublicationImpl>
@@ -8460,8 +8819,11 @@ abstract class _CitationDateOfPublication extends CitationDateOfPublication {
   @override
   @JsonKey(name: '_text')
   Element? get textElement;
+
+  /// Create a copy of CitationDateOfPublication
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationDateOfPublicationImplCopyWith<_$CitationDateOfPublicationImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -8483,8 +8845,12 @@ mixin _$CitationWebLocation {
   @JsonKey(name: '_url')
   Element? get urlElement => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationWebLocation to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationWebLocation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationWebLocationCopyWith<CitationWebLocation> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8517,6 +8883,8 @@ class _$CitationWebLocationCopyWithImpl<$Res, $Val extends CitationWebLocation>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationWebLocation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8555,6 +8923,8 @@ class _$CitationWebLocationCopyWithImpl<$Res, $Val extends CitationWebLocation>
     ) as $Val);
   }
 
+  /// Create a copy of CitationWebLocation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -8567,6 +8937,8 @@ class _$CitationWebLocationCopyWithImpl<$Res, $Val extends CitationWebLocation>
     });
   }
 
+  /// Create a copy of CitationWebLocation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -8610,6 +8982,8 @@ class __$$CitationWebLocationImplCopyWithImpl<$Res>
       $Res Function(_$CitationWebLocationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationWebLocation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8720,7 +9094,7 @@ class _$CitationWebLocationImpl extends _CitationWebLocation {
                 other.urlElement == urlElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -8731,7 +9105,9 @@ class _$CitationWebLocationImpl extends _CitationWebLocation {
       url,
       urlElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationWebLocation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationWebLocationImplCopyWith<_$CitationWebLocationImpl> get copyWith =>
@@ -8775,8 +9151,11 @@ abstract class _CitationWebLocation extends CitationWebLocation {
   @override
   @JsonKey(name: '_url')
   Element? get urlElement;
+
+  /// Create a copy of CitationWebLocation
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationWebLocationImplCopyWith<_$CitationWebLocationImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8800,8 +9179,12 @@ mixin _$CitationClassification1 {
       throw _privateConstructorUsedError;
   List<Reference>? get artifactAssessment => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationClassification1 to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationClassification1
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationClassification1CopyWith<CitationClassification1> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8836,6 +9219,8 @@ class _$CitationClassification1CopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationClassification1
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8879,6 +9264,8 @@ class _$CitationClassification1CopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of CitationClassification1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -8891,6 +9278,8 @@ class _$CitationClassification1CopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationClassification1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CitationWhoClassifiedCopyWith<$Res>? get whoClassified {
@@ -8938,6 +9327,8 @@ class __$$CitationClassification1ImplCopyWithImpl<$Res>
       $Res Function(_$CitationClassification1Impl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationClassification1
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9076,7 +9467,7 @@ class _$CitationClassification1Impl extends _CitationClassification1 {
                 .equals(other._artifactAssessment, _artifactAssessment));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -9088,7 +9479,9 @@ class _$CitationClassification1Impl extends _CitationClassification1 {
       whoClassified,
       const DeepCollectionEquality().hash(_artifactAssessment));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationClassification1
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationClassification1ImplCopyWith<_$CitationClassification1Impl>
@@ -9134,8 +9527,11 @@ abstract class _CitationClassification1 extends CitationClassification1 {
   CitationWhoClassified? get whoClassified;
   @override
   List<Reference>? get artifactAssessment;
+
+  /// Create a copy of CitationClassification1
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationClassification1ImplCopyWith<_$CitationClassification1Impl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -9163,8 +9559,12 @@ mixin _$CitationWhoClassified {
   @JsonKey(name: '_freeToShare')
   Element? get freeToShareElement => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationWhoClassified to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationWhoClassified
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationWhoClassifiedCopyWith<CitationWhoClassified> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -9206,6 +9606,8 @@ class _$CitationWhoClassifiedCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationWhoClassified
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9264,6 +9666,8 @@ class _$CitationWhoClassifiedCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of CitationWhoClassified
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get person {
@@ -9276,6 +9680,8 @@ class _$CitationWhoClassifiedCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationWhoClassified
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get organization {
@@ -9288,6 +9694,8 @@ class _$CitationWhoClassifiedCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationWhoClassified
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get publisher {
@@ -9300,6 +9708,8 @@ class _$CitationWhoClassifiedCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationWhoClassified
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get classifierCopyrightElement {
@@ -9312,6 +9722,8 @@ class _$CitationWhoClassifiedCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationWhoClassified
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get freeToShareElement {
@@ -9368,6 +9780,8 @@ class __$$CitationWhoClassifiedImplCopyWithImpl<$Res>
       $Res Function(_$CitationWhoClassifiedImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationWhoClassified
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9522,7 +9936,7 @@ class _$CitationWhoClassifiedImpl extends _CitationWhoClassified {
                 other.freeToShareElement == freeToShareElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -9537,7 +9951,9 @@ class _$CitationWhoClassifiedImpl extends _CitationWhoClassified {
       freeToShare,
       freeToShareElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationWhoClassified
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationWhoClassifiedImplCopyWith<_$CitationWhoClassifiedImpl>
@@ -9595,8 +10011,11 @@ abstract class _CitationWhoClassified extends CitationWhoClassified {
   @override
   @JsonKey(name: '_freeToShare')
   Element? get freeToShareElement;
+
+  /// Create a copy of CitationWhoClassified
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationWhoClassifiedImplCopyWith<_$CitationWhoClassifiedImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -9620,8 +10039,12 @@ mixin _$CitationContributorship {
   List<CitationEntry>? get entry => throw _privateConstructorUsedError;
   List<CitationSummary1>? get summary => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationContributorship to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationContributorship
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationContributorshipCopyWith<CitationContributorship> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -9655,6 +10078,8 @@ class _$CitationContributorshipCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationContributorship
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9698,6 +10123,8 @@ class _$CitationContributorshipCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of CitationContributorship
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get completeElement {
@@ -9743,6 +10170,8 @@ class __$$CitationContributorshipImplCopyWithImpl<$Res>
       $Res Function(_$CitationContributorshipImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationContributorship
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9880,7 +10309,7 @@ class _$CitationContributorshipImpl extends _CitationContributorship {
             const DeepCollectionEquality().equals(other._summary, _summary));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -9892,7 +10321,9 @@ class _$CitationContributorshipImpl extends _CitationContributorship {
       const DeepCollectionEquality().hash(_entry),
       const DeepCollectionEquality().hash(_summary));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationContributorship
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationContributorshipImplCopyWith<_$CitationContributorshipImpl>
@@ -9938,8 +10369,11 @@ abstract class _CitationContributorship extends CitationContributorship {
   List<CitationEntry>? get entry;
   @override
   List<CitationSummary1>? get summary;
+
+  /// Create a copy of CitationContributorship
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationContributorshipImplCopyWith<_$CitationContributorshipImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -9981,8 +10415,12 @@ mixin _$CitationEntry {
   @JsonKey(name: '_listOrder')
   Element? get listOrderElement => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationEntry to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationEntry
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationEntryCopyWith<CitationEntry> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -10033,6 +10471,8 @@ class _$CitationEntryCopyWithImpl<$Res, $Val extends CitationEntry>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationEntry
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10136,6 +10576,8 @@ class _$CitationEntryCopyWithImpl<$Res, $Val extends CitationEntry>
     ) as $Val);
   }
 
+  /// Create a copy of CitationEntry
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $HumanNameCopyWith<$Res>? get name {
@@ -10148,6 +10590,8 @@ class _$CitationEntryCopyWithImpl<$Res, $Val extends CitationEntry>
     });
   }
 
+  /// Create a copy of CitationEntry
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get initialsElement {
@@ -10160,6 +10604,8 @@ class _$CitationEntryCopyWithImpl<$Res, $Val extends CitationEntry>
     });
   }
 
+  /// Create a copy of CitationEntry
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get collectiveNameElement {
@@ -10172,6 +10618,8 @@ class _$CitationEntryCopyWithImpl<$Res, $Val extends CitationEntry>
     });
   }
 
+  /// Create a copy of CitationEntry
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get role {
@@ -10184,6 +10632,8 @@ class _$CitationEntryCopyWithImpl<$Res, $Val extends CitationEntry>
     });
   }
 
+  /// Create a copy of CitationEntry
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get correspondingContactElement {
@@ -10196,6 +10646,8 @@ class _$CitationEntryCopyWithImpl<$Res, $Val extends CitationEntry>
     });
   }
 
+  /// Create a copy of CitationEntry
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get listOrderElement {
@@ -10261,6 +10713,8 @@ class __$$CitationEntryImplCopyWithImpl<$Res>
       _$CitationEntryImpl _value, $Res Function(_$CitationEntryImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationEntry
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10560,7 +11014,7 @@ class _$CitationEntryImpl extends _CitationEntry {
                 other.listOrderElement == listOrderElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -10585,7 +11039,9 @@ class _$CitationEntryImpl extends _CitationEntry {
         listOrderElement
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationEntry
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationEntryImplCopyWith<_$CitationEntryImpl> get copyWith =>
@@ -10671,8 +11127,11 @@ abstract class _CitationEntry extends CitationEntry {
   @override
   @JsonKey(name: '_listOrder')
   Element? get listOrderElement;
+
+  /// Create a copy of CitationEntry
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationEntryImplCopyWith<_$CitationEntryImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -10698,8 +11157,12 @@ mixin _$CitationAffiliationInfo {
   Element? get roleElement => throw _privateConstructorUsedError;
   List<Identifier>? get identifier => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationAffiliationInfo to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationAffiliationInfo
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationAffiliationInfoCopyWith<CitationAffiliationInfo> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -10735,6 +11198,8 @@ class _$CitationAffiliationInfoCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationAffiliationInfo
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10783,6 +11248,8 @@ class _$CitationAffiliationInfoCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of CitationAffiliationInfo
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get affiliationElement {
@@ -10795,6 +11262,8 @@ class _$CitationAffiliationInfoCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationAffiliationInfo
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get roleElement {
@@ -10843,6 +11312,8 @@ class __$$CitationAffiliationInfoImplCopyWithImpl<$Res>
       $Res Function(_$CitationAffiliationInfoImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationAffiliationInfo
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10983,7 +11454,7 @@ class _$CitationAffiliationInfoImpl extends _CitationAffiliationInfo {
                 .equals(other._identifier, _identifier));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -10996,7 +11467,9 @@ class _$CitationAffiliationInfoImpl extends _CitationAffiliationInfo {
       roleElement,
       const DeepCollectionEquality().hash(_identifier));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationAffiliationInfo
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationAffiliationInfoImplCopyWith<_$CitationAffiliationInfoImpl>
@@ -11046,8 +11519,11 @@ abstract class _CitationAffiliationInfo extends CitationAffiliationInfo {
   Element? get roleElement;
   @override
   List<Identifier>? get identifier;
+
+  /// Create a copy of CitationAffiliationInfo
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationAffiliationInfoImplCopyWith<_$CitationAffiliationInfoImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -11070,8 +11546,12 @@ mixin _$CitationContributionInstance {
   @JsonKey(name: '_time')
   Element? get timeElement => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationContributionInstance to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationContributionInstance
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationContributionInstanceCopyWith<CitationContributionInstance>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -11107,6 +11587,8 @@ class _$CitationContributionInstanceCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationContributionInstance
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11145,6 +11627,8 @@ class _$CitationContributionInstanceCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of CitationContributionInstance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get type {
@@ -11153,6 +11637,8 @@ class _$CitationContributionInstanceCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CitationContributionInstance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get timeElement {
@@ -11199,6 +11685,8 @@ class __$$CitationContributionInstanceImplCopyWithImpl<$Res>
       $Res Function(_$CitationContributionInstanceImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationContributionInstance
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11310,7 +11798,7 @@ class _$CitationContributionInstanceImpl extends _CitationContributionInstance {
                 other.timeElement == timeElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -11321,7 +11809,9 @@ class _$CitationContributionInstanceImpl extends _CitationContributionInstance {
       time,
       timeElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationContributionInstance
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationContributionInstanceImplCopyWith<
@@ -11367,8 +11857,11 @@ abstract class _CitationContributionInstance
   @override
   @JsonKey(name: '_time')
   Element? get timeElement;
+
+  /// Create a copy of CitationContributionInstance
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationContributionInstanceImplCopyWith<
           _$CitationContributionInstanceImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -11393,8 +11886,12 @@ mixin _$CitationSummary1 {
   @JsonKey(name: '_value')
   Element? get valueElement => throw _privateConstructorUsedError;
 
+  /// Serializes this CitationSummary1 to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CitationSummary1
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CitationSummary1CopyWith<CitationSummary1> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -11431,6 +11928,8 @@ class _$CitationSummary1CopyWithImpl<$Res, $Val extends CitationSummary1>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CitationSummary1
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11479,6 +11978,8 @@ class _$CitationSummary1CopyWithImpl<$Res, $Val extends CitationSummary1>
     ) as $Val);
   }
 
+  /// Create a copy of CitationSummary1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -11491,6 +11992,8 @@ class _$CitationSummary1CopyWithImpl<$Res, $Val extends CitationSummary1>
     });
   }
 
+  /// Create a copy of CitationSummary1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get style {
@@ -11503,6 +12006,8 @@ class _$CitationSummary1CopyWithImpl<$Res, $Val extends CitationSummary1>
     });
   }
 
+  /// Create a copy of CitationSummary1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get source {
@@ -11515,6 +12020,8 @@ class _$CitationSummary1CopyWithImpl<$Res, $Val extends CitationSummary1>
     });
   }
 
+  /// Create a copy of CitationSummary1
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueElement {
@@ -11564,6 +12071,8 @@ class __$$CitationSummary1ImplCopyWithImpl<$Res>
       $Res Function(_$CitationSummary1Impl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CitationSummary1
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11692,7 +12201,7 @@ class _$CitationSummary1Impl extends _CitationSummary1 {
                 other.valueElement == valueElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -11705,7 +12214,9 @@ class _$CitationSummary1Impl extends _CitationSummary1 {
       value,
       valueElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CitationSummary1
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CitationSummary1ImplCopyWith<_$CitationSummary1Impl> get copyWith =>
@@ -11755,8 +12266,11 @@ abstract class _CitationSummary1 extends CitationSummary1 {
   @override
   @JsonKey(name: '_value')
   Element? get valueElement;
+
+  /// Create a copy of CitationSummary1
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CitationSummary1ImplCopyWith<_$CitationSummary1Impl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -11837,8 +12351,12 @@ mixin _$Evidence {
   List<EvidenceStatistic>? get statistic => throw _privateConstructorUsedError;
   List<EvidenceCertainty>? get certainty => throw _privateConstructorUsedError;
 
+  /// Serializes this Evidence to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceCopyWith<Evidence> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -11930,6 +12448,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12183,6 +12703,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     ) as $Val);
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -12195,6 +12717,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -12207,6 +12731,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -12219,6 +12745,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -12231,6 +12759,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -12243,6 +12773,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get versionElement {
@@ -12255,6 +12787,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get titleElement {
@@ -12267,6 +12801,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get citeAsReference {
@@ -12279,6 +12815,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get citeAsMarkdownElement {
@@ -12291,6 +12829,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -12303,6 +12843,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dateElement {
@@ -12315,6 +12857,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get approvalDateElement {
@@ -12327,6 +12871,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get lastReviewDateElement {
@@ -12339,6 +12885,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get publisherElement {
@@ -12351,6 +12899,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -12363,6 +12913,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get assertionElement {
@@ -12375,6 +12927,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get synthesisType {
@@ -12387,6 +12941,8 @@ class _$EvidenceCopyWithImpl<$Res, $Val extends Evidence>
     });
   }
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get studyType {
@@ -12506,6 +13062,8 @@ class __$$EvidenceImplCopyWithImpl<$Res>
       _$EvidenceImpl _value, $Res Function(_$EvidenceImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -13164,7 +13722,7 @@ class _$EvidenceImpl extends _Evidence {
                 .equals(other._certainty, _certainty));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -13219,7 +13777,9 @@ class _$EvidenceImpl extends _Evidence {
         const DeepCollectionEquality().hash(_certainty)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceImplCopyWith<_$EvidenceImpl> get copyWith =>
@@ -13405,8 +13965,11 @@ abstract class _Evidence extends Evidence {
   List<EvidenceStatistic>? get statistic;
   @override
   List<EvidenceCertainty>? get certainty;
+
+  /// Create a copy of Evidence
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceImplCopyWith<_$EvidenceImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -13433,8 +13996,12 @@ mixin _$EvidenceVariableDefinition {
   Reference? get intended => throw _privateConstructorUsedError;
   CodeableConcept? get directnessMatch => throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceVariableDefinition to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceVariableDefinition
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceVariableDefinitionCopyWith<EvidenceVariableDefinition>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -13476,6 +14043,8 @@ class _$EvidenceVariableDefinitionCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceVariableDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -13534,6 +14103,8 @@ class _$EvidenceVariableDefinitionCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceVariableDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -13546,6 +14117,8 @@ class _$EvidenceVariableDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get variableRole {
@@ -13554,6 +14127,8 @@ class _$EvidenceVariableDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get observed {
@@ -13566,6 +14141,8 @@ class _$EvidenceVariableDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get intended {
@@ -13578,6 +14155,8 @@ class _$EvidenceVariableDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get directnessMatch {
@@ -13634,6 +14213,8 @@ class __$$EvidenceVariableDefinitionImplCopyWithImpl<$Res>
       $Res Function(_$EvidenceVariableDefinitionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceVariableDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -13795,7 +14376,7 @@ class _$EvidenceVariableDefinitionImpl extends _EvidenceVariableDefinition {
                 other.directnessMatch == directnessMatch));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -13810,7 +14391,9 @@ class _$EvidenceVariableDefinitionImpl extends _EvidenceVariableDefinition {
       intended,
       directnessMatch);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceVariableDefinition
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceVariableDefinitionImplCopyWith<_$EvidenceVariableDefinitionImpl>
@@ -13866,8 +14449,11 @@ abstract class _EvidenceVariableDefinition extends EvidenceVariableDefinition {
   Reference? get intended;
   @override
   CodeableConcept? get directnessMatch;
+
+  /// Create a copy of EvidenceVariableDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceVariableDefinitionImplCopyWith<_$EvidenceVariableDefinitionImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -13903,8 +14489,12 @@ mixin _$EvidenceStatistic {
   List<EvidenceModelCharacteristic>? get modelCharacteristic =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceStatistic to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceStatistic
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceStatisticCopyWith<EvidenceStatistic> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -13952,6 +14542,8 @@ class _$EvidenceStatisticCopyWithImpl<$Res, $Val extends EvidenceStatistic>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceStatistic
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14040,6 +14632,8 @@ class _$EvidenceStatisticCopyWithImpl<$Res, $Val extends EvidenceStatistic>
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceStatistic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -14052,6 +14646,8 @@ class _$EvidenceStatisticCopyWithImpl<$Res, $Val extends EvidenceStatistic>
     });
   }
 
+  /// Create a copy of EvidenceStatistic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get statisticType {
@@ -14064,6 +14660,8 @@ class _$EvidenceStatisticCopyWithImpl<$Res, $Val extends EvidenceStatistic>
     });
   }
 
+  /// Create a copy of EvidenceStatistic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get category {
@@ -14076,6 +14674,8 @@ class _$EvidenceStatisticCopyWithImpl<$Res, $Val extends EvidenceStatistic>
     });
   }
 
+  /// Create a copy of EvidenceStatistic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get quantity {
@@ -14088,6 +14688,8 @@ class _$EvidenceStatisticCopyWithImpl<$Res, $Val extends EvidenceStatistic>
     });
   }
 
+  /// Create a copy of EvidenceStatistic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get numberOfEventsElement {
@@ -14100,6 +14702,8 @@ class _$EvidenceStatisticCopyWithImpl<$Res, $Val extends EvidenceStatistic>
     });
   }
 
+  /// Create a copy of EvidenceStatistic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get numberAffectedElement {
@@ -14112,6 +14716,8 @@ class _$EvidenceStatisticCopyWithImpl<$Res, $Val extends EvidenceStatistic>
     });
   }
 
+  /// Create a copy of EvidenceStatistic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $EvidenceSampleSizeCopyWith<$Res>? get sampleSize {
@@ -14175,6 +14781,8 @@ class __$$EvidenceStatisticImplCopyWithImpl<$Res>
       $Res Function(_$EvidenceStatisticImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceStatistic
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14416,7 +15024,7 @@ class _$EvidenceStatisticImpl extends _EvidenceStatistic {
                 .equals(other._modelCharacteristic, _modelCharacteristic));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -14437,7 +15045,9 @@ class _$EvidenceStatisticImpl extends _EvidenceStatistic {
       const DeepCollectionEquality().hash(_attributeEstimate),
       const DeepCollectionEquality().hash(_modelCharacteristic));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceStatistic
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceStatisticImplCopyWith<_$EvidenceStatisticImpl> get copyWith =>
@@ -14513,8 +15123,11 @@ abstract class _EvidenceStatistic extends EvidenceStatistic {
   List<EvidenceAttributeEstimate>? get attributeEstimate;
   @override
   List<EvidenceModelCharacteristic>? get modelCharacteristic;
+
+  /// Create a copy of EvidenceStatistic
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceStatisticImplCopyWith<_$EvidenceStatisticImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -14547,8 +15160,12 @@ mixin _$EvidenceSampleSize {
   @JsonKey(name: '_knownDataCount')
   Element? get knownDataCountElement => throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceSampleSize to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceSampleSize
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceSampleSizeCopyWith<EvidenceSampleSize> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -14590,6 +15207,8 @@ class _$EvidenceSampleSizeCopyWithImpl<$Res, $Val extends EvidenceSampleSize>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceSampleSize
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14658,6 +15277,8 @@ class _$EvidenceSampleSizeCopyWithImpl<$Res, $Val extends EvidenceSampleSize>
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceSampleSize
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -14670,6 +15291,8 @@ class _$EvidenceSampleSizeCopyWithImpl<$Res, $Val extends EvidenceSampleSize>
     });
   }
 
+  /// Create a copy of EvidenceSampleSize
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get numberOfStudiesElement {
@@ -14682,6 +15305,8 @@ class _$EvidenceSampleSizeCopyWithImpl<$Res, $Val extends EvidenceSampleSize>
     });
   }
 
+  /// Create a copy of EvidenceSampleSize
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get numberOfParticipantsElement {
@@ -14694,6 +15319,8 @@ class _$EvidenceSampleSizeCopyWithImpl<$Res, $Val extends EvidenceSampleSize>
     });
   }
 
+  /// Create a copy of EvidenceSampleSize
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get knownDataCountElement {
@@ -14748,6 +15375,8 @@ class __$$EvidenceSampleSizeImplCopyWithImpl<$Res>
       $Res Function(_$EvidenceSampleSizeImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceSampleSize
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14933,7 +15562,7 @@ class _$EvidenceSampleSizeImpl extends _EvidenceSampleSize {
                 other.knownDataCountElement == knownDataCountElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -14950,7 +15579,9 @@ class _$EvidenceSampleSizeImpl extends _EvidenceSampleSize {
       knownDataCount,
       knownDataCountElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceSampleSize
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceSampleSizeImplCopyWith<_$EvidenceSampleSizeImpl> get copyWith =>
@@ -15016,8 +15647,11 @@ abstract class _EvidenceSampleSize extends EvidenceSampleSize {
   @override
   @JsonKey(name: '_knownDataCount')
   Element? get knownDataCountElement;
+
+  /// Create a copy of EvidenceSampleSize
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceSampleSizeImplCopyWith<_$EvidenceSampleSizeImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -15048,8 +15682,12 @@ mixin _$EvidenceAttributeEstimate {
   List<EvidenceAttributeEstimate>? get attributeEstimate =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceAttributeEstimate to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceAttributeEstimate
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceAttributeEstimateCopyWith<EvidenceAttributeEstimate> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -15092,6 +15730,8 @@ class _$EvidenceAttributeEstimateCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceAttributeEstimate
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -15160,6 +15800,8 @@ class _$EvidenceAttributeEstimateCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceAttributeEstimate
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -15172,6 +15814,8 @@ class _$EvidenceAttributeEstimateCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceAttributeEstimate
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -15184,6 +15828,8 @@ class _$EvidenceAttributeEstimateCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceAttributeEstimate
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get quantity {
@@ -15196,6 +15842,8 @@ class _$EvidenceAttributeEstimateCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceAttributeEstimate
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get levelElement {
@@ -15208,6 +15856,8 @@ class _$EvidenceAttributeEstimateCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceAttributeEstimate
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get range {
@@ -15266,6 +15916,8 @@ class __$$EvidenceAttributeEstimateImplCopyWithImpl<$Res>
       $Res Function(_$EvidenceAttributeEstimateImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceAttributeEstimate
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -15453,7 +16105,7 @@ class _$EvidenceAttributeEstimateImpl extends _EvidenceAttributeEstimate {
                 .equals(other._attributeEstimate, _attributeEstimate));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -15470,7 +16122,9 @@ class _$EvidenceAttributeEstimateImpl extends _EvidenceAttributeEstimate {
       range,
       const DeepCollectionEquality().hash(_attributeEstimate));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceAttributeEstimate
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceAttributeEstimateImplCopyWith<_$EvidenceAttributeEstimateImpl>
@@ -15533,8 +16187,11 @@ abstract class _EvidenceAttributeEstimate extends EvidenceAttributeEstimate {
   Range? get range;
   @override
   List<EvidenceAttributeEstimate>? get attributeEstimate;
+
+  /// Create a copy of EvidenceAttributeEstimate
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceAttributeEstimateImplCopyWith<_$EvidenceAttributeEstimateImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -15558,8 +16215,12 @@ mixin _$EvidenceModelCharacteristic {
   List<EvidenceAttributeEstimate>? get attributeEstimate =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceModelCharacteristic to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceModelCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceModelCharacteristicCopyWith<EvidenceModelCharacteristic>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -15596,6 +16257,8 @@ class _$EvidenceModelCharacteristicCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceModelCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -15639,6 +16302,8 @@ class _$EvidenceModelCharacteristicCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceModelCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get code {
@@ -15647,6 +16312,8 @@ class _$EvidenceModelCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceModelCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get value {
@@ -15694,6 +16361,8 @@ class __$$EvidenceModelCharacteristicImplCopyWithImpl<$Res>
       $Res Function(_$EvidenceModelCharacteristicImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceModelCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -15831,7 +16500,7 @@ class _$EvidenceModelCharacteristicImpl extends _EvidenceModelCharacteristic {
                 .equals(other._attributeEstimate, _attributeEstimate));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -15843,7 +16512,9 @@ class _$EvidenceModelCharacteristicImpl extends _EvidenceModelCharacteristic {
       const DeepCollectionEquality().hash(_variable),
       const DeepCollectionEquality().hash(_attributeEstimate));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceModelCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceModelCharacteristicImplCopyWith<_$EvidenceModelCharacteristicImpl>
@@ -15890,8 +16561,11 @@ abstract class _EvidenceModelCharacteristic
   List<EvidenceVar>? get variable;
   @override
   List<EvidenceAttributeEstimate>? get attributeEstimate;
+
+  /// Create a copy of EvidenceModelCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceModelCharacteristicImplCopyWith<_$EvidenceModelCharacteristicImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -15917,8 +16591,12 @@ mixin _$EvidenceVar {
   List<Quantity>? get valueQuantity => throw _privateConstructorUsedError;
   List<Range>? get valueRange => throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceVar to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceVar
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceVarCopyWith<EvidenceVar> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -15954,6 +16632,8 @@ class _$EvidenceVarCopyWithImpl<$Res, $Val extends EvidenceVar>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceVar
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -16007,6 +16687,8 @@ class _$EvidenceVarCopyWithImpl<$Res, $Val extends EvidenceVar>
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceVar
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get variableDefinition {
@@ -16015,6 +16697,8 @@ class _$EvidenceVarCopyWithImpl<$Res, $Val extends EvidenceVar>
     });
   }
 
+  /// Create a copy of EvidenceVar
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get handlingElement {
@@ -16061,6 +16745,8 @@ class __$$EvidenceVarImplCopyWithImpl<$Res>
       _$EvidenceVarImpl _value, $Res Function(_$EvidenceVarImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceVar
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -16229,7 +16915,7 @@ class _$EvidenceVarImpl extends _EvidenceVar {
                 .equals(other._valueRange, _valueRange));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -16243,7 +16929,9 @@ class _$EvidenceVarImpl extends _EvidenceVar {
       const DeepCollectionEquality().hash(_valueQuantity),
       const DeepCollectionEquality().hash(_valueRange));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceVar
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceVarImplCopyWith<_$EvidenceVarImpl> get copyWith =>
@@ -16294,8 +16982,11 @@ abstract class _EvidenceVar extends EvidenceVar {
   List<Quantity>? get valueQuantity;
   @override
   List<Range>? get valueRange;
+
+  /// Create a copy of EvidenceVar
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceVarImplCopyWith<_$EvidenceVarImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -16324,8 +17015,12 @@ mixin _$EvidenceCertainty {
   List<EvidenceCertainty>? get subcomponent =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceCertainty to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceCertainty
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceCertaintyCopyWith<EvidenceCertainty> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -16365,6 +17060,8 @@ class _$EvidenceCertaintyCopyWithImpl<$Res, $Val extends EvidenceCertainty>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceCertainty
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -16428,6 +17125,8 @@ class _$EvidenceCertaintyCopyWithImpl<$Res, $Val extends EvidenceCertainty>
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceCertainty
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -16440,6 +17139,8 @@ class _$EvidenceCertaintyCopyWithImpl<$Res, $Val extends EvidenceCertainty>
     });
   }
 
+  /// Create a copy of EvidenceCertainty
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -16452,6 +17153,8 @@ class _$EvidenceCertaintyCopyWithImpl<$Res, $Val extends EvidenceCertainty>
     });
   }
 
+  /// Create a copy of EvidenceCertainty
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get rating {
@@ -16464,6 +17167,8 @@ class _$EvidenceCertaintyCopyWithImpl<$Res, $Val extends EvidenceCertainty>
     });
   }
 
+  /// Create a copy of EvidenceCertainty
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get raterElement {
@@ -16516,6 +17221,8 @@ class __$$EvidenceCertaintyImplCopyWithImpl<$Res>
       $Res Function(_$EvidenceCertaintyImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceCertainty
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -16692,7 +17399,7 @@ class _$EvidenceCertaintyImpl extends _EvidenceCertainty {
                 .equals(other._subcomponent, _subcomponent));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -16708,7 +17415,9 @@ class _$EvidenceCertaintyImpl extends _EvidenceCertainty {
       raterElement,
       const DeepCollectionEquality().hash(_subcomponent));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceCertainty
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceCertaintyImplCopyWith<_$EvidenceCertaintyImpl> get copyWith =>
@@ -16767,8 +17476,11 @@ abstract class _EvidenceCertainty extends EvidenceCertainty {
   Element? get raterElement;
   @override
   List<EvidenceCertainty>? get subcomponent;
+
+  /// Create a copy of EvidenceCertainty
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceCertaintyImplCopyWith<_$EvidenceCertaintyImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -16828,8 +17540,12 @@ mixin _$EvidenceReport {
   List<EvidenceReportSection>? get section =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceReport to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceReportCopyWith<EvidenceReport> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -16900,6 +17616,8 @@ class _$EvidenceReportCopyWithImpl<$Res, $Val extends EvidenceReport>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -17083,6 +17801,8 @@ class _$EvidenceReportCopyWithImpl<$Res, $Val extends EvidenceReport>
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -17095,6 +17815,8 @@ class _$EvidenceReportCopyWithImpl<$Res, $Val extends EvidenceReport>
     });
   }
 
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -17107,6 +17829,8 @@ class _$EvidenceReportCopyWithImpl<$Res, $Val extends EvidenceReport>
     });
   }
 
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -17119,6 +17843,8 @@ class _$EvidenceReportCopyWithImpl<$Res, $Val extends EvidenceReport>
     });
   }
 
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -17131,6 +17857,8 @@ class _$EvidenceReportCopyWithImpl<$Res, $Val extends EvidenceReport>
     });
   }
 
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -17143,6 +17871,8 @@ class _$EvidenceReportCopyWithImpl<$Res, $Val extends EvidenceReport>
     });
   }
 
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -17155,6 +17885,8 @@ class _$EvidenceReportCopyWithImpl<$Res, $Val extends EvidenceReport>
     });
   }
 
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get citeAsReference {
@@ -17167,6 +17899,8 @@ class _$EvidenceReportCopyWithImpl<$Res, $Val extends EvidenceReport>
     });
   }
 
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get citeAsMarkdownElement {
@@ -17179,6 +17913,8 @@ class _$EvidenceReportCopyWithImpl<$Res, $Val extends EvidenceReport>
     });
   }
 
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -17191,6 +17927,8 @@ class _$EvidenceReportCopyWithImpl<$Res, $Val extends EvidenceReport>
     });
   }
 
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $EvidenceReportSubjectCopyWith<$Res> get subject {
@@ -17199,6 +17937,8 @@ class _$EvidenceReportCopyWithImpl<$Res, $Val extends EvidenceReport>
     });
   }
 
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get publisherElement {
@@ -17289,6 +18029,8 @@ class __$$EvidenceReportImplCopyWithImpl<$Res>
       _$EvidenceReportImpl _value, $Res Function(_$EvidenceReportImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -17801,7 +18543,7 @@ class _$EvidenceReportImpl extends _EvidenceReport {
             const DeepCollectionEquality().equals(other._section, _section));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -17842,7 +18584,9 @@ class _$EvidenceReportImpl extends _EvidenceReport {
         const DeepCollectionEquality().hash(_section)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceReportImplCopyWith<_$EvidenceReportImpl> get copyWith =>
@@ -17978,8 +18722,11 @@ abstract class _EvidenceReport extends EvidenceReport {
   List<EvidenceReportRelatesTo>? get relatesTo;
   @override
   List<EvidenceReportSection>? get section;
+
+  /// Create a copy of EvidenceReport
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceReportImplCopyWith<_$EvidenceReportImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -18001,8 +18748,12 @@ mixin _$EvidenceReportSubject {
       throw _privateConstructorUsedError;
   List<Annotation>? get note => throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceReportSubject to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceReportSubject
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceReportSubjectCopyWith<EvidenceReportSubject> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -18032,6 +18783,8 @@ class _$EvidenceReportSubjectCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceReportSubject
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18092,6 +18845,8 @@ class __$$EvidenceReportSubjectImplCopyWithImpl<$Res>
       $Res Function(_$EvidenceReportSubjectImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceReportSubject
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18209,7 +18964,7 @@ class _$EvidenceReportSubjectImpl extends _EvidenceReportSubject {
             const DeepCollectionEquality().equals(other._note, _note));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -18219,7 +18974,9 @@ class _$EvidenceReportSubjectImpl extends _EvidenceReportSubject {
       const DeepCollectionEquality().hash(_characteristic),
       const DeepCollectionEquality().hash(_note));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceReportSubject
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceReportSubjectImplCopyWith<_$EvidenceReportSubjectImpl>
@@ -18258,8 +19015,11 @@ abstract class _EvidenceReportSubject extends EvidenceReportSubject {
   List<EvidenceReportCharacteristic>? get characteristic;
   @override
   List<Annotation>? get note;
+
+  /// Create a copy of EvidenceReportSubject
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceReportSubjectImplCopyWith<_$EvidenceReportSubjectImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -18291,8 +19051,12 @@ mixin _$EvidenceReportCharacteristic {
   Element? get excludeElement => throw _privateConstructorUsedError;
   Period? get period => throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceReportCharacteristic to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceReportCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceReportCharacteristicCopyWith<EvidenceReportCharacteristic>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -18341,6 +19105,8 @@ class _$EvidenceReportCharacteristicCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceReportCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18414,6 +19180,8 @@ class _$EvidenceReportCharacteristicCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceReportCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get code {
@@ -18422,6 +19190,8 @@ class _$EvidenceReportCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get valueReference {
@@ -18434,6 +19204,8 @@ class _$EvidenceReportCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get valueCodeableConcept {
@@ -18447,6 +19219,8 @@ class _$EvidenceReportCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueBooleanElement {
@@ -18459,6 +19233,8 @@ class _$EvidenceReportCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get valueQuantity {
@@ -18471,6 +19247,8 @@ class _$EvidenceReportCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get valueRange {
@@ -18483,6 +19261,8 @@ class _$EvidenceReportCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get excludeElement {
@@ -18495,6 +19275,8 @@ class _$EvidenceReportCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get period {
@@ -18560,6 +19342,8 @@ class __$$EvidenceReportCharacteristicImplCopyWithImpl<$Res>
       $Res Function(_$EvidenceReportCharacteristicImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceReportCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18741,7 +19525,7 @@ class _$EvidenceReportCharacteristicImpl extends _EvidenceReportCharacteristic {
             (identical(other.period, period) || other.period == period));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -18759,7 +19543,9 @@ class _$EvidenceReportCharacteristicImpl extends _EvidenceReportCharacteristic {
       excludeElement,
       period);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceReportCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceReportCharacteristicImplCopyWith<
@@ -18826,8 +19612,11 @@ abstract class _EvidenceReportCharacteristic
   Element? get excludeElement;
   @override
   Period? get period;
+
+  /// Create a copy of EvidenceReportCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceReportCharacteristicImplCopyWith<
           _$EvidenceReportCharacteristicImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -18852,8 +19641,12 @@ mixin _$EvidenceReportRelatesTo {
   Identifier? get targetIdentifier => throw _privateConstructorUsedError;
   Reference? get targetReference => throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceReportRelatesTo to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceReportRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceReportRelatesToCopyWith<EvidenceReportRelatesTo> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -18889,6 +19682,8 @@ class _$EvidenceReportRelatesToCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceReportRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18932,6 +19727,8 @@ class _$EvidenceReportRelatesToCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceReportRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get codeElement {
@@ -18944,6 +19741,8 @@ class _$EvidenceReportRelatesToCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get targetIdentifier {
@@ -18956,6 +19755,8 @@ class _$EvidenceReportRelatesToCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get targetReference {
@@ -19005,6 +19806,8 @@ class __$$EvidenceReportRelatesToImplCopyWithImpl<$Res>
       $Res Function(_$EvidenceReportRelatesToImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceReportRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -19126,7 +19929,7 @@ class _$EvidenceReportRelatesToImpl extends _EvidenceReportRelatesTo {
                 other.targetReference == targetReference));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -19138,7 +19941,9 @@ class _$EvidenceReportRelatesToImpl extends _EvidenceReportRelatesTo {
       targetIdentifier,
       targetReference);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceReportRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceReportRelatesToImplCopyWith<_$EvidenceReportRelatesToImpl>
@@ -19184,8 +19989,11 @@ abstract class _EvidenceReportRelatesTo extends EvidenceReportRelatesTo {
   Identifier? get targetIdentifier;
   @override
   Reference? get targetReference;
+
+  /// Create a copy of EvidenceReportRelatesTo
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceReportRelatesToImplCopyWith<_$EvidenceReportRelatesToImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -19222,8 +20030,12 @@ mixin _$EvidenceReportSection {
   List<EvidenceReportSection>? get section =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceReportSection to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceReportSection
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceReportSectionCopyWith<EvidenceReportSection> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -19273,6 +20085,8 @@ class _$EvidenceReportSectionCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceReportSection
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -19366,6 +20180,8 @@ class _$EvidenceReportSectionCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceReportSection
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get titleElement {
@@ -19378,6 +20194,8 @@ class _$EvidenceReportSectionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportSection
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get focus {
@@ -19390,6 +20208,8 @@ class _$EvidenceReportSectionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportSection
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get focusReference {
@@ -19402,6 +20222,8 @@ class _$EvidenceReportSectionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportSection
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -19414,6 +20236,8 @@ class _$EvidenceReportSectionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportSection
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get modeElement {
@@ -19426,6 +20250,8 @@ class _$EvidenceReportSectionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportSection
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get orderedBy {
@@ -19438,6 +20264,8 @@ class _$EvidenceReportSectionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceReportSection
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get emptyReason {
@@ -19504,6 +20332,8 @@ class __$$EvidenceReportSectionImplCopyWithImpl<$Res>
       $Res Function(_$EvidenceReportSectionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceReportSection
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -19765,7 +20595,7 @@ class _$EvidenceReportSectionImpl extends _EvidenceReportSection {
             const DeepCollectionEquality().equals(other._section, _section));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -19787,7 +20617,9 @@ class _$EvidenceReportSectionImpl extends _EvidenceReportSection {
       emptyReason,
       const DeepCollectionEquality().hash(_section));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceReportSection
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceReportSectionImplCopyWith<_$EvidenceReportSectionImpl>
@@ -19865,8 +20697,11 @@ abstract class _EvidenceReportSection extends EvidenceReportSection {
   CodeableConcept? get emptyReason;
   @override
   List<EvidenceReportSection>? get section;
+
+  /// Create a copy of EvidenceReportSection
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceReportSectionImplCopyWith<_$EvidenceReportSectionImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -19951,8 +20786,12 @@ mixin _$EvidenceVariable {
   List<EvidenceVariableCategory>? get category =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceVariable to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceVariableCopyWith<EvidenceVariable> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -20045,6 +20884,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -20299,6 +21140,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -20311,6 +21154,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -20323,6 +21168,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -20335,6 +21182,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -20347,6 +21196,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -20359,6 +21210,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get versionElement {
@@ -20371,6 +21224,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -20383,6 +21238,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get titleElement {
@@ -20395,6 +21252,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get shortTitleElement {
@@ -20407,6 +21266,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get subtitleElement {
@@ -20419,6 +21280,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -20431,6 +21294,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dateElement {
@@ -20443,6 +21308,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -20455,6 +21322,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get publisherElement {
@@ -20467,6 +21336,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get actualElement {
@@ -20479,6 +21350,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get characteristicCombinationElement {
@@ -20493,6 +21366,8 @@ class _$EvidenceVariableCopyWithImpl<$Res, $Val extends EvidenceVariable>
     });
   }
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get handlingElement {
@@ -20611,6 +21486,8 @@ class __$$EvidenceVariableImplCopyWithImpl<$Res>
       $Res Function(_$EvidenceVariableImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -21263,7 +22140,7 @@ class _$EvidenceVariableImpl extends _EvidenceVariable {
             const DeepCollectionEquality().equals(other._category, _category));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -21318,7 +22195,9 @@ class _$EvidenceVariableImpl extends _EvidenceVariable {
         const DeepCollectionEquality().hash(_category)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceVariableImplCopyWith<_$EvidenceVariableImpl> get copyWith =>
@@ -21508,8 +22387,11 @@ abstract class _EvidenceVariable extends EvidenceVariable {
   Element? get handlingElement;
   @override
   List<EvidenceVariableCategory>? get category;
+
+  /// Create a copy of EvidenceVariable
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceVariableImplCopyWith<_$EvidenceVariableImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -21547,8 +22429,12 @@ mixin _$EvidenceVariableCharacteristic {
   @JsonKey(name: '_groupMeasure')
   Element? get groupMeasureElement => throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceVariableCharacteristic to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceVariableCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceVariableCharacteristicCopyWith<EvidenceVariableCharacteristic>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -21600,6 +22486,8 @@ class _$EvidenceVariableCharacteristicCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceVariableCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -21683,6 +22571,8 @@ class _$EvidenceVariableCharacteristicCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceVariableCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -21695,6 +22585,8 @@ class _$EvidenceVariableCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get definitionReference {
@@ -21707,6 +22599,8 @@ class _$EvidenceVariableCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get definitionCanonicalElement {
@@ -21719,6 +22613,8 @@ class _$EvidenceVariableCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get definitionCodeableConcept {
@@ -21732,6 +22628,8 @@ class _$EvidenceVariableCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirExpressionCopyWith<$Res>? get definitionExpression {
@@ -21744,6 +22642,8 @@ class _$EvidenceVariableCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get excludeElement {
@@ -21756,6 +22656,8 @@ class _$EvidenceVariableCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $EvidenceVariableTimeFromStartCopyWith<$Res>? get timeFromStart {
@@ -21769,6 +22671,8 @@ class _$EvidenceVariableCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get groupMeasureElement {
@@ -21837,6 +22741,8 @@ class __$$EvidenceVariableCharacteristicImplCopyWithImpl<$Res>
       $Res Function(_$EvidenceVariableCharacteristicImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceVariableCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -22046,7 +22952,7 @@ class _$EvidenceVariableCharacteristicImpl
                 other.groupMeasureElement == groupMeasureElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -22066,7 +22972,9 @@ class _$EvidenceVariableCharacteristicImpl
       groupMeasure,
       groupMeasureElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceVariableCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceVariableCharacteristicImplCopyWith<
@@ -22143,8 +23051,11 @@ abstract class _EvidenceVariableCharacteristic
   @override
   @JsonKey(name: '_groupMeasure')
   Element? get groupMeasureElement;
+
+  /// Create a copy of EvidenceVariableCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceVariableCharacteristicImplCopyWith<
           _$EvidenceVariableCharacteristicImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -22170,8 +23081,12 @@ mixin _$EvidenceVariableTimeFromStart {
   Range? get range => throw _privateConstructorUsedError;
   List<Annotation>? get note => throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceVariableTimeFromStart to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceVariableTimeFromStart
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceVariableTimeFromStartCopyWith<EvidenceVariableTimeFromStart>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -22210,6 +23125,8 @@ class _$EvidenceVariableTimeFromStartCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceVariableTimeFromStart
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -22258,6 +23175,8 @@ class _$EvidenceVariableTimeFromStartCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceVariableTimeFromStart
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -22270,6 +23189,8 @@ class _$EvidenceVariableTimeFromStartCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableTimeFromStart
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get quantity {
@@ -22282,6 +23203,8 @@ class _$EvidenceVariableTimeFromStartCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableTimeFromStart
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get range {
@@ -22332,6 +23255,8 @@ class __$$EvidenceVariableTimeFromStartImplCopyWithImpl<$Res>
       $Res Function(_$EvidenceVariableTimeFromStartImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceVariableTimeFromStart
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -22472,7 +23397,7 @@ class _$EvidenceVariableTimeFromStartImpl
             const DeepCollectionEquality().equals(other._note, _note));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -22485,7 +23410,9 @@ class _$EvidenceVariableTimeFromStartImpl
       range,
       const DeepCollectionEquality().hash(_note));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceVariableTimeFromStart
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceVariableTimeFromStartImplCopyWith<
@@ -22536,8 +23463,11 @@ abstract class _EvidenceVariableTimeFromStart
   Range? get range;
   @override
   List<Annotation>? get note;
+
+  /// Create a copy of EvidenceVariableTimeFromStart
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceVariableTimeFromStartImplCopyWith<
           _$EvidenceVariableTimeFromStartImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -22564,8 +23494,12 @@ mixin _$EvidenceVariableCategory {
   Quantity? get valueQuantity => throw _privateConstructorUsedError;
   Range? get valueRange => throw _privateConstructorUsedError;
 
+  /// Serializes this EvidenceVariableCategory to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of EvidenceVariableCategory
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $EvidenceVariableCategoryCopyWith<EvidenceVariableCategory> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -22603,6 +23537,8 @@ class _$EvidenceVariableCategoryCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of EvidenceVariableCategory
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -22651,6 +23587,8 @@ class _$EvidenceVariableCategoryCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of EvidenceVariableCategory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -22663,6 +23601,8 @@ class _$EvidenceVariableCategoryCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableCategory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get valueCodeableConcept {
@@ -22676,6 +23616,8 @@ class _$EvidenceVariableCategoryCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableCategory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get valueQuantity {
@@ -22688,6 +23630,8 @@ class _$EvidenceVariableCategoryCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of EvidenceVariableCategory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get valueRange {
@@ -22740,6 +23684,8 @@ class __$$EvidenceVariableCategoryImplCopyWithImpl<$Res>
       $Res Function(_$EvidenceVariableCategoryImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of EvidenceVariableCategory
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -22871,7 +23817,7 @@ class _$EvidenceVariableCategoryImpl extends _EvidenceVariableCategory {
                 other.valueRange == valueRange));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -22884,7 +23830,9 @@ class _$EvidenceVariableCategoryImpl extends _EvidenceVariableCategory {
       valueQuantity,
       valueRange);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of EvidenceVariableCategory
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$EvidenceVariableCategoryImplCopyWith<_$EvidenceVariableCategoryImpl>
@@ -22933,8 +23881,11 @@ abstract class _EvidenceVariableCategory extends EvidenceVariableCategory {
   Quantity? get valueQuantity;
   @override
   Range? get valueRange;
+
+  /// Create a copy of EvidenceVariableCategory
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$EvidenceVariableCategoryImplCopyWith<_$EvidenceVariableCategoryImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -23037,8 +23988,12 @@ mixin _$ResearchDefinition {
   Reference? get exposureAlternative => throw _privateConstructorUsedError;
   Reference? get outcome => throw _privateConstructorUsedError;
 
+  /// Serializes this ResearchDefinition to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ResearchDefinitionCopyWith<ResearchDefinition> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -23155,6 +24110,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -23483,6 +24440,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     ) as $Val);
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -23495,6 +24454,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -23507,6 +24468,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -23519,6 +24482,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -23531,6 +24496,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -23543,6 +24510,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get versionElement {
@@ -23555,6 +24524,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -23567,6 +24538,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get titleElement {
@@ -23579,6 +24552,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get shortTitleElement {
@@ -23591,6 +24566,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get subtitleElement {
@@ -23603,6 +24580,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -23615,6 +24594,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get experimentalElement {
@@ -23627,6 +24608,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get subjectCodeableConcept {
@@ -23640,6 +24623,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get subjectReference {
@@ -23652,6 +24637,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dateElement {
@@ -23664,6 +24651,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get publisherElement {
@@ -23676,6 +24665,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -23688,6 +24679,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get purposeElement {
@@ -23700,6 +24693,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get usageElement {
@@ -23712,6 +24707,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get copyrightElement {
@@ -23724,6 +24721,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get approvalDateElement {
@@ -23736,6 +24735,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get lastReviewDateElement {
@@ -23748,6 +24749,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get effectivePeriod {
@@ -23760,6 +24763,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get population {
@@ -23768,6 +24773,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get exposure {
@@ -23780,6 +24787,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get exposureAlternative {
@@ -23792,6 +24801,8 @@ class _$ResearchDefinitionCopyWithImpl<$Res, $Val extends ResearchDefinition>
     });
   }
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get outcome {
@@ -23944,6 +24955,8 @@ class __$$ResearchDefinitionImplCopyWithImpl<$Res>
       $Res Function(_$ResearchDefinitionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -24764,7 +25777,7 @@ class _$ResearchDefinitionImpl extends _ResearchDefinition {
             (identical(other.outcome, outcome) || other.outcome == outcome));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -24834,7 +25847,9 @@ class _$ResearchDefinitionImpl extends _ResearchDefinition {
         outcome
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ResearchDefinitionImplCopyWith<_$ResearchDefinitionImpl> get copyWith =>
@@ -25073,8 +26088,11 @@ abstract class _ResearchDefinition extends ResearchDefinition {
   Reference? get exposureAlternative;
   @override
   Reference? get outcome;
+
+  /// Create a copy of ResearchDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ResearchDefinitionImplCopyWith<_$ResearchDefinitionImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -25182,8 +26200,12 @@ mixin _$ResearchElementDefinition {
   List<ResearchElementDefinitionCharacteristic> get characteristic =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this ResearchElementDefinition to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ResearchElementDefinitionCopyWith<ResearchElementDefinition> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -25300,6 +26322,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -25633,6 +26657,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -25645,6 +26671,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -25657,6 +26685,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -25669,6 +26699,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -25681,6 +26713,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -25693,6 +26727,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get versionElement {
@@ -25705,6 +26741,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -25717,6 +26755,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get titleElement {
@@ -25729,6 +26769,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get shortTitleElement {
@@ -25741,6 +26783,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get subtitleElement {
@@ -25753,6 +26797,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -25765,6 +26811,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get experimentalElement {
@@ -25777,6 +26825,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get subjectCodeableConcept {
@@ -25790,6 +26840,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get subjectReference {
@@ -25802,6 +26854,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dateElement {
@@ -25814,6 +26868,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get publisherElement {
@@ -25826,6 +26882,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -25838,6 +26896,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get purposeElement {
@@ -25850,6 +26910,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get usageElement {
@@ -25862,6 +26924,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get copyrightElement {
@@ -25874,6 +26938,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get approvalDateElement {
@@ -25886,6 +26952,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get lastReviewDateElement {
@@ -25898,6 +26966,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get effectivePeriod {
@@ -25910,6 +26980,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get typeElement {
@@ -25922,6 +26994,8 @@ class _$ResearchElementDefinitionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get variableTypeElement {
@@ -26074,6 +27148,8 @@ class __$$ResearchElementDefinitionImplCopyWithImpl<$Res>
       $Res Function(_$ResearchElementDefinitionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -26912,7 +27988,7 @@ class _$ResearchElementDefinitionImpl extends _ResearchElementDefinition {
             const DeepCollectionEquality().equals(other._characteristic, _characteristic));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -26983,7 +28059,9 @@ class _$ResearchElementDefinitionImpl extends _ResearchElementDefinition {
         const DeepCollectionEquality().hash(_characteristic)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ResearchElementDefinitionImplCopyWith<_$ResearchElementDefinitionImpl>
@@ -27228,8 +28306,11 @@ abstract class _ResearchElementDefinition extends ResearchElementDefinition {
   Element? get variableTypeElement;
   @override
   List<ResearchElementDefinitionCharacteristic> get characteristic;
+
+  /// Create a copy of ResearchElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ResearchElementDefinitionImplCopyWith<_$ResearchElementDefinitionImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -27304,8 +28385,12 @@ mixin _$ResearchElementDefinitionCharacteristic {
   Element? get participantEffectiveGroupMeasureElement =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this ResearchElementDefinitionCharacteristic to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ResearchElementDefinitionCharacteristicCopyWith<
           ResearchElementDefinitionCharacteristic>
       get copyWith => throw _privateConstructorUsedError;
@@ -27394,6 +28479,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -27570,6 +28657,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get definitionCodeableConcept {
@@ -27583,6 +28672,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get definitionCanonicalElement {
@@ -27595,6 +28686,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirExpressionCopyWith<$Res>? get definitionExpression {
@@ -27607,6 +28700,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DataRequirementCopyWith<$Res>? get definitionDataRequirement {
@@ -27620,6 +28715,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get excludeElement {
@@ -27632,6 +28729,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get unitOfMeasure {
@@ -27644,6 +28743,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get studyEffectiveDescriptionElement {
@@ -27658,6 +28759,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get studyEffectiveDateTimeElement {
@@ -27672,6 +28775,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get studyEffectivePeriod {
@@ -27684,6 +28789,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirDurationCopyWith<$Res>? get studyEffectiveDuration {
@@ -27696,6 +28803,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get studyEffectiveTiming {
@@ -27708,6 +28817,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirDurationCopyWith<$Res>? get studyEffectiveTimeFromStart {
@@ -27721,6 +28832,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get studyEffectiveGroupMeasureElement {
@@ -27735,6 +28848,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get participantEffectiveDescriptionElement {
@@ -27749,6 +28864,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get participantEffectiveDateTimeElement {
@@ -27763,6 +28880,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get participantEffectivePeriod {
@@ -27775,6 +28894,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirDurationCopyWith<$Res>? get participantEffectiveDuration {
@@ -27789,6 +28910,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get participantEffectiveTiming {
@@ -27801,6 +28924,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirDurationCopyWith<$Res>? get participantEffectiveTimeFromStart {
@@ -27815,6 +28940,8 @@ class _$ResearchElementDefinitionCharacteristicCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get participantEffectiveGroupMeasureElement {
@@ -27932,6 +29059,8 @@ class __$$ResearchElementDefinitionCharacteristicImplCopyWithImpl<$Res>
       $Res Function(_$ResearchElementDefinitionCharacteristicImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -28330,7 +29459,7 @@ class _$ResearchElementDefinitionCharacteristicImpl
             (identical(other.participantEffectiveGroupMeasureElement, participantEffectiveGroupMeasureElement) || other.participantEffectiveGroupMeasureElement == participantEffectiveGroupMeasureElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -28368,7 +29497,9 @@ class _$ResearchElementDefinitionCharacteristicImpl
         participantEffectiveGroupMeasureElement
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ResearchElementDefinitionCharacteristicImplCopyWith<
@@ -28508,8 +29639,11 @@ abstract class _ResearchElementDefinitionCharacteristic
   @override
   @JsonKey(name: '_participantEffectiveGroupMeasure')
   Element? get participantEffectiveGroupMeasureElement;
+
+  /// Create a copy of ResearchElementDefinitionCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ResearchElementDefinitionCharacteristicImplCopyWith<
           _$ResearchElementDefinitionCharacteristicImpl>
       get copyWith => throw _privateConstructorUsedError;

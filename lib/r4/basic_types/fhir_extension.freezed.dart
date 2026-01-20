@@ -332,8 +332,12 @@ mixin _$FhirExtension {
   ///  the data types (see [Extensibility](extensibility.html) for a list).
   Dosage? get valueDosage => throw _privateConstructorUsedError;
 
+  /// Serializes this FhirExtension to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $FhirExtensionCopyWith<FhirExtension> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -484,6 +488,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -862,6 +868,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     ) as $Val);
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -874,6 +882,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueBase64BinaryElement {
@@ -886,6 +896,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueBooleanElement {
@@ -898,6 +910,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueCanonicalElement {
@@ -910,6 +924,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueCodeElement {
@@ -922,6 +938,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueDateElement {
@@ -934,6 +952,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueDateTimeElement {
@@ -946,6 +966,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueDecimalElement {
@@ -958,6 +980,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueIdElement {
@@ -970,6 +994,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueInstantElement {
@@ -982,6 +1008,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueIntegerElement {
@@ -994,6 +1022,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueMarkdownElement {
@@ -1006,6 +1036,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueOidElement {
@@ -1018,6 +1050,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valuePositiveIntElement {
@@ -1030,6 +1064,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueStringElement {
@@ -1042,6 +1078,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueTimeElement {
@@ -1054,6 +1092,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueUnsignedIntElement {
@@ -1066,6 +1106,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueUriElement {
@@ -1078,6 +1120,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueUrlElement {
@@ -1090,6 +1134,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueUuidElement {
@@ -1102,6 +1148,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AddressCopyWith<$Res>? get valueAddress {
@@ -1114,6 +1162,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AgeCopyWith<$Res>? get valueAge {
@@ -1126,6 +1176,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AnnotationCopyWith<$Res>? get valueAnnotation {
@@ -1138,6 +1190,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AttachmentCopyWith<$Res>? get valueAttachment {
@@ -1150,6 +1204,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get valueCodeableConcept {
@@ -1163,6 +1219,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableReferenceCopyWith<$Res>? get valueCodeableReference {
@@ -1176,6 +1234,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodingCopyWith<$Res>? get valueCoding {
@@ -1188,6 +1248,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContactPointCopyWith<$Res>? get valueContactPoint {
@@ -1200,6 +1262,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CountCopyWith<$Res>? get valueCount {
@@ -1212,6 +1276,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DistanceCopyWith<$Res>? get valueDistance {
@@ -1224,6 +1290,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirDurationCopyWith<$Res>? get valueDuration {
@@ -1236,6 +1304,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $HumanNameCopyWith<$Res>? get valueHumanName {
@@ -1248,6 +1318,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get valueIdentifier {
@@ -1260,6 +1332,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $MoneyCopyWith<$Res>? get valueMoney {
@@ -1272,6 +1346,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get valuePeriod {
@@ -1284,6 +1360,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get valueQuantity {
@@ -1296,6 +1374,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get valueRange {
@@ -1308,6 +1388,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioCopyWith<$Res>? get valueRatio {
@@ -1320,6 +1402,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioRangeCopyWith<$Res>? get valueRatioRange {
@@ -1332,6 +1416,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get valueReference {
@@ -1344,6 +1430,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SampledDataCopyWith<$Res>? get valueSampledData {
@@ -1356,6 +1444,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SignatureCopyWith<$Res>? get valueSignature {
@@ -1368,6 +1458,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get valueTiming {
@@ -1380,6 +1472,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContactDetailCopyWith<$Res>? get valueContactDetail {
@@ -1392,6 +1486,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContributorCopyWith<$Res>? get valueContributor {
@@ -1404,6 +1500,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DataRequirementCopyWith<$Res>? get valueDataRequirement {
@@ -1417,6 +1515,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirExpressionCopyWith<$Res>? get valueExpression {
@@ -1429,6 +1529,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ParameterDefinitionCopyWith<$Res>? get valueParameterDefinition {
@@ -1442,6 +1544,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RelatedArtifactCopyWith<$Res>? get valueRelatedArtifact {
@@ -1455,6 +1559,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TriggerDefinitionCopyWith<$Res>? get valueTriggerDefinition {
@@ -1468,6 +1574,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $UsageContextCopyWith<$Res>? get valueUsageContext {
@@ -1480,6 +1588,8 @@ class _$FhirExtensionCopyWithImpl<$Res, $Val extends FhirExtension>
     });
   }
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DosageCopyWith<$Res>? get valueDosage {
@@ -1691,6 +1801,8 @@ class __$$FhirExtensionImplCopyWithImpl<$Res>
       _$FhirExtensionImpl _value, $Res Function(_$FhirExtensionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2666,7 +2778,7 @@ class _$FhirExtensionImpl extends _FhirExtension {
             (identical(other.valueDosage, valueDosage) || other.valueDosage == valueDosage));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -2746,7 +2858,9 @@ class _$FhirExtensionImpl extends _FhirExtension {
         valueDosage
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$FhirExtensionImplCopyWith<_$FhirExtensionImpl> get copyWith =>
@@ -2844,13 +2958,11 @@ abstract class _FhirExtension extends FhirExtension {
   factory _FhirExtension.fromJson(Map<String, dynamic> json) =
       _$FhirExtensionImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -2858,374 +2970,378 @@ abstract class _FhirExtension extends FhirExtension {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [url] Source of the definition for the extension code - a logical name or
   ///  a URL.
-  FhirUri? get url;
   @override
+  FhirUri? get url;
 
   /// [urlElement] Extensions for url
+  @override
   @JsonKey(name: '_url')
   Element? get urlElement;
-  @override
 
   /// [valueBase64Binary] Value of extension - must be one of a constrained set
   ///  of the data types (see [Extensibility](extensibility.html) for a list).
-  FhirBase64Binary? get valueBase64Binary;
   @override
+  FhirBase64Binary? get valueBase64Binary;
 
   /// [valueBase64BinaryElement] Extensions for valueBase64Binary
+  @override
   @JsonKey(name: '_valueBase64Binary')
   Element? get valueBase64BinaryElement;
-  @override
 
   /// [valueBoolean] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  FhirBoolean? get valueBoolean;
   @override
+  FhirBoolean? get valueBoolean;
 
   /// [valueBooleanElement] Extensions for valueBoolean
+  @override
   @JsonKey(name: '_valueBoolean')
   Element? get valueBooleanElement;
-  @override
 
   /// [valueCanonical] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  FhirCanonical? get valueCanonical;
   @override
+  FhirCanonical? get valueCanonical;
 
   /// [valueCanonicalElement] Extensions for valueCanonical
+  @override
   @JsonKey(name: '_valueCanonical')
   Element? get valueCanonicalElement;
-  @override
 
   /// [valueCode] Value of extension - must be one of a constrained set of the
   ///  data types (see [Extensibility](extensibility.html) for a list).
-  FhirCode? get valueCode;
   @override
+  FhirCode? get valueCode;
 
   /// [valueCodeElement] Extensions for valueCode
+  @override
   @JsonKey(name: '_valueCode')
   Element? get valueCodeElement;
-  @override
 
   /// [valueDate] Value of extension - must be one of a constrained set of the
   ///  data types (see [Extensibility](extensibility.html) for a list).
-  FhirDate? get valueDate;
   @override
+  FhirDate? get valueDate;
 
   /// [valueDateElement] Extensions for valueDate
+  @override
   @JsonKey(name: '_valueDate')
   Element? get valueDateElement;
-  @override
 
   /// [valueDateTime] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  FhirDateTime? get valueDateTime;
   @override
+  FhirDateTime? get valueDateTime;
 
   /// [valueDateTimeElement] Extensions for valueDateTime
+  @override
   @JsonKey(name: '_valueDateTime')
   Element? get valueDateTimeElement;
-  @override
 
   /// [valueDecimal] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  FhirDecimal? get valueDecimal;
   @override
+  FhirDecimal? get valueDecimal;
 
   /// [valueDecimalElement] Extensions for valueDecimal
+  @override
   @JsonKey(name: '_valueDecimal')
   Element? get valueDecimalElement;
-  @override
 
   /// [valueId] Value of extension - must be one of a constrained set of the
   ///  data types (see [Extensibility](extensibility.html) for a list).
-  FhirId? get valueId;
   @override
+  FhirId? get valueId;
 
   /// [valueIdElement] Extensions for valueId
+  @override
   @JsonKey(name: '_valueId')
   Element? get valueIdElement;
-  @override
 
   /// [valueInstant] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  FhirInstant? get valueInstant;
   @override
+  FhirInstant? get valueInstant;
 
   /// [valueInstantElement] Extensions for valueInstant
+  @override
   @JsonKey(name: '_valueInstant')
   Element? get valueInstantElement;
-  @override
 
   /// [valueInteger] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  FhirInteger? get valueInteger;
   @override
+  FhirInteger? get valueInteger;
 
   /// [valueIntegerElement] Extensions for valueInteger
+  @override
   @JsonKey(name: '_valueInteger')
   Element? get valueIntegerElement;
-  @override
 
   /// [valueMarkdown] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  FhirMarkdown? get valueMarkdown;
   @override
+  FhirMarkdown? get valueMarkdown;
 
   /// [valueMarkdownElement] Extensions for valueMarkdown
+  @override
   @JsonKey(name: '_valueMarkdown')
   Element? get valueMarkdownElement;
-  @override
 
   /// [valueOid] Value of extension - must be one of a constrained set of the
   ///  data types (see [Extensibility](extensibility.html) for a list).
-  FhirOid? get valueOid;
   @override
+  FhirOid? get valueOid;
 
   /// [valueOidElement] Extensions for valueOid
+  @override
   @JsonKey(name: '_valueOid')
   Element? get valueOidElement;
-  @override
 
   /// [valuePositiveInt] Value of extension - must be one of a constrained set
   ///  of the data types (see [Extensibility](extensibility.html) for a list).
-  FhirPositiveInt? get valuePositiveInt;
   @override
+  FhirPositiveInt? get valuePositiveInt;
 
   /// [valuePositiveIntElement] Extensions for valuePositiveInt
+  @override
   @JsonKey(name: '_valuePositiveInt')
   Element? get valuePositiveIntElement;
-  @override
 
   /// [valueString] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  String? get valueString;
   @override
+  String? get valueString;
 
   /// [valueStringElement] Extensions for valueString
+  @override
   @JsonKey(name: '_valueString')
   Element? get valueStringElement;
-  @override
 
   /// [valueTime] Value of extension - must be one of a constrained set of the
   ///  data types (see [Extensibility](extensibility.html) for a list).
-  FhirTime? get valueTime;
   @override
+  FhirTime? get valueTime;
 
   /// [valueTimeElement] Extensions for valueTime
+  @override
   @JsonKey(name: '_valueTime')
   Element? get valueTimeElement;
-  @override
 
   /// [valueUnsignedInt] Value of extension - must be one of a constrained set
   ///  of the data types (see [Extensibility](extensibility.html) for a list).
-  FhirUnsignedInt? get valueUnsignedInt;
   @override
+  FhirUnsignedInt? get valueUnsignedInt;
 
   /// [valueUnsignedIntElement] Extensions for valueUnsignedInt
+  @override
   @JsonKey(name: '_valueUnsignedInt')
   Element? get valueUnsignedIntElement;
-  @override
 
   /// [valueUri] Value of extension - must be one of a constrained set of the
   ///  data types (see [Extensibility](extensibility.html) for a list).
-  FhirUri? get valueUri;
   @override
+  FhirUri? get valueUri;
 
   /// [valueUriElement] Extensions for valueUri
+  @override
   @JsonKey(name: '_valueUri')
   Element? get valueUriElement;
-  @override
 
   /// [valueUrl] Value of extension - must be one of a constrained set of the
   ///  data types (see [Extensibility](extensibility.html) for a list).
-  FhirUrl? get valueUrl;
   @override
+  FhirUrl? get valueUrl;
 
   /// [valueUrlElement] Extensions for valueUrl
+  @override
   @JsonKey(name: '_valueUrl')
   Element? get valueUrlElement;
-  @override
 
   /// [valueUuid] Value of extension - must be one of a constrained set of the
   ///  data types (see [Extensibility](extensibility.html) for a list).
-  FhirUuid? get valueUuid;
   @override
+  FhirUuid? get valueUuid;
 
   /// [valueUuidElement] Extensions for valueUuid
+  @override
   @JsonKey(name: '_valueUuid')
   Element? get valueUuidElement;
-  @override
 
   /// [valueAddress] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  Address? get valueAddress;
   @override
+  Address? get valueAddress;
 
   /// [valueAge] Value of extension - must be one of a constrained set of the
   ///  data types (see [Extensibility](extensibility.html) for a list).
-  Age? get valueAge;
   @override
+  Age? get valueAge;
 
   /// [valueAnnotation] Value of extension - must be one of a constrained set
   ///  of the data types (see [Extensibility](extensibility.html) for a list).
-  Annotation? get valueAnnotation;
   @override
+  Annotation? get valueAnnotation;
 
   /// [valueAttachment] Value of extension - must be one of a constrained set
   ///  of the data types (see [Extensibility](extensibility.html) for a list).
-  Attachment? get valueAttachment;
   @override
+  Attachment? get valueAttachment;
 
   /// [valueCodeableConcept] Value of extension - must be one of a constrained
   /// set of the data types (see [Extensibility](extensibility.html) for a
   ///  list).
-  CodeableConcept? get valueCodeableConcept;
   @override
+  CodeableConcept? get valueCodeableConcept;
 
   /// [valueCodeableReference] Value of extension - must be one of a
   /// constrained set of the data types (see [Extensibility](extensibility.html)
   /// for a list).
-  CodeableReference? get valueCodeableReference;
   @override
+  CodeableReference? get valueCodeableReference;
 
   /// [valueCoding] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  Coding? get valueCoding;
   @override
+  Coding? get valueCoding;
 
   /// [valueContactPoint] Value of extension - must be one of a constrained set
   ///  of the data types (see [Extensibility](extensibility.html) for a list).
-  ContactPoint? get valueContactPoint;
   @override
+  ContactPoint? get valueContactPoint;
 
   /// [valueCount] Value of extension - must be one of a constrained set of the
   ///  data types (see [Extensibility](extensibility.html) for a list).
-  Count? get valueCount;
   @override
+  Count? get valueCount;
 
   /// [valueDistance] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  Distance? get valueDistance;
   @override
+  Distance? get valueDistance;
 
   /// [valueDuration] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  FhirDuration? get valueDuration;
   @override
+  FhirDuration? get valueDuration;
 
   /// [valueHumanName] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  HumanName? get valueHumanName;
   @override
+  HumanName? get valueHumanName;
 
   /// [valueIdentifier] Value of extension - must be one of a constrained set
   ///  of the data types (see [Extensibility](extensibility.html) for a list).
-  Identifier? get valueIdentifier;
   @override
+  Identifier? get valueIdentifier;
 
   /// [valueMoney] Value of extension - must be one of a constrained set of the
   ///  data types (see [Extensibility](extensibility.html) for a list).
-  Money? get valueMoney;
   @override
+  Money? get valueMoney;
 
   /// [valuePeriod] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  Period? get valuePeriod;
   @override
+  Period? get valuePeriod;
 
   /// [valueQuantity] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  Quantity? get valueQuantity;
   @override
+  Quantity? get valueQuantity;
 
   /// [valueRange] Value of extension - must be one of a constrained set of the
   ///  data types (see [Extensibility](extensibility.html) for a list).
-  Range? get valueRange;
   @override
+  Range? get valueRange;
 
   /// [valueRatio] Value of extension - must be one of a constrained set of the
   ///  data types (see [Extensibility](extensibility.html) for a list).
+  @override
   Ratio? get valueRatio;
   @override
   RatioRange? get valueRatioRange;
-  @override
 
   /// [valueReference] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  Reference? get valueReference;
   @override
+  Reference? get valueReference;
 
   /// [valueSampledData] Value of extension - must be one of a constrained set
   ///  of the data types (see [Extensibility](extensibility.html) for a list).
-  SampledData? get valueSampledData;
   @override
+  SampledData? get valueSampledData;
 
   /// [valueSignature] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  Signature? get valueSignature;
   @override
+  Signature? get valueSignature;
 
   /// [valueTiming] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  Timing? get valueTiming;
   @override
+  Timing? get valueTiming;
 
   /// [valueContactDetail] Value of extension - must be one of a constrained
   /// set of the data types (see [Extensibility](extensibility.html) for a
   ///  list).
-  ContactDetail? get valueContactDetail;
   @override
+  ContactDetail? get valueContactDetail;
 
   /// [valueContributor] Value of extension - must be one of a constrained set
   ///  of the data types (see [Extensibility](extensibility.html) for a list).
-  Contributor? get valueContributor;
   @override
+  Contributor? get valueContributor;
 
   /// [valueDataRequirement] Value of extension - must be one of a constrained
   /// set of the data types (see [Extensibility](extensibility.html) for a
   ///  list).
-  DataRequirement? get valueDataRequirement;
   @override
+  DataRequirement? get valueDataRequirement;
 
   /// [valueExpression] Value of extension - must be one of a constrained set
   ///  of the data types (see [Extensibility](extensibility.html) for a list).
-  FhirExpression? get valueExpression;
   @override
+  FhirExpression? get valueExpression;
 
   /// [valueParameterDefinition] Value of extension - must be one of a
   /// constrained set of the data types (see [Extensibility](extensibility.html)
   ///  for a list).
-  ParameterDefinition? get valueParameterDefinition;
   @override
+  ParameterDefinition? get valueParameterDefinition;
 
   /// [valueRelatedArtifact] Value of extension - must be one of a constrained
   /// set of the data types (see [Extensibility](extensibility.html) for a
   ///  list).
-  RelatedArtifact? get valueRelatedArtifact;
   @override
+  RelatedArtifact? get valueRelatedArtifact;
 
   /// [valueTriggerDefinition] Value of extension - must be one of a
   /// constrained set of the data types (see [Extensibility](extensibility.html)
   ///  for a list).
-  TriggerDefinition? get valueTriggerDefinition;
   @override
+  TriggerDefinition? get valueTriggerDefinition;
 
   /// [valueUsageContext] Value of extension - must be one of a constrained set
   ///  of the data types (see [Extensibility](extensibility.html) for a list).`
-  UsageContext? get valueUsageContext;
   @override
+  UsageContext? get valueUsageContext;
 
   /// [valueDosage] Value of extension - must be one of a constrained set of
   ///  the data types (see [Extensibility](extensibility.html) for a list).
-  Dosage? get valueDosage;
   @override
-  @JsonKey(ignore: true)
+  Dosage? get valueDosage;
+
+  /// Create a copy of FhirExtension
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$FhirExtensionImplCopyWith<_$FhirExtensionImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

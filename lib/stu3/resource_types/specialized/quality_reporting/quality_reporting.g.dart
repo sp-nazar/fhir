@@ -12,7 +12,7 @@ _$MeasureImpl _$$MeasureImplFromJson(Map<String, dynamic> json) =>
               _$Stu3ResourceTypeEnumMap, json['resourceType'],
               unknownValue: Stu3ResourceType.Measure) ??
           Stu3ResourceType.Measure,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       meta: json['meta'] == null
           ? null
@@ -193,102 +193,131 @@ _$MeasureImpl _$$MeasureImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$MeasureImplToJson(_$MeasureImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull('url', instance.url);
-  writeNotNull('_url', instance.urlElement?.toJson());
-  writeNotNull(
-      'identifier', instance.identifier?.map((e) => e.toJson()).toList());
-  writeNotNull('version', instance.version);
-  writeNotNull('_version', instance.versionElement?.toJson());
-  writeNotNull('name', instance.name);
-  writeNotNull('_name', instance.nameElement?.toJson());
-  writeNotNull('title', instance.title);
-  writeNotNull('_title', instance.titleElement?.toJson());
-  writeNotNull('status', _$MeasureStatusEnumMap[instance.status]);
-  writeNotNull('_status', instance.statusElement?.toJson());
-  writeNotNull('experimental', instance.experimental?.toJson());
-  writeNotNull('_experimental', instance.experimentalElement?.toJson());
-  writeNotNull('date', instance.date?.toJson());
-  writeNotNull('_date', instance.dateElement?.toJson());
-  writeNotNull('publisher', instance.publisher);
-  writeNotNull('_publisher', instance.publisherElement?.toJson());
-  writeNotNull('description', instance.description);
-  writeNotNull('_description', instance.descriptionElement?.toJson());
-  writeNotNull('purpose', instance.purpose);
-  writeNotNull('_purpose', instance.purposeElement?.toJson());
-  writeNotNull('usage', instance.usage);
-  writeNotNull('_usage', instance.usageElement?.toJson());
-  writeNotNull('approvalDate', instance.approvalDate?.toJson());
-  writeNotNull('_approvalDate', instance.approvalDateElement?.toJson());
-  writeNotNull('lastReviewDate', instance.lastReviewDate?.toJson());
-  writeNotNull('_lastReviewDate', instance.lastReviewDateElement?.toJson());
-  writeNotNull('effectivePeriod', instance.effectivePeriod?.toJson());
-  writeNotNull(
-      'useContext', instance.useContext?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'jurisdiction', instance.jurisdiction?.map((e) => e.toJson()).toList());
-  writeNotNull('topic', instance.topic?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'contributor', instance.contributor?.map((e) => e.toJson()).toList());
-  writeNotNull('contact', instance.contact?.map((e) => e.toJson()).toList());
-  writeNotNull('copyright', instance.copyright);
-  writeNotNull('_copyright', instance.copyrightElement?.toJson());
-  writeNotNull('relatedArtifact',
-      instance.relatedArtifact?.map((e) => e.toJson()).toList());
-  writeNotNull('library', instance.library_?.map((e) => e.toJson()).toList());
-  writeNotNull('disclaimer', instance.disclaimer);
-  writeNotNull('_disclaimer', instance.disclaimerElement?.toJson());
-  writeNotNull('scoring', instance.scoring?.toJson());
-  writeNotNull('compositeScoring', instance.compositeScoring?.toJson());
-  writeNotNull('type', instance.type?.map((e) => e.toJson()).toList());
-  writeNotNull('riskAdjustment', instance.riskAdjustment);
-  writeNotNull('_riskAdjustment', instance.riskAdjustmentElement?.toJson());
-  writeNotNull('rateAggregation', instance.rateAggregation);
-  writeNotNull('_rateAggregation', instance.rateAggregationElement?.toJson());
-  writeNotNull('rationale', instance.rationale);
-  writeNotNull('_rationale', instance.rationaleElement?.toJson());
-  writeNotNull('clinicalRecommendationStatement',
-      instance.clinicalRecommendationStatement);
-  writeNotNull('_clinicalRecommendationStatement',
-      instance.clinicalRecommendationStatementElement?.toJson());
-  writeNotNull('improvementNotation', instance.improvementNotation);
-  writeNotNull(
-      '_improvementNotation', instance.improvementNotationElement?.toJson());
-  writeNotNull('definition', instance.definition);
-  writeNotNull('_definition',
-      instance.definitionElement?.map((e) => e?.toJson()).toList());
-  writeNotNull('guidance', instance.guidance);
-  writeNotNull('_guidance', instance.guidanceElement?.toJson());
-  writeNotNull('set', instance.set_);
-  writeNotNull('_set', instance.setElement?.toJson());
-  writeNotNull('group', instance.group?.map((e) => e.toJson()).toList());
-  writeNotNull('supplementalData',
-      instance.supplementalData?.map((e) => e.toJson()).toList());
-  return val;
-}
+Map<String, dynamic> _$$MeasureImplToJson(_$MeasureImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.url case final value?) 'url': value,
+      if (instance.urlElement?.toJson() case final value?) '_url': value,
+      if (instance.identifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'identifier': value,
+      if (instance.version case final value?) 'version': value,
+      if (instance.versionElement?.toJson() case final value?)
+        '_version': value,
+      if (instance.name case final value?) 'name': value,
+      if (instance.nameElement?.toJson() case final value?) '_name': value,
+      if (instance.title case final value?) 'title': value,
+      if (instance.titleElement?.toJson() case final value?) '_title': value,
+      if (_$MeasureStatusEnumMap[instance.status] case final value?)
+        'status': value,
+      if (instance.statusElement?.toJson() case final value?) '_status': value,
+      if (instance.experimental?.toJson() case final value?)
+        'experimental': value,
+      if (instance.experimentalElement?.toJson() case final value?)
+        '_experimental': value,
+      if (instance.date?.toJson() case final value?) 'date': value,
+      if (instance.dateElement?.toJson() case final value?) '_date': value,
+      if (instance.publisher case final value?) 'publisher': value,
+      if (instance.publisherElement?.toJson() case final value?)
+        '_publisher': value,
+      if (instance.description case final value?) 'description': value,
+      if (instance.descriptionElement?.toJson() case final value?)
+        '_description': value,
+      if (instance.purpose case final value?) 'purpose': value,
+      if (instance.purposeElement?.toJson() case final value?)
+        '_purpose': value,
+      if (instance.usage case final value?) 'usage': value,
+      if (instance.usageElement?.toJson() case final value?) '_usage': value,
+      if (instance.approvalDate?.toJson() case final value?)
+        'approvalDate': value,
+      if (instance.approvalDateElement?.toJson() case final value?)
+        '_approvalDate': value,
+      if (instance.lastReviewDate?.toJson() case final value?)
+        'lastReviewDate': value,
+      if (instance.lastReviewDateElement?.toJson() case final value?)
+        '_lastReviewDate': value,
+      if (instance.effectivePeriod?.toJson() case final value?)
+        'effectivePeriod': value,
+      if (instance.useContext?.map((e) => e.toJson()).toList()
+          case final value?)
+        'useContext': value,
+      if (instance.jurisdiction?.map((e) => e.toJson()).toList()
+          case final value?)
+        'jurisdiction': value,
+      if (instance.topic?.map((e) => e.toJson()).toList() case final value?)
+        'topic': value,
+      if (instance.contributor?.map((e) => e.toJson()).toList()
+          case final value?)
+        'contributor': value,
+      if (instance.contact?.map((e) => e.toJson()).toList() case final value?)
+        'contact': value,
+      if (instance.copyright case final value?) 'copyright': value,
+      if (instance.copyrightElement?.toJson() case final value?)
+        '_copyright': value,
+      if (instance.relatedArtifact?.map((e) => e.toJson()).toList()
+          case final value?)
+        'relatedArtifact': value,
+      if (instance.library_?.map((e) => e.toJson()).toList() case final value?)
+        'library': value,
+      if (instance.disclaimer case final value?) 'disclaimer': value,
+      if (instance.disclaimerElement?.toJson() case final value?)
+        '_disclaimer': value,
+      if (instance.scoring?.toJson() case final value?) 'scoring': value,
+      if (instance.compositeScoring?.toJson() case final value?)
+        'compositeScoring': value,
+      if (instance.type?.map((e) => e.toJson()).toList() case final value?)
+        'type': value,
+      if (instance.riskAdjustment case final value?) 'riskAdjustment': value,
+      if (instance.riskAdjustmentElement?.toJson() case final value?)
+        '_riskAdjustment': value,
+      if (instance.rateAggregation case final value?) 'rateAggregation': value,
+      if (instance.rateAggregationElement?.toJson() case final value?)
+        '_rateAggregation': value,
+      if (instance.rationale case final value?) 'rationale': value,
+      if (instance.rationaleElement?.toJson() case final value?)
+        '_rationale': value,
+      if (instance.clinicalRecommendationStatement case final value?)
+        'clinicalRecommendationStatement': value,
+      if (instance.clinicalRecommendationStatementElement?.toJson()
+          case final value?)
+        '_clinicalRecommendationStatement': value,
+      if (instance.improvementNotation case final value?)
+        'improvementNotation': value,
+      if (instance.improvementNotationElement?.toJson() case final value?)
+        '_improvementNotation': value,
+      if (instance.definition case final value?) 'definition': value,
+      if (instance.definitionElement?.map((e) => e?.toJson()).toList()
+          case final value?)
+        '_definition': value,
+      if (instance.guidance case final value?) 'guidance': value,
+      if (instance.guidanceElement?.toJson() case final value?)
+        '_guidance': value,
+      if (instance.set_ case final value?) 'set': value,
+      if (instance.setElement?.toJson() case final value?) '_set': value,
+      if (instance.group?.map((e) => e.toJson()).toList() case final value?)
+        'group': value,
+      if (instance.supplementalData?.map((e) => e.toJson()).toList()
+          case final value?)
+        'supplementalData': value,
+    };
 
 const _$Stu3ResourceTypeEnumMap = {
   Stu3ResourceType.Account: 'Account',
@@ -437,27 +466,21 @@ _$MeasureGroupImpl _$$MeasureGroupImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$MeasureGroupImplToJson(_$MeasureGroupImpl instance) {
-  final val = <String, dynamic>{
-    'identifier': instance.identifier.toJson(),
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('name', instance.name);
-  writeNotNull('_name', instance.nameElement?.toJson());
-  writeNotNull('description', instance.description);
-  writeNotNull('_description', instance.descriptionElement?.toJson());
-  writeNotNull(
-      'population', instance.population?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'stratifier', instance.stratifier?.map((e) => e.toJson()).toList());
-  return val;
-}
+Map<String, dynamic> _$$MeasureGroupImplToJson(_$MeasureGroupImpl instance) =>
+    <String, dynamic>{
+      'identifier': instance.identifier.toJson(),
+      if (instance.name case final value?) 'name': value,
+      if (instance.nameElement?.toJson() case final value?) '_name': value,
+      if (instance.description case final value?) 'description': value,
+      if (instance.descriptionElement?.toJson() case final value?)
+        '_description': value,
+      if (instance.population?.map((e) => e.toJson()).toList()
+          case final value?)
+        'population': value,
+      if (instance.stratifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'stratifier': value,
+    };
 
 _$MeasurePopulationImpl _$$MeasurePopulationImplFromJson(
         Map<String, dynamic> json) =>
@@ -483,25 +506,19 @@ _$MeasurePopulationImpl _$$MeasurePopulationImplFromJson(
     );
 
 Map<String, dynamic> _$$MeasurePopulationImplToJson(
-    _$MeasurePopulationImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('identifier', instance.identifier?.toJson());
-  writeNotNull('code', instance.code?.toJson());
-  writeNotNull('name', instance.name);
-  writeNotNull('_name', instance.nameElement?.toJson());
-  writeNotNull('description', instance.description);
-  writeNotNull('_description', instance.descriptionElement?.toJson());
-  writeNotNull('criteria', instance.criteria);
-  writeNotNull('_criteria', instance.criteriaElement?.toJson());
-  return val;
-}
+        _$MeasurePopulationImpl instance) =>
+    <String, dynamic>{
+      if (instance.identifier?.toJson() case final value?) 'identifier': value,
+      if (instance.code?.toJson() case final value?) 'code': value,
+      if (instance.name case final value?) 'name': value,
+      if (instance.nameElement?.toJson() case final value?) '_name': value,
+      if (instance.description case final value?) 'description': value,
+      if (instance.descriptionElement?.toJson() case final value?)
+        '_description': value,
+      if (instance.criteria case final value?) 'criteria': value,
+      if (instance.criteriaElement?.toJson() case final value?)
+        '_criteria': value,
+    };
 
 _$MeasureStratifierImpl _$$MeasureStratifierImplFromJson(
         Map<String, dynamic> json) =>
@@ -520,22 +537,15 @@ _$MeasureStratifierImpl _$$MeasureStratifierImplFromJson(
     );
 
 Map<String, dynamic> _$$MeasureStratifierImplToJson(
-    _$MeasureStratifierImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('identifier', instance.identifier?.toJson());
-  writeNotNull('criteria', instance.criteria);
-  writeNotNull('_criteria', instance.criteriaElement?.toJson());
-  writeNotNull('path', instance.path);
-  writeNotNull('_path', instance.pathElement?.toJson());
-  return val;
-}
+        _$MeasureStratifierImpl instance) =>
+    <String, dynamic>{
+      if (instance.identifier?.toJson() case final value?) 'identifier': value,
+      if (instance.criteria case final value?) 'criteria': value,
+      if (instance.criteriaElement?.toJson() case final value?)
+        '_criteria': value,
+      if (instance.path case final value?) 'path': value,
+      if (instance.pathElement?.toJson() case final value?) '_path': value,
+    };
 
 _$MeasureSupplementalDataImpl _$$MeasureSupplementalDataImplFromJson(
         Map<String, dynamic> json) =>
@@ -557,23 +567,17 @@ _$MeasureSupplementalDataImpl _$$MeasureSupplementalDataImplFromJson(
     );
 
 Map<String, dynamic> _$$MeasureSupplementalDataImplToJson(
-    _$MeasureSupplementalDataImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('identifier', instance.identifier?.toJson());
-  writeNotNull('usage', instance.usage?.map((e) => e.toJson()).toList());
-  writeNotNull('criteria', instance.criteria);
-  writeNotNull('_criteria', instance.criteriaElement?.toJson());
-  writeNotNull('path', instance.path);
-  writeNotNull('_path', instance.pathElement?.toJson());
-  return val;
-}
+        _$MeasureSupplementalDataImpl instance) =>
+    <String, dynamic>{
+      if (instance.identifier?.toJson() case final value?) 'identifier': value,
+      if (instance.usage?.map((e) => e.toJson()).toList() case final value?)
+        'usage': value,
+      if (instance.criteria case final value?) 'criteria': value,
+      if (instance.criteriaElement?.toJson() case final value?)
+        '_criteria': value,
+      if (instance.path case final value?) 'path': value,
+      if (instance.pathElement?.toJson() case final value?) '_path': value,
+    };
 
 _$MeasureReportImpl _$$MeasureReportImplFromJson(Map<String, dynamic> json) =>
     _$MeasureReportImpl(
@@ -581,7 +585,7 @@ _$MeasureReportImpl _$$MeasureReportImplFromJson(Map<String, dynamic> json) =>
               _$Stu3ResourceTypeEnumMap, json['resourceType'],
               unknownValue: Stu3ResourceType.MeasureReport) ??
           Stu3ResourceType.MeasureReport,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       meta: json['meta'] == null
           ? null
@@ -644,46 +648,46 @@ _$MeasureReportImpl _$$MeasureReportImplFromJson(Map<String, dynamic> json) =>
               json['evaluatedResources'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$MeasureReportImplToJson(_$MeasureReportImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull('identifier', instance.identifier?.toJson());
-  writeNotNull('status', _$MeasureReportStatusEnumMap[instance.status]);
-  writeNotNull('_status', instance.statusElement?.toJson());
-  writeNotNull('type', _$MeasureReportTypeEnumMap[instance.type]);
-  writeNotNull('_type', instance.typeElement?.toJson());
-  val['measure'] = instance.measure.toJson();
-  writeNotNull('patient', instance.patient?.toJson());
-  writeNotNull('date', instance.date?.toJson());
-  writeNotNull('_date', instance.dateElement?.toJson());
-  writeNotNull(
-      'reportingOrganization', instance.reportingOrganization?.toJson());
-  val['period'] = instance.period.toJson();
-  writeNotNull('group', instance.group?.map((e) => e.toJson()).toList());
-  writeNotNull('evaluatedResources', instance.evaluatedResources?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$MeasureReportImplToJson(_$MeasureReportImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.identifier?.toJson() case final value?) 'identifier': value,
+      if (_$MeasureReportStatusEnumMap[instance.status] case final value?)
+        'status': value,
+      if (instance.statusElement?.toJson() case final value?) '_status': value,
+      if (_$MeasureReportTypeEnumMap[instance.type] case final value?)
+        'type': value,
+      if (instance.typeElement?.toJson() case final value?) '_type': value,
+      'measure': instance.measure.toJson(),
+      if (instance.patient?.toJson() case final value?) 'patient': value,
+      if (instance.date?.toJson() case final value?) 'date': value,
+      if (instance.dateElement?.toJson() case final value?) '_date': value,
+      if (instance.reportingOrganization?.toJson() case final value?)
+        'reportingOrganization': value,
+      'period': instance.period.toJson(),
+      if (instance.group?.map((e) => e.toJson()).toList() case final value?)
+        'group': value,
+      if (instance.evaluatedResources?.toJson() case final value?)
+        'evaluatedResources': value,
+    };
 
 const _$MeasureReportStatusEnumMap = {
   MeasureReportStatus.complete: 'complete',
@@ -721,25 +725,20 @@ _$MeasureReportGroupImpl _$$MeasureReportGroupImplFromJson(
     );
 
 Map<String, dynamic> _$$MeasureReportGroupImplToJson(
-    _$MeasureReportGroupImpl instance) {
-  final val = <String, dynamic>{
-    'identifier': instance.identifier.toJson(),
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull(
-      'population', instance.population?.map((e) => e.toJson()).toList());
-  writeNotNull('measureScore', instance.measureScore?.toJson());
-  writeNotNull('_measureScore', instance.measureScoreElement?.toJson());
-  writeNotNull(
-      'stratifier', instance.stratifier?.map((e) => e.toJson()).toList());
-  return val;
-}
+        _$MeasureReportGroupImpl instance) =>
+    <String, dynamic>{
+      'identifier': instance.identifier.toJson(),
+      if (instance.population?.map((e) => e.toJson()).toList()
+          case final value?)
+        'population': value,
+      if (instance.measureScore?.toJson() case final value?)
+        'measureScore': value,
+      if (instance.measureScoreElement?.toJson() case final value?)
+        '_measureScore': value,
+      if (instance.stratifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'stratifier': value,
+    };
 
 _$MeasureReportPopulationImpl _$$MeasureReportPopulationImplFromJson(
         Map<String, dynamic> json) =>
@@ -760,22 +759,14 @@ _$MeasureReportPopulationImpl _$$MeasureReportPopulationImplFromJson(
     );
 
 Map<String, dynamic> _$$MeasureReportPopulationImplToJson(
-    _$MeasureReportPopulationImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('identifier', instance.identifier?.toJson());
-  writeNotNull('code', instance.code?.toJson());
-  writeNotNull('count', instance.count?.toJson());
-  writeNotNull('_count', instance.countElement?.toJson());
-  writeNotNull('patients', instance.patients?.toJson());
-  return val;
-}
+        _$MeasureReportPopulationImpl instance) =>
+    <String, dynamic>{
+      if (instance.identifier?.toJson() case final value?) 'identifier': value,
+      if (instance.code?.toJson() case final value?) 'code': value,
+      if (instance.count?.toJson() case final value?) 'count': value,
+      if (instance.countElement?.toJson() case final value?) '_count': value,
+      if (instance.patients?.toJson() case final value?) 'patients': value,
+    };
 
 _$MeasureReportStratifierImpl _$$MeasureReportStratifierImplFromJson(
         Map<String, dynamic> json) =>
@@ -789,19 +780,12 @@ _$MeasureReportStratifierImpl _$$MeasureReportStratifierImplFromJson(
     );
 
 Map<String, dynamic> _$$MeasureReportStratifierImplToJson(
-    _$MeasureReportStratifierImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('identifier', instance.identifier?.toJson());
-  writeNotNull('stratum', instance.stratum?.map((e) => e.toJson()).toList());
-  return val;
-}
+        _$MeasureReportStratifierImpl instance) =>
+    <String, dynamic>{
+      if (instance.identifier?.toJson() case final value?) 'identifier': value,
+      if (instance.stratum?.map((e) => e.toJson()).toList() case final value?)
+        'stratum': value,
+    };
 
 _$MeasureReportStratumImpl _$$MeasureReportStratumImplFromJson(
         Map<String, dynamic> json) =>
@@ -823,23 +807,18 @@ _$MeasureReportStratumImpl _$$MeasureReportStratumImplFromJson(
     );
 
 Map<String, dynamic> _$$MeasureReportStratumImplToJson(
-    _$MeasureReportStratumImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('value', instance.value);
-  writeNotNull('_value', instance.valueElement?.toJson());
-  writeNotNull(
-      'population', instance.population?.map((e) => e.toJson()).toList());
-  writeNotNull('measureScore', instance.measureScore?.toJson());
-  writeNotNull('_measureScore', instance.measureScoreElement?.toJson());
-  return val;
-}
+        _$MeasureReportStratumImpl instance) =>
+    <String, dynamic>{
+      if (instance.value case final value?) 'value': value,
+      if (instance.valueElement?.toJson() case final value?) '_value': value,
+      if (instance.population?.map((e) => e.toJson()).toList()
+          case final value?)
+        'population': value,
+      if (instance.measureScore?.toJson() case final value?)
+        'measureScore': value,
+      if (instance.measureScoreElement?.toJson() case final value?)
+        '_measureScore': value,
+    };
 
 _$MeasureReportPopulation1Impl _$$MeasureReportPopulation1ImplFromJson(
         Map<String, dynamic> json) =>
@@ -860,19 +839,11 @@ _$MeasureReportPopulation1Impl _$$MeasureReportPopulation1ImplFromJson(
     );
 
 Map<String, dynamic> _$$MeasureReportPopulation1ImplToJson(
-    _$MeasureReportPopulation1Impl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('identifier', instance.identifier?.toJson());
-  writeNotNull('code', instance.code?.toJson());
-  writeNotNull('count', instance.count?.toJson());
-  writeNotNull('_count', instance.countElement?.toJson());
-  writeNotNull('patients', instance.patients?.toJson());
-  return val;
-}
+        _$MeasureReportPopulation1Impl instance) =>
+    <String, dynamic>{
+      if (instance.identifier?.toJson() case final value?) 'identifier': value,
+      if (instance.code?.toJson() case final value?) 'code': value,
+      if (instance.count?.toJson() case final value?) 'count': value,
+      if (instance.countElement?.toJson() case final value?) '_count': value,
+      if (instance.patients?.toJson() case final value?) 'patients': value,
+    };

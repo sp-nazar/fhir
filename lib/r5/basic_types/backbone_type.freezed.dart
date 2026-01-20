@@ -53,8 +53,12 @@ mixin _$BackboneType {
   List<FhirExtension>? get modifierExtension =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this BackboneType to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of BackboneType
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $BackboneTypeCopyWith<BackboneType> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -81,6 +85,8 @@ class _$BackboneTypeCopyWithImpl<$Res, $Val extends BackboneType>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of BackboneType
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -127,6 +133,8 @@ class __$$BackboneTypeImplCopyWithImpl<$Res>
       _$BackboneTypeImpl _value, $Res Function(_$BackboneTypeImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of BackboneType
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -255,7 +263,7 @@ class _$BackboneTypeImpl extends _BackboneType {
                 .equals(other._modifierExtension, _modifierExtension));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -263,7 +271,9 @@ class _$BackboneTypeImpl extends _BackboneType {
       const DeepCollectionEquality().hash(_extension_),
       const DeepCollectionEquality().hash(_modifierExtension));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of BackboneType
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$BackboneTypeImplCopyWith<_$BackboneTypeImpl> get copyWith =>
@@ -287,14 +297,12 @@ abstract class _BackboneType extends BackboneType {
   factory _BackboneType.fromJson(Map<String, dynamic> json) =
       _$BackboneTypeImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references).
   /// This may be any string value that does not contain spaces.;
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of
@@ -304,9 +312,9 @@ abstract class _BackboneType extends BackboneType {
   /// extension, there is a set of requirements that SHALL be met as part of
   ///  the
   /// definition of the extension.;
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -321,9 +329,13 @@ abstract class _BackboneType extends BackboneType {
   /// required to check for modifier extensions. Modifier extensions SHALL NOT
   /// change the meaning of any elements on Resource or DomainResource
   /// (including cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
-  @JsonKey(ignore: true)
+  List<FhirExtension>? get modifierExtension;
+
+  /// Create a copy of BackboneType
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$BackboneTypeImplCopyWith<_$BackboneTypeImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

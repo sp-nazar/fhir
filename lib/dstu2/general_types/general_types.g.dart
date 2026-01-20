@@ -28,25 +28,18 @@ _$PeriodImpl _$$PeriodImplFromJson(Map<String, dynamic> json) => _$PeriodImpl(
           : Element.fromJson(json['_end'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$PeriodImplToJson(_$PeriodImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('fhir_comments', instance.fhirComments);
-  writeNotNull('start', instance.start?.toJson());
-  writeNotNull('_start', instance.startElement?.toJson());
-  writeNotNull('end', instance.end?.toJson());
-  writeNotNull('_end', instance.endElement?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$PeriodImplToJson(_$PeriodImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.fhirComments case final value?) 'fhir_comments': value,
+      if (instance.start?.toJson() case final value?) 'start': value,
+      if (instance.startElement?.toJson() case final value?) '_start': value,
+      if (instance.end?.toJson() case final value?) 'end': value,
+      if (instance.endElement?.toJson() case final value?) '_end': value,
+    };
 
 _$CodingImpl _$$CodingImplFromJson(Map<String, dynamic> json) => _$CodingImpl(
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
@@ -80,31 +73,28 @@ _$CodingImpl _$$CodingImplFromJson(Map<String, dynamic> json) => _$CodingImpl(
           : Element.fromJson(json['_userSelected'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$CodingImplToJson(_$CodingImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('fhir_comments', instance.fhirComments);
-  writeNotNull('system', instance.system?.toJson());
-  writeNotNull('_system', instance.systemElement?.toJson());
-  writeNotNull('version', instance.version);
-  writeNotNull('_version', instance.versionElement?.toJson());
-  writeNotNull('code', instance.code?.toJson());
-  writeNotNull('_code', instance.codeElement?.toJson());
-  writeNotNull('display', instance.display);
-  writeNotNull('_display', instance.displayElement?.toJson());
-  writeNotNull('userSelected', instance.userSelected?.toJson());
-  writeNotNull('_userSelected', instance.userSelectedElement?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$CodingImplToJson(_$CodingImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.fhirComments case final value?) 'fhir_comments': value,
+      if (instance.system?.toJson() case final value?) 'system': value,
+      if (instance.systemElement?.toJson() case final value?) '_system': value,
+      if (instance.version case final value?) 'version': value,
+      if (instance.versionElement?.toJson() case final value?)
+        '_version': value,
+      if (instance.code?.toJson() case final value?) 'code': value,
+      if (instance.codeElement?.toJson() case final value?) '_code': value,
+      if (instance.display case final value?) 'display': value,
+      if (instance.displayElement?.toJson() case final value?)
+        '_display': value,
+      if (instance.userSelected?.toJson() case final value?)
+        'userSelected': value,
+      if (instance.userSelectedElement?.toJson() case final value?)
+        '_userSelected': value,
+    };
 
 _$RangeImpl _$$RangeImplFromJson(Map<String, dynamic> json) => _$RangeImpl(
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
@@ -119,22 +109,15 @@ _$RangeImpl _$$RangeImplFromJson(Map<String, dynamic> json) => _$RangeImpl(
           : Quantity.fromJson(json['high'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$RangeImplToJson(_$RangeImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('low', instance.low?.toJson());
-  writeNotNull('high', instance.high?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$RangeImplToJson(_$RangeImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.low?.toJson() case final value?) 'low': value,
+      if (instance.high?.toJson() case final value?) 'high': value,
+    };
 
 _$QuantityImpl _$$QuantityImplFromJson(Map<String, dynamic> json) =>
     _$QuantityImpl(
@@ -169,31 +152,26 @@ _$QuantityImpl _$$QuantityImplFromJson(Map<String, dynamic> json) =>
           : Element.fromJson(json['_code'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$QuantityImplToJson(_$QuantityImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('fhir_comments', instance.fhirComments);
-  writeNotNull('value', instance.value?.toJson());
-  writeNotNull('_value', instance.valueElement?.toJson());
-  writeNotNull('comparator', _$QuantityComparatorEnumMap[instance.comparator]);
-  writeNotNull('_comparator', instance.comparatorElement?.toJson());
-  writeNotNull('unit', instance.unit);
-  writeNotNull('_unit', instance.unitElement?.toJson());
-  writeNotNull('system', instance.system?.toJson());
-  writeNotNull('_system', instance.systemElement?.toJson());
-  writeNotNull('code', instance.code?.toJson());
-  writeNotNull('_code', instance.codeElement?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$QuantityImplToJson(_$QuantityImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.fhirComments case final value?) 'fhir_comments': value,
+      if (instance.value?.toJson() case final value?) 'value': value,
+      if (instance.valueElement?.toJson() case final value?) '_value': value,
+      if (_$QuantityComparatorEnumMap[instance.comparator] case final value?)
+        'comparator': value,
+      if (instance.comparatorElement?.toJson() case final value?)
+        '_comparator': value,
+      if (instance.unit case final value?) 'unit': value,
+      if (instance.unitElement?.toJson() case final value?) '_unit': value,
+      if (instance.system?.toJson() case final value?) 'system': value,
+      if (instance.systemElement?.toJson() case final value?) '_system': value,
+      if (instance.code?.toJson() case final value?) 'code': value,
+      if (instance.codeElement?.toJson() case final value?) '_code': value,
+    };
 
 const _$QuantityComparatorEnumMap = {
   QuantityComparator.less_than: '<',
@@ -254,37 +232,34 @@ _$AttachmentImpl _$$AttachmentImplFromJson(Map<String, dynamic> json) =>
           : Element.fromJson(json['_creation'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$AttachmentImplToJson(_$AttachmentImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('fhir_comments', instance.fhirComments);
-  writeNotNull('contentType', instance.contentType?.toJson());
-  writeNotNull('_contentType', instance.contentTypeElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('data', instance.data?.toJson());
-  writeNotNull('_data', instance.dataElement?.toJson());
-  writeNotNull('url', instance.url?.toJson());
-  writeNotNull('_url', instance.urlElement?.toJson());
-  writeNotNull('size', instance.size?.toJson());
-  writeNotNull('_size', instance.sizeElement?.toJson());
-  writeNotNull('hash', instance.hash?.toJson());
-  writeNotNull('_hash', instance.hashElement?.toJson());
-  writeNotNull('title', instance.title);
-  writeNotNull('_title', instance.titleElement?.toJson());
-  writeNotNull('creation', instance.creation?.toJson());
-  writeNotNull('_creation', instance.creationElement?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$AttachmentImplToJson(_$AttachmentImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.fhirComments case final value?) 'fhir_comments': value,
+      if (instance.contentType?.toJson() case final value?)
+        'contentType': value,
+      if (instance.contentTypeElement?.toJson() case final value?)
+        '_contentType': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.data?.toJson() case final value?) 'data': value,
+      if (instance.dataElement?.toJson() case final value?) '_data': value,
+      if (instance.url?.toJson() case final value?) 'url': value,
+      if (instance.urlElement?.toJson() case final value?) '_url': value,
+      if (instance.size?.toJson() case final value?) 'size': value,
+      if (instance.sizeElement?.toJson() case final value?) '_size': value,
+      if (instance.hash?.toJson() case final value?) 'hash': value,
+      if (instance.hashElement?.toJson() case final value?) '_hash': value,
+      if (instance.title case final value?) 'title': value,
+      if (instance.titleElement?.toJson() case final value?) '_title': value,
+      if (instance.creation?.toJson() case final value?) 'creation': value,
+      if (instance.creationElement?.toJson() case final value?)
+        '_creation': value,
+    };
 
 _$RatioImpl _$$RatioImplFromJson(Map<String, dynamic> json) => _$RatioImpl(
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
@@ -299,22 +274,16 @@ _$RatioImpl _$$RatioImplFromJson(Map<String, dynamic> json) => _$RatioImpl(
           : Quantity.fromJson(json['denominator'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$RatioImplToJson(_$RatioImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('numerator', instance.numerator?.toJson());
-  writeNotNull('denominator', instance.denominator?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$RatioImplToJson(_$RatioImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.numerator?.toJson() case final value?) 'numerator': value,
+      if (instance.denominator?.toJson() case final value?)
+        'denominator': value,
+    };
 
 _$AnnotationImpl _$$AnnotationImplFromJson(Map<String, dynamic> json) =>
     _$AnnotationImpl(
@@ -344,28 +313,23 @@ _$AnnotationImpl _$$AnnotationImplFromJson(Map<String, dynamic> json) =>
           : Element.fromJson(json['_text'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$AnnotationImplToJson(_$AnnotationImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('fhir_comments', instance.fhirComments);
-  writeNotNull('authorReference', instance.authorReference?.toJson());
-  writeNotNull('authorString', instance.authorString);
-  writeNotNull('_authorString', instance.authorStringElement?.toJson());
-  writeNotNull('time', instance.time?.toJson());
-  writeNotNull('_time', instance.timeElement?.toJson());
-  val['text'] = instance.text;
-  writeNotNull('_text', instance.textElement?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$AnnotationImplToJson(_$AnnotationImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.fhirComments case final value?) 'fhir_comments': value,
+      if (instance.authorReference?.toJson() case final value?)
+        'authorReference': value,
+      if (instance.authorString case final value?) 'authorString': value,
+      if (instance.authorStringElement?.toJson() case final value?)
+        '_authorString': value,
+      if (instance.time?.toJson() case final value?) 'time': value,
+      if (instance.timeElement?.toJson() case final value?) '_time': value,
+      'text': instance.text,
+      if (instance.textElement?.toJson() case final value?) '_text': value,
+    };
 
 _$SampledDataImpl _$$SampledDataImplFromJson(Map<String, dynamic> json) =>
     _$SampledDataImpl(
@@ -405,33 +369,29 @@ _$SampledDataImpl _$$SampledDataImplFromJson(Map<String, dynamic> json) =>
           : Element.fromJson(json['_data'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$SampledDataImplToJson(_$SampledDataImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  val['origin'] = instance.origin.toJson();
-  val['period'] = instance.period.toJson();
-  writeNotNull('_period', instance.periodElement?.toJson());
-  writeNotNull('factor', instance.factor?.toJson());
-  writeNotNull('_factor', instance.factorElement?.toJson());
-  writeNotNull('lowerLimit', instance.lowerLimit?.toJson());
-  writeNotNull('_lowerLimit', instance.lowerLimitElement?.toJson());
-  writeNotNull('upperLimit', instance.upperLimit?.toJson());
-  writeNotNull('_upperLimit', instance.upperLimitElement?.toJson());
-  val['dimensions'] = instance.dimensions.toJson();
-  writeNotNull('_dimensions', instance.dimensionsElement?.toJson());
-  val['data'] = instance.data;
-  writeNotNull('_data', instance.dataElement?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$SampledDataImplToJson(_$SampledDataImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      'origin': instance.origin.toJson(),
+      'period': instance.period.toJson(),
+      if (instance.periodElement?.toJson() case final value?) '_period': value,
+      if (instance.factor?.toJson() case final value?) 'factor': value,
+      if (instance.factorElement?.toJson() case final value?) '_factor': value,
+      if (instance.lowerLimit?.toJson() case final value?) 'lowerLimit': value,
+      if (instance.lowerLimitElement?.toJson() case final value?)
+        '_lowerLimit': value,
+      if (instance.upperLimit?.toJson() case final value?) 'upperLimit': value,
+      if (instance.upperLimitElement?.toJson() case final value?)
+        '_upperLimit': value,
+      'dimensions': instance.dimensions.toJson(),
+      if (instance.dimensionsElement?.toJson() case final value?)
+        '_dimensions': value,
+      'data': instance.data,
+      if (instance.dataElement?.toJson() case final value?) '_data': value,
+    };
 
 _$CodeableConceptImpl _$$CodeableConceptImplFromJson(
         Map<String, dynamic> json) =>
@@ -453,24 +413,18 @@ _$CodeableConceptImpl _$$CodeableConceptImplFromJson(
     );
 
 Map<String, dynamic> _$$CodeableConceptImplToJson(
-    _$CodeableConceptImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('fhir_comments', instance.fhirComments);
-  writeNotNull('coding', instance.coding?.map((e) => e.toJson()).toList());
-  writeNotNull('text', instance.text);
-  writeNotNull('_text', instance.textElement?.toJson());
-  return val;
-}
+        _$CodeableConceptImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.fhirComments case final value?) 'fhir_comments': value,
+      if (instance.coding?.map((e) => e.toJson()).toList() case final value?)
+        'coding': value,
+      if (instance.text case final value?) 'text': value,
+      if (instance.textElement?.toJson() case final value?) '_text': value,
+    };
 
 _$IdentifierImpl _$$IdentifierImplFromJson(Map<String, dynamic> json) =>
     _$IdentifierImpl(
@@ -505,30 +459,23 @@ _$IdentifierImpl _$$IdentifierImplFromJson(Map<String, dynamic> json) =>
           : Reference.fromJson(json['assigner'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$IdentifierImplToJson(_$IdentifierImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('fhir_comments', instance.fhirComments);
-  writeNotNull('use', _$IdentifierUseEnumMap[instance.use]);
-  writeNotNull('_use', instance.useElement?.toJson());
-  writeNotNull('type', instance.type?.toJson());
-  writeNotNull('system', instance.system?.toJson());
-  writeNotNull('_system', instance.systemElement?.toJson());
-  writeNotNull('value', instance.value);
-  writeNotNull('_value', instance.valueElement?.toJson());
-  writeNotNull('period', instance.period?.toJson());
-  writeNotNull('assigner', instance.assigner?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$IdentifierImplToJson(_$IdentifierImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.fhirComments case final value?) 'fhir_comments': value,
+      if (_$IdentifierUseEnumMap[instance.use] case final value?) 'use': value,
+      if (instance.useElement?.toJson() case final value?) '_use': value,
+      if (instance.type?.toJson() case final value?) 'type': value,
+      if (instance.system?.toJson() case final value?) 'system': value,
+      if (instance.systemElement?.toJson() case final value?) '_system': value,
+      if (instance.value case final value?) 'value': value,
+      if (instance.valueElement?.toJson() case final value?) '_value': value,
+      if (instance.period?.toJson() case final value?) 'period': value,
+      if (instance.assigner?.toJson() case final value?) 'assigner': value,
+    };
 
 const _$IdentifierUseEnumMap = {
   IdentifierUse.usual: 'usual',
@@ -572,31 +519,28 @@ _$SignatureImpl _$$SignatureImplFromJson(Map<String, dynamic> json) =>
           : Element.fromJson(json['_contentType'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$SignatureImplToJson(_$SignatureImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  val['type'] = instance.type.map((e) => e.toJson()).toList();
-  val['when'] = instance.when.toJson();
-  writeNotNull('_when', instance.whenElement?.toJson());
-  writeNotNull('whoUri', instance.whoUri?.toJson());
-  writeNotNull('whoReference', instance.whoReference?.toJson());
-  val['contentType'] = instance.contentType.toJson();
-  writeNotNull('blob', instance.blob?.toJson());
-  writeNotNull('_targetFormat', instance.targetFormatElement?.toJson());
-  writeNotNull('_sigFormat', instance.sigFormatElement?.toJson());
-  writeNotNull('_data', instance.dataElement?.toJson());
-  writeNotNull('_contentType', instance.contentTypeElement?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$SignatureImplToJson(_$SignatureImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      'type': instance.type.map((e) => e.toJson()).toList(),
+      'when': instance.when.toJson(),
+      if (instance.whenElement?.toJson() case final value?) '_when': value,
+      if (instance.whoUri?.toJson() case final value?) 'whoUri': value,
+      if (instance.whoReference?.toJson() case final value?)
+        'whoReference': value,
+      'contentType': instance.contentType.toJson(),
+      if (instance.blob?.toJson() case final value?) 'blob': value,
+      if (instance.targetFormatElement?.toJson() case final value?)
+        '_targetFormat': value,
+      if (instance.sigFormatElement?.toJson() case final value?)
+        '_sigFormat': value,
+      if (instance.dataElement?.toJson() case final value?) '_data': value,
+      if (instance.contentTypeElement?.toJson() case final value?)
+        '_contentType': value,
+    };
 
 _$TimingImpl _$$TimingImplFromJson(Map<String, dynamic> json) => _$TimingImpl(
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
@@ -620,25 +564,19 @@ _$TimingImpl _$$TimingImplFromJson(Map<String, dynamic> json) => _$TimingImpl(
           : CodeableConcept.fromJson(json['code'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$TimingImplToJson(_$TimingImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('fhir_comments', instance.fhirComments);
-  writeNotNull('event', instance.event?.map((e) => e.toJson()).toList());
-  writeNotNull('_event', instance.eventElement?.toJson());
-  writeNotNull('repeat', instance.repeat?.toJson());
-  writeNotNull('code', instance.code?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$TimingImplToJson(_$TimingImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.fhirComments case final value?) 'fhir_comments': value,
+      if (instance.event?.map((e) => e.toJson()).toList() case final value?)
+        'event': value,
+      if (instance.eventElement?.toJson() case final value?) '_event': value,
+      if (instance.repeat?.toJson() case final value?) 'repeat': value,
+      if (instance.code?.toJson() case final value?) 'code': value,
+    };
 
 _$AddressImpl _$$AddressImplFromJson(Map<String, dynamic> json) =>
     _$AddressImpl(
@@ -692,40 +630,36 @@ _$AddressImpl _$$AddressImplFromJson(Map<String, dynamic> json) =>
           : Period.fromJson(json['period'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$AddressImplToJson(_$AddressImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('fhir_comments', instance.fhirComments);
-  writeNotNull('use', _$AddressUseEnumMap[instance.use]);
-  writeNotNull('_use', instance.useElement?.toJson());
-  writeNotNull('type', _$AddressTypeEnumMap[instance.type]);
-  writeNotNull('_type', instance.typeElement?.toJson());
-  writeNotNull('text', instance.text);
-  writeNotNull('_text', instance.textElement?.toJson());
-  writeNotNull('line', instance.line);
-  writeNotNull('_line', instance.lineElement?.toJson());
-  writeNotNull('city', instance.city);
-  writeNotNull('_city', instance.cityElement?.toJson());
-  writeNotNull('district', instance.district);
-  writeNotNull('_district', instance.districtElement?.toJson());
-  writeNotNull('state', instance.state);
-  writeNotNull('_state', instance.stateElement?.toJson());
-  writeNotNull('postalCode', instance.postalCode);
-  writeNotNull('_postalCode', instance.postalCodeElement?.toJson());
-  writeNotNull('country', instance.country);
-  writeNotNull('_country', instance.countryElement?.toJson());
-  writeNotNull('period', instance.period?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$AddressImplToJson(_$AddressImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.fhirComments case final value?) 'fhir_comments': value,
+      if (_$AddressUseEnumMap[instance.use] case final value?) 'use': value,
+      if (instance.useElement?.toJson() case final value?) '_use': value,
+      if (_$AddressTypeEnumMap[instance.type] case final value?) 'type': value,
+      if (instance.typeElement?.toJson() case final value?) '_type': value,
+      if (instance.text case final value?) 'text': value,
+      if (instance.textElement?.toJson() case final value?) '_text': value,
+      if (instance.line case final value?) 'line': value,
+      if (instance.lineElement?.toJson() case final value?) '_line': value,
+      if (instance.city case final value?) 'city': value,
+      if (instance.cityElement?.toJson() case final value?) '_city': value,
+      if (instance.district case final value?) 'district': value,
+      if (instance.districtElement?.toJson() case final value?)
+        '_district': value,
+      if (instance.state case final value?) 'state': value,
+      if (instance.stateElement?.toJson() case final value?) '_state': value,
+      if (instance.postalCode case final value?) 'postalCode': value,
+      if (instance.postalCodeElement?.toJson() case final value?)
+        '_postalCode': value,
+      if (instance.country case final value?) 'country': value,
+      if (instance.countryElement?.toJson() case final value?)
+        '_country': value,
+      if (instance.period?.toJson() case final value?) 'period': value,
+    };
 
 const _$AddressUseEnumMap = {
   AddressUse.home: 'home',
@@ -787,36 +721,31 @@ _$HumanNameImpl _$$HumanNameImplFromJson(Map<String, dynamic> json) =>
           : Period.fromJson(json['period'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$HumanNameImplToJson(_$HumanNameImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('fhir_comments', instance.fhirComments);
-  writeNotNull('use', _$HumanNameUseEnumMap[instance.use]);
-  writeNotNull('_use', instance.useElement?.toJson());
-  writeNotNull('text', instance.text);
-  writeNotNull('_text', instance.textElement?.toJson());
-  writeNotNull('family', instance.family);
-  writeNotNull(
-      '_family', instance.familyElement?.map((e) => e?.toJson()).toList());
-  writeNotNull('given', instance.given);
-  writeNotNull(
-      '_given', instance.givenElement?.map((e) => e?.toJson()).toList());
-  writeNotNull('prefix', instance.prefix);
-  writeNotNull('_prefix', instance.prefixElement?.toJson());
-  writeNotNull('suffix', instance.suffix);
-  writeNotNull('_suffix', instance.suffixElement?.toJson());
-  writeNotNull('period', instance.period?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$HumanNameImplToJson(_$HumanNameImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.fhirComments case final value?) 'fhir_comments': value,
+      if (_$HumanNameUseEnumMap[instance.use] case final value?) 'use': value,
+      if (instance.useElement?.toJson() case final value?) '_use': value,
+      if (instance.text case final value?) 'text': value,
+      if (instance.textElement?.toJson() case final value?) '_text': value,
+      if (instance.family case final value?) 'family': value,
+      if (instance.familyElement?.map((e) => e?.toJson()).toList()
+          case final value?)
+        '_family': value,
+      if (instance.given case final value?) 'given': value,
+      if (instance.givenElement?.map((e) => e?.toJson()).toList()
+          case final value?)
+        '_given': value,
+      if (instance.prefix case final value?) 'prefix': value,
+      if (instance.prefixElement?.toJson() case final value?) '_prefix': value,
+      if (instance.suffix case final value?) 'suffix': value,
+      if (instance.suffixElement?.toJson() case final value?) '_suffix': value,
+      if (instance.period?.toJson() case final value?) 'period': value,
+    };
 
 const _$HumanNameUseEnumMap = {
   HumanNameUse.usual: 'usual',
@@ -862,30 +791,25 @@ _$ContactPointImpl _$$ContactPointImplFromJson(Map<String, dynamic> json) =>
           : Period.fromJson(json['period'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$ContactPointImplToJson(_$ContactPointImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('fhir_comments', instance.fhirComments);
-  writeNotNull('system', _$ContactPointSystemEnumMap[instance.system]);
-  writeNotNull('_system', instance.systemElement?.toJson());
-  writeNotNull('value', instance.value);
-  writeNotNull('_value', instance.valueElement?.toJson());
-  writeNotNull('use', _$ContactPointUseEnumMap[instance.use]);
-  writeNotNull('_use', instance.useElement?.toJson());
-  writeNotNull('rank', instance.rank?.toJson());
-  writeNotNull('_rank', instance.rankElement?.toJson());
-  writeNotNull('period', instance.period?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$ContactPointImplToJson(_$ContactPointImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.fhirComments case final value?) 'fhir_comments': value,
+      if (_$ContactPointSystemEnumMap[instance.system] case final value?)
+        'system': value,
+      if (instance.systemElement?.toJson() case final value?) '_system': value,
+      if (instance.value case final value?) 'value': value,
+      if (instance.valueElement?.toJson() case final value?) '_value': value,
+      if (_$ContactPointUseEnumMap[instance.use] case final value?)
+        'use': value,
+      if (instance.useElement?.toJson() case final value?) '_use': value,
+      if (instance.rank?.toJson() case final value?) 'rank': value,
+      if (instance.rankElement?.toJson() case final value?) '_rank': value,
+      if (instance.period?.toJson() case final value?) 'period': value,
+    };
 
 const _$ContactPointSystemEnumMap = {
   ContactPointSystem.phone: 'phone',
@@ -980,44 +904,51 @@ _$TimingRepeatImpl _$$TimingRepeatImplFromJson(Map<String, dynamic> json) =>
           : Element.fromJson(json['_when'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$TimingRepeatImplToJson(_$TimingRepeatImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('fhir_comments', instance.fhirComments);
-  writeNotNull('boundsQuantity', instance.boundsQuantity?.toJson());
-  writeNotNull('boundsRange', instance.boundsRange?.toJson());
-  writeNotNull('boundsPeriod', instance.boundsPeriod?.toJson());
-  writeNotNull('count', instance.count?.toJson());
-  writeNotNull('_count', instance.countElement?.toJson());
-  writeNotNull('duration', instance.duration?.toJson());
-  writeNotNull('_duration', instance.durationElement?.toJson());
-  writeNotNull('durationMax', instance.durationMax?.toJson());
-  writeNotNull('_durationMax', instance.durationMaxElement?.toJson());
-  writeNotNull('durationUnits', _$RepeatUnitsEnumMap[instance.durationUnits]);
-  writeNotNull('_durationUnit', instance.durationUnitElement?.toJson());
-  writeNotNull('frequency', instance.frequency?.toJson());
-  writeNotNull('_frequency', instance.frequencyElement?.toJson());
-  writeNotNull('frequencyMax', instance.frequencyMax?.toJson());
-  writeNotNull('_frequencyMax', instance.frequencyMaxElement?.toJson());
-  writeNotNull('period', instance.period?.toJson());
-  writeNotNull('_period', instance.periodElement?.toJson());
-  writeNotNull('periodMax', instance.periodMax?.toJson());
-  writeNotNull('_periodMax', instance.periodMaxElement?.toJson());
-  writeNotNull('periodUnits', _$RepeatUnitsEnumMap[instance.periodUnits]);
-  writeNotNull('_periodUnits', instance.periodUnitElement?.toJson());
-  writeNotNull('when', instance.when?.toJson());
-  writeNotNull('_when', instance.whenElement?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$TimingRepeatImplToJson(_$TimingRepeatImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.fhirComments case final value?) 'fhir_comments': value,
+      if (instance.boundsQuantity?.toJson() case final value?)
+        'boundsQuantity': value,
+      if (instance.boundsRange?.toJson() case final value?)
+        'boundsRange': value,
+      if (instance.boundsPeriod?.toJson() case final value?)
+        'boundsPeriod': value,
+      if (instance.count?.toJson() case final value?) 'count': value,
+      if (instance.countElement?.toJson() case final value?) '_count': value,
+      if (instance.duration?.toJson() case final value?) 'duration': value,
+      if (instance.durationElement?.toJson() case final value?)
+        '_duration': value,
+      if (instance.durationMax?.toJson() case final value?)
+        'durationMax': value,
+      if (instance.durationMaxElement?.toJson() case final value?)
+        '_durationMax': value,
+      if (_$RepeatUnitsEnumMap[instance.durationUnits] case final value?)
+        'durationUnits': value,
+      if (instance.durationUnitElement?.toJson() case final value?)
+        '_durationUnit': value,
+      if (instance.frequency?.toJson() case final value?) 'frequency': value,
+      if (instance.frequencyElement?.toJson() case final value?)
+        '_frequency': value,
+      if (instance.frequencyMax?.toJson() case final value?)
+        'frequencyMax': value,
+      if (instance.frequencyMaxElement?.toJson() case final value?)
+        '_frequencyMax': value,
+      if (instance.period?.toJson() case final value?) 'period': value,
+      if (instance.periodElement?.toJson() case final value?) '_period': value,
+      if (instance.periodMax?.toJson() case final value?) 'periodMax': value,
+      if (instance.periodMaxElement?.toJson() case final value?)
+        '_periodMax': value,
+      if (_$RepeatUnitsEnumMap[instance.periodUnits] case final value?)
+        'periodUnits': value,
+      if (instance.periodUnitElement?.toJson() case final value?)
+        '_periodUnits': value,
+      if (instance.when?.toJson() case final value?) 'when': value,
+      if (instance.whenElement?.toJson() case final value?) '_when': value,
+    };
 
 const _$RepeatUnitsEnumMap = {
   RepeatUnits.s: 's',

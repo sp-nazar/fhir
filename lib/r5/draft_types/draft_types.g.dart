@@ -34,28 +34,23 @@ _$PopulationImpl _$$PopulationImplFromJson(Map<String, dynamic> json) =>
               json['physiologicalCondition'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$PopulationImplToJson(_$PopulationImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId);
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull('ageRange', instance.ageRange?.toJson());
-  writeNotNull('ageCodeableConcept', instance.ageCodeableConcept?.toJson());
-  writeNotNull('gender', instance.gender?.toJson());
-  writeNotNull('race', instance.race?.toJson());
-  writeNotNull(
-      'physiologicalCondition', instance.physiologicalCondition?.toJson());
-  return val;
-}
+Map<String, dynamic> _$$PopulationImplToJson(_$PopulationImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.ageRange?.toJson() case final value?) 'ageRange': value,
+      if (instance.ageCodeableConcept?.toJson() case final value?)
+        'ageCodeableConcept': value,
+      if (instance.gender?.toJson() case final value?) 'gender': value,
+      if (instance.race?.toJson() case final value?) 'race': value,
+      if (instance.physiologicalCondition?.toJson() case final value?)
+        'physiologicalCondition': value,
+    };
 
 _$ProductShelfLifeImpl _$$ProductShelfLifeImplFromJson(
         Map<String, dynamic> json) =>
@@ -85,28 +80,25 @@ _$ProductShelfLifeImpl _$$ProductShelfLifeImplFromJson(
     );
 
 Map<String, dynamic> _$$ProductShelfLifeImplToJson(
-    _$ProductShelfLifeImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId);
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull('type', instance.type?.toJson());
-  writeNotNull('periodDuration', instance.periodDuration?.toJson());
-  writeNotNull('periodString', instance.periodString);
-  writeNotNull('_periodString', instance.periodStringElement?.toJson());
-  writeNotNull('specialPrecautionsForStorage',
-      instance.specialPrecautionsForStorage?.map((e) => e.toJson()).toList());
-  return val;
-}
+        _$ProductShelfLifeImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.type?.toJson() case final value?) 'type': value,
+      if (instance.periodDuration?.toJson() case final value?)
+        'periodDuration': value,
+      if (instance.periodString case final value?) 'periodString': value,
+      if (instance.periodStringElement?.toJson() case final value?)
+        '_periodString': value,
+      if (instance.specialPrecautionsForStorage?.map((e) => e.toJson()).toList()
+          case final value?)
+        'specialPrecautionsForStorage': value,
+    };
 
 _$MarketingStatusImpl _$$MarketingStatusImplFromJson(
         Map<String, dynamic> json) =>
@@ -138,25 +130,22 @@ _$MarketingStatusImpl _$$MarketingStatusImplFromJson(
     );
 
 Map<String, dynamic> _$$MarketingStatusImplToJson(
-    _$MarketingStatusImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId);
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull('country', instance.country?.toJson());
-  writeNotNull('jurisdiction', instance.jurisdiction?.toJson());
-  val['status'] = instance.status.toJson();
-  writeNotNull('dateRange', instance.dateRange?.toJson());
-  writeNotNull('restoreDate', instance.restoreDate?.toJson());
-  writeNotNull('_restoreDate', instance.restoreDateElement?.toJson());
-  return val;
-}
+        _$MarketingStatusImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.country?.toJson() case final value?) 'country': value,
+      if (instance.jurisdiction?.toJson() case final value?)
+        'jurisdiction': value,
+      'status': instance.status.toJson(),
+      if (instance.dateRange?.toJson() case final value?) 'dateRange': value,
+      if (instance.restoreDate?.toJson() case final value?)
+        'restoreDate': value,
+      if (instance.restoreDateElement?.toJson() case final value?)
+        '_restoreDate': value,
+    };

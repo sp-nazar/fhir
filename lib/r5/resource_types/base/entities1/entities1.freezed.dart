@@ -167,8 +167,12 @@ mixin _$FhirEndpoint {
   @JsonKey(name: '_header')
   List<Element>? get headerElement => throw _privateConstructorUsedError;
 
+  /// Serializes this FhirEndpoint to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $FhirEndpointCopyWith<FhirEndpoint> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -233,6 +237,8 @@ class _$FhirEndpointCopyWithImpl<$Res, $Val extends FhirEndpoint>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -386,6 +392,8 @@ class _$FhirEndpointCopyWithImpl<$Res, $Val extends FhirEndpoint>
     ) as $Val);
   }
 
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -398,6 +406,8 @@ class _$FhirEndpointCopyWithImpl<$Res, $Val extends FhirEndpoint>
     });
   }
 
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -410,6 +420,8 @@ class _$FhirEndpointCopyWithImpl<$Res, $Val extends FhirEndpoint>
     });
   }
 
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -422,6 +434,8 @@ class _$FhirEndpointCopyWithImpl<$Res, $Val extends FhirEndpoint>
     });
   }
 
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -434,6 +448,8 @@ class _$FhirEndpointCopyWithImpl<$Res, $Val extends FhirEndpoint>
     });
   }
 
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -446,6 +462,8 @@ class _$FhirEndpointCopyWithImpl<$Res, $Val extends FhirEndpoint>
     });
   }
 
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -458,6 +476,8 @@ class _$FhirEndpointCopyWithImpl<$Res, $Val extends FhirEndpoint>
     });
   }
 
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -470,6 +490,8 @@ class _$FhirEndpointCopyWithImpl<$Res, $Val extends FhirEndpoint>
     });
   }
 
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get managingOrganization {
@@ -482,6 +504,8 @@ class _$FhirEndpointCopyWithImpl<$Res, $Val extends FhirEndpoint>
     });
   }
 
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get period {
@@ -494,6 +518,8 @@ class _$FhirEndpointCopyWithImpl<$Res, $Val extends FhirEndpoint>
     });
   }
 
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get addressElement {
@@ -577,6 +603,8 @@ class __$$FhirEndpointImplCopyWithImpl<$Res>
       _$FhirEndpointImpl _value, $Res Function(_$FhirEndpointImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1130,7 +1158,7 @@ class _$FhirEndpointImpl extends _FhirEndpoint {
                 .equals(other._headerElement, _headerElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -1165,7 +1193,9 @@ class _$FhirEndpointImpl extends _FhirEndpoint {
         const DeepCollectionEquality().hash(_headerElement)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$FhirEndpointImplCopyWith<_$FhirEndpointImpl> get copyWith =>
@@ -1217,49 +1247,47 @@ abstract class _FhirEndpoint extends FhirEndpoint {
   factory _FhirEndpoint.fromJson(Map<String, dynamic> json) =
       _$FhirEndpointImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a Endpoint resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.Endpoint)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -1268,16 +1296,16 @@ abstract class _FhirEndpoint extends FhirEndpoint {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -1286,9 +1314,9 @@ abstract class _FhirEndpoint extends FhirEndpoint {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -1303,95 +1331,99 @@ abstract class _FhirEndpoint extends FhirEndpoint {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Identifier for the organization that is used to identify
   ///  the endpoint across multiple disparate systems.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [status] The endpoint status represents the general expected
   ///  availability of an endpoint.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] ("_status") Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [connectionType] A coded value that represents the technical details of
   ///  the usage of this endpoint, such as what WSDLs should be used in what
   ///  way. (e.g. XDS.b/DICOM/cds-hook).
-  List<CodeableConcept> get connectionType;
   @override
+  List<CodeableConcept> get connectionType;
 
   /// [name] A friendly name that this endpoint can be referred to with.
-  String? get name;
   @override
+  String? get name;
 
   /// [nameElement] ("_name") Extensions for name
+  @override
   @JsonKey(name: '_name')
   Element? get nameElement;
-  @override
 
   /// [description] The description of the endpoint and what it is for
   ///  (typically used as supplemental information in an endpoint directory
   ///  describing its usage/purpose).
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] ("_description") Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [environmentType] The type of environment(s) exposed at this endpoint
   ///  (dev, prod, test, etc.).
-  List<CodeableConcept>? get environmentType;
   @override
+  List<CodeableConcept>? get environmentType;
 
   /// [managingOrganization] The organization that manages this endpoint
   ///  (even if technically another organization is hosting this in the
   ///  cloud, it is the organization associated with the data).
-  Reference? get managingOrganization;
   @override
+  Reference? get managingOrganization;
 
   /// [contact] Contact details for a human to contact about the endpoint.
   ///  The primary use of this for system administrator troubleshooting.
-  List<ContactPoint>? get contact;
   @override
+  List<ContactPoint>? get contact;
 
   /// [period] The interval during which the endpoint is expected to be
   ///  operational.
-  Period? get period;
   @override
+  Period? get period;
 
   /// [payload] The set of payloads that are provided/available at this
   ///  endpoint.
-  List<FhirEndpointPayload>? get payload;
   @override
+  List<FhirEndpointPayload>? get payload;
 
   /// [address] The uri that describes the actual end-point to connect to.
-  FhirUrl? get address;
   @override
+  FhirUrl? get address;
 
   /// [addressElement] ("_address") Extensions for address
+  @override
   @JsonKey(name: '_address')
   Element? get addressElement;
-  @override
 
   /// [header] Additional headers / information to send as part of the
   ///  notification.
-  List<String>? get header;
   @override
+  List<String>? get header;
 
   /// [headerElement] ("_header") Extensions for header
+  @override
   @JsonKey(name: '_header')
   List<Element>? get headerElement;
+
+  /// Create a copy of FhirEndpoint
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$FhirEndpointImplCopyWith<_$FhirEndpointImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1447,8 +1479,12 @@ mixin _$FhirEndpointPayload {
   @JsonKey(name: '_mimeType')
   List<Element>? get mimeTypeElement => throw _privateConstructorUsedError;
 
+  /// Serializes this FhirEndpointPayload to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of FhirEndpointPayload
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $FhirEndpointPayloadCopyWith<FhirEndpointPayload> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1478,6 +1514,8 @@ class _$FhirEndpointPayloadCopyWithImpl<$Res, $Val extends FhirEndpointPayload>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of FhirEndpointPayload
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1542,6 +1580,8 @@ class __$$FhirEndpointPayloadImplCopyWithImpl<$Res>
       $Res Function(_$FhirEndpointPayloadImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of FhirEndpointPayload
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1740,7 +1780,7 @@ class _$FhirEndpointPayloadImpl extends _FhirEndpointPayload {
                 .equals(other._mimeTypeElement, _mimeTypeElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -1751,7 +1791,9 @@ class _$FhirEndpointPayloadImpl extends _FhirEndpointPayload {
       const DeepCollectionEquality().hash(_mimeType),
       const DeepCollectionEquality().hash(_mimeTypeElement));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of FhirEndpointPayload
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$FhirEndpointPayloadImplCopyWith<_$FhirEndpointPayloadImpl> get copyWith =>
@@ -1780,13 +1822,11 @@ abstract class _FhirEndpointPayload extends FhirEndpointPayload {
   factory _FhirEndpointPayload.fromJson(Map<String, dynamic> json) =
       _$FhirEndpointPayloadImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -1795,9 +1835,9 @@ abstract class _FhirEndpointPayload extends FhirEndpointPayload {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -1812,26 +1852,30 @@ abstract class _FhirEndpointPayload extends FhirEndpointPayload {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [type] The payload type describes the acceptable content that can be
   ///  communicated on the endpoint.
-  List<CodeableConcept>? get type;
   @override
+  List<CodeableConcept>? get type;
 
   /// [mimeType] The mime type to send the payload in - e.g.
   ///  application/fhir+xml, application/fhir+json. If the mime type is not
   ///  specified, then the sender could send any content (including no
   ///  content depending on the connectionType).
-  List<FhirCode>? get mimeType;
   @override
+  List<FhirCode>? get mimeType;
 
   /// [mimeTypeElement] ("_mimeType") Extensions for mimeType
+  @override
   @JsonKey(name: '_mimeType')
   List<Element>? get mimeTypeElement;
+
+  /// Create a copy of FhirEndpointPayload
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$FhirEndpointPayloadImplCopyWith<_$FhirEndpointPayloadImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2042,8 +2086,12 @@ mixin _$HealthcareService {
   ///  for the specific healthcare services defined at this resource.
   List<Reference>? get endpoint => throw _privateConstructorUsedError;
 
+  /// Serializes this HealthcareService to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $HealthcareServiceCopyWith<HealthcareService> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2121,6 +2169,8 @@ class _$HealthcareServiceCopyWithImpl<$Res, $Val extends HealthcareService>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2329,6 +2379,8 @@ class _$HealthcareServiceCopyWithImpl<$Res, $Val extends HealthcareService>
     ) as $Val);
   }
 
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -2341,6 +2393,8 @@ class _$HealthcareServiceCopyWithImpl<$Res, $Val extends HealthcareService>
     });
   }
 
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -2353,6 +2407,8 @@ class _$HealthcareServiceCopyWithImpl<$Res, $Val extends HealthcareService>
     });
   }
 
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -2365,6 +2421,8 @@ class _$HealthcareServiceCopyWithImpl<$Res, $Val extends HealthcareService>
     });
   }
 
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -2377,6 +2435,8 @@ class _$HealthcareServiceCopyWithImpl<$Res, $Val extends HealthcareService>
     });
   }
 
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get activeElement {
@@ -2389,6 +2449,8 @@ class _$HealthcareServiceCopyWithImpl<$Res, $Val extends HealthcareService>
     });
   }
 
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get providedBy {
@@ -2401,6 +2463,8 @@ class _$HealthcareServiceCopyWithImpl<$Res, $Val extends HealthcareService>
     });
   }
 
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -2413,6 +2477,8 @@ class _$HealthcareServiceCopyWithImpl<$Res, $Val extends HealthcareService>
     });
   }
 
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get commentElement {
@@ -2425,6 +2491,8 @@ class _$HealthcareServiceCopyWithImpl<$Res, $Val extends HealthcareService>
     });
   }
 
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get extraDetailsElement {
@@ -2437,6 +2505,8 @@ class _$HealthcareServiceCopyWithImpl<$Res, $Val extends HealthcareService>
     });
   }
 
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AttachmentCopyWith<$Res>? get photo {
@@ -2449,6 +2519,8 @@ class _$HealthcareServiceCopyWithImpl<$Res, $Val extends HealthcareService>
     });
   }
 
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get appointmentRequiredElement {
@@ -2546,6 +2618,8 @@ class __$$HealthcareServiceImplCopyWithImpl<$Res>
       $Res Function(_$HealthcareServiceImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3349,7 +3423,7 @@ class _$HealthcareServiceImpl extends _HealthcareService {
             const DeepCollectionEquality().equals(other._endpoint, _endpoint));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -3395,7 +3469,9 @@ class _$HealthcareServiceImpl extends _HealthcareService {
         const DeepCollectionEquality().hash(_endpoint)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$HealthcareServiceImplCopyWith<_$HealthcareServiceImpl> get copyWith =>
@@ -3459,49 +3535,47 @@ abstract class _HealthcareService extends HealthcareService {
   factory _HealthcareService.fromJson(Map<String, dynamic> json) =
       _$HealthcareServiceImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a HealthcareService resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.HealthcareService)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -3510,16 +3584,16 @@ abstract class _HealthcareService extends HealthcareService {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -3528,9 +3602,9 @@ abstract class _HealthcareService extends HealthcareService {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -3545,155 +3619,159 @@ abstract class _HealthcareService extends HealthcareService {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] External identifiers for this item.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [active] This flag is used to mark the record to not be used. This is
   ///  not used when a center is closed for maintenance, or for holidays, the
   ///  notAvailable period is to be used for this.
-  FhirBoolean? get active;
   @override
+  FhirBoolean? get active;
 
   /// [activeElement] ("_active") Extensions for active
+  @override
   @JsonKey(name: '_active')
   Element? get activeElement;
-  @override
 
   /// [providedBy] The organization that provides this healthcare service.
-  Reference? get providedBy;
   @override
+  Reference? get providedBy;
 
   /// [offeredIn] When the HealthcareService is representing a specific,
   ///  schedulable service, the availableIn property can refer to a generic
   ///  service.
-  List<Reference>? get offeredIn;
   @override
+  List<Reference>? get offeredIn;
 
   /// [category] Identifies the broad category of service being performed or
   ///  delivered.
-  List<CodeableConcept>? get category;
   @override
+  List<CodeableConcept>? get category;
 
   /// [type] The specific type of service that may be delivered or performed.
-  List<CodeableConcept>? get type;
   @override
+  List<CodeableConcept>? get type;
 
   /// [specialty] Collection of specialties handled by the Healthcare
   ///  service. This is more of a medical term.
-  List<CodeableConcept>? get specialty;
   @override
+  List<CodeableConcept>? get specialty;
 
   /// [location] The location(s) where this healthcare service may be
   ///  provided.
-  List<Reference>? get location;
   @override
+  List<Reference>? get location;
 
   /// [name] Further description of the service as it would be presented to a
   ///  consumer while searching.
-  String? get name;
   @override
+  String? get name;
 
   /// [nameElement] ("_name") Extensions for name
+  @override
   @JsonKey(name: '_name')
   Element? get nameElement;
-  @override
 
   /// [comment] Any additional description of the service and/or any specific
   ///  issues not covered by the other attributes, which can be displayed as
   ///  further detail under the serviceName.
-  FhirMarkdown? get comment;
   @override
+  FhirMarkdown? get comment;
 
   /// [commentElement] ("_comment") Extensions for comment
+  @override
   @JsonKey(name: '_comment')
   Element? get commentElement;
-  @override
 
   /// [extraDetails] Extra details about the service that can't be placed in
   ///  the other fields.
-  FhirMarkdown? get extraDetails;
   @override
+  FhirMarkdown? get extraDetails;
 
   /// [extraDetailsElement] ("_extraDetails") Extensions for extraDetails
+  @override
   @JsonKey(name: '_extraDetails')
   Element? get extraDetailsElement;
-  @override
 
   /// [photo] If there is a photo/symbol associated with this
   ///  HealthcareService, it may be included here to facilitate quick
   ///  identification of the service in a list.
-  Attachment? get photo;
   @override
+  Attachment? get photo;
 
   /// [contact] The contact details of communication devices available
   ///  relevant to the specific HealthcareService. This can include
   ///  addresses, phone numbers, fax numbers, mobile numbers, email addresses
   ///  and web sites.
-  List<ExtendedContactDetail>? get contact;
   @override
+  List<ExtendedContactDetail>? get contact;
 
   /// [coverageArea] The location(s) that this service is available to (not
   ///  where the service is provided).
-  List<Reference>? get coverageArea;
   @override
+  List<Reference>? get coverageArea;
 
   /// [serviceProvisionCode] The code(s) that detail the conditions under
   ///  which the healthcare service is available/offered.
-  List<CodeableConcept>? get serviceProvisionCode;
   @override
+  List<CodeableConcept>? get serviceProvisionCode;
 
   /// [eligibility] Does this service have specific eligibility requirements
   ///  that need to be met in order to use the service?
-  List<HealthcareServiceEligibility>? get eligibility;
   @override
+  List<HealthcareServiceEligibility>? get eligibility;
 
   /// [program] Programs that this service is applicable to.
-  List<CodeableConcept>? get program;
   @override
+  List<CodeableConcept>? get program;
 
   /// [characteristic] Collection of characteristics (attributes).
-  List<CodeableConcept>? get characteristic;
   @override
+  List<CodeableConcept>? get characteristic;
 
   /// [communication] Some services are specifically made available in
   ///  multiple languages, this property permits a directory to declare the
   ///  languages this is offered in. Typically this is only provided where a
   ///  service operates in communities with mixed languages used.
-  List<CodeableConcept>? get communication;
   @override
+  List<CodeableConcept>? get communication;
 
   /// [referralMethod] Ways that the service accepts referrals, if this is
   ///  not provided then it is implied that no referral is required.
-  List<CodeableConcept>? get referralMethod;
   @override
+  List<CodeableConcept>? get referralMethod;
 
   /// [appointmentRequired] Indicates whether or not a prospective consumer
   ///  will require an appointment for a particular service at a site to be
   ///  provided by the Organization. Indicates if an appointment is required
   ///  for access to this service.
-  FhirBoolean? get appointmentRequired;
   @override
+  FhirBoolean? get appointmentRequired;
 
   /// [appointmentRequiredElement] ("_appointmentRequired") Extensions for
   ///  appointmentRequired
+  @override
   @JsonKey(name: '_appointmentRequired')
   Element? get appointmentRequiredElement;
-  @override
 
   /// [availability] A collection of times that the healthcare service is
   ///  available.
-  List<Availability>? get availability;
   @override
+  List<Availability>? get availability;
 
   /// [endpoint] Technical endpoints providing access to services operated
   ///  for the specific healthcare services defined at this resource.
-  List<Reference>? get endpoint;
   @override
-  @JsonKey(ignore: true)
+  List<Reference>? get endpoint;
+
+  /// Create a copy of HealthcareService
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$HealthcareServiceImplCopyWith<_$HealthcareServiceImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3746,8 +3824,12 @@ mixin _$HealthcareServiceEligibility {
   @JsonKey(name: '_comment')
   Element? get commentElement => throw _privateConstructorUsedError;
 
+  /// Serializes this HealthcareServiceEligibility to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of HealthcareServiceEligibility
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $HealthcareServiceEligibilityCopyWith<HealthcareServiceEligibility>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -3783,6 +3865,8 @@ class _$HealthcareServiceEligibilityCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of HealthcareServiceEligibility
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3821,6 +3905,8 @@ class _$HealthcareServiceEligibilityCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of HealthcareServiceEligibility
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -3833,6 +3919,8 @@ class _$HealthcareServiceEligibilityCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of HealthcareServiceEligibility
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get commentElement {
@@ -3879,6 +3967,8 @@ class __$$HealthcareServiceEligibilityImplCopyWithImpl<$Res>
       $Res Function(_$HealthcareServiceEligibilityImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of HealthcareServiceEligibility
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4040,7 +4130,7 @@ class _$HealthcareServiceEligibilityImpl extends _HealthcareServiceEligibility {
                 other.commentElement == commentElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -4051,7 +4141,9 @@ class _$HealthcareServiceEligibilityImpl extends _HealthcareServiceEligibility {
       comment,
       commentElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of HealthcareServiceEligibility
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$HealthcareServiceEligibilityImplCopyWith<
@@ -4082,13 +4174,11 @@ abstract class _HealthcareServiceEligibility
   factory _HealthcareServiceEligibility.fromJson(Map<String, dynamic> json) =
       _$HealthcareServiceEligibilityImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -4097,9 +4187,9 @@ abstract class _HealthcareServiceEligibility
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -4114,22 +4204,26 @@ abstract class _HealthcareServiceEligibility
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] Coded value for the eligibility.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [comment] Describes the eligibility conditions for the service.
-  FhirMarkdown? get comment;
   @override
+  FhirMarkdown? get comment;
 
   /// [commentElement] ("_comment") Extensions for comment
+  @override
   @JsonKey(name: '_comment')
   Element? get commentElement;
+
+  /// Create a copy of HealthcareServiceEligibility
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$HealthcareServiceEligibilityImplCopyWith<
           _$HealthcareServiceEligibilityImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -4317,8 +4411,12 @@ mixin _$Location {
   ///  for the location.
   List<Reference>? get endpoint => throw _privateConstructorUsedError;
 
+  /// Serializes this Location to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $LocationCopyWith<Location> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4392,6 +4490,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4575,6 +4675,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
     ) as $Val);
   }
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -4587,6 +4689,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
     });
   }
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -4599,6 +4703,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
     });
   }
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -4611,6 +4717,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
     });
   }
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -4623,6 +4731,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
     });
   }
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -4635,6 +4745,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
     });
   }
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodingCopyWith<$Res>? get operationalStatus {
@@ -4647,6 +4759,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
     });
   }
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -4659,6 +4773,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
     });
   }
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -4671,6 +4787,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
     });
   }
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get modeElement {
@@ -4683,6 +4801,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
     });
   }
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AddressCopyWith<$Res>? get address {
@@ -4695,6 +4815,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
     });
   }
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get form {
@@ -4707,6 +4829,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
     });
   }
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $LocationPositionCopyWith<$Res>? get position {
@@ -4719,6 +4843,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
     });
   }
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get managingOrganization {
@@ -4731,6 +4857,8 @@ class _$LocationCopyWithImpl<$Res, $Val extends Location>
     });
   }
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get partOf {
@@ -4828,6 +4956,8 @@ class __$$LocationImplCopyWithImpl<$Res>
       _$LocationImpl _value, $Res Function(_$LocationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -5482,7 +5612,7 @@ class _$LocationImpl extends _Location {
             const DeepCollectionEquality().equals(other._endpoint, _endpoint));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -5523,7 +5653,9 @@ class _$LocationImpl extends _Location {
         const DeepCollectionEquality().hash(_endpoint)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$LocationImplCopyWith<_$LocationImpl> get copyWith =>
@@ -5580,49 +5712,47 @@ abstract class _Location extends Location {
   factory _Location.fromJson(Map<String, dynamic> json) =
       _$LocationImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a Location resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.Location)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -5631,16 +5761,16 @@ abstract class _Location extends Location {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -5649,9 +5779,9 @@ abstract class _Location extends Location {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -5666,128 +5796,132 @@ abstract class _Location extends Location {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Unique code or number identifying the location to its
   ///  users.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [status] The status property covers the general availability of the
   ///  resource, not the current value which may be covered by the
   ///  operationStatus, or by a schedule/slots if they are configured for the
   ///  location.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] ("_status") Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [operationalStatus] The operational status covers operation values most
   ///  relevant to beds (but can also apply to rooms/units/chairs/etc. such
   ///  as an isolation unit/dialysis chair). This typically covers concepts
   ///  such as contamination, housekeeping, and other activities like
   ///  maintenance.
-  Coding? get operationalStatus;
   @override
+  Coding? get operationalStatus;
 
   /// [name] Name of the location as used by humans. Does not need to be
   ///  unique.
-  String? get name;
   @override
+  String? get name;
 
   /// [nameElement] ("_name") Extensions for name
+  @override
   @JsonKey(name: '_name')
   Element? get nameElement;
-  @override
 
   /// [alias] A list of alternate names that the location is known as, or was
   ///  known as, in the past.
-  List<String>? get alias;
   @override
+  List<String>? get alias;
 
   /// [aliasElement] ("_alias") Extensions for alias
+  @override
   @JsonKey(name: '_alias')
   List<Element>? get aliasElement;
-  @override
 
   /// [description] Description of the Location, which helps in finding or
   ///  referencing the place.
-  FhirMarkdown? get description;
   @override
+  FhirMarkdown? get description;
 
   /// [descriptionElement] ("_description") Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [mode] Indicates whether a resource instance represents a specific
   ///  location or a class of locations.
-  FhirCode? get mode;
   @override
+  FhirCode? get mode;
 
   /// [modeElement] ("_mode") Extensions for mode
+  @override
   @JsonKey(name: '_mode')
   Element? get modeElement;
-  @override
 
   /// [type] Indicates the type of function performed at the location.
-  List<CodeableConcept>? get type;
   @override
+  List<CodeableConcept>? get type;
 
   /// [contact] The contact details of communication devices available at the
   ///  location. This can include addresses, phone numbers, fax numbers,
   ///  mobile numbers, email addresses and web sites.
-  List<ExtendedContactDetail>? get contact;
   @override
+  List<ExtendedContactDetail>? get contact;
 
   /// [address] Physical location.
-  Address? get address;
   @override
+  Address? get address;
 
   /// [form] Physical form of the location, e.g. building, room, vehicle,
   ///  road, virtual.
-  CodeableConcept? get form;
   @override
+  CodeableConcept? get form;
 
   /// [position] The absolute geographic location of the Location, expressed
   ///  using the WGS84 datum (This is the same co-ordinate system used in
   ///  KML).
-  LocationPosition? get position;
   @override
+  LocationPosition? get position;
 
   /// [managingOrganization] The organization responsible for the
   ///  provisioning and upkeep of the location.
-  Reference? get managingOrganization;
   @override
+  Reference? get managingOrganization;
 
   /// [partOf] Another Location of which this Location is physically a part
   ///  of.
-  Reference? get partOf;
   @override
+  Reference? get partOf;
 
   /// [characteristic] Collection of characteristics (attributes).
-  List<CodeableConcept>? get characteristic;
   @override
+  List<CodeableConcept>? get characteristic;
 
   /// [hoursOfOperation] What days/times during a week is this location
   ///  usually open, and any exceptions where the location is not available.
-  List<Availability>? get hoursOfOperation;
   @override
+  List<Availability>? get hoursOfOperation;
 
   /// [virtualService] Connection details of a virtual service (e.g. shared
   ///  conference call facility with dedicated number/details).
-  List<VirtualServiceDetail>? get virtualService;
   @override
+  List<VirtualServiceDetail>? get virtualService;
 
   /// [endpoint] Technical endpoints providing access to services operated
   ///  for the location.
-  List<Reference>? get endpoint;
   @override
-  @JsonKey(ignore: true)
+  List<Reference>? get endpoint;
+
+  /// Create a copy of Location
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$LocationImplCopyWith<_$LocationImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -5856,8 +5990,12 @@ mixin _$LocationPosition {
   @JsonKey(name: '_altitude')
   Element? get altitudeElement => throw _privateConstructorUsedError;
 
+  /// Serializes this LocationPosition to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of LocationPosition
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $LocationPositionCopyWith<LocationPosition> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -5894,6 +6032,8 @@ class _$LocationPositionCopyWithImpl<$Res, $Val extends LocationPosition>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of LocationPosition
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -5947,6 +6087,8 @@ class _$LocationPositionCopyWithImpl<$Res, $Val extends LocationPosition>
     ) as $Val);
   }
 
+  /// Create a copy of LocationPosition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get longitudeElement {
@@ -5959,6 +6101,8 @@ class _$LocationPositionCopyWithImpl<$Res, $Val extends LocationPosition>
     });
   }
 
+  /// Create a copy of LocationPosition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get latitudeElement {
@@ -5971,6 +6115,8 @@ class _$LocationPositionCopyWithImpl<$Res, $Val extends LocationPosition>
     });
   }
 
+  /// Create a copy of LocationPosition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get altitudeElement {
@@ -6019,6 +6165,8 @@ class __$$LocationPositionImplCopyWithImpl<$Res>
       $Res Function(_$LocationPositionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of LocationPosition
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6225,7 +6373,7 @@ class _$LocationPositionImpl extends _LocationPosition {
                 other.altitudeElement == altitudeElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -6239,7 +6387,9 @@ class _$LocationPositionImpl extends _LocationPosition {
       altitude,
       altitudeElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of LocationPosition
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$LocationPositionImplCopyWith<_$LocationPositionImpl> get copyWith =>
@@ -6271,13 +6421,11 @@ abstract class _LocationPosition extends LocationPosition {
   factory _LocationPosition.fromJson(Map<String, dynamic> json) =
       _$LocationPositionImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -6286,9 +6434,9 @@ abstract class _LocationPosition extends LocationPosition {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -6303,42 +6451,46 @@ abstract class _LocationPosition extends LocationPosition {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [longitude] Longitude. The value domain and the interpretation are the
   ///  same as for the text of the longitude element in KML (see notes on
   ///  Location main page).
-  FhirDecimal? get longitude;
   @override
+  FhirDecimal? get longitude;
 
   /// [longitudeElement] ("_longitude") Extensions for longitude
+  @override
   @JsonKey(name: '_longitude')
   Element? get longitudeElement;
-  @override
 
   /// [latitude] Latitude. The value domain and the interpretation are the
   ///  same as for the text of the latitude element in KML (see notes on
   ///  Location main page).
-  FhirDecimal? get latitude;
   @override
+  FhirDecimal? get latitude;
 
   /// [latitudeElement] ("_latitude") Extensions for latitude
+  @override
   @JsonKey(name: '_latitude')
   Element? get latitudeElement;
-  @override
 
   /// [altitude] Altitude. The value domain and the interpretation are the
   ///  same as for the text of the altitude element in KML (see notes on
   ///  Location main page).
-  FhirDecimal? get altitude;
   @override
+  FhirDecimal? get altitude;
 
   /// [altitudeElement] ("_altitude") Extensions for altitude
+  @override
   @JsonKey(name: '_altitude')
   Element? get altitudeElement;
+
+  /// Create a copy of LocationPosition
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$LocationPositionImplCopyWith<_$LocationPositionImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6485,8 +6637,12 @@ mixin _$Organization {
   List<OrganizationQualification>? get qualification =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this Organization to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Organization
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $OrganizationCopyWith<Organization> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6546,6 +6702,8 @@ class _$OrganizationCopyWithImpl<$Res, $Val extends Organization>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Organization
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6684,6 +6842,8 @@ class _$OrganizationCopyWithImpl<$Res, $Val extends Organization>
     ) as $Val);
   }
 
+  /// Create a copy of Organization
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -6696,6 +6856,8 @@ class _$OrganizationCopyWithImpl<$Res, $Val extends Organization>
     });
   }
 
+  /// Create a copy of Organization
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -6708,6 +6870,8 @@ class _$OrganizationCopyWithImpl<$Res, $Val extends Organization>
     });
   }
 
+  /// Create a copy of Organization
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -6720,6 +6884,8 @@ class _$OrganizationCopyWithImpl<$Res, $Val extends Organization>
     });
   }
 
+  /// Create a copy of Organization
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -6732,6 +6898,8 @@ class _$OrganizationCopyWithImpl<$Res, $Val extends Organization>
     });
   }
 
+  /// Create a copy of Organization
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get activeElement {
@@ -6744,6 +6912,8 @@ class _$OrganizationCopyWithImpl<$Res, $Val extends Organization>
     });
   }
 
+  /// Create a copy of Organization
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -6756,6 +6926,8 @@ class _$OrganizationCopyWithImpl<$Res, $Val extends Organization>
     });
   }
 
+  /// Create a copy of Organization
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -6768,6 +6940,8 @@ class _$OrganizationCopyWithImpl<$Res, $Val extends Organization>
     });
   }
 
+  /// Create a copy of Organization
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get partOf {
@@ -6844,6 +7018,8 @@ class __$$OrganizationImplCopyWithImpl<$Res>
       _$OrganizationImpl _value, $Res Function(_$OrganizationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Organization
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7364,7 +7540,7 @@ class _$OrganizationImpl extends _Organization {
                 .equals(other._qualification, _qualification));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -7396,7 +7572,9 @@ class _$OrganizationImpl extends _Organization {
         const DeepCollectionEquality().hash(_qualification)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Organization
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$OrganizationImplCopyWith<_$OrganizationImpl> get copyWith =>
@@ -7445,49 +7623,47 @@ abstract class _Organization extends Organization {
   factory _Organization.fromJson(Map<String, dynamic> json) =
       _$OrganizationImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a Organization resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.Organization)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -7496,16 +7672,16 @@ abstract class _Organization extends Organization {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -7514,9 +7690,9 @@ abstract class _Organization extends Organization {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -7531,81 +7707,85 @@ abstract class _Organization extends Organization {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Identifier for the organization that is used to identify
   ///  the organization across multiple disparate systems.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [active] Whether the organization's record is still in active use.
-  FhirBoolean? get active;
   @override
+  FhirBoolean? get active;
 
   /// [activeElement] ("_active") Extensions for active
+  @override
   @JsonKey(name: '_active')
   Element? get activeElement;
-  @override
 
   /// [type] The kind(s) of organization that this is.
-  List<CodeableConcept>? get type;
   @override
+  List<CodeableConcept>? get type;
 
   /// [name] A name associated with the organization.
-  String? get name;
   @override
+  String? get name;
 
   /// [nameElement] ("_name") Extensions for name
+  @override
   @JsonKey(name: '_name')
   Element? get nameElement;
-  @override
 
   /// [alias] A list of alternate names that the organization is known as, or
   ///  was known as in the past.
-  List<String>? get alias;
   @override
+  List<String>? get alias;
 
   /// [aliasElement] ("_alias") Extensions for alias
+  @override
   @JsonKey(name: '_alias')
   List<Element>? get aliasElement;
-  @override
 
   /// [description] Description of the organization, which helps provide
   ///  additional general context on the organization to ensure that the
   ///  correct organization is selected.
-  FhirMarkdown? get description;
   @override
+  FhirMarkdown? get description;
 
   /// [descriptionElement] ("_description") Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [contact] The contact details of communication devices available
   ///  relevant to the specific Organization. This can include addresses,
   ///  phone numbers, fax numbers, mobile numbers, email addresses and web
   ///  sites.
-  List<ExtendedContactDetail>? get contact;
   @override
+  List<ExtendedContactDetail>? get contact;
 
   /// [partOf] The organization of which this organization forms a part.
-  Reference? get partOf;
   @override
+  Reference? get partOf;
 
   /// [endpoint] Technical endpoints providing access to services operated
   ///  for the organization.
-  List<Reference>? get endpoint;
   @override
+  List<Reference>? get endpoint;
 
   /// [qualification] The official certifications, accreditations, training,
   ///  designations and licenses that authorize and/or otherwise endorse the
   ///  provision of care by the organization. For example, an approval to
   ///  provide a type of services issued by a certifying body (such as the US
   ///  Joint Commission) to an organization.
-  List<OrganizationQualification>? get qualification;
   @override
-  @JsonKey(ignore: true)
+  List<OrganizationQualification>? get qualification;
+
+  /// Create a copy of Organization
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$OrganizationImplCopyWith<_$OrganizationImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7661,8 +7841,12 @@ mixin _$OrganizationQualification {
   /// [issuer] Organization that regulates and issues the qualification.
   Reference? get issuer => throw _privateConstructorUsedError;
 
+  /// Serializes this OrganizationQualification to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of OrganizationQualification
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $OrganizationQualificationCopyWith<OrganizationQualification> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7698,6 +7882,8 @@ class _$OrganizationQualificationCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of OrganizationQualification
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7741,6 +7927,8 @@ class _$OrganizationQualificationCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of OrganizationQualification
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get code {
@@ -7749,6 +7937,8 @@ class _$OrganizationQualificationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of OrganizationQualification
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get period {
@@ -7761,6 +7951,8 @@ class _$OrganizationQualificationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of OrganizationQualification
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get issuer {
@@ -7810,6 +8002,8 @@ class __$$OrganizationQualificationImplCopyWithImpl<$Res>
       $Res Function(_$OrganizationQualificationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of OrganizationQualification
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7992,7 +8186,7 @@ class _$OrganizationQualificationImpl extends _OrganizationQualification {
             (identical(other.issuer, issuer) || other.issuer == issuer));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -8004,7 +8198,9 @@ class _$OrganizationQualificationImpl extends _OrganizationQualification {
       period,
       issuer);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of OrganizationQualification
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$OrganizationQualificationImplCopyWith<_$OrganizationQualificationImpl>
@@ -8033,13 +8229,11 @@ abstract class _OrganizationQualification extends OrganizationQualification {
   factory _OrganizationQualification.fromJson(Map<String, dynamic> json) =
       _$OrganizationQualificationImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -8048,9 +8242,9 @@ abstract class _OrganizationQualification extends OrganizationQualification {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -8065,26 +8259,30 @@ abstract class _OrganizationQualification extends OrganizationQualification {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] An identifier allocated to this qualification for this
   ///  organization.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [code] Coded representation of the qualification.
-  CodeableConcept get code;
   @override
+  CodeableConcept get code;
 
   /// [period] Period during which the qualification is valid.
-  Period? get period;
   @override
+  Period? get period;
 
   /// [issuer] Organization that regulates and issues the qualification.
-  Reference? get issuer;
   @override
-  @JsonKey(ignore: true)
+  Reference? get issuer;
+
+  /// Create a copy of OrganizationQualification
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$OrganizationQualificationImplCopyWith<_$OrganizationQualificationImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -8224,8 +8422,12 @@ mixin _$OrganizationAffiliation {
   ///  for this role.
   List<Reference>? get endpoint => throw _privateConstructorUsedError;
 
+  /// Serializes this OrganizationAffiliation to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of OrganizationAffiliation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $OrganizationAffiliationCopyWith<OrganizationAffiliation> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8285,6 +8487,8 @@ class _$OrganizationAffiliationCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of OrganizationAffiliation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8418,6 +8622,8 @@ class _$OrganizationAffiliationCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of OrganizationAffiliation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -8430,6 +8636,8 @@ class _$OrganizationAffiliationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of OrganizationAffiliation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -8442,6 +8650,8 @@ class _$OrganizationAffiliationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of OrganizationAffiliation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -8454,6 +8664,8 @@ class _$OrganizationAffiliationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of OrganizationAffiliation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -8466,6 +8678,8 @@ class _$OrganizationAffiliationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of OrganizationAffiliation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get activeElement {
@@ -8478,6 +8692,8 @@ class _$OrganizationAffiliationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of OrganizationAffiliation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get period {
@@ -8490,6 +8706,8 @@ class _$OrganizationAffiliationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of OrganizationAffiliation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get organization {
@@ -8502,6 +8720,8 @@ class _$OrganizationAffiliationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of OrganizationAffiliation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get participatingOrganization {
@@ -8580,6 +8800,8 @@ class __$$OrganizationAffiliationImplCopyWithImpl<$Res>
       $Res Function(_$OrganizationAffiliationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of OrganizationAffiliation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9091,7 +9313,7 @@ class _$OrganizationAffiliationImpl extends _OrganizationAffiliation {
             const DeepCollectionEquality().equals(other._endpoint, _endpoint));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -9122,7 +9344,9 @@ class _$OrganizationAffiliationImpl extends _OrganizationAffiliation {
         const DeepCollectionEquality().hash(_endpoint)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of OrganizationAffiliation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$OrganizationAffiliationImplCopyWith<_$OrganizationAffiliationImpl>
@@ -9170,49 +9394,47 @@ abstract class _OrganizationAffiliation extends OrganizationAffiliation {
   factory _OrganizationAffiliation.fromJson(Map<String, dynamic> json) =
       _$OrganizationAffiliationImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a OrganizationAffiliation resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.OrganizationAffiliation)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -9221,16 +9443,16 @@ abstract class _OrganizationAffiliation extends OrganizationAffiliation {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -9239,9 +9461,9 @@ abstract class _OrganizationAffiliation extends OrganizationAffiliation {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -9256,72 +9478,76 @@ abstract class _OrganizationAffiliation extends OrganizationAffiliation {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Business identifiers that are specific to this role.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [active] Whether this organization affiliation record is in active use.
-  FhirBoolean? get active;
   @override
+  FhirBoolean? get active;
 
   /// [activeElement] ("_active") Extensions for active
+  @override
   @JsonKey(name: '_active')
   Element? get activeElement;
-  @override
 
   /// [period] The period during which the participatingOrganization is
   ///  affiliated with the primary organization.
-  Period? get period;
   @override
+  Period? get period;
 
   /// [organization] Organization where the role is available (primary
   ///  organization/has members).
-  Reference? get organization;
   @override
+  Reference? get organization;
 
   /// [participatingOrganization] The Participating Organization
   ///  provides/performs the role(s) defined by the code to the Primary
   ///  Organization (e.g. providing services or is a member of).
-  Reference? get participatingOrganization;
   @override
+  Reference? get participatingOrganization;
 
   /// [network] The network in which the participatingOrganization provides
   ///  the role's services (if defined) at the indicated locations (if
   ///  defined).
-  List<Reference>? get network;
   @override
+  List<Reference>? get network;
 
   /// [code] Definition of the role the participatingOrganization plays in
   ///  the association.
-  List<CodeableConcept>? get code;
   @override
+  List<CodeableConcept>? get code;
 
   /// [specialty] Specific specialty of the participatingOrganization in the
   ///  context of the role.
-  List<CodeableConcept>? get specialty;
   @override
+  List<CodeableConcept>? get specialty;
 
   /// [location] The location(s) at which the role occurs.
-  List<Reference>? get location;
   @override
+  List<Reference>? get location;
 
   /// [healthcareService] Healthcare services provided through the role.
-  List<Reference>? get healthcareService;
   @override
+  List<Reference>? get healthcareService;
 
   /// [contact] The contact details of communication devices available at the
   ///  participatingOrganization relevant to this Affiliation.
-  List<ExtendedContactDetail>? get contact;
   @override
+  List<ExtendedContactDetail>? get contact;
 
   /// [endpoint] Technical endpoints providing access to services operated
   ///  for this role.
-  List<Reference>? get endpoint;
   @override
-  @JsonKey(ignore: true)
+  List<Reference>? get endpoint;
+
+  /// Create a copy of OrganizationAffiliation
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$OrganizationAffiliationImplCopyWith<_$OrganizationAffiliationImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

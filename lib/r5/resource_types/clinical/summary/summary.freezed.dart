@@ -235,8 +235,12 @@ mixin _$AdverseEvent {
   ///  or other participants.
   List<Annotation>? get note => throw _privateConstructorUsedError;
 
+  /// Serializes this AdverseEvent to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AdverseEventCopyWith<AdverseEvent> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -325,6 +329,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -553,6 +559,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     ) as $Val);
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -565,6 +573,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -577,6 +587,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -589,6 +601,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -601,6 +615,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -613,6 +629,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get actualityElement {
@@ -625,6 +643,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -637,6 +657,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get subject {
@@ -645,6 +667,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get encounter {
@@ -657,6 +681,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get occurrenceDateTimeElement {
@@ -669,6 +695,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get occurrencePeriod {
@@ -681,6 +709,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get occurrenceTiming {
@@ -693,6 +723,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get detectedElement {
@@ -705,6 +737,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get recordedDateElement {
@@ -717,6 +751,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get location {
@@ -729,6 +765,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get seriousness {
@@ -741,6 +779,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get recorder {
@@ -753,6 +793,8 @@ class _$AdverseEventCopyWithImpl<$Res, $Val extends AdverseEvent>
     });
   }
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get expectedInResearchStudyElement {
@@ -870,6 +912,8 @@ class __$$AdverseEventImplCopyWithImpl<$Res>
       _$AdverseEventImpl _value, $Res Function(_$AdverseEventImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1684,7 +1728,7 @@ class _$AdverseEventImpl extends _AdverseEvent {
             const DeepCollectionEquality().equals(other._note, _note));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -1734,7 +1778,9 @@ class _$AdverseEventImpl extends _AdverseEvent {
         const DeepCollectionEquality().hash(_note)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AdverseEventImplCopyWith<_$AdverseEventImpl> get copyWith =>
@@ -1802,49 +1848,47 @@ abstract class _AdverseEvent extends AdverseEvent {
   factory _AdverseEvent.fromJson(Map<String, dynamic> json) =
       _$AdverseEventImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a AdverseEvent resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.AdverseEvent)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -1853,16 +1897,16 @@ abstract class _AdverseEvent extends AdverseEvent {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -1871,9 +1915,9 @@ abstract class _AdverseEvent extends AdverseEvent {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -1888,172 +1932,176 @@ abstract class _AdverseEvent extends AdverseEvent {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Business identifiers assigned to this adverse event by the
   ///  performer or other systems which remain constant as the resource is
   ///  updated and propagates from server to server.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [status] The current state of the adverse event or potential adverse
   ///  event.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] ("_status") Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [actuality] Whether the event actually happened or was a near miss.
   ///  Note that this is independent of whether anyone was affected or harmed
   ///  or how severely.
-  FhirCode? get actuality;
   @override
+  FhirCode? get actuality;
 
   /// [actualityElement] ("_actuality") Extensions for actuality
+  @override
   @JsonKey(name: '_actuality')
   Element? get actualityElement;
-  @override
 
   /// [category] The overall type of event, intended for search and filtering
   ///  purposes.
-  List<CodeableConcept>? get category;
   @override
+  List<CodeableConcept>? get category;
 
   /// [code] Specific event that occurred or that was averted, such as
   ///  patient fall, wrong organ removed, or wrong blood transfused.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [subject] This subject or group impacted by the event.
-  Reference get subject;
   @override
+  Reference get subject;
 
   /// [encounter] The Encounter associated with the start of the AdverseEvent.
-  Reference? get encounter;
   @override
+  Reference? get encounter;
 
   /// [occurrenceDateTime] The date (and perhaps time) when the adverse event
   ///  occurred.
-  FhirDateTime? get occurrenceDateTime;
   @override
+  FhirDateTime? get occurrenceDateTime;
 
   /// [occurrenceDateTimeElement] ("_occurrenceDateTime") Extensions for
   ///  occurrenceDateTime
+  @override
   @JsonKey(name: '_occurrenceDateTime')
   Element? get occurrenceDateTimeElement;
-  @override
 
   /// [occurrencePeriod] The date (and perhaps time) when the adverse event
   ///  occurred.
-  Period? get occurrencePeriod;
   @override
+  Period? get occurrencePeriod;
 
   /// [occurrenceTiming] The date (and perhaps time) when the adverse event
   ///  occurred.
-  Timing? get occurrenceTiming;
   @override
+  Timing? get occurrenceTiming;
 
   /// [detected] Estimated or actual date the AdverseEvent began, in the
   ///  opinion of the reporter.
-  FhirDateTime? get detected;
   @override
+  FhirDateTime? get detected;
 
   /// [detectedElement] ("_detected") Extensions for detected
+  @override
   @JsonKey(name: '_detected')
   Element? get detectedElement;
-  @override
 
   /// [recordedDate] The date on which the existence of the AdverseEvent was
   ///  first recorded.
-  FhirDateTime? get recordedDate;
   @override
+  FhirDateTime? get recordedDate;
 
   /// [recordedDateElement] ("_recordedDate") Extensions for recordedDate
+  @override
   @JsonKey(name: '_recordedDate')
   Element? get recordedDateElement;
-  @override
 
   /// [resultingEffect] Information about the condition that occurred as a
   ///  result of the adverse event, such as hives due to the exposure to a
   ///  substance (for example, a drug or a chemical) or a broken leg as a
   ///  result of the fall.
-  List<Reference>? get resultingEffect;
   @override
+  List<Reference>? get resultingEffect;
 
   /// [location] The information about where the adverse event occurred.
-  Reference? get location;
   @override
+  Reference? get location;
 
   /// [seriousness] Assessment whether this event, or averted event, was of
   ///  clinical importance.
-  CodeableConcept? get seriousness;
   @override
+  CodeableConcept? get seriousness;
 
   /// [outcome] Describes the type of outcome from the adverse event, such as
   ///  resolved, recovering, ongoing, resolved-with-sequelae, or fatal.
-  List<CodeableConcept>? get outcome;
   @override
+  List<CodeableConcept>? get outcome;
 
   /// [recorder] Information on who recorded the adverse event.  May be the
   ///  patient or a practitioner.
-  Reference? get recorder;
   @override
+  Reference? get recorder;
 
   /// [participant] Indicates who or what participated in the adverse event
   ///  and how they were involved.
-  List<AdverseEventParticipant>? get participant;
   @override
+  List<AdverseEventParticipant>? get participant;
 
   /// [study] The research study that the subject is enrolled in.
-  List<Reference>? get study;
   @override
+  List<Reference>? get study;
 
   /// [expectedInResearchStudy] Considered likely or probable or anticipated
   ///  in the research study.  Whether the reported event matches any of the
   ///  outcomes for the patient that are considered by the study as known or
   ///  likely.
-  FhirBoolean? get expectedInResearchStudy;
   @override
+  FhirBoolean? get expectedInResearchStudy;
 
   /// [expectedInResearchStudyElement] ("_expectedInResearchStudy")
   ///  Extensions for expectedInResearchStudy
+  @override
   @JsonKey(name: '_expectedInResearchStudy')
   Element? get expectedInResearchStudyElement;
-  @override
 
   /// [suspectEntity] Describes the entity that is suspected to have caused
   ///  the adverse event.
-  List<AdverseEventSuspectEntity>? get suspectEntity;
   @override
+  List<AdverseEventSuspectEntity>? get suspectEntity;
 
   /// [contributingFactor] The contributing factors suspected to have
   ///  increased the probability or severity of the adverse event.
-  List<AdverseEventContributingFactor>? get contributingFactor;
   @override
+  List<AdverseEventContributingFactor>? get contributingFactor;
 
   /// [preventiveAction] Preventive actions that contributed to avoiding the
   ///  adverse event.
-  List<AdverseEventPreventiveAction>? get preventiveAction;
   @override
+  List<AdverseEventPreventiveAction>? get preventiveAction;
 
   /// [mitigatingAction] The ameliorating action taken after the adverse
   ///  event occured in order to reduce the extent of harm.
-  List<AdverseEventMitigatingAction>? get mitigatingAction;
   @override
+  List<AdverseEventMitigatingAction>? get mitigatingAction;
 
   /// [supportingInfo] Supporting information relevant to the event.
-  List<AdverseEventSupportingInfo>? get supportingInfo;
   @override
+  List<AdverseEventSupportingInfo>? get supportingInfo;
 
   /// [note] Comments made about the adverse event by the performer, subject
   ///  or other participants.
-  List<Annotation>? get note;
   @override
-  @JsonKey(ignore: true)
+  List<Annotation>? get note;
+
+  /// Create a copy of AdverseEvent
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AdverseEventImplCopyWith<_$AdverseEventImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2104,8 +2152,12 @@ mixin _$AdverseEventParticipant {
   /// [actor] Indicates who or what participated in the event.
   Reference get actor => throw _privateConstructorUsedError;
 
+  /// Serializes this AdverseEventParticipant to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AdverseEventParticipant
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AdverseEventParticipantCopyWith<AdverseEventParticipant> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2138,6 +2190,8 @@ class _$AdverseEventParticipantCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AdverseEventParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2171,6 +2225,8 @@ class _$AdverseEventParticipantCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of AdverseEventParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get function_ {
@@ -2183,6 +2239,8 @@ class _$AdverseEventParticipantCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of AdverseEventParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get actor {
@@ -2224,6 +2282,8 @@ class __$$AdverseEventParticipantImplCopyWithImpl<$Res>
       $Res Function(_$AdverseEventParticipantImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AdverseEventParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2374,7 +2434,7 @@ class _$AdverseEventParticipantImpl extends _AdverseEventParticipant {
             (identical(other.actor, actor) || other.actor == actor));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -2384,7 +2444,9 @@ class _$AdverseEventParticipantImpl extends _AdverseEventParticipant {
       function_,
       actor);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AdverseEventParticipant
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AdverseEventParticipantImplCopyWith<_$AdverseEventParticipantImpl>
@@ -2411,13 +2473,11 @@ abstract class _AdverseEventParticipant extends AdverseEventParticipant {
   factory _AdverseEventParticipant.fromJson(Map<String, dynamic> json) =
       _$AdverseEventParticipantImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -2426,9 +2486,9 @@ abstract class _AdverseEventParticipant extends AdverseEventParticipant {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -2443,19 +2503,23 @@ abstract class _AdverseEventParticipant extends AdverseEventParticipant {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [function_] ("function") Distinguishes the type of involvement of the
   ///  actor in the adverse event, such as contributor or informant.
+  @override
   @JsonKey(name: 'function')
   CodeableConcept? get function_;
-  @override
 
   /// [actor] Indicates who or what participated in the event.
-  Reference get actor;
   @override
-  @JsonKey(ignore: true)
+  Reference get actor;
+
+  /// Create a copy of AdverseEventParticipant
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AdverseEventParticipantImplCopyWith<_$AdverseEventParticipantImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -2512,8 +2576,12 @@ mixin _$AdverseEventSuspectEntity {
   /// [causality] Information on the possible cause of the event.
   AdverseEventCausality? get causality => throw _privateConstructorUsedError;
 
+  /// Serializes this AdverseEventSuspectEntity to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AdverseEventSuspectEntity
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AdverseEventSuspectEntityCopyWith<AdverseEventSuspectEntity> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2548,6 +2616,8 @@ class _$AdverseEventSuspectEntityCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AdverseEventSuspectEntity
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2586,6 +2656,8 @@ class _$AdverseEventSuspectEntityCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of AdverseEventSuspectEntity
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get instanceCodeableConcept {
@@ -2599,6 +2671,8 @@ class _$AdverseEventSuspectEntityCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of AdverseEventSuspectEntity
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get instanceReference {
@@ -2611,6 +2685,8 @@ class _$AdverseEventSuspectEntityCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of AdverseEventSuspectEntity
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AdverseEventCausalityCopyWith<$Res>? get causality {
@@ -2659,6 +2735,8 @@ class __$$AdverseEventSuspectEntityImplCopyWithImpl<$Res>
       $Res Function(_$AdverseEventSuspectEntityImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AdverseEventSuspectEntity
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2825,7 +2903,7 @@ class _$AdverseEventSuspectEntityImpl extends _AdverseEventSuspectEntity {
                 other.causality == causality));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -2836,7 +2914,9 @@ class _$AdverseEventSuspectEntityImpl extends _AdverseEventSuspectEntity {
       instanceReference,
       causality);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AdverseEventSuspectEntity
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AdverseEventSuspectEntityImplCopyWith<_$AdverseEventSuspectEntityImpl>
@@ -2865,13 +2945,11 @@ abstract class _AdverseEventSuspectEntity extends AdverseEventSuspectEntity {
   factory _AdverseEventSuspectEntity.fromJson(Map<String, dynamic> json) =
       _$AdverseEventSuspectEntityImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -2880,9 +2958,9 @@ abstract class _AdverseEventSuspectEntity extends AdverseEventSuspectEntity {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -2897,25 +2975,29 @@ abstract class _AdverseEventSuspectEntity extends AdverseEventSuspectEntity {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [instanceCodeableConcept] Identifies the actual instance of what caused
   ///  the adverse event.  May be a substance, medication, medication
   ///  administration, medication statement or a device.
-  CodeableConcept? get instanceCodeableConcept;
   @override
+  CodeableConcept? get instanceCodeableConcept;
 
   /// [instanceReference] Identifies the actual instance of what caused the
   ///  adverse event.  May be a substance, medication, medication
   ///  administration, medication statement or a device.
-  Reference? get instanceReference;
   @override
+  Reference? get instanceReference;
 
   /// [causality] Information on the possible cause of the event.
-  AdverseEventCausality? get causality;
   @override
-  @JsonKey(ignore: true)
+  AdverseEventCausality? get causality;
+
+  /// Create a copy of AdverseEventSuspectEntity
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AdverseEventSuspectEntityImplCopyWith<_$AdverseEventSuspectEntityImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -2970,8 +3052,12 @@ mixin _$AdverseEventCausality {
   ///  event.
   Reference? get author => throw _privateConstructorUsedError;
 
+  /// Serializes this AdverseEventCausality to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AdverseEventCausality
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AdverseEventCausalityCopyWith<AdverseEventCausality> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3006,6 +3092,8 @@ class _$AdverseEventCausalityCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AdverseEventCausality
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3044,6 +3132,8 @@ class _$AdverseEventCausalityCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of AdverseEventCausality
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get assessmentMethod {
@@ -3056,6 +3146,8 @@ class _$AdverseEventCausalityCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of AdverseEventCausality
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get entityRelatedness {
@@ -3068,6 +3160,8 @@ class _$AdverseEventCausalityCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of AdverseEventCausality
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get author {
@@ -3115,6 +3209,8 @@ class __$$AdverseEventCausalityImplCopyWithImpl<$Res>
       $Res Function(_$AdverseEventCausalityImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AdverseEventCausality
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3278,7 +3374,7 @@ class _$AdverseEventCausalityImpl extends _AdverseEventCausality {
             (identical(other.author, author) || other.author == author));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -3289,7 +3385,9 @@ class _$AdverseEventCausalityImpl extends _AdverseEventCausality {
       entityRelatedness,
       author);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AdverseEventCausality
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AdverseEventCausalityImplCopyWith<_$AdverseEventCausalityImpl>
@@ -3317,13 +3415,11 @@ abstract class _AdverseEventCausality extends AdverseEventCausality {
   factory _AdverseEventCausality.fromJson(Map<String, dynamic> json) =
       _$AdverseEventCausalityImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -3332,9 +3428,9 @@ abstract class _AdverseEventCausality extends AdverseEventCausality {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -3349,24 +3445,28 @@ abstract class _AdverseEventCausality extends AdverseEventCausality {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [assessmentMethod] The method of evaluating the relatedness of the
   ///  suspected entity to the event.
-  CodeableConcept? get assessmentMethod;
   @override
+  CodeableConcept? get assessmentMethod;
 
   /// [entityRelatedness] The result of the assessment regarding the
   ///  relatedness of the suspected entity to the event.
-  CodeableConcept? get entityRelatedness;
   @override
+  CodeableConcept? get entityRelatedness;
 
   /// [author] The author of the information on the possible cause of the
   ///  event.
-  Reference? get author;
   @override
-  @JsonKey(ignore: true)
+  Reference? get author;
+
+  /// Create a copy of AdverseEventCausality
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AdverseEventCausalityImplCopyWith<_$AdverseEventCausalityImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -3418,8 +3518,12 @@ mixin _$AdverseEventContributingFactor {
   CodeableConcept? get itemCodeableConcept =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this AdverseEventContributingFactor to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AdverseEventContributingFactor
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AdverseEventContributingFactorCopyWith<AdverseEventContributingFactor>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -3454,6 +3558,8 @@ class _$AdverseEventContributingFactorCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AdverseEventContributingFactor
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3487,6 +3593,8 @@ class _$AdverseEventContributingFactorCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of AdverseEventContributingFactor
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get itemReference {
@@ -3499,6 +3607,8 @@ class _$AdverseEventContributingFactorCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of AdverseEventContributingFactor
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get itemCodeableConcept {
@@ -3544,6 +3654,8 @@ class __$$AdverseEventContributingFactorImplCopyWithImpl<$Res>
       $Res Function(_$AdverseEventContributingFactorImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AdverseEventContributingFactor
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3697,7 +3809,7 @@ class _$AdverseEventContributingFactorImpl
                 other.itemCodeableConcept == itemCodeableConcept));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -3707,7 +3819,9 @@ class _$AdverseEventContributingFactorImpl
       itemReference,
       itemCodeableConcept);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AdverseEventContributingFactor
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AdverseEventContributingFactorImplCopyWith<
@@ -3737,13 +3851,11 @@ abstract class _AdverseEventContributingFactor
   factory _AdverseEventContributingFactor.fromJson(Map<String, dynamic> json) =
       _$AdverseEventContributingFactorImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -3752,9 +3864,9 @@ abstract class _AdverseEventContributingFactor
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -3769,19 +3881,23 @@ abstract class _AdverseEventContributingFactor
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [itemReference] The item that is suspected to have increased the
   ///  probability or severity of the adverse event.
-  Reference? get itemReference;
   @override
+  Reference? get itemReference;
 
   /// [itemCodeableConcept] The item that is suspected to have increased the
   ///  probability or severity of the adverse event.
-  CodeableConcept? get itemCodeableConcept;
   @override
-  @JsonKey(ignore: true)
+  CodeableConcept? get itemCodeableConcept;
+
+  /// Create a copy of AdverseEventContributingFactor
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AdverseEventContributingFactorImplCopyWith<
           _$AdverseEventContributingFactorImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -3834,8 +3950,12 @@ mixin _$AdverseEventPreventiveAction {
   CodeableConcept? get itemCodeableConcept =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this AdverseEventPreventiveAction to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AdverseEventPreventiveAction
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AdverseEventPreventiveActionCopyWith<AdverseEventPreventiveAction>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -3870,6 +3990,8 @@ class _$AdverseEventPreventiveActionCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AdverseEventPreventiveAction
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3903,6 +4025,8 @@ class _$AdverseEventPreventiveActionCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of AdverseEventPreventiveAction
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get itemReference {
@@ -3915,6 +4039,8 @@ class _$AdverseEventPreventiveActionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of AdverseEventPreventiveAction
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get itemCodeableConcept {
@@ -3960,6 +4086,8 @@ class __$$AdverseEventPreventiveActionImplCopyWithImpl<$Res>
       $Res Function(_$AdverseEventPreventiveActionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AdverseEventPreventiveAction
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4112,7 +4240,7 @@ class _$AdverseEventPreventiveActionImpl extends _AdverseEventPreventiveAction {
                 other.itemCodeableConcept == itemCodeableConcept));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -4122,7 +4250,9 @@ class _$AdverseEventPreventiveActionImpl extends _AdverseEventPreventiveAction {
       itemReference,
       itemCodeableConcept);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AdverseEventPreventiveAction
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AdverseEventPreventiveActionImplCopyWith<
@@ -4152,13 +4282,11 @@ abstract class _AdverseEventPreventiveAction
   factory _AdverseEventPreventiveAction.fromJson(Map<String, dynamic> json) =
       _$AdverseEventPreventiveActionImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -4167,9 +4295,9 @@ abstract class _AdverseEventPreventiveAction
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -4184,19 +4312,23 @@ abstract class _AdverseEventPreventiveAction
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [itemReference] The action that contributed to avoiding the adverse
   ///  event.
-  Reference? get itemReference;
   @override
+  Reference? get itemReference;
 
   /// [itemCodeableConcept] The action that contributed to avoiding the
   ///  adverse event.
-  CodeableConcept? get itemCodeableConcept;
   @override
-  @JsonKey(ignore: true)
+  CodeableConcept? get itemCodeableConcept;
+
+  /// Create a copy of AdverseEventPreventiveAction
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AdverseEventPreventiveActionImplCopyWith<
           _$AdverseEventPreventiveActionImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -4249,8 +4381,12 @@ mixin _$AdverseEventMitigatingAction {
   CodeableConcept? get itemCodeableConcept =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this AdverseEventMitigatingAction to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AdverseEventMitigatingAction
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AdverseEventMitigatingActionCopyWith<AdverseEventMitigatingAction>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -4285,6 +4421,8 @@ class _$AdverseEventMitigatingActionCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AdverseEventMitigatingAction
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4318,6 +4456,8 @@ class _$AdverseEventMitigatingActionCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of AdverseEventMitigatingAction
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get itemReference {
@@ -4330,6 +4470,8 @@ class _$AdverseEventMitigatingActionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of AdverseEventMitigatingAction
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get itemCodeableConcept {
@@ -4375,6 +4517,8 @@ class __$$AdverseEventMitigatingActionImplCopyWithImpl<$Res>
       $Res Function(_$AdverseEventMitigatingActionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AdverseEventMitigatingAction
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4527,7 +4671,7 @@ class _$AdverseEventMitigatingActionImpl extends _AdverseEventMitigatingAction {
                 other.itemCodeableConcept == itemCodeableConcept));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -4537,7 +4681,9 @@ class _$AdverseEventMitigatingActionImpl extends _AdverseEventMitigatingAction {
       itemReference,
       itemCodeableConcept);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AdverseEventMitigatingAction
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AdverseEventMitigatingActionImplCopyWith<
@@ -4567,13 +4713,11 @@ abstract class _AdverseEventMitigatingAction
   factory _AdverseEventMitigatingAction.fromJson(Map<String, dynamic> json) =
       _$AdverseEventMitigatingActionImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -4582,9 +4726,9 @@ abstract class _AdverseEventMitigatingAction
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -4599,19 +4743,23 @@ abstract class _AdverseEventMitigatingAction
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [itemReference] The ameliorating action taken after the adverse event
   ///  occured in order to reduce the extent of harm.
-  Reference? get itemReference;
   @override
+  Reference? get itemReference;
 
   /// [itemCodeableConcept] The ameliorating action taken after the adverse
   ///  event occured in order to reduce the extent of harm.
-  CodeableConcept? get itemCodeableConcept;
   @override
-  @JsonKey(ignore: true)
+  CodeableConcept? get itemCodeableConcept;
+
+  /// Create a copy of AdverseEventMitigatingAction
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AdverseEventMitigatingActionImplCopyWith<
           _$AdverseEventMitigatingActionImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -4680,8 +4828,12 @@ mixin _$AdverseEventSupportingInfo {
   CodeableConcept? get itemCodeableConcept =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this AdverseEventSupportingInfo to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AdverseEventSupportingInfo
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AdverseEventSupportingInfoCopyWith<AdverseEventSupportingInfo>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -4715,6 +4867,8 @@ class _$AdverseEventSupportingInfoCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AdverseEventSupportingInfo
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4748,6 +4902,8 @@ class _$AdverseEventSupportingInfoCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of AdverseEventSupportingInfo
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get itemReference {
@@ -4760,6 +4916,8 @@ class _$AdverseEventSupportingInfoCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of AdverseEventSupportingInfo
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get itemCodeableConcept {
@@ -4805,6 +4963,8 @@ class __$$AdverseEventSupportingInfoImplCopyWithImpl<$Res>
       $Res Function(_$AdverseEventSupportingInfoImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AdverseEventSupportingInfo
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4973,7 +5133,7 @@ class _$AdverseEventSupportingInfoImpl extends _AdverseEventSupportingInfo {
                 other.itemCodeableConcept == itemCodeableConcept));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -4983,7 +5143,9 @@ class _$AdverseEventSupportingInfoImpl extends _AdverseEventSupportingInfo {
       itemReference,
       itemCodeableConcept);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AdverseEventSupportingInfo
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AdverseEventSupportingInfoImplCopyWith<_$AdverseEventSupportingInfoImpl>
@@ -5011,13 +5173,11 @@ abstract class _AdverseEventSupportingInfo extends AdverseEventSupportingInfo {
   factory _AdverseEventSupportingInfo.fromJson(Map<String, dynamic> json) =
       _$AdverseEventSupportingInfoImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -5026,9 +5186,9 @@ abstract class _AdverseEventSupportingInfo extends AdverseEventSupportingInfo {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -5043,8 +5203,8 @@ abstract class _AdverseEventSupportingInfo extends AdverseEventSupportingInfo {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [itemReference] Relevant past history for the subject. In a clinical
   ///  care context, an example being a patient had an adverse event
@@ -5056,8 +5216,8 @@ abstract class _AdverseEventSupportingInfo extends AdverseEventSupportingInfo {
   ///  subject's medical history. For example, a clinical note, staff list,
   ///  or material safety data sheet (MSDS).  Supporting information is not a
   ///  contributing factor, preventive action, or mitigating action.
-  Reference? get itemReference;
   @override
+  Reference? get itemReference;
 
   /// [itemCodeableConcept] Relevant past history for the subject. In a
   ///  clinical care context, an example being a patient had an adverse event
@@ -5069,9 +5229,13 @@ abstract class _AdverseEventSupportingInfo extends AdverseEventSupportingInfo {
   ///  subject's medical history. For example, a clinical note, staff list,
   ///  or material safety data sheet (MSDS).  Supporting information is not a
   ///  contributing factor, preventive action, or mitigating action.
-  CodeableConcept? get itemCodeableConcept;
   @override
-  @JsonKey(ignore: true)
+  CodeableConcept? get itemCodeableConcept;
+
+  /// Create a copy of AdverseEventSupportingInfo
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AdverseEventSupportingInfoImplCopyWith<_$AdverseEventSupportingInfoImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -5277,8 +5441,12 @@ mixin _$AllergyIntolerance {
   List<AllergyIntoleranceReaction>? get reaction =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this AllergyIntolerance to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AllergyIntoleranceCopyWith<AllergyIntolerance> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -5359,6 +5527,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -5552,6 +5722,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     ) as $Val);
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -5564,6 +5736,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -5576,6 +5750,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -5588,6 +5764,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -5600,6 +5778,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get clinicalStatus {
@@ -5612,6 +5792,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get verificationStatus {
@@ -5624,6 +5806,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -5636,6 +5820,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get criticalityElement {
@@ -5648,6 +5834,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -5660,6 +5848,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get patient {
@@ -5668,6 +5858,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get encounter {
@@ -5680,6 +5872,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get onsetDateTimeElement {
@@ -5692,6 +5886,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AgeCopyWith<$Res>? get onsetAge {
@@ -5704,6 +5900,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get onsetPeriod {
@@ -5716,6 +5914,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get onsetRange {
@@ -5728,6 +5928,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get onsetStringElement {
@@ -5740,6 +5942,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get recordedDateElement {
@@ -5752,6 +5956,8 @@ class _$AllergyIntoleranceCopyWithImpl<$Res, $Val extends AllergyIntolerance>
     });
   }
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get lastOccurrenceElement {
@@ -5859,6 +6065,8 @@ class __$$AllergyIntoleranceImplCopyWithImpl<$Res>
       $Res Function(_$AllergyIntoleranceImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6523,7 +6731,7 @@ class _$AllergyIntoleranceImpl extends _AllergyIntolerance {
             const DeepCollectionEquality().equals(other._reaction, _reaction));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -6566,7 +6774,9 @@ class _$AllergyIntoleranceImpl extends _AllergyIntolerance {
         const DeepCollectionEquality().hash(_reaction)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AllergyIntoleranceImplCopyWith<_$AllergyIntoleranceImpl> get copyWith =>
@@ -6627,49 +6837,47 @@ abstract class _AllergyIntolerance extends AllergyIntolerance {
   factory _AllergyIntolerance.fromJson(Map<String, dynamic> json) =
       _$AllergyIntoleranceImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a AllergyIntolerance resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.AllergyIntolerance)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -6678,16 +6886,16 @@ abstract class _AllergyIntolerance extends AllergyIntolerance {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -6696,9 +6904,9 @@ abstract class _AllergyIntolerance extends AllergyIntolerance {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -6713,50 +6921,50 @@ abstract class _AllergyIntolerance extends AllergyIntolerance {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Business identifiers assigned to this AllergyIntolerance
   ///  by the performer or other systems which remain constant as the
   ///  resource is updated and propagates from server to server.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [clinicalStatus] The clinical status of the allergy or intolerance.
-  CodeableConcept? get clinicalStatus;
   @override
+  CodeableConcept? get clinicalStatus;
 
   /// [verificationStatus] Assertion about certainty associated with the
   ///  propensity, or potential risk, of a reaction to the identified
   ///  substance (including pharmaceutical product).  The verification status
   ///  pertains to the allergy or intolerance, itself, not to any specific
   ///  AllergyIntolerance attribute.
-  CodeableConcept? get verificationStatus;
   @override
+  CodeableConcept? get verificationStatus;
 
   /// [type] Identification of the underlying physiological mechanism for the
   ///  reaction risk.
-  CodeableConcept? get type;
   @override
+  CodeableConcept? get type;
 
   /// [category] Category of the identified substance.
-  List<FhirCode>? get category;
   @override
+  List<FhirCode>? get category;
 
   /// [categoryElement] ("_category") Extensions for category
+  @override
   @JsonKey(name: '_category')
   List<Element>? get categoryElement;
-  @override
 
   /// [criticality] Estimate of the potential clinical harm, or seriousness,
   ///  of the reaction to the identified substance.
-  FhirCode? get criticality;
   @override
+  FhirCode? get criticality;
 
   /// [criticalityElement] ("_criticality") Extensions for criticality
+  @override
   @JsonKey(name: '_criticality')
   Element? get criticalityElement;
-  @override
 
   /// [code] Code for an allergy or intolerance statement (either a positive
   ///  or a negated/excluded statement).  This may be a code for a substance
@@ -6775,89 +6983,93 @@ abstract class _AllergyIntolerance extends AllergyIntolerance {
   ///  AllergyIntolerance.reaction.substance falls within the semantic scope
   ///  of AllergyIntolerance.code, then the receiving system should ignore
   ///  AllergyIntolerance.reaction.substance.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [patient] The patient who has the allergy or intolerance.
-  Reference get patient;
   @override
+  Reference get patient;
 
   /// [encounter] The encounter when the allergy or intolerance was asserted.
-  Reference? get encounter;
   @override
+  Reference? get encounter;
 
   /// [onsetDateTime] Estimated or actual date,  date-time, or age when
   ///  allergy or intolerance was identified.
-  FhirDateTime? get onsetDateTime;
   @override
+  FhirDateTime? get onsetDateTime;
 
   /// [onsetDateTimeElement] ("_onsetDateTime") Extensions for onsetDateTime
+  @override
   @JsonKey(name: '_onsetDateTime')
   Element? get onsetDateTimeElement;
-  @override
 
   /// [onsetAge] Estimated or actual date,  date-time, or age when allergy or
   ///  intolerance was identified.
-  Age? get onsetAge;
   @override
+  Age? get onsetAge;
 
   /// [onsetPeriod] Estimated or actual date,  date-time, or age when allergy
   ///  or intolerance was identified.
-  Period? get onsetPeriod;
   @override
+  Period? get onsetPeriod;
 
   /// [onsetRange] Estimated or actual date,  date-time, or age when allergy
   ///  or intolerance was identified.
-  Range? get onsetRange;
   @override
+  Range? get onsetRange;
 
   /// [onsetString] Estimated or actual date,  date-time, or age when allergy
   ///  or intolerance was identified.
-  String? get onsetString;
   @override
+  String? get onsetString;
 
   /// [onsetStringElement] ("_onsetString") Extensions for onsetString
+  @override
   @JsonKey(name: '_onsetString')
   Element? get onsetStringElement;
-  @override
 
   /// [recordedDate] The recordedDate represents when this particular
   ///  AllergyIntolerance record was created in the system, which is often a
   ///  system-generated date.
-  FhirDateTime? get recordedDate;
   @override
+  FhirDateTime? get recordedDate;
 
   /// [recordedDateElement] ("_recordedDate") Extensions for recordedDate
+  @override
   @JsonKey(name: '_recordedDate')
   Element? get recordedDateElement;
-  @override
 
   /// [participant] Indicates who or what participated in the activities
   ///  related to the allergy or intolerance and how they were involved.
-  List<AllergyIntoleranceParticipant>? get participant;
   @override
+  List<AllergyIntoleranceParticipant>? get participant;
 
   /// [lastOccurrence] Represents the date and/or time of the last known
   ///  occurrence of a reaction event.
-  FhirDateTime? get lastOccurrence;
   @override
+  FhirDateTime? get lastOccurrence;
 
   /// [lastOccurrenceElement] ("_lastOccurrence") Extensions for
   ///  lastOccurrence
+  @override
   @JsonKey(name: '_lastOccurrence')
   Element? get lastOccurrenceElement;
-  @override
 
   /// [note] Additional narrative about the propensity for the Adverse
   ///  Reaction, not captured in other fields.
-  List<Annotation>? get note;
   @override
+  List<Annotation>? get note;
 
   /// [reaction] Details about each adverse reaction event linked to exposure
   ///  to the identified substance.
-  List<AllergyIntoleranceReaction>? get reaction;
   @override
-  @JsonKey(ignore: true)
+  List<AllergyIntoleranceReaction>? get reaction;
+
+  /// Create a copy of AllergyIntolerance
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AllergyIntoleranceImplCopyWith<_$AllergyIntoleranceImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6909,8 +7121,12 @@ mixin _$AllergyIntoleranceParticipant {
   ///  the allergy or intolerance.
   Reference get actor => throw _privateConstructorUsedError;
 
+  /// Serializes this AllergyIntoleranceParticipant to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AllergyIntoleranceParticipant
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AllergyIntoleranceParticipantCopyWith<AllergyIntoleranceParticipant>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -6945,6 +7161,8 @@ class _$AllergyIntoleranceParticipantCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AllergyIntoleranceParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6978,6 +7196,8 @@ class _$AllergyIntoleranceParticipantCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of AllergyIntoleranceParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get function_ {
@@ -6990,6 +7210,8 @@ class _$AllergyIntoleranceParticipantCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of AllergyIntoleranceParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get actor {
@@ -7031,6 +7253,8 @@ class __$$AllergyIntoleranceParticipantImplCopyWithImpl<$Res>
       $Res Function(_$AllergyIntoleranceParticipantImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AllergyIntoleranceParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7184,7 +7408,7 @@ class _$AllergyIntoleranceParticipantImpl
             (identical(other.actor, actor) || other.actor == actor));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -7194,7 +7418,9 @@ class _$AllergyIntoleranceParticipantImpl
       function_,
       actor);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AllergyIntoleranceParticipant
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AllergyIntoleranceParticipantImplCopyWith<
@@ -7223,13 +7449,11 @@ abstract class _AllergyIntoleranceParticipant
   factory _AllergyIntoleranceParticipant.fromJson(Map<String, dynamic> json) =
       _$AllergyIntoleranceParticipantImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -7238,9 +7462,9 @@ abstract class _AllergyIntoleranceParticipant
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -7255,20 +7479,24 @@ abstract class _AllergyIntoleranceParticipant
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [function_] ("function") Distinguishes the type of involvement of the
   ///  actor in the activities related to the allergy or intolerance.
+  @override
   @JsonKey(name: 'function')
   CodeableConcept? get function_;
-  @override
 
   /// [actor] Indicates who or what participated in the activities related to
   ///  the allergy or intolerance.
-  Reference get actor;
   @override
-  @JsonKey(ignore: true)
+  Reference get actor;
+
+  /// Create a copy of AllergyIntoleranceParticipant
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AllergyIntoleranceParticipantImplCopyWith<
           _$AllergyIntoleranceParticipantImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -7361,8 +7589,12 @@ mixin _$AllergyIntoleranceReaction {
   ///  other fields.
   List<Annotation>? get note => throw _privateConstructorUsedError;
 
+  /// Serializes this AllergyIntoleranceReaction to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of AllergyIntoleranceReaction
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $AllergyIntoleranceReactionCopyWith<AllergyIntoleranceReaction>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -7407,6 +7639,8 @@ class _$AllergyIntoleranceReactionCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of AllergyIntoleranceReaction
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7480,6 +7714,8 @@ class _$AllergyIntoleranceReactionCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of AllergyIntoleranceReaction
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get substance {
@@ -7492,6 +7728,8 @@ class _$AllergyIntoleranceReactionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of AllergyIntoleranceReaction
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -7504,6 +7742,8 @@ class _$AllergyIntoleranceReactionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of AllergyIntoleranceReaction
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get onsetElement {
@@ -7516,6 +7756,8 @@ class _$AllergyIntoleranceReactionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of AllergyIntoleranceReaction
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get severityElement {
@@ -7528,6 +7770,8 @@ class _$AllergyIntoleranceReactionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of AllergyIntoleranceReaction
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get exposureRoute {
@@ -7587,6 +7831,8 @@ class __$$AllergyIntoleranceReactionImplCopyWithImpl<$Res>
       $Res Function(_$AllergyIntoleranceReactionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of AllergyIntoleranceReaction
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7869,7 +8115,7 @@ class _$AllergyIntoleranceReactionImpl extends _AllergyIntoleranceReaction {
             const DeepCollectionEquality().equals(other._note, _note));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -7887,7 +8133,9 @@ class _$AllergyIntoleranceReactionImpl extends _AllergyIntoleranceReaction {
       exposureRoute,
       const DeepCollectionEquality().hash(_note));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of AllergyIntoleranceReaction
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$AllergyIntoleranceReactionImplCopyWith<_$AllergyIntoleranceReactionImpl>
@@ -7922,13 +8170,11 @@ abstract class _AllergyIntoleranceReaction extends AllergyIntoleranceReaction {
   factory _AllergyIntoleranceReaction.fromJson(Map<String, dynamic> json) =
       _$AllergyIntoleranceReactionImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -7937,9 +8183,9 @@ abstract class _AllergyIntoleranceReaction extends AllergyIntoleranceReaction {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -7954,8 +8200,8 @@ abstract class _AllergyIntoleranceReaction extends AllergyIntoleranceReaction {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [substance] Identification of the specific substance (or pharmaceutical
   ///  product) considered to be responsible for the Adverse Reaction event.
@@ -7968,53 +8214,57 @@ abstract class _AllergyIntoleranceReaction extends AllergyIntoleranceReaction {
   ///  unable to confirm that AllergyIntolerance.reaction.substance falls
   ///  within the semantic scope of AllergyIntolerance.code, then the
   ///  receiving system should ignore AllergyIntolerance.reaction.substance.
-  CodeableConcept? get substance;
   @override
+  CodeableConcept? get substance;
 
   /// [manifestation] Clinical symptoms and/or signs that are observed or
   ///  associated with the adverse reaction event.
-  List<CodeableReference> get manifestation;
   @override
+  List<CodeableReference> get manifestation;
 
   /// [description] Text description about the reaction as a whole, including
   ///  details of the manifestation if required.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] ("_description") Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [onset] Record of the date and/or time of the onset of the Reaction.
-  FhirDateTime? get onset;
   @override
+  FhirDateTime? get onset;
 
   /// [onsetElement] ("_onset") Extensions for onset
+  @override
   @JsonKey(name: '_onset')
   Element? get onsetElement;
-  @override
 
   /// [severity] Clinical assessment of the severity of the reaction event as
   ///  a whole, potentially considering multiple different manifestations.
-  FhirCode? get severity;
   @override
+  FhirCode? get severity;
 
   /// [severityElement] ("_severity") Extensions for severity
+  @override
   @JsonKey(name: '_severity')
   Element? get severityElement;
-  @override
 
   /// [exposureRoute] Identification of the route by which the subject was
   ///  exposed to the substance.
-  CodeableConcept? get exposureRoute;
   @override
+  CodeableConcept? get exposureRoute;
 
   /// [note] Additional text about the adverse reaction event not captured in
   ///  other fields.
-  List<Annotation>? get note;
   @override
-  @JsonKey(ignore: true)
+  List<Annotation>? get note;
+
+  /// Create a copy of AllergyIntoleranceReaction
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$AllergyIntoleranceReactionImplCopyWith<_$AllergyIntoleranceReactionImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -8208,8 +8458,12 @@ mixin _$ClinicalImpression {
   ///  author could also appear.
   List<Annotation>? get note => throw _privateConstructorUsedError;
 
+  /// Serializes this ClinicalImpression to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ClinicalImpressionCopyWith<ClinicalImpression> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8289,6 +8543,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8487,6 +8743,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     ) as $Val);
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -8499,6 +8757,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -8511,6 +8771,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -8523,6 +8785,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -8535,6 +8799,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -8547,6 +8813,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get statusReason {
@@ -8559,6 +8827,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -8571,6 +8841,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get subject {
@@ -8579,6 +8851,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get encounter {
@@ -8591,6 +8865,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get effectiveDateTimeElement {
@@ -8603,6 +8879,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get effectivePeriod {
@@ -8615,6 +8893,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dateElement {
@@ -8627,6 +8907,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get performer {
@@ -8639,6 +8921,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get previous {
@@ -8651,6 +8935,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get changePattern {
@@ -8663,6 +8949,8 @@ class _$ClinicalImpressionCopyWithImpl<$Res, $Val extends ClinicalImpression>
     });
   }
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get summaryElement {
@@ -8767,6 +9055,8 @@ class __$$ClinicalImpressionImplCopyWithImpl<$Res>
       $Res Function(_$ClinicalImpressionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9462,7 +9752,7 @@ class _$ClinicalImpressionImpl extends _ClinicalImpression {
             const DeepCollectionEquality().equals(other._note, _note));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -9506,7 +9796,9 @@ class _$ClinicalImpressionImpl extends _ClinicalImpression {
         const DeepCollectionEquality().hash(_note)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ClinicalImpressionImplCopyWith<_$ClinicalImpressionImpl> get copyWith =>
@@ -9568,49 +9860,47 @@ abstract class _ClinicalImpression extends ClinicalImpression {
   factory _ClinicalImpression.fromJson(Map<String, dynamic> json) =
       _$ClinicalImpressionImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a ClinicalImpression resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.ClinicalImpression)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -9619,16 +9909,16 @@ abstract class _ClinicalImpression extends ClinicalImpression {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -9637,9 +9927,9 @@ abstract class _ClinicalImpression extends ClinicalImpression {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -9654,140 +9944,144 @@ abstract class _ClinicalImpression extends ClinicalImpression {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Business identifiers assigned to this clinical impression
   ///  by the performer or other systems which remain constant as the
   ///  resource is updated and propagates from server to server.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [status] Identifies the workflow status of the assessment.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] ("_status") Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [statusReason] Captures the reason for the current state of the
   ///  ClinicalImpression.
-  CodeableConcept? get statusReason;
   @override
+  CodeableConcept? get statusReason;
 
   /// [description] A summary of the context and/or cause of the assessment -
   ///  why / where it was performed, and what patient events/status prompted
   ///  it.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] ("_description") Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [subject] The patient or group of individuals assessed as part of this
   ///  record.
-  Reference get subject;
   @override
+  Reference get subject;
 
   /// [encounter] The Encounter during which this ClinicalImpression was
   ///  created or to which the creation of this record is tightly associated.
-  Reference? get encounter;
   @override
+  Reference? get encounter;
 
   /// [effectiveDateTime] The point in time or period over which the subject
   ///  was assessed.
-  FhirDateTime? get effectiveDateTime;
   @override
+  FhirDateTime? get effectiveDateTime;
 
   /// [effectiveDateTimeElement] ("_effectiveDateTime") Extensions for
   ///  effectiveDateTime
+  @override
   @JsonKey(name: '_effectiveDateTime')
   Element? get effectiveDateTimeElement;
-  @override
 
   /// [effectivePeriod] The point in time or period over which the subject
   ///  was assessed.
-  Period? get effectivePeriod;
   @override
+  Period? get effectivePeriod;
 
   /// [date] Indicates when the documentation of the assessment was complete.
-  FhirDateTime? get date;
   @override
+  FhirDateTime? get date;
 
   /// [dateElement] ("_date") Extensions for date
+  @override
   @JsonKey(name: '_date')
   Element? get dateElement;
-  @override
 
   /// [performer] The clinician performing the assessment.
-  Reference? get performer;
   @override
+  Reference? get performer;
 
   /// [previous] A reference to the last assessment that was conducted on
   ///  this patient. Assessments are often/usually ongoing in nature; a care
   ///  provider (practitioner or team) will make new assessments on an
   ///  ongoing basis as new data arises or the patient's conditions changes.
-  Reference? get previous;
   @override
+  Reference? get previous;
 
   /// [problem] A list of the relevant problems/conditions for a patient.
-  List<Reference>? get problem;
   @override
+  List<Reference>? get problem;
 
   /// [changePattern] Change in the status/pattern of a subject's condition
   ///  since previously assessed, such as worsening, improving, or no change.
   ///   It is a subjective assessment of the direction of the change.
-  CodeableConcept? get changePattern;
   @override
+  CodeableConcept? get changePattern;
 
   /// [protocol] Reference to a specific published clinical protocol that was
   ///  followed during this assessment, and/or that provides evidence in
   ///  support of the diagnosis.
-  List<FhirUri>? get protocol;
   @override
+  List<FhirUri>? get protocol;
 
   /// [protocolElement] ("_protocol") Extensions for protocol
+  @override
   @JsonKey(name: '_protocol')
   List<Element>? get protocolElement;
-  @override
 
   /// [summary] A text summary of the investigations and the diagnosis.
-  String? get summary;
   @override
+  String? get summary;
 
   /// [summaryElement] ("_summary") Extensions for summary
+  @override
   @JsonKey(name: '_summary')
   Element? get summaryElement;
-  @override
 
   /// [finding] Specific findings or diagnoses that were considered likely or
   ///  relevant to ongoing treatment.
-  List<ClinicalImpressionFinding>? get finding;
   @override
+  List<ClinicalImpressionFinding>? get finding;
 
   /// [prognosisCodeableConcept] Estimate of likely outcome.
-  List<CodeableConcept>? get prognosisCodeableConcept;
   @override
+  List<CodeableConcept>? get prognosisCodeableConcept;
 
   /// [prognosisReference] RiskAssessment expressing likely outcome.
-  List<Reference>? get prognosisReference;
   @override
+  List<Reference>? get prognosisReference;
 
   /// [supportingInfo] Information supporting the clinical impression, which
   ///  can contain investigation results.
-  List<Reference>? get supportingInfo;
   @override
+  List<Reference>? get supportingInfo;
 
   /// [note] Commentary about the impression, typically recorded after the
   ///  impression itself was made, though supplemental notes by the original
   ///  author could also appear.
-  List<Annotation>? get note;
   @override
-  @JsonKey(ignore: true)
+  List<Annotation>? get note;
+
+  /// Create a copy of ClinicalImpression
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ClinicalImpressionImplCopyWith<_$ClinicalImpressionImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -9841,8 +10135,12 @@ mixin _$ClinicalImpressionFinding {
   @JsonKey(name: '_basis')
   Element? get basisElement => throw _privateConstructorUsedError;
 
+  /// Serializes this ClinicalImpressionFinding to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ClinicalImpressionFinding
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ClinicalImpressionFindingCopyWith<ClinicalImpressionFinding> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -9876,6 +10174,8 @@ class _$ClinicalImpressionFindingCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ClinicalImpressionFinding
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9914,6 +10214,8 @@ class _$ClinicalImpressionFindingCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of ClinicalImpressionFinding
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableReferenceCopyWith<$Res>? get item {
@@ -9926,6 +10228,8 @@ class _$ClinicalImpressionFindingCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ClinicalImpressionFinding
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get basisElement {
@@ -9972,6 +10276,8 @@ class __$$ClinicalImpressionFindingImplCopyWithImpl<$Res>
       $Res Function(_$ClinicalImpressionFindingImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ClinicalImpressionFinding
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10133,7 +10439,7 @@ class _$ClinicalImpressionFindingImpl extends _ClinicalImpressionFinding {
                 other.basisElement == basisElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -10144,7 +10450,9 @@ class _$ClinicalImpressionFindingImpl extends _ClinicalImpressionFinding {
       basis,
       basisElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ClinicalImpressionFinding
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ClinicalImpressionFindingImplCopyWith<_$ClinicalImpressionFindingImpl>
@@ -10173,13 +10481,11 @@ abstract class _ClinicalImpressionFinding extends ClinicalImpressionFinding {
   factory _ClinicalImpressionFinding.fromJson(Map<String, dynamic> json) =
       _$ClinicalImpressionFindingImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -10188,9 +10494,9 @@ abstract class _ClinicalImpressionFinding extends ClinicalImpressionFinding {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -10205,23 +10511,27 @@ abstract class _ClinicalImpressionFinding extends ClinicalImpressionFinding {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [item] Specific text, code or reference for finding or diagnosis, which
   ///  may include ruled-out or resolved conditions.
-  CodeableReference? get item;
   @override
+  CodeableReference? get item;
 
   /// [basis] Which investigations support finding or diagnosis.
-  String? get basis;
   @override
+  String? get basis;
 
   /// [basisElement] ("_basis") Extensions for basis
+  @override
   @JsonKey(name: '_basis')
   Element? get basisElement;
+
+  /// Create a copy of ClinicalImpressionFinding
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ClinicalImpressionFindingImplCopyWith<_$ClinicalImpressionFindingImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -10446,8 +10756,12 @@ mixin _$Condition {
   ///  and prognosis.
   List<Annotation>? get note => throw _privateConstructorUsedError;
 
+  /// Serializes this Condition to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ConditionCopyWith<Condition> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -10534,6 +10848,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10747,6 +11063,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     ) as $Val);
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -10759,6 +11077,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -10771,6 +11091,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -10783,6 +11105,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -10795,6 +11119,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get clinicalStatus {
@@ -10803,6 +11129,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get verificationStatus {
@@ -10815,6 +11143,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get severity {
@@ -10827,6 +11157,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -10839,6 +11171,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get subject {
@@ -10847,6 +11181,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get encounter {
@@ -10859,6 +11195,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get onsetDateTimeElement {
@@ -10871,6 +11209,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AgeCopyWith<$Res>? get onsetAge {
@@ -10883,6 +11223,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get onsetPeriod {
@@ -10895,6 +11237,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get onsetRange {
@@ -10907,6 +11251,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get onsetStringElement {
@@ -10919,6 +11265,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get abatementDateTimeElement {
@@ -10931,6 +11279,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AgeCopyWith<$Res>? get abatementAge {
@@ -10943,6 +11293,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get abatementPeriod {
@@ -10955,6 +11307,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get abatementRange {
@@ -10967,6 +11321,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get abatementStringElement {
@@ -10979,6 +11335,8 @@ class _$ConditionCopyWithImpl<$Res, $Val extends Condition>
     });
   }
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get recordedDateElement {
@@ -11096,6 +11454,8 @@ class __$$ConditionImplCopyWithImpl<$Res>
       _$ConditionImpl _value, $Res Function(_$ConditionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11832,7 +12192,7 @@ class _$ConditionImpl extends _Condition {
             const DeepCollectionEquality().equals(other._note, _note));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -11879,7 +12239,9 @@ class _$ConditionImpl extends _Condition {
         const DeepCollectionEquality().hash(_note)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ConditionImplCopyWith<_$ConditionImpl> get copyWith =>
@@ -11943,49 +12305,47 @@ abstract class _Condition extends Condition {
   factory _Condition.fromJson(Map<String, dynamic> json) =
       _$ConditionImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a Condition resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.Condition)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -11994,16 +12354,16 @@ abstract class _Condition extends Condition {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -12012,9 +12372,9 @@ abstract class _Condition extends Condition {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -12029,175 +12389,179 @@ abstract class _Condition extends Condition {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Business identifiers assigned to this condition by the
   ///  performer or other systems which remain constant as the resource is
   ///  updated and propagates from server to server.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [clinicalStatus] The clinical status of the condition.
-  CodeableConcept get clinicalStatus;
   @override
+  CodeableConcept get clinicalStatus;
 
   /// [verificationStatus] The verification status to support the clinical
   ///  status of the condition.  The verification status pertains to the
   ///  condition, itself, not to any specific condition attribute.
-  CodeableConcept? get verificationStatus;
   @override
+  CodeableConcept? get verificationStatus;
 
   /// [category] A category assigned to the condition.
-  List<CodeableConcept>? get category;
   @override
+  List<CodeableConcept>? get category;
 
   /// [severity] A subjective assessment of the severity of the condition as
   ///  evaluated by the clinician.
-  CodeableConcept? get severity;
   @override
+  CodeableConcept? get severity;
 
   /// [code] Identification of the condition, problem or diagnosis.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [bodySite] The anatomical location where this condition manifests
   ///  itself.
-  List<CodeableConcept>? get bodySite;
   @override
+  List<CodeableConcept>? get bodySite;
 
   /// [subject] Indicates the patient or group who the condition record is
   ///  associated with.
-  Reference get subject;
   @override
+  Reference get subject;
 
   /// [encounter] The Encounter during which this Condition was created or to
   ///  which the creation of this record is tightly associated.
-  Reference? get encounter;
   @override
+  Reference? get encounter;
 
   /// [onsetDateTime] Estimated or actual date or date-time  the condition
   ///  began, in the opinion of the clinician.
-  FhirDateTime? get onsetDateTime;
   @override
+  FhirDateTime? get onsetDateTime;
 
   /// [onsetDateTimeElement] ("_onsetDateTime") Extensions for onsetDateTime
+  @override
   @JsonKey(name: '_onsetDateTime')
   Element? get onsetDateTimeElement;
-  @override
 
   /// [onsetAge] Estimated or actual date or date-time  the condition began,
   ///  in the opinion of the clinician.
-  Age? get onsetAge;
   @override
+  Age? get onsetAge;
 
   /// [onsetPeriod] Estimated or actual date or date-time  the condition
   ///  began, in the opinion of the clinician.
-  Period? get onsetPeriod;
   @override
+  Period? get onsetPeriod;
 
   /// [onsetRange] Estimated or actual date or date-time  the condition
   ///  began, in the opinion of the clinician.
-  Range? get onsetRange;
   @override
+  Range? get onsetRange;
 
   /// [onsetString] Estimated or actual date or date-time  the condition
   ///  began, in the opinion of the clinician.
-  String? get onsetString;
   @override
+  String? get onsetString;
 
   /// [onsetStringElement] ("_onsetString") Extensions for onsetString
+  @override
   @JsonKey(name: '_onsetString')
   Element? get onsetStringElement;
-  @override
 
   /// [abatementDateTime] The date or estimated date that the condition
   ///  resolved or went into remission. This is called "abatement" because of
   ///  the many overloaded connotations associated with "remission" or
   ///  "resolution" - Some conditions, such as chronic conditions, are never
   ///  really resolved, but they can abate.
-  FhirDateTime? get abatementDateTime;
   @override
+  FhirDateTime? get abatementDateTime;
 
   /// [abatementDateTimeElement] ("_abatementDateTime") Extensions for
   ///  abatementDateTime
+  @override
   @JsonKey(name: '_abatementDateTime')
   Element? get abatementDateTimeElement;
-  @override
 
   /// [abatementAge] The date or estimated date that the condition resolved
   ///  or went into remission. This is called "abatement" because of the many
   ///  overloaded connotations associated with "remission" or "resolution" -
   ///  Some conditions, such as chronic conditions, are never really
   ///  resolved, but they can abate.
-  Age? get abatementAge;
   @override
+  Age? get abatementAge;
 
   /// [abatementPeriod] The date or estimated date that the condition
   ///  resolved or went into remission. This is called "abatement" because of
   ///  the many overloaded connotations associated with "remission" or
   ///  "resolution" - Some conditions, such as chronic conditions, are never
   ///  really resolved, but they can abate.
-  Period? get abatementPeriod;
   @override
+  Period? get abatementPeriod;
 
   /// [abatementRange] The date or estimated date that the condition resolved
   ///  or went into remission. This is called "abatement" because of the many
   ///  overloaded connotations associated with "remission" or "resolution" -
   ///  Some conditions, such as chronic conditions, are never really
   ///  resolved, but they can abate.
-  Range? get abatementRange;
   @override
+  Range? get abatementRange;
 
   /// [abatementString] The date or estimated date that the condition
   ///  resolved or went into remission. This is called "abatement" because of
   ///  the many overloaded connotations associated with "remission" or
   ///  "resolution" - Some conditions, such as chronic conditions, are never
   ///  really resolved, but they can abate.
-  String? get abatementString;
   @override
+  String? get abatementString;
 
   /// [abatementStringElement] ("_abatementString") Extensions for
   ///  abatementString
+  @override
   @JsonKey(name: '_abatementString')
   Element? get abatementStringElement;
-  @override
 
   /// [recordedDate] The recordedDate represents when this particular
   ///  Condition record was created in the system, which is often a
   ///  system-generated date.
-  FhirDateTime? get recordedDate;
   @override
+  FhirDateTime? get recordedDate;
 
   /// [recordedDateElement] ("_recordedDate") Extensions for recordedDate
+  @override
   @JsonKey(name: '_recordedDate')
   Element? get recordedDateElement;
-  @override
 
   /// [participant] Indicates who or what participated in the activities
   ///  related to the condition and how they were involved.
-  List<ConditionParticipant>? get participant;
   @override
+  List<ConditionParticipant>? get participant;
 
   /// [stage] A simple summary of the stage such as "Stage 3" or "Early
   ///  Onset". The determination of the stage is disease-specific, such as
   ///  cancer, retinopathy of prematurity, kidney diseases, Alzheimer's, or
   ///  Parkinson disease.
-  List<ConditionStage>? get stage;
   @override
+  List<ConditionStage>? get stage;
 
   /// [evidence] Supporting evidence / manifestations that are the basis of
   ///  the Condition's verification status, such as evidence that confirmed
   ///  or refuted the condition.
-  List<CodeableReference>? get evidence;
   @override
+  List<CodeableReference>? get evidence;
 
   /// [note] Additional information about the Condition. This is a general
   ///  notes/comments entry  for description of the Condition, its diagnosis
   ///  and prognosis.
-  List<Annotation>? get note;
   @override
-  @JsonKey(ignore: true)
+  List<Annotation>? get note;
+
+  /// Create a copy of Condition
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ConditionImplCopyWith<_$ConditionImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12248,8 +12612,12 @@ mixin _$ConditionParticipant {
   ///  the condition.
   Reference get actor => throw _privateConstructorUsedError;
 
+  /// Serializes this ConditionParticipant to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ConditionParticipant
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ConditionParticipantCopyWith<ConditionParticipant> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12282,6 +12650,8 @@ class _$ConditionParticipantCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ConditionParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12315,6 +12685,8 @@ class _$ConditionParticipantCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of ConditionParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get function_ {
@@ -12327,6 +12699,8 @@ class _$ConditionParticipantCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ConditionParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get actor {
@@ -12365,6 +12739,8 @@ class __$$ConditionParticipantImplCopyWithImpl<$Res>
       $Res Function(_$ConditionParticipantImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ConditionParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12516,7 +12892,7 @@ class _$ConditionParticipantImpl extends _ConditionParticipant {
             (identical(other.actor, actor) || other.actor == actor));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -12526,7 +12902,9 @@ class _$ConditionParticipantImpl extends _ConditionParticipant {
       function_,
       actor);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ConditionParticipant
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ConditionParticipantImplCopyWith<_$ConditionParticipantImpl>
@@ -12554,13 +12932,11 @@ abstract class _ConditionParticipant extends ConditionParticipant {
   factory _ConditionParticipant.fromJson(Map<String, dynamic> json) =
       _$ConditionParticipantImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -12569,9 +12945,9 @@ abstract class _ConditionParticipant extends ConditionParticipant {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -12586,20 +12962,24 @@ abstract class _ConditionParticipant extends ConditionParticipant {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [function_] ("function") Distinguishes the type of involvement of the
   ///  actor in the activities related to the condition.
+  @override
   @JsonKey(name: 'function')
   CodeableConcept? get function_;
-  @override
 
   /// [actor] Indicates who or what participated in the activities related to
   ///  the condition.
-  Reference get actor;
   @override
-  @JsonKey(ignore: true)
+  Reference get actor;
+
+  /// Create a copy of ConditionParticipant
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ConditionParticipantImplCopyWith<_$ConditionParticipantImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -12654,8 +13034,12 @@ mixin _$ConditionStage {
   /// [type] The kind of staging, such as pathological or clinical staging.
   CodeableConcept? get type => throw _privateConstructorUsedError;
 
+  /// Serializes this ConditionStage to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ConditionStage
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ConditionStageCopyWith<ConditionStage> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12688,6 +13072,8 @@ class _$ConditionStageCopyWithImpl<$Res, $Val extends ConditionStage>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ConditionStage
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12726,6 +13112,8 @@ class _$ConditionStageCopyWithImpl<$Res, $Val extends ConditionStage>
     ) as $Val);
   }
 
+  /// Create a copy of ConditionStage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get summary {
@@ -12738,6 +13126,8 @@ class _$ConditionStageCopyWithImpl<$Res, $Val extends ConditionStage>
     });
   }
 
+  /// Create a copy of ConditionStage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -12781,6 +13171,8 @@ class __$$ConditionStageImplCopyWithImpl<$Res>
       _$ConditionStageImpl _value, $Res Function(_$ConditionStageImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ConditionStage
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12955,7 +13347,7 @@ class _$ConditionStageImpl extends _ConditionStage {
             (identical(other.type, type) || other.type == type));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -12966,7 +13358,9 @@ class _$ConditionStageImpl extends _ConditionStage {
       const DeepCollectionEquality().hash(_assessment),
       type);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ConditionStage
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ConditionStageImplCopyWith<_$ConditionStageImpl> get copyWith =>
@@ -12994,13 +13388,11 @@ abstract class _ConditionStage extends ConditionStage {
   factory _ConditionStage.fromJson(Map<String, dynamic> json) =
       _$ConditionStageImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -13009,9 +13401,9 @@ abstract class _ConditionStage extends ConditionStage {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -13026,25 +13418,29 @@ abstract class _ConditionStage extends ConditionStage {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [summary] A simple summary of the stage such as "Stage 3" or "Early
   ///  Onset". The determination of the stage is disease-specific, such as
   ///  cancer, retinopathy of prematurity, kidney diseases, Alzheimer's, or
   ///  Parkinson disease.
-  CodeableConcept? get summary;
   @override
+  CodeableConcept? get summary;
 
   /// [assessment] Reference to a formal record of the evidence on which the
   ///  staging assessment is based.
-  List<Reference>? get assessment;
   @override
+  List<Reference>? get assessment;
 
   /// [type] The kind of staging, such as pathological or clinical staging.
-  CodeableConcept? get type;
   @override
-  @JsonKey(ignore: true)
+  CodeableConcept? get type;
+
+  /// Create a copy of ConditionStage
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ConditionStageImplCopyWith<_$ConditionStageImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -13214,8 +13610,12 @@ mixin _$DetectedIssue {
   List<DetectedIssueMitigation>? get mitigation =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this DetectedIssue to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $DetectedIssueCopyWith<DetectedIssue> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -13287,6 +13687,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -13455,6 +13857,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
     ) as $Val);
   }
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -13467,6 +13871,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
     });
   }
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -13479,6 +13885,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
     });
   }
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -13491,6 +13899,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
     });
   }
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -13503,6 +13913,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
     });
   }
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -13515,6 +13927,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
     });
   }
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -13527,6 +13941,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
     });
   }
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get severityElement {
@@ -13539,6 +13955,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
     });
   }
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get subject {
@@ -13551,6 +13969,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
     });
   }
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get encounter {
@@ -13563,6 +13983,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
     });
   }
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get identifiedDateTimeElement {
@@ -13575,6 +13997,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
     });
   }
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get identifiedPeriod {
@@ -13587,6 +14011,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
     });
   }
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get author {
@@ -13599,6 +14025,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
     });
   }
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get detailElement {
@@ -13611,6 +14039,8 @@ class _$DetectedIssueCopyWithImpl<$Res, $Val extends DetectedIssue>
     });
   }
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get referenceElement {
@@ -13705,6 +14135,8 @@ class __$$DetectedIssueImplCopyWithImpl<$Res>
       _$DetectedIssueImpl _value, $Res Function(_$DetectedIssueImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14281,7 +14713,7 @@ class _$DetectedIssueImpl extends _DetectedIssue {
                 .equals(other._mitigation, _mitigation));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -14319,7 +14751,9 @@ class _$DetectedIssueImpl extends _DetectedIssue {
         const DeepCollectionEquality().hash(_mitigation)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$DetectedIssueImplCopyWith<_$DetectedIssueImpl> get copyWith =>
@@ -14374,49 +14808,47 @@ abstract class _DetectedIssue extends DetectedIssue {
   factory _DetectedIssue.fromJson(Map<String, dynamic> json) =
       _$DetectedIssueImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a DetectedIssue resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.DetectedIssue)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -14425,16 +14857,16 @@ abstract class _DetectedIssue extends DetectedIssue {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -14443,9 +14875,9 @@ abstract class _DetectedIssue extends DetectedIssue {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -14460,110 +14892,114 @@ abstract class _DetectedIssue extends DetectedIssue {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Business identifier associated with the detected issue
   ///  record.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [status] Indicates the status of the detected issue.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] ("_status") Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [category] A code that classifies the general type of detected issue.
-  List<CodeableConcept>? get category;
   @override
+  List<CodeableConcept>? get category;
 
   /// [code] Identifies the specific type of issue identified.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [severity] Indicates the degree of importance associated with the
   ///  identified issue based on the potential impact on the patient.
-  FhirCode? get severity;
   @override
+  FhirCode? get severity;
 
   /// [severityElement] ("_severity") Extensions for severity
+  @override
   @JsonKey(name: '_severity')
   Element? get severityElement;
-  @override
 
   /// [subject] Indicates the subject whose record the detected issue is
   ///  associated with.
-  Reference? get subject;
   @override
+  Reference? get subject;
 
   /// [encounter] The encounter during which this issue was detected.
-  Reference? get encounter;
   @override
+  Reference? get encounter;
 
   /// [identifiedDateTime] The date or period when the detected issue was
   ///  initially identified.
-  FhirDateTime? get identifiedDateTime;
   @override
+  FhirDateTime? get identifiedDateTime;
 
   /// [identifiedDateTimeElement] ("_identifiedDateTime") Extensions for
   ///  identifiedDateTime
+  @override
   @JsonKey(name: '_identifiedDateTime')
   Element? get identifiedDateTimeElement;
-  @override
 
   /// [identifiedPeriod] The date or period when the detected issue was
   ///  initially identified.
-  Period? get identifiedPeriod;
   @override
+  Period? get identifiedPeriod;
 
   /// [author] Individual or device responsible for the issue being raised.
   ///  For example, a decision support application or a pharmacist conducting
   ///  a medication review.
-  Reference? get author;
   @override
+  Reference? get author;
 
   /// [implicated] Indicates the resource representing the current activity
   ///  or proposed activity that is potentially problematic.
-  List<Reference>? get implicated;
   @override
+  List<Reference>? get implicated;
 
   /// [evidence] Supporting evidence or manifestations that provide the basis
   ///  for identifying the detected issue such as a GuidanceResponse or
   ///  MeasureReport.
-  List<DetectedIssueEvidence>? get evidence;
   @override
+  List<DetectedIssueEvidence>? get evidence;
 
   /// [detail] A textual explanation of the detected issue.
-  FhirMarkdown? get detail;
   @override
+  FhirMarkdown? get detail;
 
   /// [detailElement] ("_detail") Extensions for detail
+  @override
   @JsonKey(name: '_detail')
   Element? get detailElement;
-  @override
 
   /// [reference] The literature, knowledge-base or similar reference that
   ///  describes the propensity for the detected issue identified.
-  FhirUri? get reference;
   @override
+  FhirUri? get reference;
 
   /// [referenceElement] ("_reference") Extensions for reference
+  @override
   @JsonKey(name: '_reference')
   Element? get referenceElement;
-  @override
 
   /// [mitigation] Indicates an action that has been taken or is committed to
   ///  reduce or eliminate the likelihood of the risk identified by the
   ///  detected issue from manifesting.  Can also reflect an observation of
   ///  known mitigating factors that may reduce/eliminate the need for any
   ///  action.
-  List<DetectedIssueMitigation>? get mitigation;
   @override
-  @JsonKey(ignore: true)
+  List<DetectedIssueMitigation>? get mitigation;
+
+  /// Create a copy of DetectedIssue
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$DetectedIssueImplCopyWith<_$DetectedIssueImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -14613,8 +15049,12 @@ mixin _$DetectedIssueEvidence {
   ///  issue such as a GuidanceResponse or MeasureReport.
   List<Reference>? get detail => throw _privateConstructorUsedError;
 
+  /// Serializes this DetectedIssueEvidence to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of DetectedIssueEvidence
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $DetectedIssueEvidenceCopyWith<DetectedIssueEvidence> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -14644,6 +15084,8 @@ class _$DetectedIssueEvidenceCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of DetectedIssueEvidence
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14704,6 +15146,8 @@ class __$$DetectedIssueEvidenceImplCopyWithImpl<$Res>
       $Res Function(_$DetectedIssueEvidenceImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of DetectedIssueEvidence
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14873,7 +15317,7 @@ class _$DetectedIssueEvidenceImpl extends _DetectedIssueEvidence {
             const DeepCollectionEquality().equals(other._detail, _detail));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -14883,7 +15327,9 @@ class _$DetectedIssueEvidenceImpl extends _DetectedIssueEvidence {
       const DeepCollectionEquality().hash(_code),
       const DeepCollectionEquality().hash(_detail));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of DetectedIssueEvidence
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$DetectedIssueEvidenceImplCopyWith<_$DetectedIssueEvidenceImpl>
@@ -14910,13 +15356,11 @@ abstract class _DetectedIssueEvidence extends DetectedIssueEvidence {
   factory _DetectedIssueEvidence.fromJson(Map<String, dynamic> json) =
       _$DetectedIssueEvidenceImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -14925,9 +15369,9 @@ abstract class _DetectedIssueEvidence extends DetectedIssueEvidence {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -14942,18 +15386,22 @@ abstract class _DetectedIssueEvidence extends DetectedIssueEvidence {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] A manifestation that led to the recording of this detected issue.
-  List<CodeableConcept>? get code;
   @override
+  List<CodeableConcept>? get code;
 
   /// [detail] Links to resources that constitute evidence for the detected
   ///  issue such as a GuidanceResponse or MeasureReport.
-  List<Reference>? get detail;
   @override
-  @JsonKey(ignore: true)
+  List<Reference>? get detail;
+
+  /// Create a copy of DetectedIssueEvidence
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$DetectedIssueEvidenceImplCopyWith<_$DetectedIssueEvidenceImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -15018,8 +15466,12 @@ mixin _$DetectedIssueMitigation {
   ///  may be provided.
   List<Annotation>? get note => throw _privateConstructorUsedError;
 
+  /// Serializes this DetectedIssueMitigation to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of DetectedIssueMitigation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $DetectedIssueMitigationCopyWith<DetectedIssueMitigation> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -15056,6 +15508,8 @@ class _$DetectedIssueMitigationCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of DetectedIssueMitigation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -15104,6 +15558,8 @@ class _$DetectedIssueMitigationCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of DetectedIssueMitigation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get action {
@@ -15112,6 +15568,8 @@ class _$DetectedIssueMitigationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of DetectedIssueMitigation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dateElement {
@@ -15124,6 +15582,8 @@ class _$DetectedIssueMitigationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of DetectedIssueMitigation
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get author {
@@ -15174,6 +15634,8 @@ class __$$DetectedIssueMitigationImplCopyWithImpl<$Res>
       $Res Function(_$DetectedIssueMitigationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of DetectedIssueMitigation
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -15375,7 +15837,7 @@ class _$DetectedIssueMitigationImpl extends _DetectedIssueMitigation {
             const DeepCollectionEquality().equals(other._note, _note));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -15388,7 +15850,9 @@ class _$DetectedIssueMitigationImpl extends _DetectedIssueMitigation {
       author,
       const DeepCollectionEquality().hash(_note));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of DetectedIssueMitigation
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$DetectedIssueMitigationImplCopyWith<_$DetectedIssueMitigationImpl>
@@ -15418,13 +15882,11 @@ abstract class _DetectedIssueMitigation extends DetectedIssueMitigation {
   factory _DetectedIssueMitigation.fromJson(Map<String, dynamic> json) =
       _$DetectedIssueMitigationImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -15433,9 +15895,9 @@ abstract class _DetectedIssueMitigation extends DetectedIssueMitigation {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -15450,36 +15912,40 @@ abstract class _DetectedIssueMitigation extends DetectedIssueMitigation {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [action] Describes the action that was taken or the observation that
   ///  was made that reduces/eliminates the risk associated with the
   ///  identified issue.
-  CodeableConcept get action;
   @override
+  CodeableConcept get action;
 
   /// [date] Indicates when the mitigating action was documented.
-  FhirDateTime? get date;
   @override
+  FhirDateTime? get date;
 
   /// [dateElement] ("_date") Extensions for date
+  @override
   @JsonKey(name: '_date')
   Element? get dateElement;
-  @override
 
   /// [author] Identifies the practitioner who determined the mitigation and
   ///  takes responsibility for the mitigation step occurring.
-  Reference? get author;
   @override
+  Reference? get author;
 
   /// [note] Clinicians may add additional notes or justifications about the
   ///  mitigation action. For example, patient can have this drug because
   ///  they have had it before without any issues. Multiple justifications
   ///  may be provided.
-  List<Annotation>? get note;
   @override
-  @JsonKey(ignore: true)
+  List<Annotation>? get note;
+
+  /// Create a copy of DetectedIssueMitigation
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$DetectedIssueMitigationImplCopyWith<_$DetectedIssueMitigationImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -15731,8 +16197,12 @@ mixin _$FamilyMemberHistory {
   List<FamilyMemberHistoryProcedure>? get procedure =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this FamilyMemberHistory to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $FamilyMemberHistoryCopyWith<FamilyMemberHistory> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -15831,6 +16301,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -16089,6 +16561,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     ) as $Val);
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -16101,6 +16575,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -16113,6 +16589,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -16125,6 +16603,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -16137,6 +16617,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -16149,6 +16631,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get dataAbsentReason {
@@ -16161,6 +16645,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get patient {
@@ -16169,6 +16655,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get dateElement {
@@ -16181,6 +16669,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -16193,6 +16683,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get relationship {
@@ -16201,6 +16693,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get sex {
@@ -16213,6 +16707,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get bornPeriod {
@@ -16225,6 +16721,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get bornDateElement {
@@ -16237,6 +16735,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get bornStringElement {
@@ -16249,6 +16749,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AgeCopyWith<$Res>? get ageAge {
@@ -16261,6 +16763,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get ageRange {
@@ -16273,6 +16777,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get ageStringElement {
@@ -16285,6 +16791,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get estimatedAgeElement {
@@ -16297,6 +16805,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get deceasedBooleanElement {
@@ -16309,6 +16819,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AgeCopyWith<$Res>? get deceasedAge {
@@ -16321,6 +16833,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get deceasedRange {
@@ -16333,6 +16847,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get deceasedDateElement {
@@ -16345,6 +16861,8 @@ class _$FamilyMemberHistoryCopyWithImpl<$Res, $Val extends FamilyMemberHistory>
     });
   }
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get deceasedStringElement {
@@ -16475,6 +16993,8 @@ class __$$FamilyMemberHistoryImplCopyWithImpl<$Res>
       $Res Function(_$FamilyMemberHistoryImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -17344,7 +17864,7 @@ class _$FamilyMemberHistoryImpl extends _FamilyMemberHistory {
                 .equals(other._procedure, _procedure));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -17400,7 +17920,9 @@ class _$FamilyMemberHistoryImpl extends _FamilyMemberHistory {
         const DeepCollectionEquality().hash(_procedure)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$FamilyMemberHistoryImplCopyWith<_$FamilyMemberHistoryImpl> get copyWith =>
@@ -17475,49 +17997,47 @@ abstract class _FamilyMemberHistory extends FamilyMemberHistory {
   factory _FamilyMemberHistory.fromJson(Map<String, dynamic> json) =
       _$FamilyMemberHistoryImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a FamilyMemberHistory resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.FamilyMemberHistory)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -17526,16 +18046,16 @@ abstract class _FamilyMemberHistory extends FamilyMemberHistory {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -17544,9 +18064,9 @@ abstract class _FamilyMemberHistory extends FamilyMemberHistory {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -17561,207 +18081,211 @@ abstract class _FamilyMemberHistory extends FamilyMemberHistory {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Business identifiers assigned to this family member
   ///  history by the performer or other systems which remain constant as the
   ///  resource is updated and propagates from server to server.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [instantiatesCanonical] The URL pointing to a FHIR-defined protocol,
   ///  guideline, orderset or other definition that is adhered to in whole or
   ///  in part by this FamilyMemberHistory.
-  List<FhirCanonical>? get instantiatesCanonical;
   @override
+  List<FhirCanonical>? get instantiatesCanonical;
 
   /// [instantiatesUri] The URL pointing to an externally maintained
   ///  protocol, guideline, orderset or other definition that is adhered to
   ///  in whole or in part by this FamilyMemberHistory.
-  List<FhirUri>? get instantiatesUri;
   @override
+  List<FhirUri>? get instantiatesUri;
 
   /// [instantiatesUriElement] ("_instantiatesUri") Extensions for
   ///  instantiatesUri
+  @override
   @JsonKey(name: '_instantiatesUri')
   List<Element>? get instantiatesUriElement;
-  @override
 
   /// [status] A code specifying the status of the record of the family
   ///  history of a specific family member.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] ("_status") Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [dataAbsentReason] Describes why the family member's history is not
   ///  available.
-  CodeableConcept? get dataAbsentReason;
   @override
+  CodeableConcept? get dataAbsentReason;
 
   /// [patient] The person who this history concerns.
-  Reference get patient;
   @override
+  Reference get patient;
 
   /// [date] The date (and possibly time) when the family member history was
   ///  recorded or last updated.
-  FhirDateTime? get date;
   @override
+  FhirDateTime? get date;
 
   /// [dateElement] ("_date") Extensions for date
+  @override
   @JsonKey(name: '_date')
   Element? get dateElement;
-  @override
 
   /// [participant] Indicates who or what participated in the activities
   ///  related to the family member history and how they were involved.
-  List<FamilyMemberHistoryParticipant>? get participant;
   @override
+  List<FamilyMemberHistoryParticipant>? get participant;
 
   /// [name] This will either be a name or a description; e.g. "Aunt Susan",
   ///  "my cousin with the red hair".
-  String? get name;
   @override
+  String? get name;
 
   /// [nameElement] ("_name") Extensions for name
+  @override
   @JsonKey(name: '_name')
   Element? get nameElement;
-  @override
 
   /// [relationship] The type of relationship this person has to the patient
   ///  (father, mother, brother etc.).
-  CodeableConcept get relationship;
   @override
+  CodeableConcept get relationship;
 
   /// [sex] The birth sex of the family member.
-  CodeableConcept? get sex;
   @override
+  CodeableConcept? get sex;
 
   /// [bornPeriod] The actual or approximate date of birth of the relative.
-  Period? get bornPeriod;
   @override
+  Period? get bornPeriod;
 
   /// [bornDate] The actual or approximate date of birth of the relative.
-  FhirDate? get bornDate;
   @override
+  FhirDate? get bornDate;
 
   /// [bornDateElement] ("_bornDate") Extensions for bornDate
+  @override
   @JsonKey(name: '_bornDate')
   Element? get bornDateElement;
-  @override
 
   /// [bornString] The actual or approximate date of birth of the relative.
-  String? get bornString;
   @override
+  String? get bornString;
 
   /// [bornStringElement] ("_bornString") Extensions for bornString
+  @override
   @JsonKey(name: '_bornString')
   Element? get bornStringElement;
-  @override
 
   /// [ageAge] The age of the relative at the time the family member history
   ///  is recorded.
-  Age? get ageAge;
   @override
+  Age? get ageAge;
 
   /// [ageRange] The age of the relative at the time the family member
   ///  history is recorded.
-  Range? get ageRange;
   @override
+  Range? get ageRange;
 
   /// [ageString] The age of the relative at the time the family member
   ///  history is recorded.
-  String? get ageString;
   @override
+  String? get ageString;
 
   /// [ageStringElement] ("_ageString") Extensions for ageString
+  @override
   @JsonKey(name: '_ageString')
   Element? get ageStringElement;
-  @override
 
   /// [estimatedAge] If true, indicates that the age value specified is an
   ///  estimated value.
-  FhirBoolean? get estimatedAge;
   @override
+  FhirBoolean? get estimatedAge;
 
   /// [estimatedAgeElement] ("_estimatedAge") Extensions for estimatedAge
+  @override
   @JsonKey(name: '_estimatedAge')
   Element? get estimatedAgeElement;
-  @override
 
   /// [deceasedBoolean] Deceased flag or the actual or approximate age of the
   ///  relative at the time of death for the family member history record.
-  FhirBoolean? get deceasedBoolean;
   @override
+  FhirBoolean? get deceasedBoolean;
 
   /// [deceasedBooleanElement] ("_deceasedBoolean") Extensions for
   ///  deceasedBoolean
+  @override
   @JsonKey(name: '_deceasedBoolean')
   Element? get deceasedBooleanElement;
-  @override
 
   /// [deceasedAge] Deceased flag or the actual or approximate age of the
   ///  relative at the time of death for the family member history record.
-  Age? get deceasedAge;
   @override
+  Age? get deceasedAge;
 
   /// [deceasedRange] Deceased flag or the actual or approximate age of the
   ///  relative at the time of death for the family member history record.
-  Range? get deceasedRange;
   @override
+  Range? get deceasedRange;
 
   /// [deceasedDate] Deceased flag or the actual or approximate age of the
   ///  relative at the time of death for the family member history record.
-  FhirDate? get deceasedDate;
   @override
+  FhirDate? get deceasedDate;
 
   /// [deceasedDateElement] ("_deceasedDate") Extensions for deceasedDate
+  @override
   @JsonKey(name: '_deceasedDate')
   Element? get deceasedDateElement;
-  @override
 
   /// [deceasedString] Deceased flag or the actual or approximate age of the
   ///  relative at the time of death for the family member history record.
-  String? get deceasedString;
   @override
+  String? get deceasedString;
 
   /// [deceasedStringElement] ("_deceasedString") Extensions for
   ///  deceasedString
+  @override
   @JsonKey(name: '_deceasedString')
   Element? get deceasedStringElement;
-  @override
 
   /// [reason] Describes why the family member history occurred in coded or
   ///  textual form, or Indicates a Condition, Observation,
   ///  AllergyIntolerance, or QuestionnaireResponse that justifies this
   ///  family member history event.
-  List<CodeableReference>? get reason;
   @override
+  List<CodeableReference>? get reason;
 
   /// [note] This property allows a non condition-specific note to the made
   ///  about the related person. Ideally, the note would be in the condition
   ///  property, but this is not always possible.
-  List<Annotation>? get note;
   @override
+  List<Annotation>? get note;
 
   /// [condition] The significant Conditions (or condition) that the family
   ///  member had. This is a repeating section to allow a system to represent
   ///  more than one condition per resource, though there is nothing stopping
   ///  multiple resources - one per condition.
-  List<FamilyMemberHistoryCondition>? get condition;
   @override
+  List<FamilyMemberHistoryCondition>? get condition;
 
   /// [procedure] The significant Procedures (or procedure) that the family
   ///  member had. This is a repeating section to allow a system to represent
   ///  more than one procedure per resource, though there is nothing stopping
   ///  multiple resources - one per procedure.
-  List<FamilyMemberHistoryProcedure>? get procedure;
   @override
-  @JsonKey(ignore: true)
+  List<FamilyMemberHistoryProcedure>? get procedure;
+
+  /// Create a copy of FamilyMemberHistory
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$FamilyMemberHistoryImplCopyWith<_$FamilyMemberHistoryImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -17813,8 +18337,12 @@ mixin _$FamilyMemberHistoryParticipant {
   ///  the family member history.
   Reference get actor => throw _privateConstructorUsedError;
 
+  /// Serializes this FamilyMemberHistoryParticipant to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of FamilyMemberHistoryParticipant
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $FamilyMemberHistoryParticipantCopyWith<FamilyMemberHistoryParticipant>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -17849,6 +18377,8 @@ class _$FamilyMemberHistoryParticipantCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of FamilyMemberHistoryParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -17882,6 +18412,8 @@ class _$FamilyMemberHistoryParticipantCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of FamilyMemberHistoryParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get function_ {
@@ -17894,6 +18426,8 @@ class _$FamilyMemberHistoryParticipantCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of FamilyMemberHistoryParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get actor {
@@ -17935,6 +18469,8 @@ class __$$FamilyMemberHistoryParticipantImplCopyWithImpl<$Res>
       $Res Function(_$FamilyMemberHistoryParticipantImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of FamilyMemberHistoryParticipant
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18088,7 +18624,7 @@ class _$FamilyMemberHistoryParticipantImpl
             (identical(other.actor, actor) || other.actor == actor));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -18098,7 +18634,9 @@ class _$FamilyMemberHistoryParticipantImpl
       function_,
       actor);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of FamilyMemberHistoryParticipant
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$FamilyMemberHistoryParticipantImplCopyWith<
@@ -18127,13 +18665,11 @@ abstract class _FamilyMemberHistoryParticipant
   factory _FamilyMemberHistoryParticipant.fromJson(Map<String, dynamic> json) =
       _$FamilyMemberHistoryParticipantImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -18142,9 +18678,9 @@ abstract class _FamilyMemberHistoryParticipant
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -18159,20 +18695,24 @@ abstract class _FamilyMemberHistoryParticipant
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [function_] ("function") Distinguishes the type of involvement of the
   ///  actor in the activities related to the family member history.
+  @override
   @JsonKey(name: 'function')
   CodeableConcept? get function_;
-  @override
 
   /// [actor] Indicates who or what participated in the activities related to
   ///  the family member history.
-  Reference get actor;
   @override
-  @JsonKey(ignore: true)
+  Reference get actor;
+
+  /// Create a copy of FamilyMemberHistoryParticipant
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$FamilyMemberHistoryParticipantImplCopyWith<
           _$FamilyMemberHistoryParticipantImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -18264,8 +18804,12 @@ mixin _$FamilyMemberHistoryCondition {
   ///  condition.
   List<Annotation>? get note => throw _privateConstructorUsedError;
 
+  /// Serializes this FamilyMemberHistoryCondition to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of FamilyMemberHistoryCondition
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $FamilyMemberHistoryConditionCopyWith<FamilyMemberHistoryCondition>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -18313,6 +18857,8 @@ class _$FamilyMemberHistoryConditionCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of FamilyMemberHistoryCondition
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18386,6 +18932,8 @@ class _$FamilyMemberHistoryConditionCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of FamilyMemberHistoryCondition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get code {
@@ -18394,6 +18942,8 @@ class _$FamilyMemberHistoryConditionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of FamilyMemberHistoryCondition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get outcome {
@@ -18406,6 +18956,8 @@ class _$FamilyMemberHistoryConditionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of FamilyMemberHistoryCondition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get contributedToDeathElement {
@@ -18418,6 +18970,8 @@ class _$FamilyMemberHistoryConditionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of FamilyMemberHistoryCondition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AgeCopyWith<$Res>? get onsetAge {
@@ -18430,6 +18984,8 @@ class _$FamilyMemberHistoryConditionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of FamilyMemberHistoryCondition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get onsetRange {
@@ -18442,6 +18998,8 @@ class _$FamilyMemberHistoryConditionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of FamilyMemberHistoryCondition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get onsetPeriod {
@@ -18454,6 +19012,8 @@ class _$FamilyMemberHistoryConditionCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of FamilyMemberHistoryCondition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get onsetStringElement {
@@ -18517,6 +19077,8 @@ class __$$FamilyMemberHistoryConditionImplCopyWithImpl<$Res>
       $Res Function(_$FamilyMemberHistoryConditionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of FamilyMemberHistoryCondition
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18790,7 +19352,7 @@ class _$FamilyMemberHistoryConditionImpl extends _FamilyMemberHistoryCondition {
             const DeepCollectionEquality().equals(other._note, _note));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -18808,7 +19370,9 @@ class _$FamilyMemberHistoryConditionImpl extends _FamilyMemberHistoryCondition {
       onsetStringElement,
       const DeepCollectionEquality().hash(_note));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of FamilyMemberHistoryCondition
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$FamilyMemberHistoryConditionImplCopyWith<
@@ -18846,13 +19410,11 @@ abstract class _FamilyMemberHistoryCondition
   factory _FamilyMemberHistoryCondition.fromJson(Map<String, dynamic> json) =
       _$FamilyMemberHistoryConditionImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -18861,9 +19423,9 @@ abstract class _FamilyMemberHistoryCondition
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -18878,67 +19440,71 @@ abstract class _FamilyMemberHistoryCondition
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] The actual condition specified. Could be a coded condition (like
   ///  MI or Diabetes) or a less specific string like 'cancer' depending on
   ///  how much is known about the condition and the capabilities of the
   ///  creating system.
-  CodeableConcept get code;
   @override
+  CodeableConcept get code;
 
   /// [outcome] Indicates what happened following the condition.  If the
   ///  condition resulted in death, deceased date is captured on the relation.
-  CodeableConcept? get outcome;
   @override
+  CodeableConcept? get outcome;
 
   /// [contributedToDeath] This condition contributed to the cause of death
   ///  of the related person. If contributedToDeath is not populated, then it
   ///  is unknown.
-  FhirBoolean? get contributedToDeath;
   @override
+  FhirBoolean? get contributedToDeath;
 
   /// [contributedToDeathElement] ("_contributedToDeath") Extensions for
   ///  contributedToDeath
+  @override
   @JsonKey(name: '_contributedToDeath')
   Element? get contributedToDeathElement;
-  @override
 
   /// [onsetAge] Either the age of onset, range of approximate age or
   ///  descriptive string can be recorded.  For conditions with multiple
   ///  occurrences, this describes the first known occurrence.
-  Age? get onsetAge;
   @override
+  Age? get onsetAge;
 
   /// [onsetRange] Either the age of onset, range of approximate age or
   ///  descriptive string can be recorded.  For conditions with multiple
   ///  occurrences, this describes the first known occurrence.
-  Range? get onsetRange;
   @override
+  Range? get onsetRange;
 
   /// [onsetPeriod] Either the age of onset, range of approximate age or
   ///  descriptive string can be recorded.  For conditions with multiple
   ///  occurrences, this describes the first known occurrence.
-  Period? get onsetPeriod;
   @override
+  Period? get onsetPeriod;
 
   /// [onsetString] Either the age of onset, range of approximate age or
   ///  descriptive string can be recorded.  For conditions with multiple
   ///  occurrences, this describes the first known occurrence.
-  String? get onsetString;
   @override
+  String? get onsetString;
 
   /// [onsetStringElement] ("_onsetString") Extensions for onsetString
+  @override
   @JsonKey(name: '_onsetString')
   Element? get onsetStringElement;
-  @override
 
   /// [note] An area where general notes can be placed about this specific
   ///  condition.
-  List<Annotation>? get note;
   @override
-  @JsonKey(ignore: true)
+  List<Annotation>? get note;
+
+  /// Create a copy of FamilyMemberHistoryCondition
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$FamilyMemberHistoryConditionImplCopyWith<
           _$FamilyMemberHistoryConditionImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -19045,8 +19611,12 @@ mixin _$FamilyMemberHistoryProcedure {
   ///  procedure.
   List<Annotation>? get note => throw _privateConstructorUsedError;
 
+  /// Serializes this FamilyMemberHistoryProcedure to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of FamilyMemberHistoryProcedure
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $FamilyMemberHistoryProcedureCopyWith<FamilyMemberHistoryProcedure>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -19097,6 +19667,8 @@ class _$FamilyMemberHistoryProcedureCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of FamilyMemberHistoryProcedure
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -19180,6 +19752,8 @@ class _$FamilyMemberHistoryProcedureCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of FamilyMemberHistoryProcedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get code {
@@ -19188,6 +19762,8 @@ class _$FamilyMemberHistoryProcedureCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of FamilyMemberHistoryProcedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get outcome {
@@ -19200,6 +19776,8 @@ class _$FamilyMemberHistoryProcedureCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of FamilyMemberHistoryProcedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get contributedToDeathElement {
@@ -19212,6 +19790,8 @@ class _$FamilyMemberHistoryProcedureCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of FamilyMemberHistoryProcedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AgeCopyWith<$Res>? get performedAge {
@@ -19224,6 +19804,8 @@ class _$FamilyMemberHistoryProcedureCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of FamilyMemberHistoryProcedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get performedRange {
@@ -19236,6 +19818,8 @@ class _$FamilyMemberHistoryProcedureCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of FamilyMemberHistoryProcedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get performedPeriod {
@@ -19248,6 +19832,8 @@ class _$FamilyMemberHistoryProcedureCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of FamilyMemberHistoryProcedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get performedStringElement {
@@ -19260,6 +19846,8 @@ class _$FamilyMemberHistoryProcedureCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of FamilyMemberHistoryProcedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get performedDateTimeElement {
@@ -19327,6 +19915,8 @@ class __$$FamilyMemberHistoryProcedureImplCopyWithImpl<$Res>
       $Res Function(_$FamilyMemberHistoryProcedureImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of FamilyMemberHistoryProcedure
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -19634,7 +20224,7 @@ class _$FamilyMemberHistoryProcedureImpl extends _FamilyMemberHistoryProcedure {
             const DeepCollectionEquality().equals(other._note, _note));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -19654,7 +20244,9 @@ class _$FamilyMemberHistoryProcedureImpl extends _FamilyMemberHistoryProcedure {
       performedDateTimeElement,
       const DeepCollectionEquality().hash(_note));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of FamilyMemberHistoryProcedure
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$FamilyMemberHistoryProcedureImplCopyWith<
@@ -19695,13 +20287,11 @@ abstract class _FamilyMemberHistoryProcedure
   factory _FamilyMemberHistoryProcedure.fromJson(Map<String, dynamic> json) =
       _$FamilyMemberHistoryProcedureImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -19710,9 +20300,9 @@ abstract class _FamilyMemberHistoryProcedure
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -19727,84 +20317,88 @@ abstract class _FamilyMemberHistoryProcedure
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] The actual procedure specified. Could be a coded procedure or a
   ///  less specific string depending on how much is known about the
   ///  procedure and the capabilities of the creating system.
-  CodeableConcept get code;
   @override
+  CodeableConcept get code;
 
   /// [outcome] Indicates what happened following the procedure. If the
   ///  procedure resulted in death, deceased date is captured on the relation.
-  CodeableConcept? get outcome;
   @override
+  CodeableConcept? get outcome;
 
   /// [contributedToDeath] This procedure contributed to the cause of death
   ///  of the related person. If contributedToDeath is not populated, then it
   ///  is unknown.
-  FhirBoolean? get contributedToDeath;
   @override
+  FhirBoolean? get contributedToDeath;
 
   /// [contributedToDeathElement] ("_contributedToDeath") Extensions for
   ///  contributedToDeath
+  @override
   @JsonKey(name: '_contributedToDeath')
   Element? get contributedToDeathElement;
-  @override
 
   /// [performedAge] Estimated or actual date, date-time, period, or age when
   ///  the procedure was performed. Allows a period to support complex
   ///  procedures that span more than one date, and also allows for the
   ///  length of the procedure to be captured.
-  Age? get performedAge;
   @override
+  Age? get performedAge;
 
   /// [performedRange] Estimated or actual date, date-time, period, or age
   ///  when the procedure was performed. Allows a period to support complex
   ///  procedures that span more than one date, and also allows for the
   ///  length of the procedure to be captured.
-  Range? get performedRange;
   @override
+  Range? get performedRange;
 
   /// [performedPeriod] Estimated or actual date, date-time, period, or age
   ///  when the procedure was performed. Allows a period to support complex
   ///  procedures that span more than one date, and also allows for the
   ///  length of the procedure to be captured.
-  Period? get performedPeriod;
   @override
+  Period? get performedPeriod;
 
   /// [performedString] Estimated or actual date, date-time, period, or age
   ///  when the procedure was performed. Allows a period to support complex
   ///  procedures that span more than one date, and also allows for the
   ///  length of the procedure to be captured.
-  String? get performedString;
   @override
+  String? get performedString;
 
   /// [performedStringElement] ("_performedString") Extensions for
   ///  performedString
+  @override
   @JsonKey(name: '_performedString')
   Element? get performedStringElement;
-  @override
 
   /// [performedDateTime] Estimated or actual date, date-time, period, or age
   ///  when the procedure was performed. Allows a period to support complex
   ///  procedures that span more than one date, and also allows for the
   ///  length of the procedure to be captured.
-  FhirDateTime? get performedDateTime;
   @override
+  FhirDateTime? get performedDateTime;
 
   /// [performedDateTimeElement] ("_performedDateTime") Extensions for
   ///  performedDateTime
+  @override
   @JsonKey(name: '_performedDateTime')
   Element? get performedDateTimeElement;
-  @override
 
   /// [note] An area where general notes can be placed about this specific
   ///  procedure.
-  List<Annotation>? get note;
   @override
-  @JsonKey(ignore: true)
+  List<Annotation>? get note;
+
+  /// Create a copy of FamilyMemberHistoryProcedure
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$FamilyMemberHistoryProcedureImplCopyWith<
           _$FamilyMemberHistoryProcedureImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -20102,8 +20696,12 @@ mixin _$Procedure {
   ///  inline elements or extensions are available.
   List<Reference>? get supportingInfo => throw _privateConstructorUsedError;
 
+  /// Serializes this Procedure to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ProcedureCopyWith<Procedure> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -20202,6 +20800,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -20470,6 +21070,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     ) as $Val);
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -20482,6 +21084,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -20494,6 +21098,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -20506,6 +21112,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -20518,6 +21126,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -20530,6 +21140,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get statusReason {
@@ -20542,6 +21154,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -20554,6 +21168,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get subject {
@@ -20562,6 +21178,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get focus {
@@ -20574,6 +21192,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get encounter {
@@ -20586,6 +21206,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get occurrenceDateTimeElement {
@@ -20598,6 +21220,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get occurrencePeriod {
@@ -20610,6 +21234,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get occurrenceStringElement {
@@ -20622,6 +21248,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AgeCopyWith<$Res>? get occurrenceAge {
@@ -20634,6 +21262,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get occurrenceRange {
@@ -20646,6 +21276,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get occurrenceTiming {
@@ -20658,6 +21290,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get recordedElement {
@@ -20670,6 +21304,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get recorder {
@@ -20682,6 +21318,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get reportedBooleanElement {
@@ -20694,6 +21332,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get reportedReference {
@@ -20706,6 +21346,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get location {
@@ -20718,6 +21360,8 @@ class _$ProcedureCopyWithImpl<$Res, $Val extends Procedure>
     });
   }
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get outcome {
@@ -20848,6 +21492,8 @@ class __$$ProcedureImplCopyWithImpl<$Res>
       _$ProcedureImpl _value, $Res Function(_$ProcedureImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -21865,7 +22511,7 @@ class _$ProcedureImpl extends _Procedure {
                 .equals(other._supportingInfo, _supportingInfo));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -21923,7 +22569,9 @@ class _$ProcedureImpl extends _Procedure {
         const DeepCollectionEquality().hash(_supportingInfo)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ProcedureImplCopyWith<_$ProcedureImpl> get copyWith =>
@@ -22000,49 +22648,47 @@ abstract class _Procedure extends Procedure {
   factory _Procedure.fromJson(Map<String, dynamic> json) =
       _$ProcedureImpl.fromJson;
 
-  @override
-
   /// [resourceType] This is a Procedure resource
+  @override
   @JsonKey(unknownEnumValue: R5ResourceType.Procedure)
   R5ResourceType get resourceType;
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the
   ///  resource. Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   ///  maintained by the infrastructure. Changes to the content might not
   ///  always be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when
   ///  the resource was constructed, and which must be understood when
   ///  processing the content. Often, this is a reference to an
   ///  implementation guide that defines the special rules along with other
   ///  profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] ("_implicitRules") Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] ("_language") Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the
   ///  resource and can be used to represent the content of the resource to a
@@ -22051,16 +22697,16 @@ abstract class _Procedure extends Procedure {
   ///  a human to just read the narrative. Resource definitions may define
   ///  what content should be represented in the narrative to ensure clinical
   ///  safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   ///  from the resource that contains them - they cannot be identified
   ///  independently, nor can they have their own independent transaction
   ///  scope. This is allowed to be a Parameters resource if and only if it
   ///  is referenced by a resource that provides context/meaning.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the resource.
@@ -22069,9 +22715,9 @@ abstract class _Procedure extends Procedure {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the resource and that
@@ -22086,68 +22732,68 @@ abstract class _Procedure extends Procedure {
   ///  for modifier extensions.Modifier extensions SHALL NOT change the
   ///  meaning of any elements on Resource or DomainResource (including
   ///  cannot change the meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Business identifiers assigned to this procedure by the
   ///  performer or other systems which remain constant as the resource is
   ///  updated and is propagated from server to server.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [instantiatesCanonical] The URL pointing to a FHIR-defined protocol,
   ///  guideline, order set or other definition that is adhered to in whole
   ///  or in part by this Procedure.
-  List<FhirCanonical>? get instantiatesCanonical;
   @override
+  List<FhirCanonical>? get instantiatesCanonical;
 
   /// [instantiatesUri] The URL pointing to an externally maintained
   ///  protocol, guideline, order set or other definition that is adhered to
   ///  in whole or in part by this Procedure.
-  List<FhirUri>? get instantiatesUri;
   @override
+  List<FhirUri>? get instantiatesUri;
 
   /// [instantiatesUriElement] ("_instantiatesUri") Extensions for
   ///  instantiatesUri
+  @override
   @JsonKey(name: '_instantiatesUri')
   List<Element>? get instantiatesUriElement;
-  @override
 
   /// [basedOn] A reference to a resource that contains details of the
   ///  request for this procedure.
-  List<Reference>? get basedOn;
   @override
+  List<Reference>? get basedOn;
 
   /// [partOf] A larger event of which this particular procedure is a
   ///  component or step.
-  List<Reference>? get partOf;
   @override
+  List<Reference>? get partOf;
 
   /// [status] A code specifying the state of the procedure. Generally, this
   ///  will be the in-progress or completed state.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] ("_status") Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [statusReason] Captures the reason for the current state of the
   ///  procedure.
-  CodeableConcept? get statusReason;
   @override
+  CodeableConcept? get statusReason;
 
   /// [category] A code that classifies the procedure for searching, sorting
   ///  and display purposes (e.g. "Surgical Procedure").
-  List<CodeableConcept>? get category;
   @override
+  List<CodeableConcept>? get category;
 
   /// [code] The specific procedure that is performed. Use text if the exact
   ///  nature of the procedure cannot be coded (e.g. "Laparoscopic
   ///  Appendectomy").
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [subject] On whom or on what the procedure was performed. This is
   ///  usually an individual human, but can also be performed on animals,
@@ -22156,8 +22802,8 @@ abstract class _Procedure extends Procedure {
   ///  authorizations).  If the actual focus of the procedure is different
   ///  from the subject, the focus element specifies the actual focus of the
   ///  procedure.
-  Reference get subject;
   @override
+  Reference get subject;
 
   /// [focus] Who is the target of the procedure when it is not the subject
   ///  of record only.  If focus is not present, then subject is the focus.
@@ -22169,172 +22815,176 @@ abstract class _Procedure extends Procedure {
   ///  procedure record is associated with the subject (e.g. patient).  For
   ///  example, use focus when recording the target of the education,
   ///  training, or counseling is the parent or relative of a patient.
-  Reference? get focus;
   @override
+  Reference? get focus;
 
   /// [encounter] The Encounter during which this Procedure was created or
   ///  performed or to which the creation of this record is tightly
   ///  associated.
-  Reference? get encounter;
   @override
+  Reference? get encounter;
 
   /// [occurrenceDateTime] Estimated or actual date, date-time, period, or
   ///  age when the procedure did occur or is occurring.  Allows a period to
   ///  support complex procedures that span more than one date, and also
   ///  allows for the length of the procedure to be captured.
-  FhirDateTime? get occurrenceDateTime;
   @override
+  FhirDateTime? get occurrenceDateTime;
 
   /// [occurrenceDateTimeElement] ("_occurrenceDateTime") Extensions for
   ///  occurrenceDateTime
+  @override
   @JsonKey(name: '_occurrenceDateTime')
   Element? get occurrenceDateTimeElement;
-  @override
 
   /// [occurrencePeriod] Estimated or actual date, date-time, period, or age
   ///  when the procedure did occur or is occurring.  Allows a period to
   ///  support complex procedures that span more than one date, and also
   ///  allows for the length of the procedure to be captured.
-  Period? get occurrencePeriod;
   @override
+  Period? get occurrencePeriod;
 
   /// [occurrenceString] Estimated or actual date, date-time, period, or age
   ///  when the procedure did occur or is occurring.  Allows a period to
   ///  support complex procedures that span more than one date, and also
   ///  allows for the length of the procedure to be captured.
-  String? get occurrenceString;
   @override
+  String? get occurrenceString;
 
   /// [occurrenceStringElement] ("_occurrenceString") Extensions for
   ///  occurrenceString
+  @override
   @JsonKey(name: '_occurrenceString')
   Element? get occurrenceStringElement;
-  @override
 
   /// [occurrenceAge] Estimated or actual date, date-time, period, or age
   ///  when the procedure did occur or is occurring.  Allows a period to
   ///  support complex procedures that span more than one date, and also
   ///  allows for the length of the procedure to be captured.
-  Age? get occurrenceAge;
   @override
+  Age? get occurrenceAge;
 
   /// [occurrenceRange] Estimated or actual date, date-time, period, or age
   ///  when the procedure did occur or is occurring.  Allows a period to
   ///  support complex procedures that span more than one date, and also
   ///  allows for the length of the procedure to be captured.
-  Range? get occurrenceRange;
   @override
+  Range? get occurrenceRange;
 
   /// [occurrenceTiming] Estimated or actual date, date-time, period, or age
   ///  when the procedure did occur or is occurring.  Allows a period to
   ///  support complex procedures that span more than one date, and also
   ///  allows for the length of the procedure to be captured.
-  Timing? get occurrenceTiming;
   @override
+  Timing? get occurrenceTiming;
 
   /// [recorded] The date the occurrence of the procedure was first captured
   ///  in the record regardless of Procedure.status (potentially after the
   ///  occurrence of the event).
-  FhirDateTime? get recorded;
   @override
+  FhirDateTime? get recorded;
 
   /// [recordedElement] ("_recorded") Extensions for recorded
+  @override
   @JsonKey(name: '_recorded')
   Element? get recordedElement;
-  @override
 
   /// [recorder] Individual who recorded the record and takes responsibility
   ///  for its content.
-  Reference? get recorder;
   @override
+  Reference? get recorder;
 
   /// [reportedBoolean] Indicates if this record was captured as a secondary
   ///  'reported' record rather than as an original primary source-of-truth
   ///  record.  It may also indicate the source of the report.
-  FhirBoolean? get reportedBoolean;
   @override
+  FhirBoolean? get reportedBoolean;
 
   /// [reportedBooleanElement] ("_reportedBoolean") Extensions for
   ///  reportedBoolean
+  @override
   @JsonKey(name: '_reportedBoolean')
   Element? get reportedBooleanElement;
-  @override
 
   /// [reportedReference] Indicates if this record was captured as a
   ///  secondary 'reported' record rather than as an original primary
   ///  source-of-truth record.  It may also indicate the source of the report.
-  Reference? get reportedReference;
   @override
+  Reference? get reportedReference;
 
   /// [performer] Indicates who or what performed the procedure and how they
   ///  were involved.
-  List<ProcedurePerformer>? get performer;
   @override
+  List<ProcedurePerformer>? get performer;
 
   /// [location] The location where the procedure actually happened.  E.g. a
   ///  newborn at home, a tracheostomy at a restaurant.
-  Reference? get location;
   @override
+  Reference? get location;
 
   /// [reason] The coded reason or reference why the procedure was performed.
   ///  This may be a coded entity of some type, be present as text, or be a
   ///  reference to one of several resources that justify the procedure.
-  List<CodeableReference>? get reason;
   @override
+  List<CodeableReference>? get reason;
 
   /// [bodySite] Detailed and structured anatomical location information.
   ///  Multiple locations are allowed - e.g. multiple punch biopsies of a
   ///  lesion.
-  List<CodeableConcept>? get bodySite;
   @override
+  List<CodeableConcept>? get bodySite;
 
   /// [outcome] The outcome of the procedure - did it resolve the reasons for
   ///  the procedure being performed?
-  CodeableConcept? get outcome;
   @override
+  CodeableConcept? get outcome;
 
   /// [report] This could be a histology result, pathology report, surgical
   ///  report, etc.
-  List<Reference>? get report;
   @override
+  List<Reference>? get report;
 
   /// [complication] Any complications that occurred during the procedure, or
   ///  in the immediate post-performance period. These are generally tracked
   ///  separately from the notes, which will typically describe the procedure
   ///  itself rather than any 'post procedure' issues.
-  List<CodeableReference>? get complication;
   @override
+  List<CodeableReference>? get complication;
 
   /// [followUp] If the procedure required specific follow up - e.g. removal
   ///  of sutures. The follow up may be represented as a simple note or could
   ///  potentially be more complex, in which case the CarePlan resource can
   ///  be used.
-  List<CodeableConcept>? get followUp;
   @override
+  List<CodeableConcept>? get followUp;
 
   /// [note] Any other notes and comments about the procedure.
-  List<Annotation>? get note;
   @override
+  List<Annotation>? get note;
 
   /// [focalDevice] A device that is implanted, removed or otherwise
   ///  manipulated (calibration, battery replacement, fitting a prosthesis,
   ///  attaching a wound-vac, etc.) as a focal portion of the Procedure.
-  List<ProcedureFocalDevice>? get focalDevice;
   @override
+  List<ProcedureFocalDevice>? get focalDevice;
 
   /// [used] Identifies medications, devices and any other substance used as
   ///  part of the procedure.
-  List<CodeableReference>? get used;
   @override
+  List<CodeableReference>? get used;
 
   /// [supportingInfo] Other resources from the patient record that may be
   ///  relevant to the procedure.  The information from these resources was
   ///  either used to create the instance or is provided to help with its
   ///  interpretation. This extension should not be used if more specific
   ///  inline elements or extensions are available.
-  List<Reference>? get supportingInfo;
   @override
-  @JsonKey(ignore: true)
+  List<Reference>? get supportingInfo;
+
+  /// Create a copy of Procedure
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ProcedureImplCopyWith<_$ProcedureImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -22392,8 +23042,12 @@ mixin _$ProcedurePerformer {
   /// [period] Time period during which the performer performed the procedure.
   Period? get period => throw _privateConstructorUsedError;
 
+  /// Serializes this ProcedurePerformer to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ProcedurePerformer
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ProcedurePerformerCopyWith<ProcedurePerformer> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -22429,6 +23083,8 @@ class _$ProcedurePerformerCopyWithImpl<$Res, $Val extends ProcedurePerformer>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ProcedurePerformer
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -22472,6 +23128,8 @@ class _$ProcedurePerformerCopyWithImpl<$Res, $Val extends ProcedurePerformer>
     ) as $Val);
   }
 
+  /// Create a copy of ProcedurePerformer
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get function_ {
@@ -22484,6 +23142,8 @@ class _$ProcedurePerformerCopyWithImpl<$Res, $Val extends ProcedurePerformer>
     });
   }
 
+  /// Create a copy of ProcedurePerformer
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get actor {
@@ -22492,6 +23152,8 @@ class _$ProcedurePerformerCopyWithImpl<$Res, $Val extends ProcedurePerformer>
     });
   }
 
+  /// Create a copy of ProcedurePerformer
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get onBehalfOf {
@@ -22504,6 +23166,8 @@ class _$ProcedurePerformerCopyWithImpl<$Res, $Val extends ProcedurePerformer>
     });
   }
 
+  /// Create a copy of ProcedurePerformer
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get period {
@@ -22552,6 +23216,8 @@ class __$$ProcedurePerformerImplCopyWithImpl<$Res>
       $Res Function(_$ProcedurePerformerImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ProcedurePerformer
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -22727,7 +23393,7 @@ class _$ProcedurePerformerImpl extends _ProcedurePerformer {
             (identical(other.period, period) || other.period == period));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -22739,7 +23405,9 @@ class _$ProcedurePerformerImpl extends _ProcedurePerformer {
       onBehalfOf,
       period);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ProcedurePerformer
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ProcedurePerformerImplCopyWith<_$ProcedurePerformerImpl> get copyWith =>
@@ -22768,13 +23436,11 @@ abstract class _ProcedurePerformer extends ProcedurePerformer {
   factory _ProcedurePerformer.fromJson(Map<String, dynamic> json) =
       _$ProcedurePerformerImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -22783,9 +23449,9 @@ abstract class _ProcedurePerformer extends ProcedurePerformer {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -22800,29 +23466,33 @@ abstract class _ProcedurePerformer extends ProcedurePerformer {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [function_] ("function") Distinguishes the type of involvement of the
   ///  performer in the procedure. For example, surgeon, anaesthetist,
   ///  endoscopist.
+  @override
   @JsonKey(name: 'function')
   CodeableConcept? get function_;
-  @override
 
   /// [actor] Indicates who or what performed the procedure.
-  Reference get actor;
   @override
+  Reference get actor;
 
   /// [onBehalfOf] The Organization the Patient, RelatedPerson, Device,
   ///  CareTeam, and HealthcareService was acting on behalf of.
-  Reference? get onBehalfOf;
   @override
+  Reference? get onBehalfOf;
 
   /// [period] Time period during which the performer performed the procedure.
-  Period? get period;
   @override
-  @JsonKey(ignore: true)
+  Period? get period;
+
+  /// Create a copy of ProcedurePerformer
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ProcedurePerformerImplCopyWith<_$ProcedurePerformerImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -22872,8 +23542,12 @@ mixin _$ProcedureFocalDevice {
   ///  procedure.
   Reference get manipulated => throw _privateConstructorUsedError;
 
+  /// Serializes this ProcedureFocalDevice to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ProcedureFocalDevice
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ProcedureFocalDeviceCopyWith<ProcedureFocalDevice> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -22906,6 +23580,8 @@ class _$ProcedureFocalDeviceCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ProcedureFocalDevice
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -22939,6 +23615,8 @@ class _$ProcedureFocalDeviceCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of ProcedureFocalDevice
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get action {
@@ -22951,6 +23629,8 @@ class _$ProcedureFocalDeviceCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ProcedureFocalDevice
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get manipulated {
@@ -22989,6 +23669,8 @@ class __$$ProcedureFocalDeviceImplCopyWithImpl<$Res>
       $Res Function(_$ProcedureFocalDeviceImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ProcedureFocalDevice
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -23139,7 +23821,7 @@ class _$ProcedureFocalDeviceImpl extends _ProcedureFocalDevice {
                 other.manipulated == manipulated));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -23149,7 +23831,9 @@ class _$ProcedureFocalDeviceImpl extends _ProcedureFocalDevice {
       action,
       manipulated);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ProcedureFocalDevice
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ProcedureFocalDeviceImplCopyWith<_$ProcedureFocalDeviceImpl>
@@ -23177,13 +23861,11 @@ abstract class _ProcedureFocalDevice extends ProcedureFocalDevice {
   factory _ProcedureFocalDevice.fromJson(Map<String, dynamic> json) =
       _$ProcedureFocalDeviceImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] ("extension") May be used to represent additional
   ///  information that is not part of the basic definition of the element.
@@ -23192,9 +23874,9 @@ abstract class _ProcedureFocalDevice extends ProcedureFocalDevice {
   ///  Though any implementer can define an extension, there is a set of
   ///  requirements that SHALL be met as part of the definition of the
   ///  extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information
   ///  that is not part of the basic definition of the element and that
@@ -23209,19 +23891,23 @@ abstract class _ProcedureFocalDevice extends ProcedureFocalDevice {
   ///  extensions.Modifier extensions SHALL NOT change the meaning of any
   ///  elements on Resource or DomainResource (including cannot change the
   ///  meaning of modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [action] The kind of change that happened to the device during the
   ///  procedure.
-  CodeableConcept? get action;
   @override
+  CodeableConcept? get action;
 
   /// [manipulated] The device that was manipulated (changed) during the
   ///  procedure.
-  Reference get manipulated;
   @override
-  @JsonKey(ignore: true)
+  Reference get manipulated;
+
+  /// Create a copy of ProcedureFocalDevice
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ProcedureFocalDeviceImplCopyWith<_$ProcedureFocalDeviceImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

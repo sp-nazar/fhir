@@ -208,8 +208,12 @@ mixin _$Communication {
   ///  sender, receiver or other interested parties.
   List<Annotation>? get note => throw _privateConstructorUsedError;
 
+  /// Serializes this Communication to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CommunicationCopyWith<Communication> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -288,6 +292,8 @@ class _$CommunicationCopyWithImpl<$Res, $Val extends Communication>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -496,6 +502,8 @@ class _$CommunicationCopyWithImpl<$Res, $Val extends Communication>
     ) as $Val);
   }
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -508,6 +516,8 @@ class _$CommunicationCopyWithImpl<$Res, $Val extends Communication>
     });
   }
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -520,6 +530,8 @@ class _$CommunicationCopyWithImpl<$Res, $Val extends Communication>
     });
   }
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -532,6 +544,8 @@ class _$CommunicationCopyWithImpl<$Res, $Val extends Communication>
     });
   }
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -544,6 +558,8 @@ class _$CommunicationCopyWithImpl<$Res, $Val extends Communication>
     });
   }
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -556,6 +572,8 @@ class _$CommunicationCopyWithImpl<$Res, $Val extends Communication>
     });
   }
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get statusReason {
@@ -568,6 +586,8 @@ class _$CommunicationCopyWithImpl<$Res, $Val extends Communication>
     });
   }
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get priorityElement {
@@ -580,6 +600,8 @@ class _$CommunicationCopyWithImpl<$Res, $Val extends Communication>
     });
   }
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get subject {
@@ -592,6 +614,8 @@ class _$CommunicationCopyWithImpl<$Res, $Val extends Communication>
     });
   }
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get topic {
@@ -604,6 +628,8 @@ class _$CommunicationCopyWithImpl<$Res, $Val extends Communication>
     });
   }
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get encounter {
@@ -616,6 +642,8 @@ class _$CommunicationCopyWithImpl<$Res, $Val extends Communication>
     });
   }
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get sentElement {
@@ -628,6 +656,8 @@ class _$CommunicationCopyWithImpl<$Res, $Val extends Communication>
     });
   }
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get receivedElement {
@@ -640,6 +670,8 @@ class _$CommunicationCopyWithImpl<$Res, $Val extends Communication>
     });
   }
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get sender {
@@ -740,6 +772,8 @@ class __$$CommunicationImplCopyWithImpl<$Res>
       _$CommunicationImpl _value, $Res Function(_$CommunicationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1524,7 +1558,7 @@ class _$CommunicationImpl extends _Communication {
             const DeepCollectionEquality().equals(other._note, _note));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -1570,7 +1604,9 @@ class _$CommunicationImpl extends _Communication {
         const DeepCollectionEquality().hash(_note)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CommunicationImplCopyWith<_$CommunicationImpl> get copyWith =>
@@ -1639,40 +1675,39 @@ abstract class _Communication extends Communication {
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the resource.
   ///  Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   /// maintained by the infrastructure. Changes to the content might not always
   ///  be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when the
   /// resource was constructed, and which must be understood when processing the
   /// content. Often, this is a reference to an implementation guide that
   ///  defines the special rules along with other profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the resource
   /// and can be used to represent the content of the resource to a human. The
@@ -1680,15 +1715,15 @@ abstract class _Communication extends Communication {
   /// contain sufficient detail to make it "clinically safe" for a human to just
   /// read the narrative. Resource definitions may define what content should be
   ///  represented in the narrative to ensure clinical safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   /// from the resource that contains them - they cannot be identified
   /// independently, and nor can they have their own independent transaction
   ///  scope.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the resource. To make the use of
@@ -1696,9 +1731,9 @@ abstract class _Communication extends Communication {
   /// applied to the definition and use of extensions. Though any implementer
   /// can define an extension, there is a set of requirements that SHALL be met
   ///  as part of the definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the resource and that modifies the
@@ -1713,117 +1748,117 @@ abstract class _Communication extends Communication {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Business identifiers assigned to this communication by the
   /// performer or other systems which remain constant as the resource is
   ///  updated and propagates from server to server.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [instantiatesCanonical] The URL pointing to a FHIR-defined protocol,
   /// guideline, orderset or other definition that is adhered to in whole or in
   ///  part by this Communication.
-  List<FhirCanonical>? get instantiatesCanonical;
   @override
+  List<FhirCanonical>? get instantiatesCanonical;
 
   /// [instantiatesUri] The URL pointing to an externally maintained protocol,
   /// guideline, orderset or other definition that is adhered to in whole or in
   ///  part by this Communication.
-  List<FhirUri>? get instantiatesUri;
   @override
+  List<FhirUri>? get instantiatesUri;
 
   /// [instantiatesUriElement] Extensions for instantiatesUri
+  @override
   @JsonKey(name: '_instantiatesUri')
   List<Element?>? get instantiatesUriElement;
-  @override
 
   /// [basedOn] An order, proposal or plan fulfilled in whole or in part by
   ///  this Communication.
-  List<Reference>? get basedOn;
   @override
+  List<Reference>? get basedOn;
 
   /// [partOf] Part of this action.
-  List<Reference>? get partOf;
   @override
+  List<Reference>? get partOf;
 
   /// [inResponseTo] Prior communication that this communication is in response
   ///  to.
-  List<Reference>? get inResponseTo;
   @override
+  List<Reference>? get inResponseTo;
 
   /// [status] The status of the transmission.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [statusReason] Captures the reason for the current state of the
   ///  Communication.
-  CodeableConcept? get statusReason;
   @override
+  CodeableConcept? get statusReason;
 
   /// [category] The type of message conveyed such as alert, notification,
   ///  reminder, instruction, etc.
-  List<CodeableConcept>? get category;
   @override
+  List<CodeableConcept>? get category;
 
   /// [priority] Characterizes how quickly the planned or in progress
   /// communication must be addressed. Includes concepts such as stat, urgent,
   ///  routine.
-  FhirCode? get priority;
   @override
+  FhirCode? get priority;
 
   /// [priorityElement] Extensions for priority
+  @override
   @JsonKey(name: '_priority')
   Element? get priorityElement;
-  @override
 
   /// [medium] A channel that was used for this communication (e.g. email,
   ///  fax).
-  List<CodeableConcept>? get medium;
   @override
+  List<CodeableConcept>? get medium;
 
   /// [subject] The patient or group that was the focus of this communication.
-  Reference? get subject;
   @override
+  Reference? get subject;
 
   /// [topic] Description of the purpose/content, similar to a subject line in
   ///  an email.
-  CodeableConcept? get topic;
   @override
+  CodeableConcept? get topic;
 
   /// [about] Other resources that pertain to this communication and to which
   ///  this communication should be associated.
-  List<Reference>? get about;
   @override
+  List<Reference>? get about;
 
   /// [encounter] The Encounter during which this Communication was created or
   ///  to which the creation of this record is tightly associated.
-  Reference? get encounter;
   @override
+  Reference? get encounter;
 
   /// [sent] The time when this communication was sent.
-  FhirDateTime? get sent;
   @override
+  FhirDateTime? get sent;
 
   /// [sentElement] Extensions for sent
+  @override
   @JsonKey(name: '_sent')
   Element? get sentElement;
-  @override
 
   /// [received] The time when this communication arrived at the destination.
-  FhirDateTime? get received;
   @override
+  FhirDateTime? get received;
 
   /// [receivedElement] Extensions for received
+  @override
   @JsonKey(name: '_received')
   Element? get receivedElement;
-  @override
 
   /// [recipient] The entity (e.g. person, organization, clinical information
   /// system, care team or device) which was the target of the communication. If
@@ -1832,33 +1867,37 @@ abstract class _Communication extends Communication {
   /// communications are intended where either receipts are not tracked (e.g. a
   /// mass mail-out) or a receipt is captured in aggregate (all emails confirmed
   ///  received by a particular time).
-  List<Reference>? get recipient;
   @override
+  List<Reference>? get recipient;
 
   /// [sender] The entity (e.g. person, organization, clinical information
   ///  system, or device) which was the source of the communication.
-  Reference? get sender;
   @override
+  Reference? get sender;
 
   /// [reasonCode] The reason or justification for the communication.
-  List<CodeableConcept>? get reasonCode;
   @override
+  List<CodeableConcept>? get reasonCode;
 
   /// [reasonReference] Indicates another resource whose existence justifies
   ///  this communication.
-  List<Reference>? get reasonReference;
   @override
+  List<Reference>? get reasonReference;
 
   /// [payload] Text, attachment(s), or resource(s) that was communicated to
   ///  the recipient.
-  List<CommunicationPayload>? get payload;
   @override
+  List<CommunicationPayload>? get payload;
 
   /// [note] Additional notes or commentary about the communication by the
   ///  sender, receiver or other interested parties.
-  List<Annotation>? get note;
   @override
-  @JsonKey(ignore: true)
+  List<Annotation>? get note;
+
+  /// Create a copy of Communication
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CommunicationImplCopyWith<_$CommunicationImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1915,8 +1954,12 @@ mixin _$CommunicationPayload {
   ///  communications, one portion of the communication).
   Reference? get contentReference => throw _privateConstructorUsedError;
 
+  /// Serializes this CommunicationPayload to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CommunicationPayload
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CommunicationPayloadCopyWith<CommunicationPayload> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1952,6 +1995,8 @@ class _$CommunicationPayloadCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CommunicationPayload
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1995,6 +2040,8 @@ class _$CommunicationPayloadCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of CommunicationPayload
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get contentStringElement {
@@ -2007,6 +2054,8 @@ class _$CommunicationPayloadCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationPayload
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AttachmentCopyWith<$Res>? get contentAttachment {
@@ -2019,6 +2068,8 @@ class _$CommunicationPayloadCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationPayload
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get contentReference {
@@ -2065,6 +2116,8 @@ class __$$CommunicationPayloadImplCopyWithImpl<$Res>
       $Res Function(_$CommunicationPayloadImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CommunicationPayload
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2240,7 +2293,7 @@ class _$CommunicationPayloadImpl extends _CommunicationPayload {
                 other.contentReference == contentReference));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -2252,7 +2305,9 @@ class _$CommunicationPayloadImpl extends _CommunicationPayload {
       contentAttachment,
       contentReference);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CommunicationPayload
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CommunicationPayloadImplCopyWith<_$CommunicationPayloadImpl>
@@ -2282,13 +2337,11 @@ abstract class _CommunicationPayload extends CommunicationPayload {
   factory _CommunicationPayload.fromJson(Map<String, dynamic> json) =
       _$CommunicationPayloadImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -2296,9 +2349,9 @@ abstract class _CommunicationPayload extends CommunicationPayload {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -2313,29 +2366,33 @@ abstract class _CommunicationPayload extends CommunicationPayload {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [contentString] A communicated content (or for multi-part communications,
   ///  one portion of the communication).
-  String? get contentString;
   @override
+  String? get contentString;
 
   /// [contentStringElement] Extensions for contentString
+  @override
   @JsonKey(name: '_contentString')
   Element? get contentStringElement;
-  @override
 
   /// [contentAttachment] A communicated content (or for multi-part
   ///  communications, one portion of the communication).
-  Attachment? get contentAttachment;
   @override
+  Attachment? get contentAttachment;
 
   /// [contentReference] A communicated content (or for multi-part
   ///  communications, one portion of the communication).
-  Reference? get contentReference;
   @override
-  @JsonKey(ignore: true)
+  Reference? get contentReference;
+
+  /// Create a copy of CommunicationPayload
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CommunicationPayloadImplCopyWith<_$CommunicationPayloadImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -2530,8 +2587,12 @@ mixin _$CommunicationRequest {
   ///  recipient, subject or other participants.
   List<Annotation>? get note => throw _privateConstructorUsedError;
 
+  /// Serializes this CommunicationRequest to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CommunicationRequestCopyWith<CommunicationRequest> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2614,6 +2675,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2822,6 +2885,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -2834,6 +2899,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -2846,6 +2913,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -2858,6 +2927,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -2870,6 +2941,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get groupIdentifier {
@@ -2882,6 +2955,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -2894,6 +2969,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get statusReason {
@@ -2906,6 +2983,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get priorityElement {
@@ -2918,6 +2997,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get doNotPerformElement {
@@ -2930,6 +3011,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get subject {
@@ -2942,6 +3025,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get encounter {
@@ -2954,6 +3039,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get occurrenceDateTimeElement {
@@ -2966,6 +3053,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get occurrencePeriod {
@@ -2978,6 +3067,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get authoredOnElement {
@@ -2990,6 +3081,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get requester {
@@ -3002,6 +3095,8 @@ class _$CommunicationRequestCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get sender {
@@ -3108,6 +3203,8 @@ class __$$CommunicationRequestImplCopyWithImpl<$Res>
       $Res Function(_$CommunicationRequestImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3842,7 +3939,7 @@ class _$CommunicationRequestImpl extends _CommunicationRequest {
             const DeepCollectionEquality().equals(other._note, _note));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -3888,7 +3985,9 @@ class _$CommunicationRequestImpl extends _CommunicationRequest {
         const DeepCollectionEquality().hash(_note)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CommunicationRequestImplCopyWith<_$CommunicationRequestImpl>
@@ -3959,40 +4058,39 @@ abstract class _CommunicationRequest extends CommunicationRequest {
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the resource.
   ///  Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   /// maintained by the infrastructure. Changes to the content might not always
   ///  be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when the
   /// resource was constructed, and which must be understood when processing the
   /// content. Often, this is a reference to an implementation guide that
   ///  defines the special rules along with other profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the resource
   /// and can be used to represent the content of the resource to a human. The
@@ -4000,15 +4098,15 @@ abstract class _CommunicationRequest extends CommunicationRequest {
   /// contain sufficient detail to make it "clinically safe" for a human to just
   /// read the narrative. Resource definitions may define what content should be
   ///  represented in the narrative to ensure clinical safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   /// from the resource that contains them - they cannot be identified
   /// independently, and nor can they have their own independent transaction
   ///  scope.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the resource. To make the use of
@@ -4016,9 +4114,9 @@ abstract class _CommunicationRequest extends CommunicationRequest {
   /// applied to the definition and use of extensions. Though any implementer
   /// can define an extension, there is a set of requirements that SHALL be met
   ///  as part of the definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the resource and that modifies the
@@ -4033,149 +4131,153 @@ abstract class _CommunicationRequest extends CommunicationRequest {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Business identifiers assigned to this communication request
   /// by the performer or other systems which remain constant as the resource is
   ///  updated and propagates from server to server.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [basedOn] A plan or proposal that is fulfilled in whole or in part by
   ///  this request.
-  List<Reference>? get basedOn;
   @override
+  List<Reference>? get basedOn;
 
   /// [replaces] Completed or terminated request(s) whose function is taken by
   ///  this new request.
-  List<Reference>? get replaces;
   @override
+  List<Reference>? get replaces;
 
   /// [groupIdentifier] A shared identifier common to all requests that were
   /// authorized more or less simultaneously by a single author, representing
   ///  the identifier of the requisition, prescription or similar form.
-  Identifier? get groupIdentifier;
   @override
+  Identifier? get groupIdentifier;
 
   /// [status] The status of the proposal or order.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [statusReason] Captures the reason for the current state of the
   ///  CommunicationRequest.
-  CodeableConcept? get statusReason;
   @override
+  CodeableConcept? get statusReason;
 
   /// [category] The type of message to be sent such as alert, notification,
   ///  reminder, instruction, etc.
-  List<CodeableConcept>? get category;
   @override
+  List<CodeableConcept>? get category;
 
   /// [priority] Characterizes how quickly the proposed act must be initiated.
   ///  Includes concepts such as stat, urgent, routine.
-  FhirCode? get priority;
   @override
+  FhirCode? get priority;
 
   /// [priorityElement] Extensions for priority
+  @override
   @JsonKey(name: '_priority')
   Element? get priorityElement;
-  @override
 
   /// [doNotPerform] If true indicates that the CommunicationRequest is asking
   ///  for the specified action to *not* occur.
-  FhirBoolean? get doNotPerform;
   @override
+  FhirBoolean? get doNotPerform;
 
   /// [doNotPerformElement] Extensions for doNotPerform
+  @override
   @JsonKey(name: '_doNotPerform')
   Element? get doNotPerformElement;
-  @override
 
   /// [medium] A channel that was used for this communication (e.g. email,
   ///  fax).
-  List<CodeableConcept>? get medium;
   @override
+  List<CodeableConcept>? get medium;
 
   /// [subject] The patient or group that is the focus of this communication
   ///  request.
-  Reference? get subject;
   @override
+  Reference? get subject;
 
   /// [about] Other resources that pertain to this communication request and to
   ///  which this communication request should be associated.
-  List<Reference>? get about;
   @override
+  List<Reference>? get about;
 
   /// [encounter] The Encounter during which this CommunicationRequest was
   ///  created or to which the creation of this record is tightly associated.
-  Reference? get encounter;
   @override
+  Reference? get encounter;
 
   /// [payload] Text, attachment(s), or resource(s) to be communicated to the
   ///  recipient.
-  List<CommunicationRequestPayload>? get payload;
   @override
+  List<CommunicationRequestPayload>? get payload;
 
   /// [occurrenceDateTime] The time when this communication is to occur.
-  FhirDateTime? get occurrenceDateTime;
   @override
+  FhirDateTime? get occurrenceDateTime;
 
   /// [occurrenceDateTimeElement] Extensions for occurrenceDateTime
+  @override
   @JsonKey(name: '_occurrenceDateTime')
   Element? get occurrenceDateTimeElement;
-  @override
 
   /// [occurrencePeriod] The time when this communication is to occur.
-  Period? get occurrencePeriod;
   @override
+  Period? get occurrencePeriod;
 
   /// [authoredOn] For draft requests, indicates the date of initial creation.
   ///  For requests with other statuses, indicates the date of activation.
-  FhirDateTime? get authoredOn;
   @override
+  FhirDateTime? get authoredOn;
 
   /// [authoredOnElement] Extensions for authoredOn
+  @override
   @JsonKey(name: '_authoredOn')
   Element? get authoredOnElement;
-  @override
 
   /// [requester] The device, individual, or organization who initiated the
   ///  request and has responsibility for its activation.
-  Reference? get requester;
   @override
+  Reference? get requester;
 
   /// [recipient] The entity (e.g. person, organization, clinical information
   /// system, device, group, or care team) which is the intended target of the
   ///  communication.
-  List<Reference>? get recipient;
   @override
+  List<Reference>? get recipient;
 
   /// [sender] The entity (e.g. person, organization, clinical information
   ///  system, or device) which is to be the source of the communication.
-  Reference? get sender;
   @override
+  Reference? get sender;
 
   /// [reasonCode] Describes why the request is being made in coded or textual
   ///  form.
-  List<CodeableConcept>? get reasonCode;
   @override
+  List<CodeableConcept>? get reasonCode;
 
   /// [reasonReference] Indicates another resource whose existence justifies
   ///  this request.
-  List<Reference>? get reasonReference;
   @override
+  List<Reference>? get reasonReference;
 
   /// [note] Comments made about the request by the requester, sender,
   ///  recipient, subject or other participants.
-  List<Annotation>? get note;
   @override
-  @JsonKey(ignore: true)
+  List<Annotation>? get note;
+
+  /// Create a copy of CommunicationRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CommunicationRequestImplCopyWith<_$CommunicationRequestImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -4233,8 +4335,12 @@ mixin _$CommunicationRequestPayload {
   ///  communications, one portion of the communication).
   Reference? get contentReference => throw _privateConstructorUsedError;
 
+  /// Serializes this CommunicationRequestPayload to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CommunicationRequestPayload
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CommunicationRequestPayloadCopyWith<CommunicationRequestPayload>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -4272,6 +4378,8 @@ class _$CommunicationRequestPayloadCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CommunicationRequestPayload
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4315,6 +4423,8 @@ class _$CommunicationRequestPayloadCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of CommunicationRequestPayload
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get contentStringElement {
@@ -4327,6 +4437,8 @@ class _$CommunicationRequestPayloadCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequestPayload
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AttachmentCopyWith<$Res>? get contentAttachment {
@@ -4339,6 +4451,8 @@ class _$CommunicationRequestPayloadCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of CommunicationRequestPayload
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get contentReference {
@@ -4388,6 +4502,8 @@ class __$$CommunicationRequestPayloadImplCopyWithImpl<$Res>
       $Res Function(_$CommunicationRequestPayloadImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CommunicationRequestPayload
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4564,7 +4680,7 @@ class _$CommunicationRequestPayloadImpl extends _CommunicationRequestPayload {
                 other.contentReference == contentReference));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -4576,7 +4692,9 @@ class _$CommunicationRequestPayloadImpl extends _CommunicationRequestPayload {
       contentAttachment,
       contentReference);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CommunicationRequestPayload
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CommunicationRequestPayloadImplCopyWith<_$CommunicationRequestPayloadImpl>
@@ -4606,13 +4724,11 @@ abstract class _CommunicationRequestPayload
   factory _CommunicationRequestPayload.fromJson(Map<String, dynamic> json) =
       _$CommunicationRequestPayloadImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -4620,9 +4736,9 @@ abstract class _CommunicationRequestPayload
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -4637,29 +4753,33 @@ abstract class _CommunicationRequestPayload
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [contentString] The communicated content (or for multi-part
   ///  communications, one portion of the communication).
-  String? get contentString;
   @override
+  String? get contentString;
 
   /// [contentStringElement] Extensions for contentString
+  @override
   @JsonKey(name: '_contentString')
   Element? get contentStringElement;
-  @override
 
   /// [contentAttachment] The communicated content (or for multi-part
   ///  communications, one portion of the communication).
-  Attachment? get contentAttachment;
   @override
+  Attachment? get contentAttachment;
 
   /// [contentReference] The communicated content (or for multi-part
   ///  communications, one portion of the communication).
-  Reference? get contentReference;
   @override
-  @JsonKey(ignore: true)
+  Reference? get contentReference;
+
+  /// Create a copy of CommunicationRequestPayload
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CommunicationRequestPayloadImplCopyWith<_$CommunicationRequestPayloadImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -4878,8 +4998,12 @@ mixin _$DeviceRequest {
   /// [relevantHistory] Key events in the history of the request.
   List<Reference>? get relevantHistory => throw _privateConstructorUsedError;
 
+  /// Serializes this DeviceRequest to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $DeviceRequestCopyWith<DeviceRequest> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4969,6 +5093,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -5202,6 +5328,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     ) as $Val);
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -5214,6 +5342,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -5226,6 +5356,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -5238,6 +5370,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -5250,6 +5384,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get groupIdentifier {
@@ -5262,6 +5398,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -5274,6 +5412,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get intentElement {
@@ -5286,6 +5426,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get priorityElement {
@@ -5298,6 +5440,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get codeReference {
@@ -5310,6 +5454,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get codeCodeableConcept {
@@ -5322,6 +5468,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get subject {
@@ -5330,6 +5478,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get encounter {
@@ -5342,6 +5492,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get occurrenceDateTimeElement {
@@ -5354,6 +5506,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get occurrencePeriod {
@@ -5366,6 +5520,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get occurrenceTiming {
@@ -5378,6 +5534,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get authoredOnElement {
@@ -5390,6 +5548,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get requester {
@@ -5402,6 +5562,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get performerType {
@@ -5414,6 +5576,8 @@ class _$DeviceRequestCopyWithImpl<$Res, $Val extends DeviceRequest>
     });
   }
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get performer {
@@ -5531,6 +5695,8 @@ class __$$DeviceRequestImplCopyWithImpl<$Res>
       _$DeviceRequestImpl _value, $Res Function(_$DeviceRequestImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6360,7 +6526,7 @@ class _$DeviceRequestImpl extends _DeviceRequest {
                 .equals(other._relevantHistory, _relevantHistory));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -6411,7 +6577,9 @@ class _$DeviceRequestImpl extends _DeviceRequest {
         const DeepCollectionEquality().hash(_relevantHistory)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$DeviceRequestImplCopyWith<_$DeviceRequestImpl> get copyWith =>
@@ -6486,40 +6654,39 @@ abstract class _DeviceRequest extends DeviceRequest {
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the resource.
   ///  Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   /// maintained by the infrastructure. Changes to the content might not always
   ///  be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when the
   /// resource was constructed, and which must be understood when processing the
   /// content. Often, this is a reference to an implementation guide that
   ///  defines the special rules along with other profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the resource
   /// and can be used to represent the content of the resource to a human. The
@@ -6527,15 +6694,15 @@ abstract class _DeviceRequest extends DeviceRequest {
   /// contain sufficient detail to make it "clinically safe" for a human to just
   /// read the narrative. Resource definitions may define what content should be
   ///  represented in the narrative to ensure clinical safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   /// from the resource that contains them - they cannot be identified
   /// independently, and nor can they have their own independent transaction
   ///  scope.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the resource. To make the use of
@@ -6543,9 +6710,9 @@ abstract class _DeviceRequest extends DeviceRequest {
   /// applied to the definition and use of extensions. Though any implementer
   /// can define an extension, there is a set of requirements that SHALL be met
   ///  as part of the definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the resource and that modifies the
@@ -6560,175 +6727,179 @@ abstract class _DeviceRequest extends DeviceRequest {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Identifiers assigned to this order by the orderer or by the
   ///  receiver.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [instantiatesCanonical] The URL pointing to a FHIR-defined protocol,
   /// guideline, orderset or other definition that is adhered to in whole or in
   ///  part by this DeviceRequest.
-  List<FhirCanonical>? get instantiatesCanonical;
   @override
+  List<FhirCanonical>? get instantiatesCanonical;
 
   /// [instantiatesUri] The URL pointing to an externally maintained protocol,
   /// guideline, orderset or other definition that is adhered to in whole or in
   ///  part by this DeviceRequest.
-  List<FhirUri>? get instantiatesUri;
   @override
+  List<FhirUri>? get instantiatesUri;
 
   /// [instantiatesUriElement] Extensions for instantiatesUri
+  @override
   @JsonKey(name: '_instantiatesUri')
   List<Element?>? get instantiatesUriElement;
-  @override
 
   /// [basedOn] Plan/proposal/order fulfilled by this request.
-  List<Reference>? get basedOn;
   @override
+  List<Reference>? get basedOn;
 
   /// [priorRequest] The request takes the place of the referenced completed or
   ///  terminated request(s).
-  List<Reference>? get priorRequest;
   @override
+  List<Reference>? get priorRequest;
 
   /// [groupIdentifier] Composite request this is part of.
-  Identifier? get groupIdentifier;
   @override
+  Identifier? get groupIdentifier;
 
   /// [status] The status of the request.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [intent] Whether the request is a proposal, plan, an original order or a
   ///  reflex order.
-  FhirCode? get intent;
   @override
+  FhirCode? get intent;
 
   /// [intentElement] Extensions for intent
+  @override
   @JsonKey(name: '_intent')
   Element? get intentElement;
-  @override
 
   /// [priority] Indicates how quickly the {{title}} should be addressed with
   ///  respect to other requests.
-  FhirCode? get priority;
   @override
+  FhirCode? get priority;
 
   /// [priorityElement] Extensions for priority
+  @override
   @JsonKey(name: '_priority')
   Element? get priorityElement;
-  @override
 
   /// [codeReference] The details of the device to be used.
-  Reference? get codeReference;
   @override
+  Reference? get codeReference;
 
   /// [codeCodeableConcept] The details of the device to be used.
-  CodeableConcept? get codeCodeableConcept;
   @override
+  CodeableConcept? get codeCodeableConcept;
 
   /// [parameter] Specific parameters for the ordered item.  For example, the
   ///  prism value for lenses.
-  List<DeviceRequestParameter>? get parameter;
   @override
+  List<DeviceRequestParameter>? get parameter;
 
   /// [subject] The patient who will use the device.
-  Reference get subject;
   @override
+  Reference get subject;
 
   /// [encounter] An encounter that provides additional context in which this
   ///  request is made.
-  Reference? get encounter;
   @override
+  Reference? get encounter;
 
   /// [occurrenceDateTime] The timing schedule for the use of the device. The
   /// Schedule data type allows many different expressions, for example. "Every
   /// 8 hours"; "Three times a day"; "1/2 an hour before breakfast for 10 days
   ///  from 23-Dec 2011:"; "15 Oct 2013, 17 Oct 2013 and 1 Nov 2013".
-  FhirDateTime? get occurrenceDateTime;
   @override
+  FhirDateTime? get occurrenceDateTime;
 
   /// [occurrenceDateTimeElement] Extensions for occurrenceDateTime
+  @override
   @JsonKey(name: '_occurrenceDateTime')
   Element? get occurrenceDateTimeElement;
-  @override
 
   /// [occurrencePeriod] The timing schedule for the use of the device. The
   /// Schedule data type allows many different expressions, for example. "Every
   /// 8 hours"; "Three times a day"; "1/2 an hour before breakfast for 10 days
   ///  from 23-Dec 2011:"; "15 Oct 2013, 17 Oct 2013 and 1 Nov 2013".
-  Period? get occurrencePeriod;
   @override
+  Period? get occurrencePeriod;
 
   /// [occurrenceTiming] The timing schedule for the use of the device. The
   /// Schedule data type allows many different expressions, for example. "Every
   /// 8 hours"; "Three times a day"; "1/2 an hour before breakfast for 10 days
   ///  from 23-Dec 2011:"; "15 Oct 2013, 17 Oct 2013 and 1 Nov 2013".
-  Timing? get occurrenceTiming;
   @override
+  Timing? get occurrenceTiming;
 
   /// [authoredOn] When the request transitioned to being actionable.
-  FhirDateTime? get authoredOn;
   @override
+  FhirDateTime? get authoredOn;
 
   /// [authoredOnElement] Extensions for authoredOn
+  @override
   @JsonKey(name: '_authoredOn')
   Element? get authoredOnElement;
-  @override
 
   /// [requester] The individual who initiated the request and has
   ///  responsibility for its activation.
-  Reference? get requester;
   @override
+  Reference? get requester;
 
   /// [performerType] Desired type of performer for doing the diagnostic
   ///  testing.
-  CodeableConcept? get performerType;
   @override
+  CodeableConcept? get performerType;
 
   /// [performer] The desired performer for doing the diagnostic testing.
-  Reference? get performer;
   @override
+  Reference? get performer;
 
   /// [reasonCode] Reason or justification for the use of this device.
-  List<CodeableConcept>? get reasonCode;
   @override
+  List<CodeableConcept>? get reasonCode;
 
   /// [reasonReference] Reason or justification for the use of this device.
-  List<Reference>? get reasonReference;
   @override
+  List<Reference>? get reasonReference;
 
   /// [insurance] Insurance plans, coverage extensions, pre-authorizations
   /// and/or pre-determinations that may be required for delivering the
   ///  requested service.
-  List<Reference>? get insurance;
   @override
+  List<Reference>? get insurance;
 
   /// [supportingInfo] Additional clinical information about the patient that
   /// may influence the request fulfilment.  For example, this may include where
   ///  on the subject's body the device will be used (i.e. the target site).
-  List<Reference>? get supportingInfo;
   @override
+  List<Reference>? get supportingInfo;
 
   /// [note] Details about this request that were not represented at all or
   /// sufficiently in one of the attributes provided in a class. These may
   /// include for example a comment, an instruction, or a note associated with
   ///  the statement.
-  List<Annotation>? get note;
   @override
+  List<Annotation>? get note;
 
   /// [relevantHistory] Key events in the history of the request.
-  List<Reference>? get relevantHistory;
   @override
-  @JsonKey(ignore: true)
+  List<Reference>? get relevantHistory;
+
+  /// Create a copy of DeviceRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$DeviceRequestImplCopyWith<_$DeviceRequestImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6790,8 +6961,12 @@ mixin _$DeviceRequestParameter {
   @JsonKey(name: '_valueBoolean')
   Element? get valueBooleanElement => throw _privateConstructorUsedError;
 
+  /// Serializes this DeviceRequestParameter to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of DeviceRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $DeviceRequestParameterCopyWith<DeviceRequestParameter> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6831,6 +7006,8 @@ class _$DeviceRequestParameterCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of DeviceRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6884,6 +7061,8 @@ class _$DeviceRequestParameterCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of DeviceRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -6896,6 +7075,8 @@ class _$DeviceRequestParameterCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of DeviceRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get valueCodeableConcept {
@@ -6909,6 +7090,8 @@ class _$DeviceRequestParameterCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of DeviceRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get valueQuantity {
@@ -6921,6 +7104,8 @@ class _$DeviceRequestParameterCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of DeviceRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get valueRange {
@@ -6933,6 +7118,8 @@ class _$DeviceRequestParameterCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of DeviceRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueBooleanElement {
@@ -6988,6 +7175,8 @@ class __$$DeviceRequestParameterImplCopyWithImpl<$Res>
       $Res Function(_$DeviceRequestParameterImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of DeviceRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7183,7 +7372,7 @@ class _$DeviceRequestParameterImpl extends _DeviceRequestParameter {
                 other.valueBooleanElement == valueBooleanElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -7197,7 +7386,9 @@ class _$DeviceRequestParameterImpl extends _DeviceRequestParameter {
       valueBoolean,
       valueBooleanElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of DeviceRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$DeviceRequestParameterImplCopyWith<_$DeviceRequestParameterImpl>
@@ -7229,13 +7420,11 @@ abstract class _DeviceRequestParameter extends DeviceRequestParameter {
   factory _DeviceRequestParameter.fromJson(Map<String, dynamic> json) =
       _$DeviceRequestParameterImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -7243,9 +7432,9 @@ abstract class _DeviceRequestParameter extends DeviceRequestParameter {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -7260,34 +7449,38 @@ abstract class _DeviceRequestParameter extends DeviceRequestParameter {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] A code or string that identifies the device detail being asserted.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [valueCodeableConcept] The value of the device detail.
-  CodeableConcept? get valueCodeableConcept;
   @override
+  CodeableConcept? get valueCodeableConcept;
 
   /// [valueQuantity] The value of the device detail.
-  Quantity? get valueQuantity;
   @override
+  Quantity? get valueQuantity;
 
   /// [valueRange] The value of the device detail.
-  Range? get valueRange;
   @override
+  Range? get valueRange;
 
   /// [valueBoolean] The value of the device detail.
-  FhirBoolean? get valueBoolean;
   @override
+  FhirBoolean? get valueBoolean;
 
   /// [valueBooleanElement] Extensions for valueBoolean
+  @override
   @JsonKey(name: '_valueBoolean')
   Element? get valueBooleanElement;
+
+  /// Create a copy of DeviceRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$DeviceRequestParameterImplCopyWith<_$DeviceRequestParameterImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -7436,8 +7629,12 @@ mixin _$DeviceUseStatement {
   ///  with the statement.
   List<Annotation>? get note => throw _privateConstructorUsedError;
 
+  /// Serializes this DeviceUseStatement to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $DeviceUseStatementCopyWith<DeviceUseStatement> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7506,6 +7703,8 @@ class _$DeviceUseStatementCopyWithImpl<$Res, $Val extends DeviceUseStatement>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7664,6 +7863,8 @@ class _$DeviceUseStatementCopyWithImpl<$Res, $Val extends DeviceUseStatement>
     ) as $Val);
   }
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -7676,6 +7877,8 @@ class _$DeviceUseStatementCopyWithImpl<$Res, $Val extends DeviceUseStatement>
     });
   }
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -7688,6 +7891,8 @@ class _$DeviceUseStatementCopyWithImpl<$Res, $Val extends DeviceUseStatement>
     });
   }
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -7700,6 +7905,8 @@ class _$DeviceUseStatementCopyWithImpl<$Res, $Val extends DeviceUseStatement>
     });
   }
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -7712,6 +7919,8 @@ class _$DeviceUseStatementCopyWithImpl<$Res, $Val extends DeviceUseStatement>
     });
   }
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -7724,6 +7933,8 @@ class _$DeviceUseStatementCopyWithImpl<$Res, $Val extends DeviceUseStatement>
     });
   }
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get subject {
@@ -7732,6 +7943,8 @@ class _$DeviceUseStatementCopyWithImpl<$Res, $Val extends DeviceUseStatement>
     });
   }
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get timingTiming {
@@ -7744,6 +7957,8 @@ class _$DeviceUseStatementCopyWithImpl<$Res, $Val extends DeviceUseStatement>
     });
   }
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get timingPeriod {
@@ -7756,6 +7971,8 @@ class _$DeviceUseStatementCopyWithImpl<$Res, $Val extends DeviceUseStatement>
     });
   }
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get timingDateTimeElement {
@@ -7768,6 +7985,8 @@ class _$DeviceUseStatementCopyWithImpl<$Res, $Val extends DeviceUseStatement>
     });
   }
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get recordedOnElement {
@@ -7780,6 +7999,8 @@ class _$DeviceUseStatementCopyWithImpl<$Res, $Val extends DeviceUseStatement>
     });
   }
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get source {
@@ -7792,6 +8013,8 @@ class _$DeviceUseStatementCopyWithImpl<$Res, $Val extends DeviceUseStatement>
     });
   }
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get device {
@@ -7800,6 +8023,8 @@ class _$DeviceUseStatementCopyWithImpl<$Res, $Val extends DeviceUseStatement>
     });
   }
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get bodySite {
@@ -7890,6 +8115,8 @@ class __$$DeviceUseStatementImplCopyWithImpl<$Res>
       $Res Function(_$DeviceUseStatementImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8436,7 +8663,7 @@ class _$DeviceUseStatementImpl extends _DeviceUseStatement {
             const DeepCollectionEquality().equals(other._note, _note));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -8472,7 +8699,9 @@ class _$DeviceUseStatementImpl extends _DeviceUseStatement {
         const DeepCollectionEquality().hash(_note)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$DeviceUseStatementImplCopyWith<_$DeviceUseStatementImpl> get copyWith =>
@@ -8531,40 +8760,39 @@ abstract class _DeviceUseStatement extends DeviceUseStatement {
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the resource.
   ///  Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   /// maintained by the infrastructure. Changes to the content might not always
   ///  be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when the
   /// resource was constructed, and which must be understood when processing the
   /// content. Often, this is a reference to an implementation guide that
   ///  defines the special rules along with other profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the resource
   /// and can be used to represent the content of the resource to a human. The
@@ -8572,15 +8800,15 @@ abstract class _DeviceUseStatement extends DeviceUseStatement {
   /// contain sufficient detail to make it "clinically safe" for a human to just
   /// read the narrative. Resource definitions may define what content should be
   ///  represented in the narrative to ensure clinical safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   /// from the resource that contains them - they cannot be identified
   /// independently, and nor can they have their own independent transaction
   ///  scope.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the resource. To make the use of
@@ -8588,9 +8816,9 @@ abstract class _DeviceUseStatement extends DeviceUseStatement {
   /// applied to the definition and use of extensions. Though any implementer
   /// can define an extension, there is a set of requirements that SHALL be met
   ///  as part of the definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the resource and that modifies the
@@ -8605,94 +8833,98 @@ abstract class _DeviceUseStatement extends DeviceUseStatement {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] An external identifier for this statement such as an IRI.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [basedOn] A plan, proposal or order that is fulfilled in whole or in part
   ///  by this DeviceUseStatement.
-  List<Reference>? get basedOn;
   @override
+  List<Reference>? get basedOn;
 
   /// [status] A code representing the patient or other source's judgment about
   /// the state of the device used that this statement is about.  Generally this
   ///  will be active or completed.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [subject] The patient who used the device.
-  Reference get subject;
   @override
+  Reference get subject;
 
   /// [derivedFrom] Allows linking the DeviceUseStatement to the underlying
   /// Request, or to other information that supports or is used to derive the
   ///  DeviceUseStatement.
-  List<Reference>? get derivedFrom;
   @override
+  List<Reference>? get derivedFrom;
 
   /// [timingTiming] How often the device was used.
-  Timing? get timingTiming;
   @override
+  Timing? get timingTiming;
 
   /// [timingPeriod] How often the device was used.
-  Period? get timingPeriod;
   @override
+  Period? get timingPeriod;
 
   /// [timingDateTime] How often the device was used.
-  FhirDateTime? get timingDateTime;
   @override
+  FhirDateTime? get timingDateTime;
 
   /// [timingDateTimeElement] Extensions for timingDateTime
+  @override
   @JsonKey(name: '_timingDateTime')
   Element? get timingDateTimeElement;
-  @override
 
   /// [recordedOn] The time at which the statement was made/recorded.
-  FhirDateTime? get recordedOn;
   @override
+  FhirDateTime? get recordedOn;
 
   /// [recordedOnElement] Extensions for recordedOn
+  @override
   @JsonKey(name: '_recordedOn')
   Element? get recordedOnElement;
-  @override
 
   /// [source] Who reported the device was being used by the patient.
-  Reference? get source;
   @override
+  Reference? get source;
 
   /// [device] The details of the device used.
-  Reference get device;
   @override
+  Reference get device;
 
   /// [reasonCode] Reason or justification for the use of the device.
-  List<CodeableConcept>? get reasonCode;
   @override
+  List<CodeableConcept>? get reasonCode;
 
   /// [reasonReference] Indicates another resource whose existence justifies
   ///  this DeviceUseStatement.
-  List<Reference>? get reasonReference;
   @override
+  List<Reference>? get reasonReference;
 
   /// [bodySite] Indicates the anotomic location on the subject's body where
   ///  the device was used ( i.e. the target).
-  CodeableConcept? get bodySite;
   @override
+  CodeableConcept? get bodySite;
 
   /// [note] Details about the device statement that were not represented at
   /// all or sufficiently in one of the attributes provided in a class. These
   /// may include for example a comment, an instruction, or a note associated
   ///  with the statement.
-  List<Annotation>? get note;
   @override
-  @JsonKey(ignore: true)
+  List<Annotation>? get note;
+
+  /// Create a copy of DeviceUseStatement
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$DeviceUseStatementImplCopyWith<_$DeviceUseStatementImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8877,8 +9109,12 @@ mixin _$GuidanceResponse {
   List<DataRequirement>? get dataRequirement =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this GuidanceResponse to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $GuidanceResponseCopyWith<GuidanceResponse> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8952,6 +9188,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9125,6 +9363,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     ) as $Val);
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -9137,6 +9377,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     });
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -9149,6 +9391,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     });
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -9161,6 +9405,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     });
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -9173,6 +9419,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     });
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get requestIdentifier {
@@ -9185,6 +9433,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     });
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get moduleUriElement {
@@ -9197,6 +9447,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     });
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get moduleCanonicalElement {
@@ -9209,6 +9461,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     });
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get moduleCodeableConcept {
@@ -9222,6 +9476,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     });
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -9234,6 +9490,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     });
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get subject {
@@ -9246,6 +9504,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     });
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get encounter {
@@ -9258,6 +9518,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     });
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get occurrenceDateTimeElement {
@@ -9270,6 +9532,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     });
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get performer {
@@ -9282,6 +9546,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     });
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get outputParameters {
@@ -9294,6 +9560,8 @@ class _$GuidanceResponseCopyWithImpl<$Res, $Val extends GuidanceResponse>
     });
   }
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get result {
@@ -9391,6 +9659,8 @@ class __$$GuidanceResponseImplCopyWithImpl<$Res>
       $Res Function(_$GuidanceResponseImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10008,7 +10278,7 @@ class _$GuidanceResponseImpl extends _GuidanceResponse {
                 .equals(other._dataRequirement, _dataRequirement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -10047,7 +10317,9 @@ class _$GuidanceResponseImpl extends _GuidanceResponse {
         const DeepCollectionEquality().hash(_dataRequirement)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$GuidanceResponseImplCopyWith<_$GuidanceResponseImpl> get copyWith =>
@@ -10110,40 +10382,39 @@ abstract class _GuidanceResponse extends GuidanceResponse {
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the resource.
   ///  Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   /// maintained by the infrastructure. Changes to the content might not always
   ///  be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when the
   /// resource was constructed, and which must be understood when processing the
   /// content. Often, this is a reference to an implementation guide that
   ///  defines the special rules along with other profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the resource
   /// and can be used to represent the content of the resource to a human. The
@@ -10151,15 +10422,15 @@ abstract class _GuidanceResponse extends GuidanceResponse {
   /// contain sufficient detail to make it "clinically safe" for a human to just
   /// read the narrative. Resource definitions may define what content should be
   ///  represented in the narrative to ensure clinical safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   /// from the resource that contains them - they cannot be identified
   /// independently, and nor can they have their own independent transaction
   ///  scope.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the resource. To make the use of
@@ -10167,9 +10438,9 @@ abstract class _GuidanceResponse extends GuidanceResponse {
   /// applied to the definition and use of extensions. Though any implementer
   /// can define an extension, there is a set of requirements that SHALL be met
   ///  as part of the definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the resource and that modifies the
@@ -10184,45 +10455,45 @@ abstract class _GuidanceResponse extends GuidanceResponse {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [requestIdentifier] The identifier of the request associated with this
   /// response. If an identifier was given as part of the request, it will be
   /// reproduced here to enable the requester to more easily identify the
   ///  response in a multi-request scenario.
-  Identifier? get requestIdentifier;
   @override
+  Identifier? get requestIdentifier;
 
   /// [identifier] Allows a service to provide  unique, business identifiers
   ///  for the response.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [moduleUri] An identifier, CodeableConcept or canonical reference to the
   ///  guidance that was requested.
-  FhirUri? get moduleUri;
   @override
+  FhirUri? get moduleUri;
 
   /// [moduleUriElement] Extensions for moduleUri
+  @override
   @JsonKey(name: '_moduleUri')
   Element? get moduleUriElement;
-  @override
 
   /// [moduleCanonical] An identifier, CodeableConcept or canonical reference
   ///  to the guidance that was requested.
-  FhirCanonical? get moduleCanonical;
   @override
+  FhirCanonical? get moduleCanonical;
 
   /// [moduleCanonicalElement] Extensions for moduleCanonical
+  @override
   @JsonKey(name: '_moduleCanonical')
   Element? get moduleCanonicalElement;
-  @override
 
   /// [moduleCodeableConcept] An identifier, CodeableConcept or canonical
   ///  reference to the guidance that was requested.
-  CodeableConcept? get moduleCodeableConcept;
   @override
+  CodeableConcept? get moduleCodeableConcept;
 
   /// [status] The status of the response. If the evaluation is completed
   /// successfully, the status will indicate success. However, in order to
@@ -10233,60 +10504,60 @@ abstract class _GuidanceResponse extends GuidanceResponse {
   /// accurate response could be provided if more data was available, the status
   /// will be data-requested, and the response will contain a description of the
   ///  additional requested information.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [subject] The patient for which the request was processed.
-  Reference? get subject;
   @override
+  Reference? get subject;
 
   /// [encounter] The encounter during which this response was created or to
   ///  which the creation of this record is tightly associated.
-  Reference? get encounter;
   @override
+  Reference? get encounter;
 
   /// [occurrenceDateTime] Indicates when the guidance response was processed.
-  FhirDateTime? get occurrenceDateTime;
   @override
+  FhirDateTime? get occurrenceDateTime;
 
   /// [occurrenceDateTimeElement] Extensions for occurrenceDateTime
+  @override
   @JsonKey(name: '_occurrenceDateTime')
   Element? get occurrenceDateTimeElement;
-  @override
 
   /// [performer] Provides a reference to the device that performed the
   ///  guidance.
-  Reference? get performer;
   @override
+  Reference? get performer;
 
   /// [reasonCode] Describes the reason for the guidance response in coded or
   ///  textual form.
-  List<CodeableConcept>? get reasonCode;
   @override
+  List<CodeableConcept>? get reasonCode;
 
   /// [reasonReference] Indicates the reason the request was initiated. This is
   /// typically provided as a parameter to the evaluation and echoed by the
   /// service, although for some use cases, such as subscription- or event-based
   ///  scenarios, it may provide an indication of the cause for the response.
-  List<Reference>? get reasonReference;
   @override
+  List<Reference>? get reasonReference;
 
   /// [note] Provides a mechanism to communicate additional information about
   ///  the response.
-  List<Annotation>? get note;
   @override
+  List<Annotation>? get note;
 
   /// [evaluationMessage] Messages resulting from the evaluation of the
   /// artifact or artifacts. As part of evaluating the request, the engine may
   /// produce informational or warning messages. These messages will be provided
   ///  by this element.
-  List<Reference>? get evaluationMessage;
   @override
+  List<Reference>? get evaluationMessage;
 
   /// [outputParameters] The output parameters of the evaluation, if any. Many
   /// modules will result in the return of specific resources such as procedure
@@ -10294,21 +10565,25 @@ abstract class _GuidanceResponse extends GuidanceResponse {
   /// result. However, modules may define specific outputs that would be
   /// returned as the result of the evaluation, and these would be returned in
   ///  this element.
-  Reference? get outputParameters;
   @override
+  Reference? get outputParameters;
 
   /// [result] The actions, if any, produced by the evaluation of the artifact.
-  Reference? get result;
   @override
+  Reference? get result;
 
   /// [dataRequirement] If the evaluation could not be completed due to lack of
   /// information, or additional information would potentially result in a more
   /// accurate response, this element will a description of the data required in
   /// order to proceed with the evaluation. A subsequent request to the service
   ///  should include this data.
-  List<DataRequirement>? get dataRequirement;
   @override
-  @JsonKey(ignore: true)
+  List<DataRequirement>? get dataRequirement;
+
+  /// Create a copy of GuidanceResponse
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$GuidanceResponseImplCopyWith<_$GuidanceResponseImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -10446,8 +10721,12 @@ mixin _$SupplyDelivery {
   /// [receiver] Identifies the person who picked up the Supply.
   List<Reference>? get receiver => throw _privateConstructorUsedError;
 
+  /// Serializes this SupplyDelivery to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $SupplyDeliveryCopyWith<SupplyDelivery> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -10513,6 +10792,8 @@ class _$SupplyDeliveryCopyWithImpl<$Res, $Val extends SupplyDelivery>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10656,6 +10937,8 @@ class _$SupplyDeliveryCopyWithImpl<$Res, $Val extends SupplyDelivery>
     ) as $Val);
   }
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -10668,6 +10951,8 @@ class _$SupplyDeliveryCopyWithImpl<$Res, $Val extends SupplyDelivery>
     });
   }
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -10680,6 +10965,8 @@ class _$SupplyDeliveryCopyWithImpl<$Res, $Val extends SupplyDelivery>
     });
   }
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -10692,6 +10979,8 @@ class _$SupplyDeliveryCopyWithImpl<$Res, $Val extends SupplyDelivery>
     });
   }
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -10704,6 +10993,8 @@ class _$SupplyDeliveryCopyWithImpl<$Res, $Val extends SupplyDelivery>
     });
   }
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -10716,6 +11007,8 @@ class _$SupplyDeliveryCopyWithImpl<$Res, $Val extends SupplyDelivery>
     });
   }
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get patient {
@@ -10728,6 +11021,8 @@ class _$SupplyDeliveryCopyWithImpl<$Res, $Val extends SupplyDelivery>
     });
   }
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -10740,6 +11035,8 @@ class _$SupplyDeliveryCopyWithImpl<$Res, $Val extends SupplyDelivery>
     });
   }
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SupplyDeliverySuppliedItemCopyWith<$Res>? get suppliedItem {
@@ -10753,6 +11050,8 @@ class _$SupplyDeliveryCopyWithImpl<$Res, $Val extends SupplyDelivery>
     });
   }
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get occurrenceDateTimeElement {
@@ -10765,6 +11064,8 @@ class _$SupplyDeliveryCopyWithImpl<$Res, $Val extends SupplyDelivery>
     });
   }
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get occurrencePeriod {
@@ -10777,6 +11078,8 @@ class _$SupplyDeliveryCopyWithImpl<$Res, $Val extends SupplyDelivery>
     });
   }
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get occurrenceTiming {
@@ -10789,6 +11092,8 @@ class _$SupplyDeliveryCopyWithImpl<$Res, $Val extends SupplyDelivery>
     });
   }
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get supplier {
@@ -10801,6 +11106,8 @@ class _$SupplyDeliveryCopyWithImpl<$Res, $Val extends SupplyDelivery>
     });
   }
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get destination {
@@ -10888,6 +11195,8 @@ class __$$SupplyDeliveryImplCopyWithImpl<$Res>
       _$SupplyDeliveryImpl _value, $Res Function(_$SupplyDeliveryImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11372,7 +11681,7 @@ class _$SupplyDeliveryImpl extends _SupplyDelivery {
             const DeepCollectionEquality().equals(other._receiver, _receiver));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -11405,7 +11714,9 @@ class _$SupplyDeliveryImpl extends _SupplyDelivery {
         const DeepCollectionEquality().hash(_receiver)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$SupplyDeliveryImplCopyWith<_$SupplyDeliveryImpl> get copyWith =>
@@ -11462,40 +11773,39 @@ abstract class _SupplyDelivery extends SupplyDelivery {
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the resource.
   ///  Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   /// maintained by the infrastructure. Changes to the content might not always
   ///  be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when the
   /// resource was constructed, and which must be understood when processing the
   /// content. Often, this is a reference to an implementation guide that
   ///  defines the special rules along with other profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the resource
   /// and can be used to represent the content of the resource to a human. The
@@ -11503,15 +11813,15 @@ abstract class _SupplyDelivery extends SupplyDelivery {
   /// contain sufficient detail to make it "clinically safe" for a human to just
   /// read the narrative. Resource definitions may define what content should be
   ///  represented in the narrative to ensure clinical safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   /// from the resource that contains them - they cannot be identified
   /// independently, and nor can they have their own independent transaction
   ///  scope.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the resource. To make the use of
@@ -11519,9 +11829,9 @@ abstract class _SupplyDelivery extends SupplyDelivery {
   /// applied to the definition and use of extensions. Though any implementer
   /// can define an extension, there is a set of requirements that SHALL be met
   ///  as part of the definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the resource and that modifies the
@@ -11536,79 +11846,83 @@ abstract class _SupplyDelivery extends SupplyDelivery {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Identifier for the supply delivery event that is used to
   ///  identify it across multiple disparate systems.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [basedOn] A plan, proposal or order that is fulfilled in whole or in part
   ///  by this event.
-  List<Reference>? get basedOn;
   @override
+  List<Reference>? get basedOn;
 
   /// [partOf] A larger event of which this particular event is a component or
   ///  step.
-  List<Reference>? get partOf;
   @override
+  List<Reference>? get partOf;
 
   /// [status] A code specifying the state of the dispense event.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [patient] A link to a resource representing the person whom the delivered
   ///  item is for.
-  Reference? get patient;
   @override
+  Reference? get patient;
 
   /// [type] Indicates the type of dispensing event that is performed. Examples
   /// include: Trial Fill, Completion of Trial, Partial Fill, Emergency Fill,
   ///  Samples, etc.
-  CodeableConcept? get type;
   @override
+  CodeableConcept? get type;
 
   /// [suppliedItem] The item that is being delivered or has been supplied.
-  SupplyDeliverySuppliedItem? get suppliedItem;
   @override
+  SupplyDeliverySuppliedItem? get suppliedItem;
 
   /// [occurrenceDateTime] The date or time(s) the activity occurred.
-  FhirDateTime? get occurrenceDateTime;
   @override
+  FhirDateTime? get occurrenceDateTime;
 
   /// [occurrenceDateTimeElement] Extensions for occurrenceDateTime
+  @override
   @JsonKey(name: '_occurrenceDateTime')
   Element? get occurrenceDateTimeElement;
-  @override
 
   /// [occurrencePeriod] The date or time(s) the activity occurred.
-  Period? get occurrencePeriod;
   @override
+  Period? get occurrencePeriod;
 
   /// [occurrenceTiming] The date or time(s) the activity occurred.
-  Timing? get occurrenceTiming;
   @override
+  Timing? get occurrenceTiming;
 
   /// [supplier] The individual responsible for dispensing the medication,
   ///  supplier or device.
-  Reference? get supplier;
   @override
+  Reference? get supplier;
 
   /// [destination] Identification of the facility/location where the Supply
   ///  was shipped to, as part of the dispense event.
-  Reference? get destination;
   @override
+  Reference? get destination;
 
   /// [receiver] Identifies the person who picked up the Supply.
-  List<Reference>? get receiver;
   @override
-  @JsonKey(ignore: true)
+  List<Reference>? get receiver;
+
+  /// Create a copy of SupplyDelivery
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$SupplyDeliveryImplCopyWith<_$SupplyDeliveryImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -11665,8 +11979,12 @@ mixin _$SupplyDeliverySuppliedItem {
   ///  the item or a code that identifies the item from a known list.
   Reference? get itemReference => throw _privateConstructorUsedError;
 
+  /// Serializes this SupplyDeliverySuppliedItem to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of SupplyDeliverySuppliedItem
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $SupplyDeliverySuppliedItemCopyWith<SupplyDeliverySuppliedItem>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -11702,6 +12020,8 @@ class _$SupplyDeliverySuppliedItemCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of SupplyDeliverySuppliedItem
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11740,6 +12060,8 @@ class _$SupplyDeliverySuppliedItemCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of SupplyDeliverySuppliedItem
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get quantity {
@@ -11752,6 +12074,8 @@ class _$SupplyDeliverySuppliedItemCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of SupplyDeliverySuppliedItem
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get itemCodeableConcept {
@@ -11764,6 +12088,8 @@ class _$SupplyDeliverySuppliedItemCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of SupplyDeliverySuppliedItem
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get itemReference {
@@ -11812,6 +12138,8 @@ class __$$SupplyDeliverySuppliedItemImplCopyWithImpl<$Res>
       $Res Function(_$SupplyDeliverySuppliedItemImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of SupplyDeliverySuppliedItem
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11977,7 +12305,7 @@ class _$SupplyDeliverySuppliedItemImpl extends _SupplyDeliverySuppliedItem {
                 other.itemReference == itemReference));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -11988,7 +12316,9 @@ class _$SupplyDeliverySuppliedItemImpl extends _SupplyDeliverySuppliedItem {
       itemCodeableConcept,
       itemReference);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of SupplyDeliverySuppliedItem
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$SupplyDeliverySuppliedItemImplCopyWith<_$SupplyDeliverySuppliedItemImpl>
@@ -12016,13 +12346,11 @@ abstract class _SupplyDeliverySuppliedItem extends SupplyDeliverySuppliedItem {
   factory _SupplyDeliverySuppliedItem.fromJson(Map<String, dynamic> json) =
       _$SupplyDeliverySuppliedItemImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -12030,9 +12358,9 @@ abstract class _SupplyDeliverySuppliedItem extends SupplyDeliverySuppliedItem {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -12047,26 +12375,30 @@ abstract class _SupplyDeliverySuppliedItem extends SupplyDeliverySuppliedItem {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [quantity] The amount of supply that has been dispensed. Includes unit of
   ///  measure.
-  Quantity? get quantity;
   @override
+  Quantity? get quantity;
 
   /// [itemCodeableConcept] Identifies the medication, substance or device
   /// being dispensed. This is either a link to a resource representing the
   ///  details of the item or a code that identifies the item from a known list.
-  CodeableConcept? get itemCodeableConcept;
   @override
+  CodeableConcept? get itemCodeableConcept;
 
   /// [itemReference] Identifies the medication, substance or device being
   /// dispensed. This is either a link to a resource representing the details of
   ///  the item or a code that identifies the item from a known list.
-  Reference? get itemReference;
   @override
-  @JsonKey(ignore: true)
+  Reference? get itemReference;
+
+  /// Create a copy of SupplyDeliverySuppliedItem
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$SupplyDeliverySuppliedItemImplCopyWith<_$SupplyDeliverySuppliedItemImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -12229,8 +12561,12 @@ mixin _$SupplyRequest {
   /// [deliverTo] Where the supply is destined to go.
   Reference? get deliverTo => throw _privateConstructorUsedError;
 
+  /// Serializes this SupplyRequest to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $SupplyRequestCopyWith<SupplyRequest> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12307,6 +12643,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12485,6 +12823,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     ) as $Val);
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -12497,6 +12837,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -12509,6 +12851,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -12521,6 +12865,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -12533,6 +12879,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -12545,6 +12893,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get category {
@@ -12557,6 +12907,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get priorityElement {
@@ -12569,6 +12921,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get itemCodeableConcept {
@@ -12581,6 +12935,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get itemReference {
@@ -12593,6 +12949,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res> get quantity {
@@ -12601,6 +12959,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get occurrenceDateTimeElement {
@@ -12613,6 +12973,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get occurrencePeriod {
@@ -12625,6 +12987,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get occurrenceTiming {
@@ -12637,6 +13001,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get authoredOnElement {
@@ -12649,6 +13015,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get requester {
@@ -12661,6 +13029,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get deliverFrom {
@@ -12673,6 +13043,8 @@ class _$SupplyRequestCopyWithImpl<$Res, $Val extends SupplyRequest>
     });
   }
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get deliverTo {
@@ -12775,6 +13147,8 @@ class __$$SupplyRequestImplCopyWithImpl<$Res>
       _$SupplyRequestImpl _value, $Res Function(_$SupplyRequestImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -13360,7 +13734,7 @@ class _$SupplyRequestImpl extends _SupplyRequest {
                 other.deliverTo == deliverTo));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -13400,7 +13774,9 @@ class _$SupplyRequestImpl extends _SupplyRequest {
         deliverTo
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$SupplyRequestImplCopyWith<_$SupplyRequestImpl> get copyWith =>
@@ -13463,40 +13839,39 @@ abstract class _SupplyRequest extends SupplyRequest {
   @override
   @JsonKey(includeFromJson: true, includeToJson: false)
   int? get dbId;
-  @override
 
   /// [id] The logical id of the resource, as used in the URL for the resource.
   ///  Once assigned, this value never changes.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [meta] The metadata about the resource. This is content that is
   /// maintained by the infrastructure. Changes to the content might not always
   ///  be associated with version changes to the resource.
-  FhirMeta? get meta;
   @override
+  FhirMeta? get meta;
 
   /// [implicitRules] A reference to a set of rules that were followed when the
   /// resource was constructed, and which must be understood when processing the
   /// content. Often, this is a reference to an implementation guide that
   ///  defines the special rules along with other profiles etc.
-  FhirUri? get implicitRules;
   @override
+  FhirUri? get implicitRules;
 
   /// [implicitRulesElement] Extensions for implicitRules
+  @override
   @JsonKey(name: '_implicitRules')
   Element? get implicitRulesElement;
-  @override
 
   /// [language] The base language in which the resource is written.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [text] A human-readable narrative that contains a summary of the resource
   /// and can be used to represent the content of the resource to a human. The
@@ -13504,15 +13879,15 @@ abstract class _SupplyRequest extends SupplyRequest {
   /// contain sufficient detail to make it "clinically safe" for a human to just
   /// read the narrative. Resource definitions may define what content should be
   ///  represented in the narrative to ensure clinical safety.
-  Narrative? get text;
   @override
+  Narrative? get text;
 
   /// [contained] These resources do not have an independent existence apart
   /// from the resource that contains them - they cannot be identified
   /// independently, and nor can they have their own independent transaction
   ///  scope.
-  List<Resource>? get contained;
   @override
+  List<Resource>? get contained;
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the resource. To make the use of
@@ -13520,9 +13895,9 @@ abstract class _SupplyRequest extends SupplyRequest {
   /// applied to the definition and use of extensions. Though any implementer
   /// can define an extension, there is a set of requirements that SHALL be met
   ///  as part of the definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the resource and that modifies the
@@ -13537,110 +13912,114 @@ abstract class _SupplyRequest extends SupplyRequest {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identifier] Business identifiers assigned to this SupplyRequest by the
   /// author and/or other systems. These identifiers remain constant as the
   ///  resource is updated and propagates from server to server.
-  List<Identifier>? get identifier;
   @override
+  List<Identifier>? get identifier;
 
   /// [status] Status of the supply request.
-  FhirCode? get status;
   @override
+  FhirCode? get status;
 
   /// [statusElement] Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [category] Category of supply, e.g.  central, non-stock, etc. This is
   ///  used to support work flows associated with the supply process.
-  CodeableConcept? get category;
   @override
+  CodeableConcept? get category;
 
   /// [priority] Indicates how quickly this SupplyRequest should be addressed
   ///  with respect to other requests.
-  FhirCode? get priority;
   @override
+  FhirCode? get priority;
 
   /// [priorityElement] Extensions for priority
+  @override
   @JsonKey(name: '_priority')
   Element? get priorityElement;
-  @override
 
   /// [itemCodeableConcept] The item that is requested to be supplied. This is
   /// either a link to a resource representing the details of the item or a code
   ///  that identifies the item from a known list.
-  CodeableConcept? get itemCodeableConcept;
   @override
+  CodeableConcept? get itemCodeableConcept;
 
   /// [itemReference] The item that is requested to be supplied. This is either
   /// a link to a resource representing the details of the item or a code that
   ///  identifies the item from a known list.
-  Reference? get itemReference;
   @override
+  Reference? get itemReference;
 
   /// [quantity] The amount that is being ordered of the indicated item.
-  Quantity get quantity;
   @override
+  Quantity get quantity;
 
   /// [parameter] Specific parameters for the ordered item.  For example, the
   ///  size of the indicated item.
-  List<SupplyRequestParameter>? get parameter;
   @override
+  List<SupplyRequestParameter>? get parameter;
 
   /// [occurrenceDateTime] When the request should be fulfilled.
-  FhirDateTime? get occurrenceDateTime;
   @override
+  FhirDateTime? get occurrenceDateTime;
 
   /// [occurrenceDateTimeElement] Extensions for occurrenceDateTime
+  @override
   @JsonKey(name: '_occurrenceDateTime')
   Element? get occurrenceDateTimeElement;
-  @override
 
   /// [occurrencePeriod] When the request should be fulfilled.
-  Period? get occurrencePeriod;
   @override
+  Period? get occurrencePeriod;
 
   /// [occurrenceTiming] When the request should be fulfilled.
-  Timing? get occurrenceTiming;
   @override
+  Timing? get occurrenceTiming;
 
   /// [authoredOn] When the request was made.
-  FhirDateTime? get authoredOn;
   @override
+  FhirDateTime? get authoredOn;
 
   /// [authoredOnElement] Extensions for authoredOn
+  @override
   @JsonKey(name: '_authoredOn')
   Element? get authoredOnElement;
-  @override
 
   /// [requester] The device, practitioner, etc. who initiated the request.
-  Reference? get requester;
   @override
+  Reference? get requester;
 
   /// [supplier] Who is intended to fulfill the request.
-  List<Reference>? get supplier;
   @override
+  List<Reference>? get supplier;
 
   /// [reasonCode] The reason why the supply item was requested.
-  List<CodeableConcept>? get reasonCode;
   @override
+  List<CodeableConcept>? get reasonCode;
 
   /// [reasonReference] The reason why the supply item was requested.
-  List<Reference>? get reasonReference;
   @override
+  List<Reference>? get reasonReference;
 
   /// [deliverFrom] Where the supply is expected to come from.
-  Reference? get deliverFrom;
   @override
+  Reference? get deliverFrom;
 
   /// [deliverTo] Where the supply is destined to go.
-  Reference? get deliverTo;
   @override
-  @JsonKey(ignore: true)
+  Reference? get deliverTo;
+
+  /// Create a copy of SupplyRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$SupplyRequestImplCopyWith<_$SupplyRequestImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -13702,8 +14081,12 @@ mixin _$SupplyRequestParameter {
   @JsonKey(name: '_valueBoolean')
   Element? get valueBooleanElement => throw _privateConstructorUsedError;
 
+  /// Serializes this SupplyRequestParameter to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of SupplyRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $SupplyRequestParameterCopyWith<SupplyRequestParameter> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -13743,6 +14126,8 @@ class _$SupplyRequestParameterCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of SupplyRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -13796,6 +14181,8 @@ class _$SupplyRequestParameterCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of SupplyRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get code {
@@ -13808,6 +14195,8 @@ class _$SupplyRequestParameterCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of SupplyRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get valueCodeableConcept {
@@ -13821,6 +14210,8 @@ class _$SupplyRequestParameterCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of SupplyRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get valueQuantity {
@@ -13833,6 +14224,8 @@ class _$SupplyRequestParameterCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of SupplyRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get valueRange {
@@ -13845,6 +14238,8 @@ class _$SupplyRequestParameterCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of SupplyRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueBooleanElement {
@@ -13900,6 +14295,8 @@ class __$$SupplyRequestParameterImplCopyWithImpl<$Res>
       $Res Function(_$SupplyRequestParameterImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of SupplyRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -14095,7 +14492,7 @@ class _$SupplyRequestParameterImpl extends _SupplyRequestParameter {
                 other.valueBooleanElement == valueBooleanElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -14109,7 +14506,9 @@ class _$SupplyRequestParameterImpl extends _SupplyRequestParameter {
       valueBoolean,
       valueBooleanElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of SupplyRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$SupplyRequestParameterImplCopyWith<_$SupplyRequestParameterImpl>
@@ -14141,13 +14540,11 @@ abstract class _SupplyRequestParameter extends SupplyRequestParameter {
   factory _SupplyRequestParameter.fromJson(Map<String, dynamic> json) =
       _$SupplyRequestParameterImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   FhirId? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -14155,9 +14552,9 @@ abstract class _SupplyRequestParameter extends SupplyRequestParameter {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -14172,34 +14569,38 @@ abstract class _SupplyRequestParameter extends SupplyRequestParameter {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] A code or string that identifies the device detail being asserted.
-  CodeableConcept? get code;
   @override
+  CodeableConcept? get code;
 
   /// [valueCodeableConcept] The value of the device detail.
-  CodeableConcept? get valueCodeableConcept;
   @override
+  CodeableConcept? get valueCodeableConcept;
 
   /// [valueQuantity] The value of the device detail.
-  Quantity? get valueQuantity;
   @override
+  Quantity? get valueQuantity;
 
   /// [valueRange] The value of the device detail.
-  Range? get valueRange;
   @override
+  Range? get valueRange;
 
   /// [valueBoolean] The value of the device detail.
-  FhirBoolean? get valueBoolean;
   @override
+  FhirBoolean? get valueBoolean;
 
   /// [valueBooleanElement] Extensions for valueBoolean
+  @override
   @JsonKey(name: '_valueBoolean')
   Element? get valueBooleanElement;
+
+  /// Create a copy of SupplyRequestParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$SupplyRequestParameterImplCopyWith<_$SupplyRequestParameterImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

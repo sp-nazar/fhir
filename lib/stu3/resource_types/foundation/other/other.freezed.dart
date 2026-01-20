@@ -47,8 +47,12 @@ mixin _$Basic {
   Element? get createdElement => throw _privateConstructorUsedError;
   Reference? get author => throw _privateConstructorUsedError;
 
+  /// Serializes this Basic to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Basic
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $BasicCopyWith<Basic> get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -98,6 +102,8 @@ class _$BasicCopyWithImpl<$Res, $Val extends Basic>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Basic
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -196,6 +202,8 @@ class _$BasicCopyWithImpl<$Res, $Val extends Basic>
     ) as $Val);
   }
 
+  /// Create a copy of Basic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -208,6 +216,8 @@ class _$BasicCopyWithImpl<$Res, $Val extends Basic>
     });
   }
 
+  /// Create a copy of Basic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -220,6 +230,8 @@ class _$BasicCopyWithImpl<$Res, $Val extends Basic>
     });
   }
 
+  /// Create a copy of Basic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -232,6 +244,8 @@ class _$BasicCopyWithImpl<$Res, $Val extends Basic>
     });
   }
 
+  /// Create a copy of Basic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -244,6 +258,8 @@ class _$BasicCopyWithImpl<$Res, $Val extends Basic>
     });
   }
 
+  /// Create a copy of Basic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get code {
@@ -252,6 +268,8 @@ class _$BasicCopyWithImpl<$Res, $Val extends Basic>
     });
   }
 
+  /// Create a copy of Basic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get subject {
@@ -264,6 +282,8 @@ class _$BasicCopyWithImpl<$Res, $Val extends Basic>
     });
   }
 
+  /// Create a copy of Basic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get createdElement {
@@ -276,6 +296,8 @@ class _$BasicCopyWithImpl<$Res, $Val extends Basic>
     });
   }
 
+  /// Create a copy of Basic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get author {
@@ -343,6 +365,8 @@ class __$$BasicImplCopyWithImpl<$Res>
       _$BasicImpl _value, $Res Function(_$BasicImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Basic
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -591,7 +615,7 @@ class _$BasicImpl extends _Basic {
             (identical(other.author, author) || other.author == author));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -614,7 +638,9 @@ class _$BasicImpl extends _Basic {
       createdElement,
       author);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Basic
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$BasicImplCopyWith<_$BasicImpl> get copyWith =>
@@ -696,8 +722,11 @@ abstract class _Basic extends Basic {
   Element? get createdElement;
   @override
   Reference? get author;
+
+  /// Create a copy of Basic
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$BasicImplCopyWith<_$BasicImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -735,8 +764,12 @@ mixin _$Binary {
   @JsonKey(name: '_content')
   Element? get contentElement => throw _privateConstructorUsedError;
 
+  /// Serializes this Binary to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Binary
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $BinaryCopyWith<Binary> get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -784,6 +817,8 @@ class _$BinaryCopyWithImpl<$Res, $Val extends Binary>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Binary
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -877,6 +912,8 @@ class _$BinaryCopyWithImpl<$Res, $Val extends Binary>
     ) as $Val);
   }
 
+  /// Create a copy of Binary
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -889,6 +926,8 @@ class _$BinaryCopyWithImpl<$Res, $Val extends Binary>
     });
   }
 
+  /// Create a copy of Binary
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -901,6 +940,8 @@ class _$BinaryCopyWithImpl<$Res, $Val extends Binary>
     });
   }
 
+  /// Create a copy of Binary
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -913,6 +954,8 @@ class _$BinaryCopyWithImpl<$Res, $Val extends Binary>
     });
   }
 
+  /// Create a copy of Binary
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -925,6 +968,8 @@ class _$BinaryCopyWithImpl<$Res, $Val extends Binary>
     });
   }
 
+  /// Create a copy of Binary
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get contentTypeElement {
@@ -937,6 +982,8 @@ class _$BinaryCopyWithImpl<$Res, $Val extends Binary>
     });
   }
 
+  /// Create a copy of Binary
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get securityContext {
@@ -949,6 +996,8 @@ class _$BinaryCopyWithImpl<$Res, $Val extends Binary>
     });
   }
 
+  /// Create a copy of Binary
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get contentElement {
@@ -1013,6 +1062,8 @@ class __$$BinaryImplCopyWithImpl<$Res>
       _$BinaryImpl _value, $Res Function(_$BinaryImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Binary
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1246,7 +1297,7 @@ class _$BinaryImpl extends _Binary {
                 other.contentElement == contentElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -1268,7 +1319,9 @@ class _$BinaryImpl extends _Binary {
       content,
       contentElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Binary
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$BinaryImplCopyWith<_$BinaryImpl> get copyWith =>
@@ -1348,8 +1401,11 @@ abstract class _Binary extends Binary {
   @override
   @JsonKey(name: '_content')
   Element? get contentElement;
+
+  /// Create a copy of Binary
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$BinaryImplCopyWith<_$BinaryImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1390,8 +1446,12 @@ mixin _$Bundle {
   List<BundleEntry>? get entry => throw _privateConstructorUsedError;
   Signature? get signature => throw _privateConstructorUsedError;
 
+  /// Serializes this Bundle to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Bundle
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $BundleCopyWith<Bundle> get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -1443,6 +1503,8 @@ class _$BundleCopyWithImpl<$Res, $Val extends Bundle>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Bundle
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1551,6 +1613,8 @@ class _$BundleCopyWithImpl<$Res, $Val extends Bundle>
     ) as $Val);
   }
 
+  /// Create a copy of Bundle
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -1563,6 +1627,8 @@ class _$BundleCopyWithImpl<$Res, $Val extends Bundle>
     });
   }
 
+  /// Create a copy of Bundle
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -1575,6 +1641,8 @@ class _$BundleCopyWithImpl<$Res, $Val extends Bundle>
     });
   }
 
+  /// Create a copy of Bundle
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -1587,6 +1655,8 @@ class _$BundleCopyWithImpl<$Res, $Val extends Bundle>
     });
   }
 
+  /// Create a copy of Bundle
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -1599,6 +1669,8 @@ class _$BundleCopyWithImpl<$Res, $Val extends Bundle>
     });
   }
 
+  /// Create a copy of Bundle
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get identifier {
@@ -1611,6 +1683,8 @@ class _$BundleCopyWithImpl<$Res, $Val extends Bundle>
     });
   }
 
+  /// Create a copy of Bundle
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get typeElement {
@@ -1623,6 +1697,8 @@ class _$BundleCopyWithImpl<$Res, $Val extends Bundle>
     });
   }
 
+  /// Create a copy of Bundle
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get totalElement {
@@ -1635,6 +1711,8 @@ class _$BundleCopyWithImpl<$Res, $Val extends Bundle>
     });
   }
 
+  /// Create a copy of Bundle
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SignatureCopyWith<$Res>? get signature {
@@ -1704,6 +1782,8 @@ class __$$BundleImplCopyWithImpl<$Res>
       _$BundleImpl _value, $Res Function(_$BundleImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Bundle
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1982,7 +2062,7 @@ class _$BundleImpl extends _Bundle {
                 other.signature == signature));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -2008,7 +2088,9 @@ class _$BundleImpl extends _Bundle {
         signature
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Bundle
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$BundleImplCopyWith<_$BundleImpl> get copyWith =>
@@ -2097,8 +2179,11 @@ abstract class _Bundle extends Bundle {
   List<BundleEntry>? get entry;
   @override
   Signature? get signature;
+
+  /// Create a copy of Bundle
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$BundleImplCopyWith<_$BundleImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2116,8 +2201,12 @@ mixin _$BundleLink {
   @JsonKey(name: '_url')
   Element? get urlElement => throw _privateConstructorUsedError;
 
+  /// Serializes this BundleLink to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of BundleLink
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $BundleLinkCopyWith<BundleLink> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2148,6 +2237,8 @@ class _$BundleLinkCopyWithImpl<$Res, $Val extends BundleLink>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of BundleLink
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2176,6 +2267,8 @@ class _$BundleLinkCopyWithImpl<$Res, $Val extends BundleLink>
     ) as $Val);
   }
 
+  /// Create a copy of BundleLink
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get relationElement {
@@ -2188,6 +2281,8 @@ class _$BundleLinkCopyWithImpl<$Res, $Val extends BundleLink>
     });
   }
 
+  /// Create a copy of BundleLink
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -2229,6 +2324,8 @@ class __$$BundleLinkImplCopyWithImpl<$Res>
       _$BundleLinkImpl _value, $Res Function(_$BundleLinkImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of BundleLink
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2301,12 +2398,14 @@ class _$BundleLinkImpl extends _BundleLink {
                 other.urlElement == urlElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode =>
       Object.hash(runtimeType, relation, relationElement, url, urlElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of BundleLink
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$BundleLinkImplCopyWith<_$BundleLinkImpl> get copyWith =>
@@ -2341,8 +2440,11 @@ abstract class _BundleLink extends BundleLink {
   @override
   @JsonKey(name: '_url')
   Element? get urlElement;
+
+  /// Create a copy of BundleLink
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$BundleLinkImplCopyWith<_$BundleLinkImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2362,8 +2464,12 @@ mixin _$BundleEntry {
   BundleRequest? get request => throw _privateConstructorUsedError;
   BundleResponse? get response => throw _privateConstructorUsedError;
 
+  /// Serializes this BundleEntry to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of BundleEntry
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $BundleEntryCopyWith<BundleEntry> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2399,6 +2505,8 @@ class _$BundleEntryCopyWithImpl<$Res, $Val extends BundleEntry>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of BundleEntry
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2442,6 +2550,8 @@ class _$BundleEntryCopyWithImpl<$Res, $Val extends BundleEntry>
     ) as $Val);
   }
 
+  /// Create a copy of BundleEntry
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fullUrlElement {
@@ -2454,6 +2564,8 @@ class _$BundleEntryCopyWithImpl<$Res, $Val extends BundleEntry>
     });
   }
 
+  /// Create a copy of BundleEntry
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $BundleSearchCopyWith<$Res>? get search {
@@ -2466,6 +2578,8 @@ class _$BundleEntryCopyWithImpl<$Res, $Val extends BundleEntry>
     });
   }
 
+  /// Create a copy of BundleEntry
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $BundleRequestCopyWith<$Res>? get request {
@@ -2478,6 +2592,8 @@ class _$BundleEntryCopyWithImpl<$Res, $Val extends BundleEntry>
     });
   }
 
+  /// Create a copy of BundleEntry
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $BundleResponseCopyWith<$Res>? get response {
@@ -2526,6 +2642,8 @@ class __$$BundleEntryImplCopyWithImpl<$Res>
       _$BundleEntryImpl _value, $Res Function(_$BundleEntryImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of BundleEntry
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2633,7 +2751,7 @@ class _$BundleEntryImpl extends _BundleEntry {
                 other.response == response));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -2645,7 +2763,9 @@ class _$BundleEntryImpl extends _BundleEntry {
       request,
       response);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of BundleEntry
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$BundleEntryImplCopyWith<_$BundleEntryImpl> get copyWith =>
@@ -2688,8 +2808,11 @@ abstract class _BundleEntry extends BundleEntry {
   BundleRequest? get request;
   @override
   BundleResponse? get response;
+
+  /// Create a copy of BundleEntry
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$BundleEntryImplCopyWith<_$BundleEntryImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2707,8 +2830,12 @@ mixin _$BundleSearch {
   @JsonKey(name: '_score')
   Element? get scoreElement => throw _privateConstructorUsedError;
 
+  /// Serializes this BundleSearch to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of BundleSearch
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $BundleSearchCopyWith<BundleSearch> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2739,6 +2866,8 @@ class _$BundleSearchCopyWithImpl<$Res, $Val extends BundleSearch>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of BundleSearch
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2767,6 +2896,8 @@ class _$BundleSearchCopyWithImpl<$Res, $Val extends BundleSearch>
     ) as $Val);
   }
 
+  /// Create a copy of BundleSearch
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get modeElement {
@@ -2779,6 +2910,8 @@ class _$BundleSearchCopyWithImpl<$Res, $Val extends BundleSearch>
     });
   }
 
+  /// Create a copy of BundleSearch
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get scoreElement {
@@ -2820,6 +2953,8 @@ class __$$BundleSearchImplCopyWithImpl<$Res>
       _$BundleSearchImpl _value, $Res Function(_$BundleSearchImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of BundleSearch
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2891,12 +3026,14 @@ class _$BundleSearchImpl extends _BundleSearch {
                 other.scoreElement == scoreElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode =>
       Object.hash(runtimeType, mode, modeElement, score, scoreElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of BundleSearch
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$BundleSearchImplCopyWith<_$BundleSearchImpl> get copyWith =>
@@ -2932,8 +3069,11 @@ abstract class _BundleSearch extends BundleSearch {
   @override
   @JsonKey(name: '_score')
   Element? get scoreElement;
+
+  /// Create a copy of BundleSearch
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$BundleSearchImplCopyWith<_$BundleSearchImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2963,8 +3103,12 @@ mixin _$BundleRequest {
   @JsonKey(name: '_ifNoneExist')
   Element? get ifNoneExistElement => throw _privateConstructorUsedError;
 
+  /// Serializes this BundleRequest to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of BundleRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $BundleRequestCopyWith<BundleRequest> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3007,6 +3151,8 @@ class _$BundleRequestCopyWithImpl<$Res, $Val extends BundleRequest>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of BundleRequest
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3075,6 +3221,8 @@ class _$BundleRequestCopyWithImpl<$Res, $Val extends BundleRequest>
     ) as $Val);
   }
 
+  /// Create a copy of BundleRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get methodElement {
@@ -3087,6 +3235,8 @@ class _$BundleRequestCopyWithImpl<$Res, $Val extends BundleRequest>
     });
   }
 
+  /// Create a copy of BundleRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get urlElement {
@@ -3099,6 +3249,8 @@ class _$BundleRequestCopyWithImpl<$Res, $Val extends BundleRequest>
     });
   }
 
+  /// Create a copy of BundleRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get ifNoneMatchElement {
@@ -3111,6 +3263,8 @@ class _$BundleRequestCopyWithImpl<$Res, $Val extends BundleRequest>
     });
   }
 
+  /// Create a copy of BundleRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get ifModifiedSinceElement {
@@ -3123,6 +3277,8 @@ class _$BundleRequestCopyWithImpl<$Res, $Val extends BundleRequest>
     });
   }
 
+  /// Create a copy of BundleRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get ifMatchElement {
@@ -3135,6 +3291,8 @@ class _$BundleRequestCopyWithImpl<$Res, $Val extends BundleRequest>
     });
   }
 
+  /// Create a copy of BundleRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get ifNoneExistElement {
@@ -3192,6 +3350,8 @@ class __$$BundleRequestImplCopyWithImpl<$Res>
       _$BundleRequestImpl _value, $Res Function(_$BundleRequestImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of BundleRequest
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3346,7 +3506,7 @@ class _$BundleRequestImpl extends _BundleRequest {
                 other.ifNoneExistElement == ifNoneExistElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -3363,7 +3523,9 @@ class _$BundleRequestImpl extends _BundleRequest {
       ifNoneExist,
       ifNoneExistElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of BundleRequest
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$BundleRequestImplCopyWith<_$BundleRequestImpl> get copyWith =>
@@ -3427,8 +3589,11 @@ abstract class _BundleRequest extends BundleRequest {
   @override
   @JsonKey(name: '_ifNoneExist')
   Element? get ifNoneExistElement;
+
+  /// Create a copy of BundleRequest
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$BundleRequestImplCopyWith<_$BundleRequestImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3453,8 +3618,12 @@ mixin _$BundleResponse {
   Element? get lastModifiedElement => throw _privateConstructorUsedError;
   Resource? get outcome => throw _privateConstructorUsedError;
 
+  /// Serializes this BundleResponse to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of BundleResponse
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $BundleResponseCopyWith<BundleResponse> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3492,6 +3661,8 @@ class _$BundleResponseCopyWithImpl<$Res, $Val extends BundleResponse>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of BundleResponse
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3545,6 +3716,8 @@ class _$BundleResponseCopyWithImpl<$Res, $Val extends BundleResponse>
     ) as $Val);
   }
 
+  /// Create a copy of BundleResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -3557,6 +3730,8 @@ class _$BundleResponseCopyWithImpl<$Res, $Val extends BundleResponse>
     });
   }
 
+  /// Create a copy of BundleResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get locationElement {
@@ -3569,6 +3744,8 @@ class _$BundleResponseCopyWithImpl<$Res, $Val extends BundleResponse>
     });
   }
 
+  /// Create a copy of BundleResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get etagElement {
@@ -3581,6 +3758,8 @@ class _$BundleResponseCopyWithImpl<$Res, $Val extends BundleResponse>
     });
   }
 
+  /// Create a copy of BundleResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get lastModifiedElement {
@@ -3631,6 +3810,8 @@ class __$$BundleResponseImplCopyWithImpl<$Res>
       _$BundleResponseImpl _value, $Res Function(_$BundleResponseImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of BundleResponse
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3753,7 +3934,7 @@ class _$BundleResponseImpl extends _BundleResponse {
             (identical(other.outcome, outcome) || other.outcome == outcome));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -3767,7 +3948,9 @@ class _$BundleResponseImpl extends _BundleResponse {
       lastModifiedElement,
       outcome);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of BundleResponse
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$BundleResponseImplCopyWith<_$BundleResponseImpl> get copyWith =>
@@ -3820,8 +4003,11 @@ abstract class _BundleResponse extends BundleResponse {
   Element? get lastModifiedElement;
   @override
   Resource? get outcome;
+
+  /// Create a copy of BundleResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$BundleResponseImplCopyWith<_$BundleResponseImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -3857,8 +4043,12 @@ mixin _$Linkage {
   Reference? get author => throw _privateConstructorUsedError;
   List<LinkageItem> get item => throw _privateConstructorUsedError;
 
+  /// Serializes this Linkage to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Linkage
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $LinkageCopyWith<Linkage> get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -3904,6 +4094,8 @@ class _$LinkageCopyWithImpl<$Res, $Val extends Linkage>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Linkage
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3992,6 +4184,8 @@ class _$LinkageCopyWithImpl<$Res, $Val extends Linkage>
     ) as $Val);
   }
 
+  /// Create a copy of Linkage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -4004,6 +4198,8 @@ class _$LinkageCopyWithImpl<$Res, $Val extends Linkage>
     });
   }
 
+  /// Create a copy of Linkage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -4016,6 +4212,8 @@ class _$LinkageCopyWithImpl<$Res, $Val extends Linkage>
     });
   }
 
+  /// Create a copy of Linkage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -4028,6 +4226,8 @@ class _$LinkageCopyWithImpl<$Res, $Val extends Linkage>
     });
   }
 
+  /// Create a copy of Linkage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -4040,6 +4240,8 @@ class _$LinkageCopyWithImpl<$Res, $Val extends Linkage>
     });
   }
 
+  /// Create a copy of Linkage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get activeElement {
@@ -4052,6 +4254,8 @@ class _$LinkageCopyWithImpl<$Res, $Val extends Linkage>
     });
   }
 
+  /// Create a copy of Linkage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get author {
@@ -4113,6 +4317,8 @@ class __$$LinkageImplCopyWithImpl<$Res>
       _$LinkageImpl _value, $Res Function(_$LinkageImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Linkage
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4339,7 +4545,7 @@ class _$LinkageImpl extends _Linkage {
             const DeepCollectionEquality().equals(other._item, _item));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -4360,7 +4566,9 @@ class _$LinkageImpl extends _Linkage {
       author,
       const DeepCollectionEquality().hash(_item));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Linkage
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$LinkageImplCopyWith<_$LinkageImpl> get copyWith =>
@@ -4436,8 +4644,11 @@ abstract class _Linkage extends Linkage {
   Reference? get author;
   @override
   List<LinkageItem> get item;
+
+  /// Create a copy of Linkage
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$LinkageImplCopyWith<_$LinkageImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4453,8 +4664,12 @@ mixin _$LinkageItem {
   Element? get typeElement => throw _privateConstructorUsedError;
   Reference get resource => throw _privateConstructorUsedError;
 
+  /// Serializes this LinkageItem to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of LinkageItem
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $LinkageItemCopyWith<LinkageItem> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4484,6 +4699,8 @@ class _$LinkageItemCopyWithImpl<$Res, $Val extends LinkageItem>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of LinkageItem
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4507,6 +4724,8 @@ class _$LinkageItemCopyWithImpl<$Res, $Val extends LinkageItem>
     ) as $Val);
   }
 
+  /// Create a copy of LinkageItem
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get typeElement {
@@ -4519,6 +4738,8 @@ class _$LinkageItemCopyWithImpl<$Res, $Val extends LinkageItem>
     });
   }
 
+  /// Create a copy of LinkageItem
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res> get resource {
@@ -4555,6 +4776,8 @@ class __$$LinkageItemImplCopyWithImpl<$Res>
       _$LinkageItemImpl _value, $Res Function(_$LinkageItemImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of LinkageItem
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4616,11 +4839,13 @@ class _$LinkageItemImpl extends _LinkageItem {
                 other.resource == resource));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(runtimeType, type, typeElement, resource);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of LinkageItem
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$LinkageItemImplCopyWith<_$LinkageItemImpl> get copyWith =>
@@ -4651,8 +4876,11 @@ abstract class _LinkageItem extends LinkageItem {
   Element? get typeElement;
   @override
   Reference get resource;
+
+  /// Create a copy of LinkageItem
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$LinkageItemImplCopyWith<_$LinkageItemImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -4715,8 +4943,12 @@ mixin _$Media {
   Attachment get content => throw _privateConstructorUsedError;
   List<Annotation>? get note => throw _privateConstructorUsedError;
 
+  /// Serializes this Media to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MediaCopyWith<Media> get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -4796,6 +5028,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -4989,6 +5223,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     ) as $Val);
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -5001,6 +5237,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -5013,6 +5251,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -5025,6 +5265,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -5037,6 +5279,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get typeElement {
@@ -5049,6 +5293,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get subtype {
@@ -5061,6 +5307,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get view {
@@ -5073,6 +5321,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get subject {
@@ -5085,6 +5335,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get context {
@@ -5097,6 +5349,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get occurrenceDateTimeElement {
@@ -5109,6 +5363,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get occurrencePeriod {
@@ -5121,6 +5377,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get operator_ {
@@ -5133,6 +5391,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get bodySite {
@@ -5145,6 +5405,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get device {
@@ -5157,6 +5419,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get heightElement {
@@ -5169,6 +5433,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get widthElement {
@@ -5181,6 +5447,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get framesElement {
@@ -5193,6 +5461,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get durationElement {
@@ -5205,6 +5475,8 @@ class _$MediaCopyWithImpl<$Res, $Val extends Media>
     });
   }
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AttachmentCopyWith<$Res> get content {
@@ -5309,6 +5581,8 @@ class __$$MediaImplCopyWithImpl<$Res>
       _$MediaImpl _value, $Res Function(_$MediaImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -5772,7 +6046,7 @@ class _$MediaImpl extends _Media {
             const DeepCollectionEquality().equals(other._note, _note));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -5815,7 +6089,9 @@ class _$MediaImpl extends _Media {
         const DeepCollectionEquality().hash(_note)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MediaImplCopyWith<_$MediaImpl> get copyWith =>
@@ -5961,8 +6237,11 @@ abstract class _Media extends Media {
   Attachment get content;
   @override
   List<Annotation>? get note;
+
+  /// Create a copy of Media
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MediaImplCopyWith<_$MediaImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6008,8 +6287,12 @@ mixin _$MessageHeader {
   MessageHeaderResponse? get response => throw _privateConstructorUsedError;
   List<Reference>? get focus => throw _privateConstructorUsedError;
 
+  /// Serializes this MessageHeader to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MessageHeaderCopyWith<MessageHeader> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6074,6 +6357,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6207,6 +6492,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
     ) as $Val);
   }
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -6219,6 +6506,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
     });
   }
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -6231,6 +6520,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
     });
   }
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -6243,6 +6534,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
     });
   }
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -6255,6 +6548,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
     });
   }
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodingCopyWith<$Res> get event {
@@ -6263,6 +6558,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
     });
   }
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get receiver {
@@ -6275,6 +6572,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
     });
   }
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get sender {
@@ -6287,6 +6586,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
     });
   }
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get timestampElement {
@@ -6299,6 +6600,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
     });
   }
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get enterer {
@@ -6311,6 +6614,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
     });
   }
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get author {
@@ -6323,6 +6628,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
     });
   }
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $MessageHeaderSourceCopyWith<$Res> get source {
@@ -6331,6 +6638,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
     });
   }
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get responsible {
@@ -6343,6 +6652,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
     });
   }
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get reason {
@@ -6355,6 +6666,8 @@ class _$MessageHeaderCopyWithImpl<$Res, $Val extends MessageHeader>
     });
   }
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $MessageHeaderResponseCopyWith<$Res>? get response {
@@ -6442,6 +6755,8 @@ class __$$MessageHeaderImplCopyWithImpl<$Res>
       _$MessageHeaderImpl _value, $Res Function(_$MessageHeaderImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6765,7 +7080,7 @@ class _$MessageHeaderImpl extends _MessageHeader {
             const DeepCollectionEquality().equals(other._focus, _focus));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -6796,7 +7111,9 @@ class _$MessageHeaderImpl extends _MessageHeader {
         const DeepCollectionEquality().hash(_focus)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MessageHeaderImplCopyWith<_$MessageHeaderImpl> get copyWith =>
@@ -6900,8 +7217,11 @@ abstract class _MessageHeader extends MessageHeader {
   MessageHeaderResponse? get response;
   @override
   List<Reference>? get focus;
+
+  /// Create a copy of MessageHeader
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MessageHeaderImplCopyWith<_$MessageHeaderImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6921,8 +7241,12 @@ mixin _$MessageHeaderDestination {
   @JsonKey(name: '_endpoint')
   Element? get endpointElement => throw _privateConstructorUsedError;
 
+  /// Serializes this MessageHeaderDestination to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MessageHeaderDestination
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MessageHeaderDestinationCopyWith<MessageHeaderDestination> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6956,6 +7280,8 @@ class _$MessageHeaderDestinationCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MessageHeaderDestination
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -6989,6 +7315,8 @@ class _$MessageHeaderDestinationCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of MessageHeaderDestination
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -7001,6 +7329,8 @@ class _$MessageHeaderDestinationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of MessageHeaderDestination
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get target {
@@ -7013,6 +7343,8 @@ class _$MessageHeaderDestinationCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of MessageHeaderDestination
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get endpointElement {
@@ -7060,6 +7392,8 @@ class __$$MessageHeaderDestinationImplCopyWithImpl<$Res>
       $Res Function(_$MessageHeaderDestinationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MessageHeaderDestination
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7141,12 +7475,14 @@ class _$MessageHeaderDestinationImpl extends _MessageHeaderDestination {
                 other.endpointElement == endpointElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType, name, nameElement, target, endpoint, endpointElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MessageHeaderDestination
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MessageHeaderDestinationImplCopyWith<_$MessageHeaderDestinationImpl>
@@ -7186,8 +7522,11 @@ abstract class _MessageHeaderDestination extends MessageHeaderDestination {
   @override
   @JsonKey(name: '_endpoint')
   Element? get endpointElement;
+
+  /// Create a copy of MessageHeaderDestination
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MessageHeaderDestinationImplCopyWith<_$MessageHeaderDestinationImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -7212,8 +7551,12 @@ mixin _$MessageHeaderSource {
   @JsonKey(name: '_endpoint')
   Element? get endpointElement => throw _privateConstructorUsedError;
 
+  /// Serializes this MessageHeaderSource to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MessageHeaderSource
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MessageHeaderSourceCopyWith<MessageHeaderSource> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7252,6 +7595,8 @@ class _$MessageHeaderSourceCopyWithImpl<$Res, $Val extends MessageHeaderSource>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MessageHeaderSource
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7305,6 +7650,8 @@ class _$MessageHeaderSourceCopyWithImpl<$Res, $Val extends MessageHeaderSource>
     ) as $Val);
   }
 
+  /// Create a copy of MessageHeaderSource
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -7317,6 +7664,8 @@ class _$MessageHeaderSourceCopyWithImpl<$Res, $Val extends MessageHeaderSource>
     });
   }
 
+  /// Create a copy of MessageHeaderSource
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get softwareElement {
@@ -7329,6 +7678,8 @@ class _$MessageHeaderSourceCopyWithImpl<$Res, $Val extends MessageHeaderSource>
     });
   }
 
+  /// Create a copy of MessageHeaderSource
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get versionElement {
@@ -7341,6 +7692,8 @@ class _$MessageHeaderSourceCopyWithImpl<$Res, $Val extends MessageHeaderSource>
     });
   }
 
+  /// Create a copy of MessageHeaderSource
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContactPointCopyWith<$Res>? get contact {
@@ -7353,6 +7706,8 @@ class _$MessageHeaderSourceCopyWithImpl<$Res, $Val extends MessageHeaderSource>
     });
   }
 
+  /// Create a copy of MessageHeaderSource
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get endpointElement {
@@ -7405,6 +7760,8 @@ class __$$MessageHeaderSourceImplCopyWithImpl<$Res>
       $Res Function(_$MessageHeaderSourceImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MessageHeaderSource
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7527,7 +7884,7 @@ class _$MessageHeaderSourceImpl extends _MessageHeaderSource {
                 other.endpointElement == endpointElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -7541,7 +7898,9 @@ class _$MessageHeaderSourceImpl extends _MessageHeaderSource {
       endpoint,
       endpointElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MessageHeaderSource
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MessageHeaderSourceImplCopyWith<_$MessageHeaderSourceImpl> get copyWith =>
@@ -7595,8 +7954,11 @@ abstract class _MessageHeaderSource extends MessageHeaderSource {
   @override
   @JsonKey(name: '_endpoint')
   Element? get endpointElement;
+
+  /// Create a copy of MessageHeaderSource
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MessageHeaderSourceImplCopyWith<_$MessageHeaderSourceImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7616,8 +7978,12 @@ mixin _$MessageHeaderResponse {
   Element? get codeElement => throw _privateConstructorUsedError;
   Reference? get details => throw _privateConstructorUsedError;
 
+  /// Serializes this MessageHeaderResponse to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MessageHeaderResponse
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MessageHeaderResponseCopyWith<MessageHeaderResponse> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7651,6 +8017,8 @@ class _$MessageHeaderResponseCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MessageHeaderResponse
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7684,6 +8052,8 @@ class _$MessageHeaderResponseCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of MessageHeaderResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get identifierElement {
@@ -7696,6 +8066,8 @@ class _$MessageHeaderResponseCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of MessageHeaderResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get codeElement {
@@ -7708,6 +8080,8 @@ class _$MessageHeaderResponseCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of MessageHeaderResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get details {
@@ -7754,6 +8128,8 @@ class __$$MessageHeaderResponseImplCopyWithImpl<$Res>
       $Res Function(_$MessageHeaderResponseImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MessageHeaderResponse
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7835,12 +8211,14 @@ class _$MessageHeaderResponseImpl extends _MessageHeaderResponse {
             (identical(other.details, details) || other.details == details));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType, identifier, identifierElement, code, codeElement, details);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MessageHeaderResponse
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MessageHeaderResponseImplCopyWith<_$MessageHeaderResponseImpl>
@@ -7879,8 +8257,11 @@ abstract class _MessageHeaderResponse extends MessageHeaderResponse {
   Element? get codeElement;
   @override
   Reference? get details;
+
+  /// Create a copy of MessageHeaderResponse
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MessageHeaderResponseImplCopyWith<_$MessageHeaderResponseImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -7912,8 +8293,12 @@ mixin _$OperationOutcome {
       throw _privateConstructorUsedError;
   List<OperationOutcomeIssue> get issue => throw _privateConstructorUsedError;
 
+  /// Serializes this OperationOutcome to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of OperationOutcome
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $OperationOutcomeCopyWith<OperationOutcome> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -7956,6 +8341,8 @@ class _$OperationOutcomeCopyWithImpl<$Res, $Val extends OperationOutcome>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of OperationOutcome
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8029,6 +8416,8 @@ class _$OperationOutcomeCopyWithImpl<$Res, $Val extends OperationOutcome>
     ) as $Val);
   }
 
+  /// Create a copy of OperationOutcome
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -8041,6 +8430,8 @@ class _$OperationOutcomeCopyWithImpl<$Res, $Val extends OperationOutcome>
     });
   }
 
+  /// Create a copy of OperationOutcome
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -8053,6 +8444,8 @@ class _$OperationOutcomeCopyWithImpl<$Res, $Val extends OperationOutcome>
     });
   }
 
+  /// Create a copy of OperationOutcome
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -8065,6 +8458,8 @@ class _$OperationOutcomeCopyWithImpl<$Res, $Val extends OperationOutcome>
     });
   }
 
+  /// Create a copy of OperationOutcome
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -8120,6 +8515,8 @@ class __$$OperationOutcomeImplCopyWithImpl<$Res>
       $Res Function(_$OperationOutcomeImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of OperationOutcome
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8317,7 +8714,7 @@ class _$OperationOutcomeImpl extends _OperationOutcome {
             const DeepCollectionEquality().equals(other._issue, _issue));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -8335,7 +8732,9 @@ class _$OperationOutcomeImpl extends _OperationOutcome {
       const DeepCollectionEquality().hash(_modifierExtension),
       const DeepCollectionEquality().hash(_issue));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of OperationOutcome
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$OperationOutcomeImplCopyWith<_$OperationOutcomeImpl> get copyWith =>
@@ -8404,8 +8803,11 @@ abstract class _OperationOutcome extends OperationOutcome {
   List<FhirExtension>? get modifierExtension;
   @override
   List<OperationOutcomeIssue> get issue;
+
+  /// Create a copy of OperationOutcome
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$OperationOutcomeImplCopyWith<_$OperationOutcomeImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8435,8 +8837,12 @@ mixin _$OperationOutcomeIssue {
   @JsonKey(name: '_expression')
   List<Element?>? get expressionElement => throw _privateConstructorUsedError;
 
+  /// Serializes this OperationOutcomeIssue to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of OperationOutcomeIssue
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $OperationOutcomeIssueCopyWith<OperationOutcomeIssue> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8477,6 +8883,8 @@ class _$OperationOutcomeIssueCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of OperationOutcomeIssue
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8540,6 +8948,8 @@ class _$OperationOutcomeIssueCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of OperationOutcomeIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get severityElement {
@@ -8552,6 +8962,8 @@ class _$OperationOutcomeIssueCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of OperationOutcomeIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get codeElement {
@@ -8564,6 +8976,8 @@ class _$OperationOutcomeIssueCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of OperationOutcomeIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get details {
@@ -8576,6 +8990,8 @@ class _$OperationOutcomeIssueCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of OperationOutcomeIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get diagnosticsElement {
@@ -8630,6 +9046,8 @@ class __$$OperationOutcomeIssueImplCopyWithImpl<$Res>
       $Res Function(_$OperationOutcomeIssueImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of OperationOutcomeIssue
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -8809,7 +9227,7 @@ class _$OperationOutcomeIssueImpl extends _OperationOutcomeIssue {
                 .equals(other._expressionElement, _expressionElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -8825,7 +9243,9 @@ class _$OperationOutcomeIssueImpl extends _OperationOutcomeIssue {
       const DeepCollectionEquality().hash(_expression),
       const DeepCollectionEquality().hash(_expressionElement));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of OperationOutcomeIssue
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$OperationOutcomeIssueImplCopyWith<_$OperationOutcomeIssueImpl>
@@ -8886,8 +9306,11 @@ abstract class _OperationOutcomeIssue extends OperationOutcomeIssue {
   @override
   @JsonKey(name: '_expression')
   List<Element?>? get expressionElement;
+
+  /// Create a copy of OperationOutcomeIssue
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$OperationOutcomeIssueImplCopyWith<_$OperationOutcomeIssueImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -8920,8 +9343,12 @@ mixin _$Parameters {
   List<ParametersParameter>? get parameter =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this Parameters to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Parameters
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ParametersCopyWith<Parameters> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -8964,6 +9391,8 @@ class _$ParametersCopyWithImpl<$Res, $Val extends Parameters>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Parameters
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9037,6 +9466,8 @@ class _$ParametersCopyWithImpl<$Res, $Val extends Parameters>
     ) as $Val);
   }
 
+  /// Create a copy of Parameters
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -9049,6 +9480,8 @@ class _$ParametersCopyWithImpl<$Res, $Val extends Parameters>
     });
   }
 
+  /// Create a copy of Parameters
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -9061,6 +9494,8 @@ class _$ParametersCopyWithImpl<$Res, $Val extends Parameters>
     });
   }
 
+  /// Create a copy of Parameters
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -9073,6 +9508,8 @@ class _$ParametersCopyWithImpl<$Res, $Val extends Parameters>
     });
   }
 
+  /// Create a copy of Parameters
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -9128,6 +9565,8 @@ class __$$ParametersImplCopyWithImpl<$Res>
       _$ParametersImpl _value, $Res Function(_$ParametersImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Parameters
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -9328,7 +9767,7 @@ class _$ParametersImpl extends _Parameters {
                 .equals(other._parameter, _parameter));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -9346,7 +9785,9 @@ class _$ParametersImpl extends _Parameters {
       const DeepCollectionEquality().hash(_modifierExtension),
       const DeepCollectionEquality().hash(_parameter));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Parameters
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ParametersImplCopyWith<_$ParametersImpl> get copyWith =>
@@ -9413,8 +9854,11 @@ abstract class _Parameters extends Parameters {
   List<FhirExtension>? get modifierExtension;
   @override
   List<ParametersParameter>? get parameter;
+
+  /// Create a copy of Parameters
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ParametersImplCopyWith<_$ParametersImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -9526,8 +9970,12 @@ mixin _$ParametersParameter {
   @JsonKey(name: 'part')
   List<ParametersParameter>? get part_ => throw _privateConstructorUsedError;
 
+  /// Serializes this ParametersParameter to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ParametersParameterCopyWith<ParametersParameter> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -9680,6 +10128,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -10058,6 +10508,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     ) as $Val);
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get nameElement {
@@ -10070,6 +10522,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueBooleanElement {
@@ -10082,6 +10536,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueIntegerElement {
@@ -10094,6 +10550,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueDecimalElement {
@@ -10106,6 +10564,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueBase64BinaryElement {
@@ -10118,6 +10578,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueInstantElement {
@@ -10130,6 +10592,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueStringElement {
@@ -10142,6 +10606,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueUriElement {
@@ -10154,6 +10620,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueDateElement {
@@ -10166,6 +10634,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueDateTimeElement {
@@ -10178,6 +10648,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueTimeElement {
@@ -10190,6 +10662,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueCodeElement {
@@ -10202,6 +10676,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueOidElement {
@@ -10214,6 +10690,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueUuidElement {
@@ -10226,6 +10704,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueIdElement {
@@ -10238,6 +10718,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueUnsignedIntElement {
@@ -10250,6 +10732,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valuePositiveIntElement {
@@ -10262,6 +10746,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueMarkdownElement {
@@ -10274,6 +10760,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueElement {
@@ -10286,6 +10774,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirExtensionCopyWith<$Res>? get valueExtension {
@@ -10298,6 +10788,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $BackboneElementCopyWith<$Res>? get valueBackboneElement {
@@ -10311,6 +10803,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get valueNarrative {
@@ -10323,6 +10817,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AnnotationCopyWith<$Res>? get valueAnnotation {
@@ -10335,6 +10831,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AttachmentCopyWith<$Res>? get valueAttachment {
@@ -10347,6 +10845,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get valueIdentifier {
@@ -10359,6 +10859,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get valueCodeableConcept {
@@ -10372,6 +10874,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodingCopyWith<$Res>? get valueCoding {
@@ -10384,6 +10888,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get valueQuantity {
@@ -10396,6 +10902,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirDurationCopyWith<$Res>? get valueDuration {
@@ -10408,6 +10916,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get valueSimpleQuantity {
@@ -10420,6 +10930,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DistanceCopyWith<$Res>? get valueDistance {
@@ -10432,6 +10944,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CountCopyWith<$Res>? get valueCount {
@@ -10444,6 +10958,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $MoneyCopyWith<$Res>? get valueMoney {
@@ -10456,6 +10972,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AgeCopyWith<$Res>? get valueAge {
@@ -10468,6 +10986,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get valueRange {
@@ -10480,6 +11000,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get valuePeriod {
@@ -10492,6 +11014,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioCopyWith<$Res>? get valueRatio {
@@ -10504,6 +11028,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get valueReference {
@@ -10516,6 +11042,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SampledDataCopyWith<$Res>? get valueSampledData {
@@ -10528,6 +11056,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SignatureCopyWith<$Res>? get valueSignature {
@@ -10540,6 +11070,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $HumanNameCopyWith<$Res>? get valueHumanName {
@@ -10552,6 +11084,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AddressCopyWith<$Res>? get valueAddress {
@@ -10564,6 +11098,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContactPointCopyWith<$Res>? get valueContactPoint {
@@ -10576,6 +11112,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get valueTiming {
@@ -10588,6 +11126,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get valueMeta {
@@ -10600,6 +11140,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementDefinitionCopyWith<$Res>? get valueElementDefinition {
@@ -10613,6 +11155,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContactDetailCopyWith<$Res>? get valueContactDetail {
@@ -10625,6 +11169,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContributorCopyWith<$Res>? get valueContributor {
@@ -10637,6 +11183,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DosageCopyWith<$Res>? get valueDosage {
@@ -10649,6 +11197,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RelatedArtifactCopyWith<$Res>? get valueRelatedArtifact {
@@ -10662,6 +11212,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $UsageContextCopyWith<$Res>? get valueUsageContext {
@@ -10674,6 +11226,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DataRequirementCopyWith<$Res>? get valueDataRequirement {
@@ -10687,6 +11241,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ParameterDefinitionCopyWith<$Res>? get valueParameterDefinition {
@@ -10700,6 +11256,8 @@ class _$ParametersParameterCopyWithImpl<$Res, $Val extends ParametersParameter>
     });
   }
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TriggerDefinitionCopyWith<$Res>? get valueTriggerDefinition {
@@ -10916,6 +11474,8 @@ class __$$ParametersParameterImplCopyWithImpl<$Res>
       $Res Function(_$ParametersParameterImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -11674,7 +12234,7 @@ class _$ParametersParameterImpl extends _ParametersParameter {
             const DeepCollectionEquality().equals(other._part_, _part_));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -11754,7 +12314,9 @@ class _$ParametersParameterImpl extends _ParametersParameter {
         const DeepCollectionEquality().hash(_part_)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ParametersParameterImplCopyWith<_$ParametersParameterImpl> get copyWith =>
@@ -12021,8 +12583,11 @@ abstract class _ParametersParameter extends ParametersParameter {
   @override
   @JsonKey(name: 'part')
   List<ParametersParameter>? get part_;
+
+  /// Create a copy of ParametersParameter
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ParametersParameterImplCopyWith<_$ParametersParameterImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12071,8 +12636,12 @@ mixin _$Subscription {
   SubscriptionChannel get channel => throw _privateConstructorUsedError;
   List<Coding>? get tag => throw _privateConstructorUsedError;
 
+  /// Serializes this Subscription to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $SubscriptionCopyWith<Subscription> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12133,6 +12702,8 @@ class _$SubscriptionCopyWithImpl<$Res, $Val extends Subscription>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12266,6 +12837,8 @@ class _$SubscriptionCopyWithImpl<$Res, $Val extends Subscription>
     ) as $Val);
   }
 
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get meta {
@@ -12278,6 +12851,8 @@ class _$SubscriptionCopyWithImpl<$Res, $Val extends Subscription>
     });
   }
 
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get implicitRulesElement {
@@ -12290,6 +12865,8 @@ class _$SubscriptionCopyWithImpl<$Res, $Val extends Subscription>
     });
   }
 
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -12302,6 +12879,8 @@ class _$SubscriptionCopyWithImpl<$Res, $Val extends Subscription>
     });
   }
 
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $NarrativeCopyWith<$Res>? get text {
@@ -12314,6 +12893,8 @@ class _$SubscriptionCopyWithImpl<$Res, $Val extends Subscription>
     });
   }
 
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -12326,6 +12907,8 @@ class _$SubscriptionCopyWithImpl<$Res, $Val extends Subscription>
     });
   }
 
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get endElement {
@@ -12338,6 +12921,8 @@ class _$SubscriptionCopyWithImpl<$Res, $Val extends Subscription>
     });
   }
 
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get reasonElement {
@@ -12350,6 +12935,8 @@ class _$SubscriptionCopyWithImpl<$Res, $Val extends Subscription>
     });
   }
 
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get criteriaElement {
@@ -12362,6 +12949,8 @@ class _$SubscriptionCopyWithImpl<$Res, $Val extends Subscription>
     });
   }
 
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get errorElement {
@@ -12374,6 +12963,8 @@ class _$SubscriptionCopyWithImpl<$Res, $Val extends Subscription>
     });
   }
 
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SubscriptionChannelCopyWith<$Res> get channel {
@@ -12449,6 +13040,8 @@ class __$$SubscriptionImplCopyWithImpl<$Res>
       _$SubscriptionImpl _value, $Res Function(_$SubscriptionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -12776,7 +13369,7 @@ class _$SubscriptionImpl extends _Subscription {
             const DeepCollectionEquality().equals(other._tag, _tag));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -12807,7 +13400,9 @@ class _$SubscriptionImpl extends _Subscription {
         const DeepCollectionEquality().hash(_tag)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$SubscriptionImplCopyWith<_$SubscriptionImpl> get copyWith =>
@@ -12915,8 +13510,11 @@ abstract class _Subscription extends Subscription {
   SubscriptionChannel get channel;
   @override
   List<Coding>? get tag;
+
+  /// Create a copy of Subscription
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$SubscriptionImplCopyWith<_$SubscriptionImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12940,8 +13538,12 @@ mixin _$SubscriptionChannel {
   @JsonKey(name: '_header')
   List<Element?>? get headerElement => throw _privateConstructorUsedError;
 
+  /// Serializes this SubscriptionChannel to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of SubscriptionChannel
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $SubscriptionChannelCopyWith<SubscriptionChannel> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -12977,6 +13579,8 @@ class _$SubscriptionChannelCopyWithImpl<$Res, $Val extends SubscriptionChannel>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of SubscriptionChannel
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -13025,6 +13629,8 @@ class _$SubscriptionChannelCopyWithImpl<$Res, $Val extends SubscriptionChannel>
     ) as $Val);
   }
 
+  /// Create a copy of SubscriptionChannel
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get typeElement {
@@ -13037,6 +13643,8 @@ class _$SubscriptionChannelCopyWithImpl<$Res, $Val extends SubscriptionChannel>
     });
   }
 
+  /// Create a copy of SubscriptionChannel
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get endpointElement {
@@ -13049,6 +13657,8 @@ class _$SubscriptionChannelCopyWithImpl<$Res, $Val extends SubscriptionChannel>
     });
   }
 
+  /// Create a copy of SubscriptionChannel
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get payloadElement {
@@ -13096,6 +13706,8 @@ class __$$SubscriptionChannelImplCopyWithImpl<$Res>
       $Res Function(_$SubscriptionChannelImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of SubscriptionChannel
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -13225,7 +13837,7 @@ class _$SubscriptionChannelImpl extends _SubscriptionChannel {
                 .equals(other._headerElement, _headerElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -13238,7 +13850,9 @@ class _$SubscriptionChannelImpl extends _SubscriptionChannel {
       const DeepCollectionEquality().hash(_header),
       const DeepCollectionEquality().hash(_headerElement));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of SubscriptionChannel
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$SubscriptionChannelImplCopyWith<_$SubscriptionChannelImpl> get copyWith =>
@@ -13289,8 +13903,11 @@ abstract class _SubscriptionChannel extends SubscriptionChannel {
   @override
   @JsonKey(name: '_header')
   List<Element?>? get headerElement;
+
+  /// Create a copy of SubscriptionChannel
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$SubscriptionChannelImplCopyWith<_$SubscriptionChannelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

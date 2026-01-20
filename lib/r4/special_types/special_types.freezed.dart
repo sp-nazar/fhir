@@ -47,8 +47,12 @@ mixin _$Narrative {
   /// [div] The actual narrative content, a stripped down version of XHTML.
   String get div => throw _privateConstructorUsedError;
 
+  /// Serializes this Narrative to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Narrative
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $NarrativeCopyWith<Narrative> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -79,6 +83,8 @@ class _$NarrativeCopyWithImpl<$Res, $Val extends Narrative>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Narrative
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -112,6 +118,8 @@ class _$NarrativeCopyWithImpl<$Res, $Val extends Narrative>
     ) as $Val);
   }
 
+  /// Create a copy of Narrative
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get statusElement {
@@ -153,6 +161,8 @@ class __$$NarrativeImplCopyWithImpl<$Res>
       _$NarrativeImpl _value, $Res Function(_$NarrativeImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Narrative
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -267,7 +277,7 @@ class _$NarrativeImpl extends _Narrative {
             (identical(other.div, div) || other.div == div));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -277,7 +287,9 @@ class _$NarrativeImpl extends _Narrative {
       statusElement,
       div);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Narrative
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$NarrativeImplCopyWith<_$NarrativeImpl> get copyWith =>
@@ -304,13 +316,11 @@ abstract class _Narrative extends Narrative {
   factory _Narrative.fromJson(Map<String, dynamic> json) =
       _$NarrativeImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal references).
   /// This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -318,26 +328,30 @@ abstract class _Narrative extends Narrative {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   /// definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [status] The status of the narrative - whether it\u0027s entirely generated
   /// (from just the defined data or the extensions too), or whether a human
   /// authored it and it may contain additional data.
+  @override
   @JsonKey(unknownEnumValue: NarrativeStatus.unknown)
   NarrativeStatus? get status;
-  @override
 
   /// [statusElement] (_status) Extensions for status
+  @override
   @JsonKey(name: '_status')
   Element? get statusElement;
-  @override
 
   /// [div] The actual narrative content, a stripped down version of XHTML.
-  String get div;
   @override
-  @JsonKey(ignore: true)
+  String get div;
+
+  /// Create a copy of Narrative
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$NarrativeImplCopyWith<_$NarrativeImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -370,8 +384,12 @@ mixin _$CodeableReference {
   /// information being referenced.
   Reference? get reference => throw _privateConstructorUsedError;
 
+  /// Serializes this CodeableReference to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of CodeableReference
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $CodeableReferenceCopyWith<CodeableReference> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -402,6 +420,8 @@ class _$CodeableReferenceCopyWithImpl<$Res, $Val extends CodeableReference>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of CodeableReference
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -430,6 +450,8 @@ class _$CodeableReferenceCopyWithImpl<$Res, $Val extends CodeableReference>
     ) as $Val);
   }
 
+  /// Create a copy of CodeableReference
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get concept {
@@ -442,6 +464,8 @@ class _$CodeableReferenceCopyWithImpl<$Res, $Val extends CodeableReference>
     });
   }
 
+  /// Create a copy of CodeableReference
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get reference {
@@ -483,6 +507,8 @@ class __$$CodeableReferenceImplCopyWithImpl<$Res>
       $Res Function(_$CodeableReferenceImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of CodeableReference
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -584,12 +610,14 @@ class _$CodeableReferenceImpl extends _CodeableReference {
                 other.reference == reference));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(runtimeType, fhirId,
       const DeepCollectionEquality().hash(_extension_), concept, reference);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of CodeableReference
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$CodeableReferenceImplCopyWith<_$CodeableReferenceImpl> get copyWith =>
@@ -615,13 +643,11 @@ abstract class _CodeableReference extends CodeableReference {
   factory _CodeableReference.fromJson(Map<String, dynamic> json) =
       _$CodeableReferenceImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal references).
   /// This may be any string value that does not contain spaces.",
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -629,20 +655,24 @@ abstract class _CodeableReference extends CodeableReference {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   /// definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [concept] A reference to a concept - e.g. the information is identified by
   /// its general class to the degree of precision found in the terminology.",
-  CodeableConcept? get concept;
   @override
+  CodeableConcept? get concept;
 
   /// [reference] A reference to a resource the provides exact details about the
   /// information being referenced.
-  Reference? get reference;
   @override
-  @JsonKey(ignore: true)
+  Reference? get reference;
+
+  /// Create a copy of CodeableReference
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$CodeableReferenceImplCopyWith<_$CodeableReferenceImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -714,8 +744,12 @@ mixin _$Reference {
   @JsonKey(name: '_display')
   Element? get displayElement => throw _privateConstructorUsedError;
 
+  /// Serializes this Reference to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Reference
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ReferenceCopyWith<Reference> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -752,6 +786,8 @@ class _$ReferenceCopyWithImpl<$Res, $Val extends Reference>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Reference
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -805,6 +841,8 @@ class _$ReferenceCopyWithImpl<$Res, $Val extends Reference>
     ) as $Val);
   }
 
+  /// Create a copy of Reference
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get referenceElement {
@@ -817,6 +855,8 @@ class _$ReferenceCopyWithImpl<$Res, $Val extends Reference>
     });
   }
 
+  /// Create a copy of Reference
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get typeElement {
@@ -829,6 +869,8 @@ class _$ReferenceCopyWithImpl<$Res, $Val extends Reference>
     });
   }
 
+  /// Create a copy of Reference
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get identifier {
@@ -841,6 +883,8 @@ class _$ReferenceCopyWithImpl<$Res, $Val extends Reference>
     });
   }
 
+  /// Create a copy of Reference
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get displayElement {
@@ -891,6 +935,8 @@ class __$$ReferenceImplCopyWithImpl<$Res>
       _$ReferenceImpl _value, $Res Function(_$ReferenceImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Reference
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1075,7 +1121,7 @@ class _$ReferenceImpl extends _Reference {
                 other.displayElement == displayElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -1089,7 +1135,9 @@ class _$ReferenceImpl extends _Reference {
       display,
       displayElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Reference
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ReferenceImplCopyWith<_$ReferenceImpl> get copyWith =>
@@ -1120,13 +1168,11 @@ abstract class _Reference extends Reference {
   factory _Reference.fromJson(Map<String, dynamic> json) =
       _$ReferenceImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -1134,9 +1180,9 @@ abstract class _Reference extends Reference {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [reference] A reference to a location at which the other resource is
   /// found. The reference may be a relative reference, in which case it is
@@ -1145,13 +1191,13 @@ abstract class _Reference extends Reference {
   /// specific or not. If the reference is not to a FHIR RESTful server, then it
   /// should be assumed to be version specific. Internal fragment references
   ///  (start with '#') refer to contained resources.
-  String? get reference;
   @override
+  String? get reference;
 
   /// [referenceElement] Extensions for reference
+  @override
   @JsonKey(name: '_reference')
   Element? get referenceElement;
-  @override
 
   /// [type] The expected type of the target of the reference. If both
   /// Reference.type and Reference.reference are populated and
@@ -1162,13 +1208,13 @@ abstract class _Reference extends Reference {
   /// http://hl7.org/fhir/StructureDefinition/Patient. Absolute URLs are only
   /// allowed for logical models (and can only be used in references in logical
   ///  models, not resources).
-  FhirUri? get type;
   @override
+  FhirUri? get type;
 
   /// [typeElement] Extensions for type
+  @override
   @JsonKey(name: '_type')
   Element? get typeElement;
-  @override
 
   /// [identifier] An identifier for the target resource. This is used when
   /// there is no way to reference the other resource directly, either because
@@ -1179,19 +1225,23 @@ abstract class _Reference extends Reference {
   /// instance, but it SHALL point to a business concept that would be expected
   /// to be exposed as a FHIR instance, and that instance would need to be of a
   ///  FHIR resource type allowed by the reference.
-  Identifier? get identifier;
   @override
+  Identifier? get identifier;
 
   /// [display] Plain text narrative that identifies the resource in addition
   ///  to the resource reference.
-  String? get display;
   @override
+  String? get display;
 
   /// [displayElement] Extensions for display
+  @override
   @JsonKey(name: '_display')
   Element? get displayElement;
+
+  /// Create a copy of Reference
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ReferenceImplCopyWith<_$ReferenceImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1259,8 +1309,12 @@ mixin _$FhirMeta {
   ///  resource.
   List<Coding>? get tag => throw _privateConstructorUsedError;
 
+  /// Serializes this FhirMeta to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of FhirMeta
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $FhirMetaCopyWith<FhirMeta> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1298,6 +1352,8 @@ class _$FhirMetaCopyWithImpl<$Res, $Val extends FhirMeta>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of FhirMeta
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1361,6 +1417,8 @@ class _$FhirMetaCopyWithImpl<$Res, $Val extends FhirMeta>
     ) as $Val);
   }
 
+  /// Create a copy of FhirMeta
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get versionIdElement {
@@ -1373,6 +1431,8 @@ class _$FhirMetaCopyWithImpl<$Res, $Val extends FhirMeta>
     });
   }
 
+  /// Create a copy of FhirMeta
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get lastUpdatedElement {
@@ -1385,6 +1445,8 @@ class _$FhirMetaCopyWithImpl<$Res, $Val extends FhirMeta>
     });
   }
 
+  /// Create a copy of FhirMeta
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get sourceElement {
@@ -1435,6 +1497,8 @@ class __$$FhirMetaImplCopyWithImpl<$Res>
       _$FhirMetaImpl _value, $Res Function(_$FhirMetaImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of FhirMeta
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1667,7 +1731,7 @@ class _$FhirMetaImpl extends _FhirMeta {
             const DeepCollectionEquality().equals(other._tag, _tag));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -1683,7 +1747,9 @@ class _$FhirMetaImpl extends _FhirMeta {
       const DeepCollectionEquality().hash(_security),
       const DeepCollectionEquality().hash(_tag));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of FhirMeta
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$FhirMetaImplCopyWith<_$FhirMetaImpl> get copyWith =>
@@ -1715,13 +1781,11 @@ abstract class _FhirMeta extends FhirMeta {
   factory _FhirMeta.fromJson(Map<String, dynamic> json) =
       _$FhirMetaImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -1729,62 +1793,66 @@ abstract class _FhirMeta extends FhirMeta {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [versionId] The version specific identifier, as it appears in the version
   /// portion of the URL. This value changes when the resource is created,
   ///  updated, or deleted.
-  FhirId? get versionId;
   @override
+  FhirId? get versionId;
 
   /// [versionIdElement] Extensions for versionId
+  @override
   @JsonKey(name: '_versionId')
   Element? get versionIdElement;
-  @override
 
   /// [lastUpdated] When the resource last changed - e.g. when the version
   ///  changed.
-  FhirInstant? get lastUpdated;
   @override
+  FhirInstant? get lastUpdated;
 
   /// [lastUpdatedElement] Extensions for lastUpdated
+  @override
   @JsonKey(name: '_lastUpdated')
   Element? get lastUpdatedElement;
-  @override
 
   /// [source] A uri that identifies the source system of the resource. This
   /// provides a minimal amount of [[[Provenance]]] information that can be used
   /// to track or differentiate the source of information in the resource. The
   /// source may identify another FHIR server, document, message, database,
   ///  etc.
-  FhirUri? get source;
   @override
+  FhirUri? get source;
 
   /// [sourceElement] Extensions for source
+  @override
   @JsonKey(name: '_source')
   Element? get sourceElement;
-  @override
 
   /// [profile] A list of profiles (references to [[[StructureDefinition]]]
   /// resources) that this resource claims to conform to. The URL is a reference
   ///  to [[[StructureDefinition.url]]].
-  List<FhirCanonical>? get profile;
   @override
+  List<FhirCanonical>? get profile;
 
   /// [security] Security labels applied to this resource. These tags connect
   ///  specific resources to the overall security policy and infrastructure.
-  List<Coding>? get security;
   @override
+  List<Coding>? get security;
 
   /// [tag] Tags applied to this resource. Tags are intended to be used to
   /// identify and relate resources to process and workflow, and applications
   /// are not required to consider the tags when interpreting the meaning of a
   ///  resource.
-  List<Coding>? get tag;
   @override
-  @JsonKey(ignore: true)
+  List<Coding>? get tag;
+
+  /// Create a copy of FhirMeta
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$FhirMetaImplCopyWith<_$FhirMetaImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1896,8 +1964,12 @@ mixin _$Dosage {
   ///  patient.
   Quantity? get maxDosePerLifetime => throw _privateConstructorUsedError;
 
+  /// Serializes this Dosage to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $DosageCopyWith<Dosage> get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -1953,6 +2025,8 @@ class _$DosageCopyWithImpl<$Res, $Val extends Dosage>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2066,6 +2140,8 @@ class _$DosageCopyWithImpl<$Res, $Val extends Dosage>
     ) as $Val);
   }
 
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get sequenceElement {
@@ -2078,6 +2154,8 @@ class _$DosageCopyWithImpl<$Res, $Val extends Dosage>
     });
   }
 
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get textElement {
@@ -2090,6 +2168,8 @@ class _$DosageCopyWithImpl<$Res, $Val extends Dosage>
     });
   }
 
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patientInstructionElement {
@@ -2102,6 +2182,8 @@ class _$DosageCopyWithImpl<$Res, $Val extends Dosage>
     });
   }
 
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get timing {
@@ -2114,6 +2196,8 @@ class _$DosageCopyWithImpl<$Res, $Val extends Dosage>
     });
   }
 
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get asNeededBooleanElement {
@@ -2126,6 +2210,8 @@ class _$DosageCopyWithImpl<$Res, $Val extends Dosage>
     });
   }
 
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get asNeededCodeableConcept {
@@ -2139,6 +2225,8 @@ class _$DosageCopyWithImpl<$Res, $Val extends Dosage>
     });
   }
 
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get site {
@@ -2151,6 +2239,8 @@ class _$DosageCopyWithImpl<$Res, $Val extends Dosage>
     });
   }
 
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get route {
@@ -2163,6 +2253,8 @@ class _$DosageCopyWithImpl<$Res, $Val extends Dosage>
     });
   }
 
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get method {
@@ -2175,6 +2267,8 @@ class _$DosageCopyWithImpl<$Res, $Val extends Dosage>
     });
   }
 
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioCopyWith<$Res>? get maxDosePerPeriod {
@@ -2187,6 +2281,8 @@ class _$DosageCopyWithImpl<$Res, $Val extends Dosage>
     });
   }
 
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get maxDosePerAdministration {
@@ -2199,6 +2295,8 @@ class _$DosageCopyWithImpl<$Res, $Val extends Dosage>
     });
   }
 
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get maxDosePerLifetime {
@@ -2276,6 +2374,8 @@ class __$$DosageImplCopyWithImpl<$Res>
       _$DosageImpl _value, $Res Function(_$DosageImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2651,7 +2751,7 @@ class _$DosageImpl extends _Dosage {
                 other.maxDosePerLifetime == maxDosePerLifetime));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -2678,7 +2778,9 @@ class _$DosageImpl extends _Dosage {
         maxDosePerLifetime
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$DosageImplCopyWith<_$DosageImpl> get copyWith =>
@@ -2720,13 +2822,11 @@ abstract class _Dosage extends Dosage {
 
   factory _Dosage.fromJson(Map<String, dynamic> json) = _$DosageImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -2734,9 +2834,9 @@ abstract class _Dosage extends Dosage {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -2751,95 +2851,99 @@ abstract class _Dosage extends Dosage {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [sequence] Indicates the order in which the dosage instructions should be
   ///  applied or interpreted.
-  FhirInteger? get sequence;
   @override
+  FhirInteger? get sequence;
 
   /// [sequenceElement] Extensions for sequence
+  @override
   @JsonKey(name: '_sequence')
   Element? get sequenceElement;
-  @override
 
   /// [text] Free text dosage instructions e.g. SIG.
-  String? get text;
   @override
+  String? get text;
 
   /// [textElement] Extensions for text
+  @override
   @JsonKey(name: '_text')
   Element? get textElement;
-  @override
 
   /// [additionalInstruction] Supplemental instructions to the patient on how
   /// to take the medication  (e.g. "with meals" or"take half to one hour before
   /// food") or warnings for the patient about the medication (e.g. "may cause
   ///  drowsiness" or "avoid exposure of skin to direct sunlight or sunlamps").
-  List<CodeableConcept>? get additionalInstruction;
   @override
+  List<CodeableConcept>? get additionalInstruction;
 
   /// [patientInstruction] Instructions in terms that are understood by the
   ///  patient or consumer.
-  String? get patientInstruction;
   @override
+  String? get patientInstruction;
 
   /// [patientInstructionElement] Extensions for patientInstruction
+  @override
   @JsonKey(name: '_patientInstruction')
   Element? get patientInstructionElement;
-  @override
 
   /// [timing] When medication should be administered.
-  Timing? get timing;
   @override
+  Timing? get timing;
 
   /// [asNeededBoolean] Indicates whether the Medication is only taken when
   /// needed within a specific dosing schedule (Boolean option), or it indicates
   ///  the precondition for taking the Medication (CodeableConcept).
-  FhirBoolean? get asNeededBoolean;
   @override
+  FhirBoolean? get asNeededBoolean;
 
   /// [asNeededBooleanElement] Extensions for asNeededBoolean
+  @override
   @JsonKey(name: '_asNeededBoolean')
   Element? get asNeededBooleanElement;
-  @override
 
   /// [asNeededCodeableConcept] Indicates whether the Medication is only taken
   /// when needed within a specific dosing schedule (Boolean option), or it
   ///  indicates the precondition for taking the Medication (CodeableConcept).
-  CodeableConcept? get asNeededCodeableConcept;
   @override
+  CodeableConcept? get asNeededCodeableConcept;
 
   /// [site] Body site to administer to.
-  CodeableConcept? get site;
   @override
+  CodeableConcept? get site;
 
   /// [route] How drug should enter body.
-  CodeableConcept? get route;
   @override
+  CodeableConcept? get route;
 
   /// [method] Technique for administering medication.
-  CodeableConcept? get method;
   @override
+  CodeableConcept? get method;
 
   /// [doseAndRate] The amount of medication administered.
-  List<DosageDoseAndRate>? get doseAndRate;
   @override
+  List<DosageDoseAndRate>? get doseAndRate;
 
   /// [maxDosePerPeriod] Upper limit on medication per unit of time.
-  Ratio? get maxDosePerPeriod;
   @override
+  Ratio? get maxDosePerPeriod;
 
   /// [maxDosePerAdministration] Upper limit on medication per administration.
-  Quantity? get maxDosePerAdministration;
   @override
+  Quantity? get maxDosePerAdministration;
 
   /// [maxDosePerLifetime] Upper limit on medication per lifetime of the
   ///  patient.
-  Quantity? get maxDosePerLifetime;
   @override
-  @JsonKey(ignore: true)
+  Quantity? get maxDosePerLifetime;
+
+  /// Create a copy of Dosage
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$DosageImplCopyWith<_$DosageImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2899,8 +3003,12 @@ mixin _$DosageDoseAndRate {
   /// [rateQuantity] Amount of medication per unit of time.
   Quantity? get rateQuantity => throw _privateConstructorUsedError;
 
+  /// Serializes this DosageDoseAndRate to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of DosageDoseAndRate
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $DosageDoseAndRateCopyWith<DosageDoseAndRate> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -2940,6 +3048,8 @@ class _$DosageDoseAndRateCopyWithImpl<$Res, $Val extends DosageDoseAndRate>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of DosageDoseAndRate
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2993,6 +3103,8 @@ class _$DosageDoseAndRateCopyWithImpl<$Res, $Val extends DosageDoseAndRate>
     ) as $Val);
   }
 
+  /// Create a copy of DosageDoseAndRate
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -3005,6 +3117,8 @@ class _$DosageDoseAndRateCopyWithImpl<$Res, $Val extends DosageDoseAndRate>
     });
   }
 
+  /// Create a copy of DosageDoseAndRate
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get doseRange {
@@ -3017,6 +3131,8 @@ class _$DosageDoseAndRateCopyWithImpl<$Res, $Val extends DosageDoseAndRate>
     });
   }
 
+  /// Create a copy of DosageDoseAndRate
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get doseQuantity {
@@ -3029,6 +3145,8 @@ class _$DosageDoseAndRateCopyWithImpl<$Res, $Val extends DosageDoseAndRate>
     });
   }
 
+  /// Create a copy of DosageDoseAndRate
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioCopyWith<$Res>? get rateRatio {
@@ -3041,6 +3159,8 @@ class _$DosageDoseAndRateCopyWithImpl<$Res, $Val extends DosageDoseAndRate>
     });
   }
 
+  /// Create a copy of DosageDoseAndRate
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get rateRange {
@@ -3053,6 +3173,8 @@ class _$DosageDoseAndRateCopyWithImpl<$Res, $Val extends DosageDoseAndRate>
     });
   }
 
+  /// Create a copy of DosageDoseAndRate
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get rateQuantity {
@@ -3107,6 +3229,8 @@ class __$$DosageDoseAndRateImplCopyWithImpl<$Res>
       $Res Function(_$DosageDoseAndRateImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of DosageDoseAndRate
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -3302,7 +3426,7 @@ class _$DosageDoseAndRateImpl extends _DosageDoseAndRate {
                 other.rateQuantity == rateQuantity));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -3316,7 +3440,9 @@ class _$DosageDoseAndRateImpl extends _DosageDoseAndRate {
       rateRange,
       rateQuantity);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of DosageDoseAndRate
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$DosageDoseAndRateImplCopyWith<_$DosageDoseAndRateImpl> get copyWith =>
@@ -3347,13 +3473,11 @@ abstract class _DosageDoseAndRate extends DosageDoseAndRate {
   factory _DosageDoseAndRate.fromJson(Map<String, dynamic> json) =
       _$DosageDoseAndRateImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -3361,9 +3485,9 @@ abstract class _DosageDoseAndRate extends DosageDoseAndRate {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -3378,34 +3502,38 @@ abstract class _DosageDoseAndRate extends DosageDoseAndRate {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [type] The kind of dose or rate specified, for example, ordered or
   ///  calculated.
-  CodeableConcept? get type;
   @override
+  CodeableConcept? get type;
 
   /// [doseRange] Amount of medication per dose.
-  Range? get doseRange;
   @override
+  Range? get doseRange;
 
   /// [doseQuantity] Amount of medication per dose.
-  Quantity? get doseQuantity;
   @override
+  Quantity? get doseQuantity;
 
   /// [rateRatio] Amount of medication per unit of time.
-  Ratio? get rateRatio;
   @override
+  Ratio? get rateRatio;
 
   /// [rateRange] Amount of medication per unit of time.
-  Range? get rateRange;
   @override
+  Range? get rateRange;
 
   /// [rateQuantity] Amount of medication per unit of time.
-  Quantity? get rateQuantity;
   @override
-  @JsonKey(ignore: true)
+  Quantity? get rateQuantity;
+
+  /// Create a copy of DosageDoseAndRate
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$DosageDoseAndRateImplCopyWith<_$DosageDoseAndRateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -5488,8 +5616,12 @@ mixin _$ElementDefinition {
   List<ElementDefinitionMapping>? get mapping =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this ElementDefinition to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ElementDefinitionCopyWith<ElementDefinition> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -6019,6 +6151,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -7514,6 +7648,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     ) as $Val);
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get pathElement {
@@ -7526,6 +7662,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get sliceNameElement {
@@ -7538,6 +7676,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get sliceIsConstrainingElement {
@@ -7550,6 +7690,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get labelElement {
@@ -7562,6 +7704,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementDefinitionSlicingCopyWith<$Res>? get slicing {
@@ -7574,6 +7718,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get shortElement {
@@ -7586,6 +7732,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get definitionElement {
@@ -7598,6 +7746,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get commentElement {
@@ -7610,6 +7760,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get requirementsElement {
@@ -7622,6 +7774,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get minElement {
@@ -7634,6 +7788,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get maxElement {
@@ -7646,6 +7802,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementDefinitionBaseCopyWith<$Res>? get base {
@@ -7658,6 +7816,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get contentReferenceElement {
@@ -7670,6 +7830,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueBase64BinaryElement {
@@ -7684,6 +7846,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueBooleanElement {
@@ -7696,6 +7860,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueCanonicalElement {
@@ -7710,6 +7876,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueCodeElement {
@@ -7722,6 +7890,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueDateElement {
@@ -7734,6 +7904,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueDateTimeElement {
@@ -7746,6 +7918,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueDecimalElement {
@@ -7758,6 +7932,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueIdElement {
@@ -7770,6 +7946,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueInstantElement {
@@ -7782,6 +7960,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueIntegerElement {
@@ -7794,6 +7974,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueMarkdownElement {
@@ -7806,6 +7988,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueOidElement {
@@ -7818,6 +8002,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValuePositiveIntElement {
@@ -7832,6 +8018,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueStringElement {
@@ -7844,6 +8032,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueTimeElement {
@@ -7856,6 +8046,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueUnsignedIntElement {
@@ -7870,6 +8062,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueUriElement {
@@ -7882,6 +8076,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueUrlElement {
@@ -7894,6 +8090,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get defaultValueUuidElement {
@@ -7906,6 +8104,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AddressCopyWith<$Res>? get defaultValueAddress {
@@ -7918,6 +8118,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AgeCopyWith<$Res>? get defaultValueAge {
@@ -7930,6 +8132,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AnnotationCopyWith<$Res>? get defaultValueAnnotation {
@@ -7942,6 +8146,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AttachmentCopyWith<$Res>? get defaultValueAttachment {
@@ -7954,6 +8160,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get defaultValueCodeableConcept {
@@ -7967,6 +8175,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableReferenceCopyWith<$Res>? get defaultValueCodeableReference {
@@ -7981,6 +8191,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodingCopyWith<$Res>? get defaultValueCoding {
@@ -7993,6 +8205,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContactPointCopyWith<$Res>? get defaultValueContactPoint {
@@ -8006,6 +8220,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CountCopyWith<$Res>? get defaultValueCount {
@@ -8018,6 +8234,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DistanceCopyWith<$Res>? get defaultValueDistance {
@@ -8030,6 +8248,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirDurationCopyWith<$Res>? get defaultValueDuration {
@@ -8042,6 +8262,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $HumanNameCopyWith<$Res>? get defaultValueHumanName {
@@ -8054,6 +8276,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get defaultValueIdentifier {
@@ -8066,6 +8290,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $MoneyCopyWith<$Res>? get defaultValueMoney {
@@ -8078,6 +8304,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get defaultValuePeriod {
@@ -8090,6 +8318,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get defaultValueQuantity {
@@ -8102,6 +8332,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get defaultValueRange {
@@ -8114,6 +8346,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioCopyWith<$Res>? get defaultValueRatio {
@@ -8126,6 +8360,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioRangeCopyWith<$Res>? get defaultValueRatioRange {
@@ -8138,6 +8374,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get defaultValueReference {
@@ -8150,6 +8388,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SampledDataCopyWith<$Res>? get defaultValueSampledData {
@@ -8162,6 +8402,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SignatureCopyWith<$Res>? get defaultValueSignature {
@@ -8174,6 +8416,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get defaultValueTiming {
@@ -8186,6 +8430,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContactDetailCopyWith<$Res>? get defaultValueContactDetail {
@@ -8199,6 +8445,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContributorCopyWith<$Res>? get defaultValueContributor {
@@ -8211,6 +8459,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DataRequirementCopyWith<$Res>? get defaultValueDataRequirement {
@@ -8224,6 +8474,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirExpressionCopyWith<$Res>? get defaultValueExpression {
@@ -8237,6 +8489,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ParameterDefinitionCopyWith<$Res>? get defaultValueParameterDefinition {
@@ -8251,6 +8505,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RelatedArtifactCopyWith<$Res>? get defaultValueRelatedArtifact {
@@ -8264,6 +8520,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TriggerDefinitionCopyWith<$Res>? get defaultValueTriggerDefinition {
@@ -8278,6 +8536,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $UsageContextCopyWith<$Res>? get defaultValueUsageContext {
@@ -8291,6 +8551,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DosageCopyWith<$Res>? get defaultValueDosage {
@@ -8303,6 +8565,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get meaningWhenMissingElement {
@@ -8315,6 +8579,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get orderMeaningElement {
@@ -8327,6 +8593,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedBase64BinaryElement {
@@ -8339,6 +8607,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedBooleanElement {
@@ -8351,6 +8621,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedCanonicalElement {
@@ -8363,6 +8635,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedCodeElement {
@@ -8375,6 +8649,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedDateElement {
@@ -8387,6 +8663,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedDateTimeElement {
@@ -8399,6 +8677,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedDecimalElement {
@@ -8411,6 +8691,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedIdElement {
@@ -8423,6 +8705,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedInstantElement {
@@ -8435,6 +8719,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedIntegerElement {
@@ -8447,6 +8733,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedMarkdownElement {
@@ -8459,6 +8747,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedOidElement {
@@ -8471,6 +8761,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedPositiveIntElement {
@@ -8483,6 +8775,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedStringElement {
@@ -8495,6 +8789,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedTimeElement {
@@ -8507,6 +8803,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedUnsignedIntElement {
@@ -8519,6 +8817,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedUriElement {
@@ -8531,6 +8831,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedUrlElement {
@@ -8543,6 +8845,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get fixedUuidElement {
@@ -8555,6 +8859,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AddressCopyWith<$Res>? get fixedAddress {
@@ -8567,6 +8873,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AgeCopyWith<$Res>? get fixedAge {
@@ -8579,6 +8887,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AnnotationCopyWith<$Res>? get fixedAnnotation {
@@ -8591,6 +8901,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AttachmentCopyWith<$Res>? get fixedAttachment {
@@ -8603,6 +8915,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get fixedCodeableConcept {
@@ -8616,6 +8930,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableReferenceCopyWith<$Res>? get fixedCodeableReference {
@@ -8629,6 +8945,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodingCopyWith<$Res>? get fixedCoding {
@@ -8641,6 +8959,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContactPointCopyWith<$Res>? get fixedContactPoint {
@@ -8653,6 +8973,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CountCopyWith<$Res>? get fixedCount {
@@ -8665,6 +8987,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DistanceCopyWith<$Res>? get fixedDistance {
@@ -8677,6 +9001,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirDurationCopyWith<$Res>? get fixedDuration {
@@ -8689,6 +9015,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $HumanNameCopyWith<$Res>? get fixedHumanName {
@@ -8701,6 +9029,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get fixedIdentifier {
@@ -8713,6 +9043,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $MoneyCopyWith<$Res>? get fixedMoney {
@@ -8725,6 +9057,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get fixedPeriod {
@@ -8737,6 +9071,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get fixedQuantity {
@@ -8749,6 +9085,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get fixedRange {
@@ -8761,6 +9099,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioCopyWith<$Res>? get fixedRatio {
@@ -8773,6 +9113,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioRangeCopyWith<$Res>? get fixedRatioRange {
@@ -8785,6 +9127,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get fixedReference {
@@ -8797,6 +9141,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SampledDataCopyWith<$Res>? get fixedSampledData {
@@ -8809,6 +9155,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SignatureCopyWith<$Res>? get fixedSignature {
@@ -8821,6 +9169,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get fixedTiming {
@@ -8833,6 +9183,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContactDetailCopyWith<$Res>? get fixedContactDetail {
@@ -8845,6 +9197,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContributorCopyWith<$Res>? get fixedContributor {
@@ -8857,6 +9211,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DataRequirementCopyWith<$Res>? get fixedDataRequirement {
@@ -8870,6 +9226,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirExpressionCopyWith<$Res>? get fixedExpression {
@@ -8882,6 +9240,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ParameterDefinitionCopyWith<$Res>? get fixedParameterDefinition {
@@ -8895,6 +9255,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RelatedArtifactCopyWith<$Res>? get fixedRelatedArtifact {
@@ -8908,6 +9270,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TriggerDefinitionCopyWith<$Res>? get fixedTriggerDefinition {
@@ -8921,6 +9285,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $UsageContextCopyWith<$Res>? get fixedUsageContext {
@@ -8933,6 +9299,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DosageCopyWith<$Res>? get fixedDosage {
@@ -8945,6 +9313,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternBase64BinaryElement {
@@ -8957,6 +9327,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternBooleanElement {
@@ -8969,6 +9341,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternCanonicalElement {
@@ -8981,6 +9355,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternCodeElement {
@@ -8993,6 +9369,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternDateElement {
@@ -9005,6 +9383,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternDateTimeElement {
@@ -9017,6 +9397,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternDecimalElement {
@@ -9029,6 +9411,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternIdElement {
@@ -9041,6 +9425,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternInstantElement {
@@ -9053,6 +9439,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternIntegerElement {
@@ -9065,6 +9453,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternMarkdownElement {
@@ -9077,6 +9467,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternOidElement {
@@ -9089,6 +9481,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternPositiveIntElement {
@@ -9101,6 +9495,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternStringElement {
@@ -9113,6 +9509,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternTimeElement {
@@ -9125,6 +9523,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternUnsignedIntElement {
@@ -9137,6 +9537,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternUriElement {
@@ -9149,6 +9551,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternUrlElement {
@@ -9161,6 +9565,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get patternUuidElement {
@@ -9173,6 +9579,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AddressCopyWith<$Res>? get patternAddress {
@@ -9185,6 +9593,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AgeCopyWith<$Res>? get patternAge {
@@ -9197,6 +9607,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AnnotationCopyWith<$Res>? get patternAnnotation {
@@ -9209,6 +9621,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AttachmentCopyWith<$Res>? get patternAttachment {
@@ -9221,6 +9635,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get patternCodeableConcept {
@@ -9234,6 +9650,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableReferenceCopyWith<$Res>? get patternCodeableReference {
@@ -9247,6 +9665,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodingCopyWith<$Res>? get patternCoding {
@@ -9259,6 +9679,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContactPointCopyWith<$Res>? get patternContactPoint {
@@ -9271,6 +9693,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CountCopyWith<$Res>? get patternCount {
@@ -9283,6 +9707,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DistanceCopyWith<$Res>? get patternDistance {
@@ -9295,6 +9721,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirDurationCopyWith<$Res>? get patternDuration {
@@ -9307,6 +9735,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $HumanNameCopyWith<$Res>? get patternHumanName {
@@ -9319,6 +9749,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get patternIdentifier {
@@ -9331,6 +9763,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $MoneyCopyWith<$Res>? get patternMoney {
@@ -9343,6 +9777,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get patternPeriod {
@@ -9355,6 +9791,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get patternQuantity {
@@ -9367,6 +9805,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get patternRange {
@@ -9379,6 +9819,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioCopyWith<$Res>? get patternRatio {
@@ -9391,6 +9833,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioRangeCopyWith<$Res>? get patternRatioRange {
@@ -9403,6 +9847,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get patternReference {
@@ -9415,6 +9861,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SampledDataCopyWith<$Res>? get patternSampledData {
@@ -9427,6 +9875,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SignatureCopyWith<$Res>? get patternSignature {
@@ -9439,6 +9889,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get patternTiming {
@@ -9451,6 +9903,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContactDetailCopyWith<$Res>? get patternContactDetail {
@@ -9463,6 +9917,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContributorCopyWith<$Res>? get patternContributor {
@@ -9475,6 +9931,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DataRequirementCopyWith<$Res>? get patternDataRequirement {
@@ -9488,6 +9946,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirExpressionCopyWith<$Res>? get patternExpression {
@@ -9500,6 +9960,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ParameterDefinitionCopyWith<$Res>? get patternParameterDefinition {
@@ -9513,6 +9975,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RelatedArtifactCopyWith<$Res>? get patternRelatedArtifact {
@@ -9526,6 +9990,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TriggerDefinitionCopyWith<$Res>? get patternTriggerDefinition {
@@ -9539,6 +10005,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $UsageContextCopyWith<$Res>? get patternUsageContext {
@@ -9551,6 +10019,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DosageCopyWith<$Res>? get patternDosage {
@@ -9563,6 +10033,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get minValueDateElement {
@@ -9575,6 +10047,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get minValueDateTimeElement {
@@ -9587,6 +10061,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get minValueInstantElement {
@@ -9599,6 +10075,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get minValueTimeElement {
@@ -9611,6 +10089,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get minValueDecimalElement {
@@ -9623,6 +10103,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get minValueIntegerElement {
@@ -9635,6 +10117,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get minValuePositiveIntElement {
@@ -9647,6 +10131,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get minValueUnsignedIntElement {
@@ -9659,6 +10145,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get minValueQuantity {
@@ -9671,6 +10159,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get maxValueDateElement {
@@ -9683,6 +10173,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get maxValueDateTimeElement {
@@ -9695,6 +10187,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get maxValueInstantElement {
@@ -9707,6 +10201,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get maxValueTimeElement {
@@ -9719,6 +10215,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get maxValueDecimalElement {
@@ -9731,6 +10229,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get maxValueIntegerElement {
@@ -9743,6 +10243,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get maxValuePositiveIntElement {
@@ -9755,6 +10257,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get maxValueUnsignedIntElement {
@@ -9767,6 +10271,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get maxValueQuantity {
@@ -9779,6 +10285,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get maxLengthElement {
@@ -9791,6 +10299,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get mustSupportElement {
@@ -9803,6 +10313,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get isModifierElement {
@@ -9815,6 +10327,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get isModifierReasonElement {
@@ -9827,6 +10341,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get isSummaryElement {
@@ -9839,6 +10355,8 @@ class _$ElementDefinitionCopyWithImpl<$Res, $Val extends ElementDefinition>
     });
   }
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementDefinitionBindingCopyWith<$Res>? get binding {
@@ -10569,6 +11087,8 @@ class __$$ElementDefinitionImplCopyWithImpl<$Res>
       $Res Function(_$ElementDefinitionImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -15201,7 +15721,7 @@ class _$ElementDefinitionImpl extends _ElementDefinition {
             const DeepCollectionEquality().equals(other._mapping, _mapping));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -15504,7 +16024,9 @@ class _$ElementDefinitionImpl extends _ElementDefinition {
         const DeepCollectionEquality().hash(_mapping)
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ElementDefinitionImplCopyWith<_$ElementDefinitionImpl> get copyWith =>
@@ -15856,13 +16378,11 @@ abstract class _ElementDefinition extends ElementDefinition {
   factory _ElementDefinition.fromJson(Map<String, dynamic> json) =
       _$ElementDefinitionImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -15870,9 +16390,9 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -15887,70 +16407,70 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [path] The path identifies the element and is expressed as a
   /// "."-separated list of ancestor elements, beginning with the name of the
   ///  resource or extension.
-  String? get path;
   @override
+  String? get path;
 
   /// [pathElement] Extensions for path
+  @override
   @JsonKey(name: '_path')
   Element? get pathElement;
-  @override
 
   /// [representation] Codes that define how this element is represented in
   ///  instances, when the deviation varies from the normal case.
-  List<ElementDefinitionRepresentation>? get representation;
   @override
+  List<ElementDefinitionRepresentation>? get representation;
 
   /// [representationElement] Extensions for representation
+  @override
   @JsonKey(name: '_representation')
   List<Element?>? get representationElement;
-  @override
 
   /// [sliceName] The name of this element definition slice, when slicing is
   /// working. The name must be a token with no dots or spaces. This is a unique
   /// name referring to a specific set of constraints applied to this element,
   ///  used to provide a name to different slices of the same element.
-  String? get sliceName;
   @override
+  String? get sliceName;
 
   /// [sliceNameElement] Extensions for sliceName
+  @override
   @JsonKey(name: '_sliceName')
   Element? get sliceNameElement;
-  @override
 
   /// [sliceIsConstraining] If true, indicates that this slice definition is
   /// constraining a slice definition with the same name in an inherited
   /// profile. If false, the slice is not overriding any slice in an inherited
   /// profile. If missing, the slice might or might not be overriding a slice in
   ///  an inherited profile, depending on the sliceName.
-  FhirBoolean? get sliceIsConstraining;
   @override
+  FhirBoolean? get sliceIsConstraining;
 
   /// [sliceIsConstrainingElement] Extensions for sliceIsConstraining
+  @override
   @JsonKey(name: '_sliceIsConstraining')
   Element? get sliceIsConstrainingElement;
-  @override
 
   /// [label] A single preferred label which is the text to display beside the
   /// element indicating its meaning or to use to prompt for the element in a
   ///  user display or form.
-  String? get label;
   @override
+  String? get label;
 
   /// [labelElement] Extensions for label
+  @override
   @JsonKey(name: '_label')
   Element? get labelElement;
-  @override
 
   /// [code] A code that has the same meaning as the element in a particular
   ///  terminology.
-  List<Coding>? get code;
   @override
+  List<Coding>? get code;
 
   /// [slicing] Indicates that the element is sliced into a set of alternative
   /// definitions (i.e. in a structure definition, there are multiple different
@@ -15959,18 +16479,18 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// resource with a choice of types. The set of slices is any elements that
   /// come after this in the element sequence that have the same path, until a
   ///  shorter path occurs (the shorter path terminates the set).
-  ElementDefinitionSlicing? get slicing;
   @override
+  ElementDefinitionSlicing? get slicing;
 
   /// [short] A concise description of what this element means (e.g. for use in
   ///  autogenerated summaries).
-  String? get short;
   @override
+  String? get short;
 
   /// [shortElement] Extensions for short
+  @override
   @JsonKey(name: '_short')
   Element? get shortElement;
-  @override
 
   /// [definition] Provides a complete explanation of the meaning of the data
   /// element for human readability.  For the case of elements derived from
@@ -15978,67 +16498,67 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// with the base definition, but convey the meaning of the element in the
   /// particular context of use of the resource. (Note: The text you are reading
   ///  is specified in ElementDefinition.definition).
-  FhirMarkdown? get definition;
   @override
+  FhirMarkdown? get definition;
 
   /// [definitionElement] Extensions for definition
+  @override
   @JsonKey(name: '_definition')
   Element? get definitionElement;
-  @override
 
   /// [comment] Explanatory notes and implementation guidance about the data
   /// element, including notes about how to use the data properly, exceptions to
   /// proper use, etc. (Note: The text you are reading is specified in
   ///  ElementDefinition.comment).
-  FhirMarkdown? get comment;
   @override
+  FhirMarkdown? get comment;
 
   /// [commentElement] Extensions for comment
+  @override
   @JsonKey(name: '_comment')
   Element? get commentElement;
-  @override
 
   /// [requirements] This element is for traceability of why the element was
   /// created and why the constraints exist as they do. This may be used to
   /// point to source materials or specifications that drove the structure of
   ///  this element.
-  FhirMarkdown? get requirements;
   @override
+  FhirMarkdown? get requirements;
 
   /// [requirementsElement] Extensions for requirements
+  @override
   @JsonKey(name: '_requirements')
   Element? get requirementsElement;
-  @override
 
   /// [alias] Identifies additional names by which this element might also be
   ///  known.
-  List<String>? get alias;
   @override
+  List<String>? get alias;
 
   /// [aliasElement] Extensions for alias
+  @override
   @JsonKey(name: '_alias')
   List<Element?>? get aliasElement;
-  @override
 
   /// [min] The minimum number of times this element SHALL appear in the
   ///  instance.
-  FhirUnsignedInt? get min;
   @override
+  FhirUnsignedInt? get min;
 
   /// [minElement] Extensions for min
+  @override
   @JsonKey(name: '_min')
   Element? get minElement;
-  @override
 
   /// [max] The maximum number of times this element is permitted to appear in
   ///  the instance.
-  String? get max;
   @override
+  String? get max;
 
   /// [maxElement] Extensions for max
+  @override
   @JsonKey(name: '_max')
   Element? get maxElement;
-  @override
 
   /// [base] Information about the base definition of the element, provided to
   /// make it unnecessary for tools to trace the deviation of the element
@@ -16048,880 +16568,880 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// information in provided in the element definition may be different to the
   /// base definition. On the original definition of the element, it will be
   ///  same.
-  ElementDefinitionBase? get base;
   @override
+  ElementDefinitionBase? get base;
 
   /// [contentReference] Identifies an element defined elsewhere in the
   /// definition whose content rules should be applied to the current element.
   /// ContentReferences bring across all the rules that are in the
   /// ElementDefinition for the element, including definitions, cardinality
   ///  constraints, bindings, invariants etc.
-  FhirUri? get contentReference;
   @override
+  FhirUri? get contentReference;
 
   /// [contentReferenceElement] Extensions for contentReference
+  @override
   @JsonKey(name: '_contentReference')
   Element? get contentReferenceElement;
-  @override
 
   /// [type] The data type or resource that the value of this element is
   ///  permitted to be.
-  List<ElementDefinitionType>? get type;
   @override
+  List<ElementDefinitionType>? get type;
 
   /// [defaultValueBase64Binary] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
+  @override
   FhirBase64Binary? get defaultValueBase64Binary;
   @override
   @JsonKey(name: '_defaultValueBase64Binary')
   Element? get defaultValueBase64BinaryElement;
-  @override
 
   /// [defaultValueBoolean] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  FhirBoolean? get defaultValueBoolean;
   @override
+  FhirBoolean? get defaultValueBoolean;
 
   /// [defaultValueBooleanElement] Extensions for defaultValueBoolean
+  @override
   @JsonKey(name: '_defaultValueBoolean')
   Element? get defaultValueBooleanElement;
-  @override
 
   /// [defaultValueCanonical] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
+  @override
   FhirCanonical? get defaultValueCanonical;
   @override
   @JsonKey(name: '_defaultValueCanonical')
   Element? get defaultValueCanonicalElement;
-  @override
 
   /// [defaultValueCode] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  FhirCode? get defaultValueCode;
   @override
+  FhirCode? get defaultValueCode;
 
   /// [defaultValueCodeElement] Extensions for defaultValueCode
+  @override
   @JsonKey(name: '_defaultValueCode')
   Element? get defaultValueCodeElement;
-  @override
 
   /// [defaultValueDate] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  FhirDate? get defaultValueDate;
   @override
+  FhirDate? get defaultValueDate;
 
   /// [defaultValueDateElement] Extensions for defaultValueDate
+  @override
   @JsonKey(name: '_defaultValueDate')
   Element? get defaultValueDateElement;
-  @override
 
   /// [defaultValueDateTime] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
+  @override
   FhirDateTime? get defaultValueDateTime;
   @override
   @JsonKey(name: '_defaultValueDateTime')
   Element? get defaultValueDateTimeElement;
-  @override
 
   /// [defaultValueDecimal] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  FhirDecimal? get defaultValueDecimal;
   @override
+  FhirDecimal? get defaultValueDecimal;
 
   /// [defaultValueDecimalElement] Extensions for defaultValueDecimal
+  @override
   @JsonKey(name: '_defaultValueDecimal')
   Element? get defaultValueDecimalElement;
-  @override
 
   /// [defaultValueId] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  FhirId? get defaultValueId;
   @override
+  FhirId? get defaultValueId;
 
   /// [defaultValueIdElement] Extensions for defaultValueId
+  @override
   @JsonKey(name: '_defaultValueId')
   Element? get defaultValueIdElement;
-  @override
 
   /// [defaultValueInstant] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  FhirInstant? get defaultValueInstant;
   @override
+  FhirInstant? get defaultValueInstant;
 
   /// [defaultValueInstantElement] Extensions for defaultValueInstant
+  @override
   @JsonKey(name: '_defaultValueInstant')
   Element? get defaultValueInstantElement;
-  @override
 
   /// [defaultValueInteger] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  FhirInteger? get defaultValueInteger;
   @override
+  FhirInteger? get defaultValueInteger;
 
   /// [defaultValueIntegerElement] Extensions for defaultValueInteger
+  @override
   @JsonKey(name: '_defaultValueInteger')
   Element? get defaultValueIntegerElement;
-  @override
 
   /// [defaultValueMarkdown] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
+  @override
   FhirMarkdown? get defaultValueMarkdown;
   @override
   @JsonKey(name: '_defaultValueMarkdown')
   Element? get defaultValueMarkdownElement;
-  @override
 
   /// [defaultValueOid] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  FhirOid? get defaultValueOid;
   @override
+  FhirOid? get defaultValueOid;
 
   /// [defaultValueOidElement] Extensions for defaultValueOid
+  @override
   @JsonKey(name: '_defaultValueOid')
   Element? get defaultValueOidElement;
-  @override
 
   /// [defaultValuePositiveInt] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
+  @override
   FhirPositiveInt? get defaultValuePositiveInt;
   @override
   @JsonKey(name: '_defaultValuePositiveInt')
   Element? get defaultValuePositiveIntElement;
-  @override
 
   /// [defaultValueString] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  String? get defaultValueString;
   @override
+  String? get defaultValueString;
 
   /// [defaultValueStringElement] Extensions for defaultValueString
+  @override
   @JsonKey(name: '_defaultValueString')
   Element? get defaultValueStringElement;
-  @override
 
   /// [defaultValueTime] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  FhirTime? get defaultValueTime;
   @override
+  FhirTime? get defaultValueTime;
 
   /// [defaultValueTimeElement] Extensions for defaultValueTime
+  @override
   @JsonKey(name: '_defaultValueTime')
   Element? get defaultValueTimeElement;
-  @override
 
   /// [defaultValueUnsignedInt] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
+  @override
   FhirUnsignedInt? get defaultValueUnsignedInt;
   @override
   @JsonKey(name: '_defaultValueUnsignedInt')
   Element? get defaultValueUnsignedIntElement;
-  @override
 
   /// [defaultValueUri] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  FhirUri? get defaultValueUri;
   @override
+  FhirUri? get defaultValueUri;
 
   /// [defaultValueUriElement] Extensions for defaultValueUri
+  @override
   @JsonKey(name: '_defaultValueUri')
   Element? get defaultValueUriElement;
-  @override
 
   /// [defaultValueUrl] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  FhirUrl? get defaultValueUrl;
   @override
+  FhirUrl? get defaultValueUrl;
 
   /// [defaultValueUrlElement] Extensions for defaultValueUrl
+  @override
   @JsonKey(name: '_defaultValueUrl')
   Element? get defaultValueUrlElement;
-  @override
 
   /// [defaultValueUuid] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  FhirUuid? get defaultValueUuid;
   @override
+  FhirUuid? get defaultValueUuid;
 
   /// [defaultValueUuidElement] Extensions for defaultValueUuid
+  @override
   @JsonKey(name: '_defaultValueUuid')
   Element? get defaultValueUuidElement;
-  @override
 
   /// [defaultValueAddress] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  Address? get defaultValueAddress;
   @override
+  Address? get defaultValueAddress;
 
   /// [defaultValueAge] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  Age? get defaultValueAge;
   @override
+  Age? get defaultValueAge;
 
   /// [defaultValueAnnotation] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  Annotation? get defaultValueAnnotation;
   @override
+  Annotation? get defaultValueAnnotation;
 
   /// [defaultValueAttachment] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  Attachment? get defaultValueAttachment;
   @override
+  Attachment? get defaultValueAttachment;
 
   /// [defaultValueCodeableConcept] The value that should be used if there is
   /// no value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
+  @override
   CodeableConcept? get defaultValueCodeableConcept;
   @override
   CodeableReference? get defaultValueCodeableReference;
-  @override
 
   /// [defaultValueCoding] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  Coding? get defaultValueCoding;
   @override
+  Coding? get defaultValueCoding;
 
   /// [defaultValueContactPoint] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  ContactPoint? get defaultValueContactPoint;
   @override
+  ContactPoint? get defaultValueContactPoint;
 
   /// [defaultValueCount] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  Count? get defaultValueCount;
   @override
+  Count? get defaultValueCount;
 
   /// [defaultValueDistance] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  Distance? get defaultValueDistance;
   @override
+  Distance? get defaultValueDistance;
 
   /// [defaultValueDuration] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  FhirDuration? get defaultValueDuration;
   @override
+  FhirDuration? get defaultValueDuration;
 
   /// [defaultValueHumanName] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  HumanName? get defaultValueHumanName;
   @override
+  HumanName? get defaultValueHumanName;
 
   /// [defaultValueIdentifier] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  Identifier? get defaultValueIdentifier;
   @override
+  Identifier? get defaultValueIdentifier;
 
   /// [defaultValueMoney] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  Money? get defaultValueMoney;
   @override
+  Money? get defaultValueMoney;
 
   /// [defaultValuePeriod] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  Period? get defaultValuePeriod;
   @override
+  Period? get defaultValuePeriod;
 
   /// [defaultValueQuantity] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  Quantity? get defaultValueQuantity;
   @override
+  Quantity? get defaultValueQuantity;
 
   /// [defaultValueRange] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  Range? get defaultValueRange;
   @override
+  Range? get defaultValueRange;
 
   /// [defaultValueRatio] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
+  @override
   Ratio? get defaultValueRatio;
   @override
   RatioRange? get defaultValueRatioRange;
-  @override
 
   /// [defaultValueReference] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  Reference? get defaultValueReference;
   @override
+  Reference? get defaultValueReference;
 
   /// [defaultValueSampledData] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  SampledData? get defaultValueSampledData;
   @override
+  SampledData? get defaultValueSampledData;
 
   /// [defaultValueSignature] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  Signature? get defaultValueSignature;
   @override
+  Signature? get defaultValueSignature;
 
   /// [defaultValueTiming] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  Timing? get defaultValueTiming;
   @override
+  Timing? get defaultValueTiming;
 
   /// [defaultValueContactDetail] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  ContactDetail? get defaultValueContactDetail;
   @override
+  ContactDetail? get defaultValueContactDetail;
 
   /// [defaultValueContributor] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  Contributor? get defaultValueContributor;
   @override
+  Contributor? get defaultValueContributor;
 
   /// [defaultValueDataRequirement] The value that should be used if there is
   /// no value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  DataRequirement? get defaultValueDataRequirement;
   @override
+  DataRequirement? get defaultValueDataRequirement;
 
   /// [defaultValueExpression] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  FhirExpression? get defaultValueExpression;
   @override
+  FhirExpression? get defaultValueExpression;
 
   /// [defaultValueParameterDefinition] The value that should be used if there
   /// is no value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  ParameterDefinition? get defaultValueParameterDefinition;
   @override
+  ParameterDefinition? get defaultValueParameterDefinition;
 
   /// [defaultValueRelatedArtifact] The value that should be used if there is
   /// no value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  RelatedArtifact? get defaultValueRelatedArtifact;
   @override
+  RelatedArtifact? get defaultValueRelatedArtifact;
 
   /// [defaultValueTriggerDefinition] The value that should be used if there is
   /// no value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  TriggerDefinition? get defaultValueTriggerDefinition;
   @override
+  TriggerDefinition? get defaultValueTriggerDefinition;
 
   /// [defaultValueUsageContext] The value that should be used if there is no
   /// value stated in the instance (e.g. 'if not otherwise specified, the
   ///  abstract is false').
-  UsageContext? get defaultValueUsageContext;
   @override
+  UsageContext? get defaultValueUsageContext;
 
   /// [defaultValueDosage] The value that should be used if there is no value
   /// stated in the instance (e.g. 'if not otherwise specified, the abstract is
   ///  false').
-  Dosage? get defaultValueDosage;
   @override
+  Dosage? get defaultValueDosage;
 
   /// [meaningWhenMissing] The Implicit meaning that is to be understood when
   /// this element is missing (e.g. 'when this element is missing, the period is
   ///  ongoing').
-  FhirMarkdown? get meaningWhenMissing;
   @override
+  FhirMarkdown? get meaningWhenMissing;
 
   /// [meaningWhenMissingElement] Extensions for meaningWhenMissing
+  @override
   @JsonKey(name: '_meaningWhenMissing')
   Element? get meaningWhenMissingElement;
-  @override
 
   /// [orderMeaning] If present, indicates that the order of the repeating
   /// element has meaning and describes what that meaning is.  If absent, it
   ///  means that the order of the element has no meaning.
-  String? get orderMeaning;
   @override
+  String? get orderMeaning;
 
   /// [orderMeaningElement] Extensions for orderMeaning
+  @override
   @JsonKey(name: '_orderMeaning')
   Element? get orderMeaningElement;
-  @override
 
   /// [fixedBase64Binary] Specifies a value that SHALL be exactly the value
   /// for this element in the instance. For purposes of comparison,
   /// non-significant whitespace is ignored, and all values must be an exact
   /// match (case and accent sensitive). Missing elements/attributes must also
   ///  be missing.
-  FhirBase64Binary? get fixedBase64Binary;
   @override
+  FhirBase64Binary? get fixedBase64Binary;
 
   /// [fixedBase64BinaryElement] Extensions for fixedBase64Binary
+  @override
   @JsonKey(name: '_fixedBase64Binary')
   Element? get fixedBase64BinaryElement;
-  @override
 
   /// [fixedBoolean] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirBoolean? get fixedBoolean;
   @override
+  FhirBoolean? get fixedBoolean;
 
   /// [fixedBooleanElement] Extensions for fixedBoolean
+  @override
   @JsonKey(name: '_fixedBoolean')
   Element? get fixedBooleanElement;
-  @override
 
   /// [fixedCanonical] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirCanonical? get fixedCanonical;
   @override
+  FhirCanonical? get fixedCanonical;
 
   /// [fixedCanonicalElement] Extensions for fixedCanonical
+  @override
   @JsonKey(name: '_fixedCanonical')
   Element? get fixedCanonicalElement;
-  @override
 
   /// [fixedCode] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirCode? get fixedCode;
   @override
+  FhirCode? get fixedCode;
 
   /// [fixedCodeElement] Extensions for fixedCode
+  @override
   @JsonKey(name: '_fixedCode')
   Element? get fixedCodeElement;
-  @override
 
   /// [fixedDate] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirDate? get fixedDate;
   @override
+  FhirDate? get fixedDate;
 
   /// [fixedDateElement] Extensions for fixedDate
+  @override
   @JsonKey(name: '_fixedDate')
   Element? get fixedDateElement;
-  @override
 
   /// [fixedDateTime] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirDateTime? get fixedDateTime;
   @override
+  FhirDateTime? get fixedDateTime;
 
   /// [fixedDateTimeElement] Extensions for fixedDateTime
+  @override
   @JsonKey(name: '_fixedDateTime')
   Element? get fixedDateTimeElement;
-  @override
 
   /// [fixedDecimal] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirDecimal? get fixedDecimal;
   @override
+  FhirDecimal? get fixedDecimal;
 
   /// [fixedDecimalElement] Extensions for fixedDecimal
+  @override
   @JsonKey(name: '_fixedDecimal')
   Element? get fixedDecimalElement;
-  @override
 
   /// [fixedId] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirId? get fixedId;
   @override
+  FhirId? get fixedId;
 
   /// [fixedIdElement] Extensions for fixedId
+  @override
   @JsonKey(name: '_fixedId')
   Element? get fixedIdElement;
-  @override
 
   /// [fixedInstant] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirInstant? get fixedInstant;
   @override
+  FhirInstant? get fixedInstant;
 
   /// [fixedInstantElement] Extensions for fixedInstant
+  @override
   @JsonKey(name: '_fixedInstant')
   Element? get fixedInstantElement;
-  @override
 
   /// [fixedInteger] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirInteger? get fixedInteger;
   @override
+  FhirInteger? get fixedInteger;
 
   /// [fixedIntegerElement] Extensions for fixedInteger
+  @override
   @JsonKey(name: '_fixedInteger')
   Element? get fixedIntegerElement;
-  @override
 
   /// [fixedMarkdown] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirMarkdown? get fixedMarkdown;
   @override
+  FhirMarkdown? get fixedMarkdown;
 
   /// [fixedMarkdownElement] Extensions for fixedMarkdown
+  @override
   @JsonKey(name: '_fixedMarkdown')
   Element? get fixedMarkdownElement;
-  @override
 
   /// [fixedOid] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirOid? get fixedOid;
   @override
+  FhirOid? get fixedOid;
 
   /// [fixedOidElement] Extensions for fixedOid
+  @override
   @JsonKey(name: '_fixedOid')
   Element? get fixedOidElement;
-  @override
 
   /// [fixedPositiveInt] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirPositiveInt? get fixedPositiveInt;
   @override
+  FhirPositiveInt? get fixedPositiveInt;
 
   /// [fixedPositiveIntElement] Extensions for fixedPositiveInt
+  @override
   @JsonKey(name: '_fixedPositiveInt')
   Element? get fixedPositiveIntElement;
-  @override
 
   /// [fixedString] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  String? get fixedString;
   @override
+  String? get fixedString;
 
   /// [fixedStringElement] Extensions for fixedString
+  @override
   @JsonKey(name: '_fixedString')
   Element? get fixedStringElement;
-  @override
 
   /// [fixedTime] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirTime? get fixedTime;
   @override
+  FhirTime? get fixedTime;
 
   /// [fixedTimeElement] Extensions for fixedTime
+  @override
   @JsonKey(name: '_fixedTime')
   Element? get fixedTimeElement;
-  @override
 
   /// [fixedUnsignedInt] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirUnsignedInt? get fixedUnsignedInt;
   @override
+  FhirUnsignedInt? get fixedUnsignedInt;
 
   /// [fixedUnsignedIntElement] Extensions for fixedUnsignedInt
+  @override
   @JsonKey(name: '_fixedUnsignedInt')
   Element? get fixedUnsignedIntElement;
-  @override
 
   /// [fixedUri] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirUri? get fixedUri;
   @override
+  FhirUri? get fixedUri;
 
   /// [fixedUriElement] Extensions for fixedUri
+  @override
   @JsonKey(name: '_fixedUri')
   Element? get fixedUriElement;
-  @override
 
   /// [fixedUrl] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirUrl? get fixedUrl;
   @override
+  FhirUrl? get fixedUrl;
 
   /// [fixedUrlElement] Extensions for fixedUrl
+  @override
   @JsonKey(name: '_fixedUrl')
   Element? get fixedUrlElement;
-  @override
 
   /// [fixedUuid] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirUuid? get fixedUuid;
   @override
+  FhirUuid? get fixedUuid;
 
   /// [fixedUuidElement] Extensions for fixedUuid
+  @override
   @JsonKey(name: '_fixedUuid')
   Element? get fixedUuidElement;
-  @override
 
   /// [fixedAddress] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Address? get fixedAddress;
   @override
+  Address? get fixedAddress;
 
   /// [fixedAge] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Age? get fixedAge;
   @override
+  Age? get fixedAge;
 
   /// [fixedAnnotation] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Annotation? get fixedAnnotation;
   @override
+  Annotation? get fixedAnnotation;
 
   /// [fixedAttachment] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Attachment? get fixedAttachment;
   @override
+  Attachment? get fixedAttachment;
 
   /// [fixedCodeableConcept] Specifies a value that SHALL be exactly the value
   /// for this element in the instance. For purposes of comparison,
   /// non-significant whitespace is ignored, and all values must be an exact
   /// match (case and accent sensitive). Missing elements/attributes must also
   ///  be missing.
+  @override
   CodeableConcept? get fixedCodeableConcept;
   @override
   CodeableReference? get fixedCodeableReference;
-  @override
 
   /// [fixedCoding] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Coding? get fixedCoding;
   @override
+  Coding? get fixedCoding;
 
   /// [fixedContactPoint] Specifies a value that SHALL be exactly the value
   /// for this element in the instance. For purposes of comparison,
   /// non-significant whitespace is ignored, and all values must be an exact
   /// match (case and accent sensitive). Missing elements/attributes must also
   ///  be missing.
-  ContactPoint? get fixedContactPoint;
   @override
+  ContactPoint? get fixedContactPoint;
 
   /// [fixedCount] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Count? get fixedCount;
   @override
+  Count? get fixedCount;
 
   /// [fixedDistance] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Distance? get fixedDistance;
   @override
+  Distance? get fixedDistance;
 
   /// [fixedDuration] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirDuration? get fixedDuration;
   @override
+  FhirDuration? get fixedDuration;
 
   /// [fixedHumanName] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  HumanName? get fixedHumanName;
   @override
+  HumanName? get fixedHumanName;
 
   /// [fixedIdentifier] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Identifier? get fixedIdentifier;
   @override
+  Identifier? get fixedIdentifier;
 
   /// [fixedMoney] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Money? get fixedMoney;
   @override
+  Money? get fixedMoney;
 
   /// [fixedPeriod] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Period? get fixedPeriod;
   @override
+  Period? get fixedPeriod;
 
   /// [fixedQuantity] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Quantity? get fixedQuantity;
   @override
+  Quantity? get fixedQuantity;
 
   /// [fixedRange] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Range? get fixedRange;
   @override
+  Range? get fixedRange;
 
   /// [fixedRatio] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
+  @override
   Ratio? get fixedRatio;
   @override
   RatioRange? get fixedRatioRange;
-  @override
 
   /// [fixedReference] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Reference? get fixedReference;
   @override
+  Reference? get fixedReference;
 
   /// [fixedSampledData] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  SampledData? get fixedSampledData;
   @override
+  SampledData? get fixedSampledData;
 
   /// [fixedSignature] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Signature? get fixedSignature;
   @override
+  Signature? get fixedSignature;
 
   /// [fixedTiming] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Timing? get fixedTiming;
   @override
+  Timing? get fixedTiming;
 
   /// [fixedContactDetail] Specifies a value that SHALL be exactly the value
   /// for this element in the instance. For purposes of comparison,
   /// non-significant whitespace is ignored, and all values must be an exact
   /// match (case and accent sensitive). Missing elements/attributes must also
   ///  be missing.
-  ContactDetail? get fixedContactDetail;
   @override
+  ContactDetail? get fixedContactDetail;
 
   /// [fixedContributor] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Contributor? get fixedContributor;
   @override
+  Contributor? get fixedContributor;
 
   /// [fixedDataRequirement] Specifies a value that SHALL be exactly the value
   /// for this element in the instance. For purposes of comparison,
   /// non-significant whitespace is ignored, and all values must be an exact
   /// match (case and accent sensitive). Missing elements/attributes must also
   ///  be missing.
-  DataRequirement? get fixedDataRequirement;
   @override
+  DataRequirement? get fixedDataRequirement;
 
   /// [fixedExpression] Specifies a value that SHALL be exactly the value  for
   /// this element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  FhirExpression? get fixedExpression;
   @override
+  FhirExpression? get fixedExpression;
 
   /// [fixedParameterDefinition] Specifies a value that SHALL be exactly the
   /// value  for this element in the instance. For purposes of comparison,
   /// non-significant whitespace is ignored, and all values must be an exact
   /// match (case and accent sensitive). Missing elements/attributes must also
   ///  be missing.
-  ParameterDefinition? get fixedParameterDefinition;
   @override
+  ParameterDefinition? get fixedParameterDefinition;
 
   /// [fixedRelatedArtifact] Specifies a value that SHALL be exactly the value
   /// for this element in the instance. For purposes of comparison,
   /// non-significant whitespace is ignored, and all values must be an exact
   /// match (case and accent sensitive). Missing elements/attributes must also
   ///  be missing.
-  RelatedArtifact? get fixedRelatedArtifact;
   @override
+  RelatedArtifact? get fixedRelatedArtifact;
 
   /// [fixedTriggerDefinition] Specifies a value that SHALL be exactly the
   /// value  for this element in the instance. For purposes of comparison,
   /// non-significant whitespace is ignored, and all values must be an exact
   /// match (case and accent sensitive). Missing elements/attributes must also
   ///  be missing.
-  TriggerDefinition? get fixedTriggerDefinition;
   @override
+  TriggerDefinition? get fixedTriggerDefinition;
 
   /// [fixedUsageContext] Specifies a value that SHALL be exactly the value
   /// for this element in the instance. For purposes of comparison,
   /// non-significant whitespace is ignored, and all values must be an exact
   /// match (case and accent sensitive). Missing elements/attributes must also
   ///  be missing.
-  UsageContext? get fixedUsageContext;
   @override
+  UsageContext? get fixedUsageContext;
 
   /// [fixedDosage] Specifies a value that SHALL be exactly the value  for this
   /// element in the instance. For purposes of comparison, non-significant
   /// whitespace is ignored, and all values must be an exact match (case and
   ///  accent sensitive). Missing elements/attributes must also be missing.
-  Dosage? get fixedDosage;
   @override
+  Dosage? get fixedDosage;
 
   /// [patternBase64Binary] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -16938,13 +17458,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirBase64Binary? get patternBase64Binary;
   @override
+  FhirBase64Binary? get patternBase64Binary;
 
   /// [patternBase64BinaryElement] Extensions for patternBase64Binary
+  @override
   @JsonKey(name: '_patternBase64Binary')
   Element? get patternBase64BinaryElement;
-  @override
 
   /// [patternBoolean] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -16961,13 +17481,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirBoolean? get patternBoolean;
   @override
+  FhirBoolean? get patternBoolean;
 
   /// [patternBooleanElement] Extensions for patternBoolean
+  @override
   @JsonKey(name: '_patternBoolean')
   Element? get patternBooleanElement;
-  @override
 
   /// [patternCanonical] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -16984,13 +17504,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirCanonical? get patternCanonical;
   @override
+  FhirCanonical? get patternCanonical;
 
   /// [patternCanonicalElement] Extensions for patternCanonical
+  @override
   @JsonKey(name: '_patternCanonical')
   Element? get patternCanonicalElement;
-  @override
 
   /// [patternCode] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17007,13 +17527,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirCode? get patternCode;
   @override
+  FhirCode? get patternCode;
 
   /// [patternCodeElement] Extensions for patternCode
+  @override
   @JsonKey(name: '_patternCode')
   Element? get patternCodeElement;
-  @override
 
   /// [patternDate] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17030,13 +17550,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirDate? get patternDate;
   @override
+  FhirDate? get patternDate;
 
   /// [patternDateElement] Extensions for patternDate
+  @override
   @JsonKey(name: '_patternDate')
   Element? get patternDateElement;
-  @override
 
   /// [patternDateTime] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17053,13 +17573,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirDateTime? get patternDateTime;
   @override
+  FhirDateTime? get patternDateTime;
 
   /// [patternDateTimeElement] Extensions for patternDateTime
+  @override
   @JsonKey(name: '_patternDateTime')
   Element? get patternDateTimeElement;
-  @override
 
   /// [patternDecimal] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17076,13 +17596,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirDecimal? get patternDecimal;
   @override
+  FhirDecimal? get patternDecimal;
 
   /// [patternDecimalElement] Extensions for patternDecimal
+  @override
   @JsonKey(name: '_patternDecimal')
   Element? get patternDecimalElement;
-  @override
 
   /// [patternId] Specifies a value that the value in the instance SHALL follow
   /// - that is, any value in the pattern must be found in the instance. Other
@@ -17099,13 +17619,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirId? get patternId;
   @override
+  FhirId? get patternId;
 
   /// [patternIdElement] Extensions for patternId
+  @override
   @JsonKey(name: '_patternId')
   Element? get patternIdElement;
-  @override
 
   /// [patternInstant] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17122,13 +17642,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirInstant? get patternInstant;
   @override
+  FhirInstant? get patternInstant;
 
   /// [patternInstantElement] Extensions for patternInstant
+  @override
   @JsonKey(name: '_patternInstant')
   Element? get patternInstantElement;
-  @override
 
   /// [patternInteger] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17145,13 +17665,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirInteger? get patternInteger;
   @override
+  FhirInteger? get patternInteger;
 
   /// [patternIntegerElement] Extensions for patternInteger
+  @override
   @JsonKey(name: '_patternInteger')
   Element? get patternIntegerElement;
-  @override
 
   /// [patternMarkdown] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17168,13 +17688,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirMarkdown? get patternMarkdown;
   @override
+  FhirMarkdown? get patternMarkdown;
 
   /// [patternMarkdownElement] Extensions for patternMarkdown
+  @override
   @JsonKey(name: '_patternMarkdown')
   Element? get patternMarkdownElement;
-  @override
 
   /// [patternOid] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17191,13 +17711,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirOid? get patternOid;
   @override
+  FhirOid? get patternOid;
 
   /// [patternOidElement] Extensions for patternOid
+  @override
   @JsonKey(name: '_patternOid')
   Element? get patternOidElement;
-  @override
 
   /// [patternPositiveInt] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -17214,13 +17734,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirPositiveInt? get patternPositiveInt;
   @override
+  FhirPositiveInt? get patternPositiveInt;
 
   /// [patternPositiveIntElement] Extensions for patternPositiveInt
+  @override
   @JsonKey(name: '_patternPositiveInt')
   Element? get patternPositiveIntElement;
-  @override
 
   /// [patternString] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17237,13 +17757,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  String? get patternString;
   @override
+  String? get patternString;
 
   /// [patternStringElement] Extensions for patternString
+  @override
   @JsonKey(name: '_patternString')
   Element? get patternStringElement;
-  @override
 
   /// [patternTime] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17260,13 +17780,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirTime? get patternTime;
   @override
+  FhirTime? get patternTime;
 
   /// [patternTimeElement] Extensions for patternTime
+  @override
   @JsonKey(name: '_patternTime')
   Element? get patternTimeElement;
-  @override
 
   /// [patternUnsignedInt] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -17283,13 +17803,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirUnsignedInt? get patternUnsignedInt;
   @override
+  FhirUnsignedInt? get patternUnsignedInt;
 
   /// [patternUnsignedIntElement] Extensions for patternUnsignedInt
+  @override
   @JsonKey(name: '_patternUnsignedInt')
   Element? get patternUnsignedIntElement;
-  @override
 
   /// [patternUri] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17306,13 +17826,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirUri? get patternUri;
   @override
+  FhirUri? get patternUri;
 
   /// [patternUriElement] Extensions for patternUri
+  @override
   @JsonKey(name: '_patternUri')
   Element? get patternUriElement;
-  @override
 
   /// [patternUrl] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17329,13 +17849,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirUrl? get patternUrl;
   @override
+  FhirUrl? get patternUrl;
 
   /// [patternUrlElement] Extensions for patternUrl
+  @override
   @JsonKey(name: '_patternUrl')
   Element? get patternUrlElement;
-  @override
 
   /// [patternUuid] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17352,13 +17872,13 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirUuid? get patternUuid;
   @override
+  FhirUuid? get patternUuid;
 
   /// [patternUuidElement] Extensions for patternUuid
+  @override
   @JsonKey(name: '_patternUuid')
   Element? get patternUuidElement;
-  @override
 
   /// [patternAddress] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17375,8 +17895,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Address? get patternAddress;
   @override
+  Address? get patternAddress;
 
   /// [patternAge] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17393,8 +17913,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Age? get patternAge;
   @override
+  Age? get patternAge;
 
   /// [patternAnnotation] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -17411,8 +17931,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Annotation? get patternAnnotation;
   @override
+  Annotation? get patternAnnotation;
 
   /// [patternAttachment] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -17429,8 +17949,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Attachment? get patternAttachment;
   @override
+  Attachment? get patternAttachment;
 
   /// [patternCodeableConcept] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -17447,10 +17967,10 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
+  @override
   CodeableConcept? get patternCodeableConcept;
   @override
   CodeableReference? get patternCodeableReference;
-  @override
 
   /// [patternCoding] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17467,8 +17987,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Coding? get patternCoding;
   @override
+  Coding? get patternCoding;
 
   /// [patternContactPoint] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -17485,8 +18005,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  ContactPoint? get patternContactPoint;
   @override
+  ContactPoint? get patternContactPoint;
 
   /// [patternCount] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17503,8 +18023,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Count? get patternCount;
   @override
+  Count? get patternCount;
 
   /// [patternDistance] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17521,8 +18041,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Distance? get patternDistance;
   @override
+  Distance? get patternDistance;
 
   /// [patternDuration] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17539,8 +18059,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirDuration? get patternDuration;
   @override
+  FhirDuration? get patternDuration;
 
   /// [patternHumanName] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17557,8 +18077,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  HumanName? get patternHumanName;
   @override
+  HumanName? get patternHumanName;
 
   /// [patternIdentifier] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -17575,8 +18095,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Identifier? get patternIdentifier;
   @override
+  Identifier? get patternIdentifier;
 
   /// [patternMoney] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17593,8 +18113,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Money? get patternMoney;
   @override
+  Money? get patternMoney;
 
   /// [patternPeriod] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17611,8 +18131,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Period? get patternPeriod;
   @override
+  Period? get patternPeriod;
 
   /// [patternQuantity] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17629,8 +18149,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Quantity? get patternQuantity;
   @override
+  Quantity? get patternQuantity;
 
   /// [patternRange] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17647,8 +18167,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Range? get patternRange;
   @override
+  Range? get patternRange;
 
   /// [patternRatio] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17665,10 +18185,10 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
+  @override
   Ratio? get patternRatio;
   @override
   RatioRange? get patternRatioRange;
-  @override
 
   /// [patternReference] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17685,8 +18205,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Reference? get patternReference;
   @override
+  Reference? get patternReference;
 
   /// [patternSampledData] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -17703,8 +18223,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  SampledData? get patternSampledData;
   @override
+  SampledData? get patternSampledData;
 
   /// [patternSignature] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17721,8 +18241,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Signature? get patternSignature;
   @override
+  Signature? get patternSignature;
 
   /// [patternTiming] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17739,8 +18259,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Timing? get patternTiming;
   @override
+  Timing? get patternTiming;
 
   /// [patternContactDetail] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -17757,8 +18277,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  ContactDetail? get patternContactDetail;
   @override
+  ContactDetail? get patternContactDetail;
 
   /// [patternContributor] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -17775,8 +18295,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Contributor? get patternContributor;
   @override
+  Contributor? get patternContributor;
 
   /// [patternDataRequirement] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -17793,8 +18313,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  DataRequirement? get patternDataRequirement;
   @override
+  DataRequirement? get patternDataRequirement;
 
   /// [patternExpression] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -17811,8 +18331,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  FhirExpression? get patternExpression;
   @override
+  FhirExpression? get patternExpression;
 
   /// [patternParameterDefinition] Specifies a value that the value in the
   /// instance SHALL follow - that is, any value in the pattern must be found in
@@ -17829,8 +18349,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  ParameterDefinition? get patternParameterDefinition;
   @override
+  ParameterDefinition? get patternParameterDefinition;
 
   /// [patternRelatedArtifact] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -17847,8 +18367,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  RelatedArtifact? get patternRelatedArtifact;
   @override
+  RelatedArtifact? get patternRelatedArtifact;
 
   /// [patternTriggerDefinition] Specifies a value that the value in the
   /// instance SHALL follow - that is, any value in the pattern must be found in
@@ -17865,8 +18385,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  TriggerDefinition? get patternTriggerDefinition;
   @override
+  TriggerDefinition? get patternTriggerDefinition;
 
   /// [patternUsageContext] Specifies a value that the value in the instance
   /// SHALL follow - that is, any value in the pattern must be found in the
@@ -17883,8 +18403,8 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  UsageContext? get patternUsageContext;
   @override
+  UsageContext? get patternUsageContext;
 
   /// [patternDosage] Specifies a value that the value in the instance SHALL
   /// follow - that is, any value in the pattern must be found in the instance.
@@ -17901,241 +18421,241 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// 1. If primitive: it must match exactly the pattern value
   /// 2. If a complex object: it must match (recursively) the pattern value
   /// 3. If an array: it must match (recursively) the pattern value.
-  Dosage? get patternDosage;
   @override
+  Dosage? get patternDosage;
 
   /// [example] A sample value for this element demonstrating the type of
   ///  information that would typically be found in the element.
-  List<ElementDefinitionExample>? get example;
   @override
+  List<ElementDefinitionExample>? get example;
 
   /// [minValueDate] The minimum allowed value for the element. The value is
   /// inclusive. This is allowed for the types date, dateTime, instant, time,
   ///  decimal, integer, and Quantity.
-  FhirDate? get minValueDate;
   @override
+  FhirDate? get minValueDate;
 
   /// [minValueDateElement] Extensions for minValueDate
+  @override
   @JsonKey(name: '_minValueDate')
   Element? get minValueDateElement;
-  @override
 
   /// [minValueDateTime] The minimum allowed value for the element. The value
   /// is inclusive. This is allowed for the types date, dateTime, instant, time,
   ///  decimal, integer, and Quantity.
-  FhirDateTime? get minValueDateTime;
   @override
+  FhirDateTime? get minValueDateTime;
 
   /// [minValueDateTimeElement] Extensions for minValueDateTime
+  @override
   @JsonKey(name: '_minValueDateTime')
   Element? get minValueDateTimeElement;
-  @override
 
   /// [minValueInstant] The minimum allowed value for the element. The value is
   /// inclusive. This is allowed for the types date, dateTime, instant, time,
   ///  decimal, integer, and Quantity.
-  FhirInstant? get minValueInstant;
   @override
+  FhirInstant? get minValueInstant;
 
   /// [minValueInstantElement] Extensions for minValueInstant
+  @override
   @JsonKey(name: '_minValueInstant')
   Element? get minValueInstantElement;
-  @override
 
   /// [minValueTime] The minimum allowed value for the element. The value is
   /// inclusive. This is allowed for the types date, dateTime, instant, time,
   ///  decimal, integer, and Quantity.
-  FhirTime? get minValueTime;
   @override
+  FhirTime? get minValueTime;
 
   /// [minValueTimeElement] Extensions for minValueTime
+  @override
   @JsonKey(name: '_minValueTime')
   Element? get minValueTimeElement;
-  @override
 
   /// [minValueDecimal] The minimum allowed value for the element. The value is
   /// inclusive. This is allowed for the types date, dateTime, instant, time,
   ///  decimal, integer, and Quantity.
-  FhirDecimal? get minValueDecimal;
   @override
+  FhirDecimal? get minValueDecimal;
 
   /// [minValueDecimalElement] Extensions for minValueDecimal
+  @override
   @JsonKey(name: '_minValueDecimal')
   Element? get minValueDecimalElement;
-  @override
 
   /// [minValueInteger] The minimum allowed value for the element. The value is
   /// inclusive. This is allowed for the types date, dateTime, instant, time,
   ///  decimal, integer, and Quantity.
-  FhirInteger? get minValueInteger;
   @override
+  FhirInteger? get minValueInteger;
 
   /// [minValueIntegerElement] Extensions for minValueInteger
+  @override
   @JsonKey(name: '_minValueInteger')
   Element? get minValueIntegerElement;
-  @override
 
   /// [minValuePositiveInt] The minimum allowed value for the element. The
   /// value is inclusive. This is allowed for the types date, dateTime, instant,
   ///  time, decimal, integer, and Quantity.
-  FhirPositiveInt? get minValuePositiveInt;
   @override
+  FhirPositiveInt? get minValuePositiveInt;
 
   /// [minValuePositiveIntElement] Extensions for minValuePositiveInt
+  @override
   @JsonKey(name: '_minValuePositiveInt')
   Element? get minValuePositiveIntElement;
-  @override
 
   /// [minValueUnsignedInt] The minimum allowed value for the element. The
   /// value is inclusive. This is allowed for the types date, dateTime, instant,
   ///  time, decimal, integer, and Quantity.
-  FhirUnsignedInt? get minValueUnsignedInt;
   @override
+  FhirUnsignedInt? get minValueUnsignedInt;
 
   /// [minValueUnsignedIntElement] Extensions for minValueUnsignedInt
+  @override
   @JsonKey(name: '_minValueUnsignedInt')
   Element? get minValueUnsignedIntElement;
-  @override
 
   /// [minValueQuantity] The minimum allowed value for the element. The value
   /// is inclusive. This is allowed for the types date, dateTime, instant, time,
   ///  decimal, integer, and Quantity.
-  Quantity? get minValueQuantity;
   @override
+  Quantity? get minValueQuantity;
 
   /// [maxValueDate] The maximum allowed value for the element. The value is
   /// inclusive. This is allowed for the types date, dateTime, instant, time,
   ///  decimal, integer, and Quantity.
-  FhirDate? get maxValueDate;
   @override
+  FhirDate? get maxValueDate;
 
   /// [maxValueDateElement] Extensions for maxValueDate
+  @override
   @JsonKey(name: '_maxValueDate')
   Element? get maxValueDateElement;
-  @override
 
   /// [maxValueDateTime] The maximum allowed value for the element. The value
   /// is inclusive. This is allowed for the types date, dateTime, instant, time,
   ///  decimal, integer, and Quantity.
-  FhirDateTime? get maxValueDateTime;
   @override
+  FhirDateTime? get maxValueDateTime;
 
   /// [maxValueDateTimeElement] Extensions for maxValueDateTime
+  @override
   @JsonKey(name: '_maxValueDateTime')
   Element? get maxValueDateTimeElement;
-  @override
 
   /// [maxValueInstant] The maximum allowed value for the element. The value is
   /// inclusive. This is allowed for the types date, dateTime, instant, time,
   ///  decimal, integer, and Quantity.
-  FhirInstant? get maxValueInstant;
   @override
+  FhirInstant? get maxValueInstant;
 
   /// [maxValueInstantElement] Extensions for maxValueInstant
+  @override
   @JsonKey(name: '_maxValueInstant')
   Element? get maxValueInstantElement;
-  @override
 
   /// [maxValueTime] The maximum allowed value for the element. The value is
   /// inclusive. This is allowed for the types date, dateTime, instant, time,
   ///  decimal, integer, and Quantity.
-  FhirTime? get maxValueTime;
   @override
+  FhirTime? get maxValueTime;
 
   /// [maxValueTimeElement] Extensions for maxValueTime
+  @override
   @JsonKey(name: '_maxValueTime')
   Element? get maxValueTimeElement;
-  @override
 
   /// [maxValueDecimal] The maximum allowed value for the element. The value is
   /// inclusive. This is allowed for the types date, dateTime, instant, time,
   ///  decimal, integer, and Quantity.
-  FhirDecimal? get maxValueDecimal;
   @override
+  FhirDecimal? get maxValueDecimal;
 
   /// [maxValueDecimalElement] Extensions for maxValueDecimal
+  @override
   @JsonKey(name: '_maxValueDecimal')
   Element? get maxValueDecimalElement;
-  @override
 
   /// [maxValueInteger] The maximum allowed value for the element. The value is
   /// inclusive. This is allowed for the types date, dateTime, instant, time,
   ///  decimal, integer, and Quantity.
-  FhirInteger? get maxValueInteger;
   @override
+  FhirInteger? get maxValueInteger;
 
   /// [maxValueIntegerElement] Extensions for maxValueInteger
+  @override
   @JsonKey(name: '_maxValueInteger')
   Element? get maxValueIntegerElement;
-  @override
 
   /// [maxValuePositiveInt] The maximum allowed value for the element. The
   /// value is inclusive. This is allowed for the types date, dateTime, instant,
   ///  time, decimal, integer, and Quantity.
-  FhirPositiveInt? get maxValuePositiveInt;
   @override
+  FhirPositiveInt? get maxValuePositiveInt;
 
   /// [maxValuePositiveIntElement] Extensions for maxValuePositiveInt
+  @override
   @JsonKey(name: '_maxValuePositiveInt')
   Element? get maxValuePositiveIntElement;
-  @override
 
   /// [maxValueUnsignedInt] The maximum allowed value for the element. The
   /// value is inclusive. This is allowed for the types date, dateTime, instant,
   ///  time, decimal, integer, and Quantity.
-  FhirUnsignedInt? get maxValueUnsignedInt;
   @override
+  FhirUnsignedInt? get maxValueUnsignedInt;
 
   /// [maxValueUnsignedIntElement] Extensions for maxValueUnsignedInt
+  @override
   @JsonKey(name: '_maxValueUnsignedInt')
   Element? get maxValueUnsignedIntElement;
-  @override
 
   /// [maxValueQuantity] The maximum allowed value for the element. The value
   /// is inclusive. This is allowed for the types date, dateTime, instant, time,
   ///  decimal, integer, and Quantity.
-  Quantity? get maxValueQuantity;
   @override
+  Quantity? get maxValueQuantity;
 
   /// [maxLength] Indicates the maximum length in characters that is permitted
   /// to be present in conformant instances and which is expected to be
   ///  supported by conformant consumers that support the element.
-  FhirInteger? get maxLength;
   @override
+  FhirInteger? get maxLength;
 
   /// [maxLengthElement] Extensions for maxLength
+  @override
   @JsonKey(name: '_maxLength')
   Element? get maxLengthElement;
-  @override
 
   /// [condition] A reference to an invariant that may make additional
   ///  statements about the cardinality or value in the instance.
-  List<FhirId>? get condition;
   @override
+  List<FhirId>? get condition;
 
   /// [conditionElement] Extensions for condition
+  @override
   @JsonKey(name: '_condition')
   List<Element?>? get conditionElement;
-  @override
 
   /// [constraint] Formal constraints such as co-occurrence and other
   /// constraints that can be computationally evaluated within the context of
   ///  the instance.
-  List<ElementDefinitionConstraint>? get constraint;
   @override
+  List<ElementDefinitionConstraint>? get constraint;
 
   /// [mustSupport] If true, implementations that produce or consume resources
   /// SHALL provide "support" for the element in some meaningful way.  If false,
   /// the element may be ignored and not supported. If false, whether to
   /// populate or use the data element in any way is at the discretion of the
   ///  implementation.
-  FhirBoolean? get mustSupport;
   @override
+  FhirBoolean? get mustSupport;
 
   /// [mustSupportElement] Extensions for mustSupport
+  @override
   @JsonKey(name: '_mustSupport')
   Element? get mustSupportElement;
-  @override
 
   /// [isModifier] If true, the value of this element affects the
   /// interpretation of the element or resource that contains it, and the value
@@ -18144,44 +18664,48 @@ abstract class _ElementDefinition extends ElementDefinition {
   /// cannot be ignored by systems: they SHALL either recognize the element and
   /// process it, and/or a pre-determination has been made that it is not
   ///  relevant to their particular system.
-  FhirBoolean? get isModifier;
   @override
+  FhirBoolean? get isModifier;
 
   /// [isModifierElement] Extensions for isModifier
+  @override
   @JsonKey(name: '_isModifier')
   Element? get isModifierElement;
-  @override
 
   /// [isModifierReason] Explains how that element affects the interpretation
   ///  of the resource or element that contains it.
-  String? get isModifierReason;
   @override
+  String? get isModifierReason;
 
   /// [isModifierReasonElement] Extensions for isModifierReason
+  @override
   @JsonKey(name: '_isModifierReason')
   Element? get isModifierReasonElement;
-  @override
 
   /// [isSummary] Whether the element should be included if a client requests a
   ///  search with the parameter _summary=true.
-  FhirBoolean? get isSummary;
   @override
+  FhirBoolean? get isSummary;
 
   /// [isSummaryElement] Extensions for isSummary
+  @override
   @JsonKey(name: '_isSummary')
   Element? get isSummaryElement;
-  @override
 
   /// [binding] Binds to a value set if this element is coded (code, Coding,
   ///  CodeableConcept, Quantity), or the data types (string, uri).
-  ElementDefinitionBinding? get binding;
   @override
+  ElementDefinitionBinding? get binding;
 
   /// [mapping] Identifies a concept from an external specification that
   ///  roughly corresponds to this element.
-  List<ElementDefinitionMapping>? get mapping;
   @override
-  @JsonKey(ignore: true)
+  List<ElementDefinitionMapping>? get mapping;
+
+  /// Create a copy of ElementDefinition
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ElementDefinitionImplCopyWith<_$ElementDefinitionImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -18257,8 +18781,12 @@ mixin _$ElementDefinitionSlicing {
   @JsonKey(name: '_rules')
   Element? get rulesElement => throw _privateConstructorUsedError;
 
+  /// Serializes this ElementDefinitionSlicing to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ElementDefinitionSlicing
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ElementDefinitionSlicingCopyWith<ElementDefinitionSlicing> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -18298,6 +18826,8 @@ class _$ElementDefinitionSlicingCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ElementDefinitionSlicing
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18356,6 +18886,8 @@ class _$ElementDefinitionSlicingCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of ElementDefinitionSlicing
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -18368,6 +18900,8 @@ class _$ElementDefinitionSlicingCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionSlicing
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get orderedElement {
@@ -18380,6 +18914,8 @@ class _$ElementDefinitionSlicingCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionSlicing
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get rulesElement {
@@ -18433,6 +18969,8 @@ class __$$ElementDefinitionSlicingImplCopyWithImpl<$Res>
       $Res Function(_$ElementDefinitionSlicingImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ElementDefinitionSlicing
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18665,7 +19203,7 @@ class _$ElementDefinitionSlicingImpl extends _ElementDefinitionSlicing {
                 other.rulesElement == rulesElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -18680,7 +19218,9 @@ class _$ElementDefinitionSlicingImpl extends _ElementDefinitionSlicing {
       rules,
       rulesElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ElementDefinitionSlicing
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ElementDefinitionSlicingImplCopyWith<_$ElementDefinitionSlicingImpl>
@@ -18714,13 +19254,11 @@ abstract class _ElementDefinitionSlicing extends ElementDefinitionSlicing {
   factory _ElementDefinitionSlicing.fromJson(Map<String, dynamic> json) =
       _$ElementDefinitionSlicingImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -18728,9 +19266,9 @@ abstract class _ElementDefinitionSlicing extends ElementDefinitionSlicing {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -18745,8 +19283,8 @@ abstract class _ElementDefinitionSlicing extends ElementDefinitionSlicing {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [discriminator] Designates which child elements are used to discriminate
   /// between the slices when processing an instance. If one or more
@@ -18754,39 +19292,43 @@ abstract class _ElementDefinitionSlicing extends ElementDefinitionSlicing {
   /// instance data SHALL completely distinguish which slice the element in the
   /// resource matches based on the allowed values for those elements in each of
   ///  the slices.
-  List<ElementDefinitionDiscriminator>? get discriminator;
   @override
+  List<ElementDefinitionDiscriminator>? get discriminator;
 
   /// [description] A human-readable text description of how the slicing works.
   /// If there is no discriminator, this is required to be present to provide
   /// whatever information is possible about how the slices can be
   ///  differentiated.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [ordered] If the matching elements have to occur in the same order as
   ///  defined in the profile.
-  FhirBoolean? get ordered;
   @override
+  FhirBoolean? get ordered;
 
   /// [orderedElement] Extensions for ordered
+  @override
   @JsonKey(name: '_ordered')
   Element? get orderedElement;
   @override
   @JsonKey(unknownEnumValue: ElementDefinitionSlicingRules.unknown)
   ElementDefinitionSlicingRules? get rules;
-  @override
 
   /// [rulesElement] Extensions for rules
+  @override
   @JsonKey(name: '_rules')
   Element? get rulesElement;
+
+  /// Create a copy of ElementDefinitionSlicing
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ElementDefinitionSlicingImplCopyWith<_$ElementDefinitionSlicingImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -18844,8 +19386,12 @@ mixin _$ElementDefinitionDiscriminator {
   @JsonKey(name: '_path')
   Element? get pathElement => throw _privateConstructorUsedError;
 
+  /// Serializes this ElementDefinitionDiscriminator to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ElementDefinitionDiscriminator
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ElementDefinitionDiscriminatorCopyWith<ElementDefinitionDiscriminator>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -18883,6 +19429,8 @@ class _$ElementDefinitionDiscriminatorCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ElementDefinitionDiscriminator
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -18926,6 +19474,8 @@ class _$ElementDefinitionDiscriminatorCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of ElementDefinitionDiscriminator
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get typeElement {
@@ -18938,6 +19488,8 @@ class _$ElementDefinitionDiscriminatorCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionDiscriminator
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get pathElement {
@@ -18986,6 +19538,8 @@ class __$$ElementDefinitionDiscriminatorImplCopyWithImpl<$Res>
       $Res Function(_$ElementDefinitionDiscriminatorImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ElementDefinitionDiscriminator
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -19162,7 +19716,7 @@ class _$ElementDefinitionDiscriminatorImpl
                 other.pathElement == pathElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -19174,7 +19728,9 @@ class _$ElementDefinitionDiscriminatorImpl
       path,
       pathElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ElementDefinitionDiscriminator
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ElementDefinitionDiscriminatorImplCopyWith<
@@ -19207,13 +19763,11 @@ abstract class _ElementDefinitionDiscriminator
   factory _ElementDefinitionDiscriminator.fromJson(Map<String, dynamic> json) =
       _$ElementDefinitionDiscriminatorImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -19221,9 +19775,9 @@ abstract class _ElementDefinitionDiscriminator
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -19238,28 +19792,32 @@ abstract class _ElementDefinitionDiscriminator
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
+  @override
   List<FhirExtension>? get modifierExtension;
   @override
   @JsonKey(unknownEnumValue: ElementDefinitionDiscriminatorType.unknown)
   ElementDefinitionDiscriminatorType? get type;
-  @override
 
   /// [typeElement] Extensions for type
+  @override
   @JsonKey(name: '_type')
   Element? get typeElement;
-  @override
 
   /// [path] A FHIRPath expression, using [the simple subset of
   /// FHIRPath](fhirpath.html#simple), that is used to identify the element on
   ///  which discrimination is based.
-  String? get path;
   @override
+  String? get path;
 
   /// [pathElement] Extensions for path
+  @override
   @JsonKey(name: '_path')
   Element? get pathElement;
+
+  /// Create a copy of ElementDefinitionDiscriminator
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ElementDefinitionDiscriminatorImplCopyWith<
           _$ElementDefinitionDiscriminatorImpl>
       get copyWith => throw _privateConstructorUsedError;
@@ -19326,8 +19884,12 @@ mixin _$ElementDefinitionBase {
   @JsonKey(name: '_max')
   Element? get maxElement => throw _privateConstructorUsedError;
 
+  /// Serializes this ElementDefinitionBase to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ElementDefinitionBase
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ElementDefinitionBaseCopyWith<ElementDefinitionBase> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -19365,6 +19927,8 @@ class _$ElementDefinitionBaseCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ElementDefinitionBase
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -19418,6 +19982,8 @@ class _$ElementDefinitionBaseCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of ElementDefinitionBase
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get pathElement {
@@ -19430,6 +19996,8 @@ class _$ElementDefinitionBaseCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionBase
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get minElement {
@@ -19442,6 +20010,8 @@ class _$ElementDefinitionBaseCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionBase
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get maxElement {
@@ -19492,6 +20062,8 @@ class __$$ElementDefinitionBaseImplCopyWithImpl<$Res>
       $Res Function(_$ElementDefinitionBaseImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ElementDefinitionBase
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -19690,7 +20262,7 @@ class _$ElementDefinitionBaseImpl extends _ElementDefinitionBase {
                 other.maxElement == maxElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -19704,7 +20276,9 @@ class _$ElementDefinitionBaseImpl extends _ElementDefinitionBase {
       max,
       maxElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ElementDefinitionBase
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ElementDefinitionBaseImplCopyWith<_$ElementDefinitionBaseImpl>
@@ -19736,13 +20310,11 @@ abstract class _ElementDefinitionBase extends ElementDefinitionBase {
   factory _ElementDefinitionBase.fromJson(Map<String, dynamic> json) =
       _$ElementDefinitionBaseImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -19750,9 +20322,9 @@ abstract class _ElementDefinitionBase extends ElementDefinitionBase {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -19767,39 +20339,43 @@ abstract class _ElementDefinitionBase extends ElementDefinitionBase {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [path] The Path that identifies the base element - this matches the
   /// ElementDefinition.path for that element. Across FHIR, there is only one
   /// base definition of any element - that is, an element definition on a
   ///  [[[StructureDefinition]]] without a StructureDefinition.base.
-  String? get path;
   @override
+  String? get path;
 
   /// [pathElement] Extensions for path
+  @override
   @JsonKey(name: '_path')
   Element? get pathElement;
-  @override
 
   /// [min] Minimum cardinality of the base element identified by the path.
-  FhirUnsignedInt? get min;
   @override
+  FhirUnsignedInt? get min;
 
   /// [minElement] Extensions for min
+  @override
   @JsonKey(name: '_min')
   Element? get minElement;
-  @override
 
   /// [max] Maximum cardinality of the base element identified by the path.
-  String? get max;
   @override
+  String? get max;
 
   /// [maxElement] Extensions for max
+  @override
   @JsonKey(name: '_max')
   Element? get maxElement;
+
+  /// Create a copy of ElementDefinitionBase
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ElementDefinitionBaseImplCopyWith<_$ElementDefinitionBaseImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -19891,8 +20467,12 @@ mixin _$ElementDefinitionType {
   @JsonKey(name: '_versioning')
   Element? get versioningElement => throw _privateConstructorUsedError;
 
+  /// Serializes this ElementDefinitionType to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ElementDefinitionType
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ElementDefinitionTypeCopyWith<ElementDefinitionType> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -19933,6 +20513,8 @@ class _$ElementDefinitionTypeCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ElementDefinitionType
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -20001,6 +20583,8 @@ class _$ElementDefinitionTypeCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of ElementDefinitionType
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get codeElement {
@@ -20013,6 +20597,8 @@ class _$ElementDefinitionTypeCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionType
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get versioningElement {
@@ -20065,6 +20651,8 @@ class __$$ElementDefinitionTypeImplCopyWithImpl<$Res>
       $Res Function(_$ElementDefinitionTypeImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ElementDefinitionType
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -20383,7 +20971,7 @@ class _$ElementDefinitionTypeImpl extends _ElementDefinitionType {
                 other.versioningElement == versioningElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -20400,7 +20988,9 @@ class _$ElementDefinitionTypeImpl extends _ElementDefinitionType {
       versioning,
       versioningElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ElementDefinitionType
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ElementDefinitionTypeImplCopyWith<_$ElementDefinitionTypeImpl>
@@ -20436,13 +21026,11 @@ abstract class _ElementDefinitionType extends ElementDefinitionType {
   factory _ElementDefinitionType.fromJson(Map<String, dynamic> json) =
       _$ElementDefinitionTypeImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -20450,9 +21038,9 @@ abstract class _ElementDefinitionType extends ElementDefinitionType {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -20467,21 +21055,21 @@ abstract class _ElementDefinitionType extends ElementDefinitionType {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [code] URL of Data type or Resource that is a(or the) type used for this
   /// element. References are URLs that are relative to
   /// http://hl7.org/fhir/StructureDefinition e.g. "string" is a reference to
   /// http://hl7.org/fhir/StructureDefinition/string. Absolute URLs are only
   ///  allowed in logical models.
-  FhirUri? get code;
   @override
+  FhirUri? get code;
 
   /// [codeElement] Extensions for code
+  @override
   @JsonKey(name: '_code')
   Element? get codeElement;
-  @override
 
   /// [profile] Identifies a profile structure or implementation Guide that
   /// applies to the datatype this element refers to. If any profiles are
@@ -20490,11 +21078,11 @@ abstract class _ElementDefinitionType extends ElementDefinitionType {
   /// reference to another StructureDefinition or Implementation Guide by a
   /// canonical URL. When an implementation guide is specified, the type SHALL
   ///  conform to at least one profile defined in the implementation guide.
+  @override
   List<FhirCanonical>? get profile;
   @override
   @JsonKey(name: '_profile')
   List<Element?>? get profileElement;
-  @override
 
   /// [targetProfile] Used when the type is "Reference" or "canonical", and
   /// identifies a profile structure or implementation Guide that applies to the
@@ -20505,28 +21093,32 @@ abstract class _ElementDefinitionType extends ElementDefinitionType {
   /// canonical URL. When an implementation guide is specified, the target
   /// resource SHALL conform to at least one profile defined in the
   ///  implementation guide.
-  List<FhirCanonical>? get targetProfile;
   @override
+  List<FhirCanonical>? get targetProfile;
 
   /// [aggregation] If the type is a reference to another resource, how the
   /// resource is or can be aggregated - is it a contained resource, or a
   ///  reference, and if the context is a bundle, is it included in the bundle.
-  List<ElementDefinitionTypeAggregation>? get aggregation;
   @override
+  List<ElementDefinitionTypeAggregation>? get aggregation;
 
   /// [aggregationElement] Extensions for aggregation
+  @override
   @JsonKey(name: '_aggregation')
   List<Element?>? get aggregationElement;
   @override
   @JsonKey(unknownEnumValue: ElementDefinitionTypeVersioning.unknown)
   ElementDefinitionTypeVersioning? get versioning;
-  @override
 
   /// [versioningElement] Extensions for versioning
+  @override
   @JsonKey(name: '_versioning')
   Element? get versioningElement;
+
+  /// Create a copy of ElementDefinitionType
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ElementDefinitionTypeImplCopyWith<_$ElementDefinitionTypeImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -20859,8 +21451,12 @@ mixin _$ElementDefinitionExample {
   ///  types allowed for this element.
   FhirMeta? get valueMeta => throw _privateConstructorUsedError;
 
+  /// Serializes this ElementDefinitionExample to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ElementDefinitionExampleCopyWith<ElementDefinitionExample> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -21015,6 +21611,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -21403,6 +22001,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get labelElement {
@@ -21415,6 +22015,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueBase64BinaryElement {
@@ -21427,6 +22029,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueBooleanElement {
@@ -21439,6 +22043,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueCanonicalElement {
@@ -21451,6 +22057,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueCodeElement {
@@ -21463,6 +22071,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueDateElement {
@@ -21475,6 +22085,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueDateTimeElement {
@@ -21487,6 +22099,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueDecimalElement {
@@ -21499,6 +22113,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueIdElement {
@@ -21511,6 +22127,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueInstantElement {
@@ -21523,6 +22141,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueIntegerElement {
@@ -21535,6 +22155,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueMarkdownElement {
@@ -21547,6 +22169,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueOidElement {
@@ -21559,6 +22183,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valuePositiveIntElement {
@@ -21571,6 +22197,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueStringElement {
@@ -21583,6 +22211,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueTimeElement {
@@ -21595,6 +22225,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueUnsignedIntElement {
@@ -21607,6 +22239,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueUriElement {
@@ -21619,6 +22253,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueUrlElement {
@@ -21631,6 +22267,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get valueUuidElement {
@@ -21643,6 +22281,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AddressCopyWith<$Res>? get valueAddress {
@@ -21655,6 +22295,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AgeCopyWith<$Res>? get valueAge {
@@ -21667,6 +22309,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AnnotationCopyWith<$Res>? get valueAnnotation {
@@ -21679,6 +22323,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $AttachmentCopyWith<$Res>? get valueAttachment {
@@ -21691,6 +22337,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get valueCodeableConcept {
@@ -21704,6 +22352,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableReferenceCopyWith<$Res>? get valueCodeableReference {
@@ -21717,6 +22367,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodingCopyWith<$Res>? get valueCoding {
@@ -21729,6 +22381,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContactPointCopyWith<$Res>? get valueContactPoint {
@@ -21741,6 +22395,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CountCopyWith<$Res>? get valueCount {
@@ -21753,6 +22409,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DistanceCopyWith<$Res>? get valueDistance {
@@ -21765,6 +22423,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirDurationCopyWith<$Res>? get valueDuration {
@@ -21777,6 +22437,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $HumanNameCopyWith<$Res>? get valueHumanName {
@@ -21789,6 +22451,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get valueIdentifier {
@@ -21801,6 +22465,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $MoneyCopyWith<$Res>? get valueMoney {
@@ -21813,6 +22479,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get valuePeriod {
@@ -21825,6 +22493,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get valueQuantity {
@@ -21837,6 +22507,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get valueRange {
@@ -21849,6 +22521,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioCopyWith<$Res>? get valueRatio {
@@ -21861,6 +22535,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RatioRangeCopyWith<$Res>? get valueRatioRange {
@@ -21873,6 +22549,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ReferenceCopyWith<$Res>? get valueReference {
@@ -21885,6 +22563,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SampledDataCopyWith<$Res>? get valueSampledData {
@@ -21897,6 +22577,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $SignatureCopyWith<$Res>? get valueSignature {
@@ -21909,6 +22591,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TimingCopyWith<$Res>? get valueTiming {
@@ -21921,6 +22605,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContactDetailCopyWith<$Res>? get valueContactDetail {
@@ -21933,6 +22619,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ContributorCopyWith<$Res>? get valueContributor {
@@ -21945,6 +22633,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DataRequirementCopyWith<$Res>? get valueDataRequirement {
@@ -21958,6 +22648,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirExpressionCopyWith<$Res>? get valueExpression {
@@ -21970,6 +22662,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ParameterDefinitionCopyWith<$Res>? get valueParameterDefinition {
@@ -21983,6 +22677,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RelatedArtifactCopyWith<$Res>? get valueRelatedArtifact {
@@ -21996,6 +22692,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $TriggerDefinitionCopyWith<$Res>? get valueTriggerDefinition {
@@ -22009,6 +22707,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $UsageContextCopyWith<$Res>? get valueUsageContext {
@@ -22021,6 +22721,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $DosageCopyWith<$Res>? get valueDosage {
@@ -22033,6 +22735,8 @@ class _$ElementDefinitionExampleCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $FhirMetaCopyWith<$Res>? get valueMeta {
@@ -22251,6 +22955,8 @@ class __$$ElementDefinitionExampleImplCopyWithImpl<$Res>
       $Res Function(_$ElementDefinitionExampleImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -23274,7 +23980,7 @@ class _$ElementDefinitionExampleImpl extends _ElementDefinitionExample {
             (identical(other.valueMeta, valueMeta) || other.valueMeta == valueMeta));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hashAll([
         runtimeType,
@@ -23356,7 +24062,9 @@ class _$ElementDefinitionExampleImpl extends _ElementDefinitionExample {
         valueMeta
       ]);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ElementDefinitionExampleImplCopyWith<_$ElementDefinitionExampleImpl>
@@ -23457,13 +24165,11 @@ abstract class _ElementDefinitionExample extends ElementDefinitionExample {
   factory _ElementDefinitionExample.fromJson(Map<String, dynamic> json) =
       _$ElementDefinitionExampleImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -23471,9 +24177,9 @@ abstract class _ElementDefinitionExample extends ElementDefinitionExample {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -23488,367 +24194,371 @@ abstract class _ElementDefinitionExample extends ElementDefinitionExample {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [label] Describes the purpose of this example amoung the set of examples.
-  String? get label;
   @override
+  String? get label;
 
   /// [labelElement] Extensions for label
+  @override
   @JsonKey(name: '_label')
   Element? get labelElement;
-  @override
 
   /// [valueBase64Binary] The actual value for the element, which must be one
   ///  of the types allowed for this element.
-  FhirBase64Binary? get valueBase64Binary;
   @override
+  FhirBase64Binary? get valueBase64Binary;
 
   /// [valueBase64BinaryElement] Extensions for valueBase64Binary
+  @override
   @JsonKey(name: '_valueBase64Binary')
   Element? get valueBase64BinaryElement;
-  @override
 
   /// [valueBoolean] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  FhirBoolean? get valueBoolean;
   @override
+  FhirBoolean? get valueBoolean;
 
   /// [valueBooleanElement] Extensions for valueBoolean
+  @override
   @JsonKey(name: '_valueBoolean')
   Element? get valueBooleanElement;
-  @override
 
   /// [valueCanonical] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  FhirCanonical? get valueCanonical;
   @override
+  FhirCanonical? get valueCanonical;
 
   /// [valueCanonicalElement] Extensions for valueCanonical
+  @override
   @JsonKey(name: '_valueCanonical')
   Element? get valueCanonicalElement;
-  @override
 
   /// [valueCode] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  FhirCode? get valueCode;
   @override
+  FhirCode? get valueCode;
 
   /// [valueCodeElement] Extensions for valueCode
+  @override
   @JsonKey(name: '_valueCode')
   Element? get valueCodeElement;
-  @override
 
   /// [valueDate] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  FhirDate? get valueDate;
   @override
+  FhirDate? get valueDate;
 
   /// [valueDateElement] Extensions for valueDate
+  @override
   @JsonKey(name: '_valueDate')
   Element? get valueDateElement;
-  @override
 
   /// [valueDateTime] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  FhirDateTime? get valueDateTime;
   @override
+  FhirDateTime? get valueDateTime;
 
   /// [valueDateTimeElement] Extensions for valueDateTime
+  @override
   @JsonKey(name: '_valueDateTime')
   Element? get valueDateTimeElement;
-  @override
 
   /// [valueDecimal] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  FhirDecimal? get valueDecimal;
   @override
+  FhirDecimal? get valueDecimal;
 
   /// [valueDecimalElement] Extensions for valueDecimal
+  @override
   @JsonKey(name: '_valueDecimal')
   Element? get valueDecimalElement;
-  @override
 
   /// [valueId] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  FhirId? get valueId;
   @override
+  FhirId? get valueId;
 
   /// [valueIdElement] Extensions for valueId
+  @override
   @JsonKey(name: '_valueId')
   Element? get valueIdElement;
-  @override
 
   /// [valueInstant] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  FhirInstant? get valueInstant;
   @override
+  FhirInstant? get valueInstant;
 
   /// [valueInstantElement] Extensions for valueInstant
+  @override
   @JsonKey(name: '_valueInstant')
   Element? get valueInstantElement;
-  @override
 
   /// [valueInteger] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  FhirInteger? get valueInteger;
   @override
+  FhirInteger? get valueInteger;
 
   /// [valueIntegerElement] Extensions for valueInteger
+  @override
   @JsonKey(name: '_valueInteger')
   Element? get valueIntegerElement;
-  @override
 
   /// [valueMarkdown] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  FhirMarkdown? get valueMarkdown;
   @override
+  FhirMarkdown? get valueMarkdown;
 
   /// [valueMarkdownElement] Extensions for valueMarkdown
+  @override
   @JsonKey(name: '_valueMarkdown')
   Element? get valueMarkdownElement;
-  @override
 
   /// [valueOid] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  FhirOid? get valueOid;
   @override
+  FhirOid? get valueOid;
 
   /// [valueOidElement] Extensions for valueOid
+  @override
   @JsonKey(name: '_valueOid')
   Element? get valueOidElement;
-  @override
 
   /// [valuePositiveInt] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  FhirPositiveInt? get valuePositiveInt;
   @override
+  FhirPositiveInt? get valuePositiveInt;
 
   /// [valuePositiveIntElement] Extensions for valuePositiveInt
+  @override
   @JsonKey(name: '_valuePositiveInt')
   Element? get valuePositiveIntElement;
-  @override
 
   /// [valueString] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  String? get valueString;
   @override
+  String? get valueString;
 
   /// [valueStringElement] Extensions for valueString
+  @override
   @JsonKey(name: '_valueString')
   Element? get valueStringElement;
-  @override
 
   /// [valueTime] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  FhirTime? get valueTime;
   @override
+  FhirTime? get valueTime;
 
   /// [valueTimeElement] Extensions for valueTime
+  @override
   @JsonKey(name: '_valueTime')
   Element? get valueTimeElement;
-  @override
 
   /// [valueUnsignedInt] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  FhirUnsignedInt? get valueUnsignedInt;
   @override
+  FhirUnsignedInt? get valueUnsignedInt;
 
   /// [valueUnsignedIntElement] Extensions for valueUnsignedInt
+  @override
   @JsonKey(name: '_valueUnsignedInt')
   Element? get valueUnsignedIntElement;
-  @override
 
   /// [valueUri] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  FhirUri? get valueUri;
   @override
+  FhirUri? get valueUri;
 
   /// [valueUriElement] Extensions for valueUri
+  @override
   @JsonKey(name: '_valueUri')
   Element? get valueUriElement;
-  @override
 
   /// [valueUrl] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  FhirUrl? get valueUrl;
   @override
+  FhirUrl? get valueUrl;
 
   /// [valueUrlElement] Extensions for valueUrl
+  @override
   @JsonKey(name: '_valueUrl')
   Element? get valueUrlElement;
-  @override
 
   /// [valueUuid] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  FhirUuid? get valueUuid;
   @override
+  FhirUuid? get valueUuid;
 
   /// [valueUuidElement] Extensions for valueUuid
+  @override
   @JsonKey(name: '_valueUuid')
   Element? get valueUuidElement;
-  @override
 
   /// [valueAddress] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  Address? get valueAddress;
   @override
+  Address? get valueAddress;
 
   /// [valueAge] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  Age? get valueAge;
   @override
+  Age? get valueAge;
 
   /// [valueAnnotation] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  Annotation? get valueAnnotation;
   @override
+  Annotation? get valueAnnotation;
 
   /// [valueAttachment] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  Attachment? get valueAttachment;
   @override
+  Attachment? get valueAttachment;
 
   /// [valueCodeableConcept] The actual value for the element, which must be
   ///  one of the types allowed for this element.
+  @override
   CodeableConcept? get valueCodeableConcept;
   @override
   CodeableReference? get valueCodeableReference;
-  @override
 
   /// [valueCoding] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  Coding? get valueCoding;
   @override
+  Coding? get valueCoding;
 
   /// [valueContactPoint] The actual value for the element, which must be one
   ///  of the types allowed for this element.
-  ContactPoint? get valueContactPoint;
   @override
+  ContactPoint? get valueContactPoint;
 
   /// [valueCount] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  Count? get valueCount;
   @override
+  Count? get valueCount;
 
   /// [valueDistance] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  Distance? get valueDistance;
   @override
+  Distance? get valueDistance;
 
   /// [valueDuration] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  FhirDuration? get valueDuration;
   @override
+  FhirDuration? get valueDuration;
 
   /// [valueHumanName] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  HumanName? get valueHumanName;
   @override
+  HumanName? get valueHumanName;
 
   /// [valueIdentifier] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  Identifier? get valueIdentifier;
   @override
+  Identifier? get valueIdentifier;
 
   /// [valueMoney] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  Money? get valueMoney;
   @override
+  Money? get valueMoney;
 
   /// [valuePeriod] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  Period? get valuePeriod;
   @override
+  Period? get valuePeriod;
 
   /// [valueQuantity] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  Quantity? get valueQuantity;
   @override
+  Quantity? get valueQuantity;
 
   /// [valueRange] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  Range? get valueRange;
   @override
+  Range? get valueRange;
 
   /// [valueRatio] The actual value for the element, which must be one of the
   ///  types allowed for this element.
+  @override
   Ratio? get valueRatio;
   @override
   RatioRange? get valueRatioRange;
-  @override
 
   /// [valueReference] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  Reference? get valueReference;
   @override
+  Reference? get valueReference;
 
   /// [valueSampledData] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  SampledData? get valueSampledData;
   @override
+  SampledData? get valueSampledData;
 
   /// [valueSignature] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  Signature? get valueSignature;
   @override
+  Signature? get valueSignature;
 
   /// [valueTiming] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  Timing? get valueTiming;
   @override
+  Timing? get valueTiming;
 
   /// [valueContactDetail] The actual value for the element, which must be one
   ///  of the types allowed for this element.
-  ContactDetail? get valueContactDetail;
   @override
+  ContactDetail? get valueContactDetail;
 
   /// [valueContributor] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  Contributor? get valueContributor;
   @override
+  Contributor? get valueContributor;
 
   /// [valueDataRequirement] The actual value for the element, which must be
   ///  one of the types allowed for this element.
-  DataRequirement? get valueDataRequirement;
   @override
+  DataRequirement? get valueDataRequirement;
 
   /// [valueExpression] The actual value for the element, which must be one of
   ///  the types allowed for this element.
-  FhirExpression? get valueExpression;
   @override
+  FhirExpression? get valueExpression;
 
   /// [valueParameterDefinition] The actual value for the element, which must
   ///  be one of the types allowed for this element.
-  ParameterDefinition? get valueParameterDefinition;
   @override
+  ParameterDefinition? get valueParameterDefinition;
 
   /// [valueRelatedArtifact] The actual value for the element, which must be
   ///  one of the types allowed for this element.
-  RelatedArtifact? get valueRelatedArtifact;
   @override
+  RelatedArtifact? get valueRelatedArtifact;
 
   /// [valueTriggerDefinition] The actual value for the element, which must be
   ///  one of the types allowed for this element.
-  TriggerDefinition? get valueTriggerDefinition;
   @override
+  TriggerDefinition? get valueTriggerDefinition;
 
   /// [valueUsageContext] The actual value for the element, which must be one
   ///  of the types allowed for this element.
-  UsageContext? get valueUsageContext;
   @override
+  UsageContext? get valueUsageContext;
 
   /// [valueDosage] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  Dosage? get valueDosage;
   @override
+  Dosage? get valueDosage;
 
   /// [valueMeta] The actual value for the element, which must be one of the
   ///  types allowed for this element.
-  FhirMeta? get valueMeta;
   @override
-  @JsonKey(ignore: true)
+  FhirMeta? get valueMeta;
+
+  /// Create a copy of ElementDefinitionExample
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ElementDefinitionExampleImplCopyWith<_$ElementDefinitionExampleImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -23942,8 +24652,12 @@ mixin _$ElementDefinitionConstraint {
   ///  traceability purposes.
   FhirCanonical? get source => throw _privateConstructorUsedError;
 
+  /// Serializes this ElementDefinitionConstraint to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ElementDefinitionConstraint
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ElementDefinitionConstraintCopyWith<ElementDefinitionConstraint>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -23994,6 +24708,8 @@ class _$ElementDefinitionConstraintCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ElementDefinitionConstraint
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -24082,6 +24798,8 @@ class _$ElementDefinitionConstraintCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of ElementDefinitionConstraint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get keyElement {
@@ -24094,6 +24812,8 @@ class _$ElementDefinitionConstraintCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionConstraint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get requirementsElement {
@@ -24106,6 +24826,8 @@ class _$ElementDefinitionConstraintCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionConstraint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get severityElement {
@@ -24118,6 +24840,8 @@ class _$ElementDefinitionConstraintCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionConstraint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get humanElement {
@@ -24130,6 +24854,8 @@ class _$ElementDefinitionConstraintCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionConstraint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get expressionElement {
@@ -24142,6 +24868,8 @@ class _$ElementDefinitionConstraintCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionConstraint
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get xpathElement {
@@ -24207,6 +24935,8 @@ class __$$ElementDefinitionConstraintImplCopyWithImpl<$Res>
       $Res Function(_$ElementDefinitionConstraintImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ElementDefinitionConstraint
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -24496,7 +25226,7 @@ class _$ElementDefinitionConstraintImpl extends _ElementDefinitionConstraint {
             (identical(other.source, source) || other.source == source));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -24517,7 +25247,9 @@ class _$ElementDefinitionConstraintImpl extends _ElementDefinitionConstraint {
       xpathElement,
       source);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ElementDefinitionConstraint
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ElementDefinitionConstraintImplCopyWith<_$ElementDefinitionConstraintImpl>
@@ -24557,13 +25289,11 @@ abstract class _ElementDefinitionConstraint
   factory _ElementDefinitionConstraint.fromJson(Map<String, dynamic> json) =
       _$ElementDefinitionConstraintImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -24571,9 +25301,9 @@ abstract class _ElementDefinitionConstraint
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -24588,73 +25318,77 @@ abstract class _ElementDefinitionConstraint
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [key] Allows identification of which elements have their cardinalities
   /// impacted by the constraint.  Will not be referenced for constraints that
   ///  do not affect cardinality.
-  FhirId? get key;
   @override
+  FhirId? get key;
 
   /// [keyElement] Extensions for key
+  @override
   @JsonKey(name: '_key')
   Element? get keyElement;
-  @override
 
   /// [requirements] Description of why this constraint is necessary or
   ///  appropriate.
-  String? get requirements;
   @override
+  String? get requirements;
 
   /// [requirementsElement] Extensions for requirements
+  @override
   @JsonKey(name: '_requirements')
   Element? get requirementsElement;
   @override
   @JsonKey(unknownEnumValue: ElementDefinitionConstraintSeverity.unknown)
   ElementDefinitionConstraintSeverity? get severity;
-  @override
 
   /// [severityElement] Extensions for severity
+  @override
   @JsonKey(name: '_severity')
   Element? get severityElement;
-  @override
 
   /// [human] Text that can be used to describe the constraint in messages
   ///  identifying that the constraint has been violated.
-  String? get human;
   @override
+  String? get human;
 
   /// [humanElement] Extensions for human
+  @override
   @JsonKey(name: '_human')
   Element? get humanElement;
-  @override
 
   /// [expression] A [FHIRPath](fhirpath.html) expression of constraint that
   ///  can be executed to see if this constraint is met.
-  String? get expression;
   @override
+  String? get expression;
 
   /// [expressionElement] Extensions for expression
+  @override
   @JsonKey(name: '_expression')
   Element? get expressionElement;
-  @override
 
   /// [xpath] An XPath expression of constraint that can be executed to see if
   ///  this constraint is met.
-  String? get xpath;
   @override
+  String? get xpath;
 
   /// [xpathElement] Extensions for xpath
+  @override
   @JsonKey(name: '_xpath')
   Element? get xpathElement;
-  @override
 
   /// [source] A reference to the original source of the constraint, for
   ///  traceability purposes.
-  FhirCanonical? get source;
   @override
-  @JsonKey(ignore: true)
+  FhirCanonical? get source;
+
+  /// Create a copy of ElementDefinitionConstraint
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ElementDefinitionConstraintImplCopyWith<_$ElementDefinitionConstraintImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -24714,8 +25448,12 @@ mixin _$ElementDefinitionBinding {
   ///  binding refers to.
   FhirCanonical? get valueSet => throw _privateConstructorUsedError;
 
+  /// Serializes this ElementDefinitionBinding to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ElementDefinitionBinding
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ElementDefinitionBindingCopyWith<ElementDefinitionBinding> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -24752,6 +25490,8 @@ class _$ElementDefinitionBindingCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ElementDefinitionBinding
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -24800,6 +25540,8 @@ class _$ElementDefinitionBindingCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of ElementDefinitionBinding
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get strengthElement {
@@ -24812,6 +25554,8 @@ class _$ElementDefinitionBindingCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionBinding
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get descriptionElement {
@@ -24861,6 +25605,8 @@ class __$$ElementDefinitionBindingImplCopyWithImpl<$Res>
       $Res Function(_$ElementDefinitionBindingImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ElementDefinitionBinding
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -25048,7 +25794,7 @@ class _$ElementDefinitionBindingImpl extends _ElementDefinitionBinding {
                 other.valueSet == valueSet));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -25061,7 +25807,9 @@ class _$ElementDefinitionBindingImpl extends _ElementDefinitionBinding {
       descriptionElement,
       valueSet);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ElementDefinitionBinding
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ElementDefinitionBindingImplCopyWith<_$ElementDefinitionBindingImpl>
@@ -25092,13 +25840,11 @@ abstract class _ElementDefinitionBinding extends ElementDefinitionBinding {
   factory _ElementDefinitionBinding.fromJson(Map<String, dynamic> json) =
       _$ElementDefinitionBindingImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -25106,9 +25852,9 @@ abstract class _ElementDefinitionBinding extends ElementDefinitionBinding {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -25123,31 +25869,35 @@ abstract class _ElementDefinitionBinding extends ElementDefinitionBinding {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
+  @override
   List<FhirExtension>? get modifierExtension;
   @override
   @JsonKey(unknownEnumValue: ElementDefinitionBindingStrength.unknown)
   ElementDefinitionBindingStrength? get strength;
-  @override
 
   /// [strengthElement] Extensions for strength
+  @override
   @JsonKey(name: '_strength')
   Element? get strengthElement;
-  @override
 
   /// [description] Describes the intended use of this particular set of codes.
-  String? get description;
   @override
+  String? get description;
 
   /// [descriptionElement] Extensions for description
+  @override
   @JsonKey(name: '_description')
   Element? get descriptionElement;
-  @override
 
   /// [valueSet] Refers to the value set that identifies the set of codes the
   ///  binding refers to.
-  FhirCanonical? get valueSet;
   @override
-  @JsonKey(ignore: true)
+  FhirCanonical? get valueSet;
+
+  /// Create a copy of ElementDefinitionBinding
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ElementDefinitionBindingImplCopyWith<_$ElementDefinitionBindingImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
@@ -25219,8 +25969,12 @@ mixin _$ElementDefinitionMapping {
   @JsonKey(name: '_comment')
   Element? get commentElement => throw _privateConstructorUsedError;
 
+  /// Serializes this ElementDefinitionMapping to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ElementDefinitionMapping
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ElementDefinitionMappingCopyWith<ElementDefinitionMapping> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -25261,6 +26015,8 @@ class _$ElementDefinitionMappingCopyWithImpl<$Res,
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ElementDefinitionMapping
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -25324,6 +26080,8 @@ class _$ElementDefinitionMappingCopyWithImpl<$Res,
     ) as $Val);
   }
 
+  /// Create a copy of ElementDefinitionMapping
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get identityElement {
@@ -25336,6 +26094,8 @@ class _$ElementDefinitionMappingCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionMapping
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get languageElement {
@@ -25348,6 +26108,8 @@ class _$ElementDefinitionMappingCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionMapping
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get mapElement {
@@ -25360,6 +26122,8 @@ class _$ElementDefinitionMappingCopyWithImpl<$Res,
     });
   }
 
+  /// Create a copy of ElementDefinitionMapping
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get commentElement {
@@ -25415,6 +26179,8 @@ class __$$ElementDefinitionMappingImplCopyWithImpl<$Res>
       $Res Function(_$ElementDefinitionMappingImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ElementDefinitionMapping
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -25638,7 +26404,7 @@ class _$ElementDefinitionMappingImpl extends _ElementDefinitionMapping {
                 other.commentElement == commentElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -25654,7 +26420,9 @@ class _$ElementDefinitionMappingImpl extends _ElementDefinitionMapping {
       comment,
       commentElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ElementDefinitionMapping
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ElementDefinitionMappingImplCopyWith<_$ElementDefinitionMappingImpl>
@@ -25688,13 +26456,11 @@ abstract class _ElementDefinitionMapping extends ElementDefinitionMapping {
   factory _ElementDefinitionMapping.fromJson(Map<String, dynamic> json) =
       _$ElementDefinitionMappingImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -25702,9 +26468,9 @@ abstract class _ElementDefinitionMapping extends ElementDefinitionMapping {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -25719,47 +26485,51 @@ abstract class _ElementDefinitionMapping extends ElementDefinitionMapping {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [identity] An internal reference to the definition of a mapping.
-  FhirId? get identity;
   @override
+  FhirId? get identity;
 
   /// [identityElement] Extensions for identity
+  @override
   @JsonKey(name: '_identity')
   Element? get identityElement;
-  @override
 
   /// [language] Identifies the computable language in which mapping.map is
   ///  expressed.
-  FhirCode? get language;
   @override
+  FhirCode? get language;
 
   /// [languageElement] Extensions for language
+  @override
   @JsonKey(name: '_language')
   Element? get languageElement;
-  @override
 
   /// [map] Expresses what part of the target specification corresponds to this
   ///  element.
-  String? get map;
   @override
+  String? get map;
 
   /// [mapElement] Extensions for map
+  @override
   @JsonKey(name: '_map')
   Element? get mapElement;
-  @override
 
   /// [comment] Comments that provide information about the mapping or its use.
-  String? get comment;
   @override
+  String? get comment;
 
   /// [commentElement] Extensions for comment
+  @override
   @JsonKey(name: '_comment')
   Element? get commentElement;
+
+  /// Create a copy of ElementDefinitionMapping
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ElementDefinitionMappingImplCopyWith<_$ElementDefinitionMappingImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

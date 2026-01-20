@@ -67,8 +67,12 @@ mixin _$Population {
   CodeableConcept? get physiologicalCondition =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this Population to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of Population
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $PopulationCopyWith<Population> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -106,6 +110,8 @@ class _$PopulationCopyWithImpl<$Res, $Val extends Population>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of Population
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -154,6 +160,8 @@ class _$PopulationCopyWithImpl<$Res, $Val extends Population>
     ) as $Val);
   }
 
+  /// Create a copy of Population
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $RangeCopyWith<$Res>? get ageRange {
@@ -166,6 +174,8 @@ class _$PopulationCopyWithImpl<$Res, $Val extends Population>
     });
   }
 
+  /// Create a copy of Population
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get ageCodeableConcept {
@@ -178,6 +188,8 @@ class _$PopulationCopyWithImpl<$Res, $Val extends Population>
     });
   }
 
+  /// Create a copy of Population
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get gender {
@@ -190,6 +202,8 @@ class _$PopulationCopyWithImpl<$Res, $Val extends Population>
     });
   }
 
+  /// Create a copy of Population
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get race {
@@ -202,6 +216,8 @@ class _$PopulationCopyWithImpl<$Res, $Val extends Population>
     });
   }
 
+  /// Create a copy of Population
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get physiologicalCondition {
@@ -254,6 +270,8 @@ class __$$PopulationImplCopyWithImpl<$Res>
       _$PopulationImpl _value, $Res Function(_$PopulationImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of Population
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -436,7 +454,7 @@ class _$PopulationImpl extends _Population {
                 other.physiologicalCondition == physiologicalCondition));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -449,7 +467,9 @@ class _$PopulationImpl extends _Population {
       race,
       physiologicalCondition);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of Population
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$PopulationImplCopyWith<_$PopulationImpl> get copyWith =>
@@ -478,13 +498,11 @@ abstract class _Population extends Population {
   factory _Population.fromJson(Map<String, dynamic> json) =
       _$PopulationImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -492,9 +510,9 @@ abstract class _Population extends Population {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -509,30 +527,34 @@ abstract class _Population extends Population {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [ageRange] The age of the specific population.
-  Range? get ageRange;
   @override
+  Range? get ageRange;
 
   /// [ageCodeableConcept] The age of the specific population.
-  CodeableConcept? get ageCodeableConcept;
   @override
+  CodeableConcept? get ageCodeableConcept;
 
   /// [gender] The gender of the specific population.
-  CodeableConcept? get gender;
   @override
+  CodeableConcept? get gender;
 
   /// [race] Race of the specific population.
-  CodeableConcept? get race;
   @override
+  CodeableConcept? get race;
 
   /// [physiologicalCondition] The existing physiological conditions of the
   ///  specific population to which this applies.
-  CodeableConcept? get physiologicalCondition;
   @override
-  @JsonKey(ignore: true)
+  CodeableConcept? get physiologicalCondition;
+
+  /// Create a copy of Population
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$PopulationImplCopyWith<_$PopulationImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -565,8 +587,12 @@ mixin _$ProductShelfLife {
   List<CodeableConcept>? get specialPrecautionsForStorage =>
       throw _privateConstructorUsedError;
 
+  /// Serializes this ProductShelfLife to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ProductShelfLife
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ProductShelfLifeCopyWith<ProductShelfLife> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -601,6 +627,8 @@ class _$ProductShelfLifeCopyWithImpl<$Res, $Val extends ProductShelfLife>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ProductShelfLife
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -644,6 +672,8 @@ class _$ProductShelfLifeCopyWithImpl<$Res, $Val extends ProductShelfLife>
     ) as $Val);
   }
 
+  /// Create a copy of ProductShelfLife
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $IdentifierCopyWith<$Res>? get identifier {
@@ -656,6 +686,8 @@ class _$ProductShelfLifeCopyWithImpl<$Res, $Val extends ProductShelfLife>
     });
   }
 
+  /// Create a copy of ProductShelfLife
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get type {
@@ -668,6 +700,8 @@ class _$ProductShelfLifeCopyWithImpl<$Res, $Val extends ProductShelfLife>
     });
   }
 
+  /// Create a copy of ProductShelfLife
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get period {
@@ -714,6 +748,8 @@ class __$$ProductShelfLifeImplCopyWithImpl<$Res>
       $Res Function(_$ProductShelfLifeImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ProductShelfLife
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -859,7 +895,7 @@ class _$ProductShelfLifeImpl extends _ProductShelfLife {
                 _specialPrecautionsForStorage));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -871,7 +907,9 @@ class _$ProductShelfLifeImpl extends _ProductShelfLife {
       period,
       const DeepCollectionEquality().hash(_specialPrecautionsForStorage));
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ProductShelfLife
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ProductShelfLifeImplCopyWith<_$ProductShelfLifeImpl> get copyWith =>
@@ -901,35 +939,37 @@ abstract class _ProductShelfLife extends ProductShelfLife {
   factory _ProductShelfLife.fromJson(Map<String, dynamic> json) =
       _$ProductShelfLifeImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal references). This may be any string value that does not contain spaces.;
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not part of the basic definition of the element. To make the use of extensions safe and manageable, there is a strict set of governance  applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension.;
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that is not part of the basic definition of the element and that modifies the understanding of the element in which it is contained and/or the understanding of the containing element's descendants. Usually modifier elements provide negation or qualification. To make the use of extensions safe and manageable, there is a strict set of governance applied to the definition and use of extensions. Though any implementer can define an extension, there is a set of requirements that SHALL be met as part of the definition of the extension. Applications processing a resource are required to check for modifier extensions.
   /// Modifier extensions SHALL NOT change the meaning of any elements on Resource or DomainResource (including cannot change the meaning of modifierExtension itself).;
+  @override
   List<FhirExtension>? get modifierExtension;
   @override
   Identifier? get identifier;
-  @override
 
   /// [type] This describes the shelf life, taking into account various scenarios such as shelf life of the packaged Medicinal Product itself, shelf life after transformation where necessary and shelf life after the first opening of a bottle, etc. The shelf life type shall be specified using an appropriate controlled vocabulary The controlled term and the controlled term identifier shall be specified.;
+  @override
   CodeableConcept? get type;
   @override
   Quantity? get period;
-  @override
 
   /// [specialPrecautionsForStorage] Special precautions for storage, if any, can be specified using an appropriate controlled vocabulary The controlled term and the controlled term identifier shall be specified.;
-  List<CodeableConcept>? get specialPrecautionsForStorage;
   @override
-  @JsonKey(ignore: true)
+  List<CodeableConcept>? get specialPrecautionsForStorage;
+
+  /// Create a copy of ProductShelfLife
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ProductShelfLifeImplCopyWith<_$ProductShelfLifeImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1040,8 +1080,12 @@ mixin _$ProdCharacteristic {
   ///  be used.
   CodeableConcept? get scoring => throw _privateConstructorUsedError;
 
+  /// Serializes this ProdCharacteristic to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of ProdCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $ProdCharacteristicCopyWith<ProdCharacteristic> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1091,6 +1135,8 @@ class _$ProdCharacteristicCopyWithImpl<$Res, $Val extends ProdCharacteristic>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of ProdCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1184,6 +1230,8 @@ class _$ProdCharacteristicCopyWithImpl<$Res, $Val extends ProdCharacteristic>
     ) as $Val);
   }
 
+  /// Create a copy of ProdCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get height {
@@ -1196,6 +1244,8 @@ class _$ProdCharacteristicCopyWithImpl<$Res, $Val extends ProdCharacteristic>
     });
   }
 
+  /// Create a copy of ProdCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get width {
@@ -1208,6 +1258,8 @@ class _$ProdCharacteristicCopyWithImpl<$Res, $Val extends ProdCharacteristic>
     });
   }
 
+  /// Create a copy of ProdCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get depth {
@@ -1220,6 +1272,8 @@ class _$ProdCharacteristicCopyWithImpl<$Res, $Val extends ProdCharacteristic>
     });
   }
 
+  /// Create a copy of ProdCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get weight {
@@ -1232,6 +1286,8 @@ class _$ProdCharacteristicCopyWithImpl<$Res, $Val extends ProdCharacteristic>
     });
   }
 
+  /// Create a copy of ProdCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get nominalVolume {
@@ -1244,6 +1300,8 @@ class _$ProdCharacteristicCopyWithImpl<$Res, $Val extends ProdCharacteristic>
     });
   }
 
+  /// Create a copy of ProdCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $QuantityCopyWith<$Res>? get externalDiameter {
@@ -1256,6 +1314,8 @@ class _$ProdCharacteristicCopyWithImpl<$Res, $Val extends ProdCharacteristic>
     });
   }
 
+  /// Create a copy of ProdCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get shapeElement {
@@ -1268,6 +1328,8 @@ class _$ProdCharacteristicCopyWithImpl<$Res, $Val extends ProdCharacteristic>
     });
   }
 
+  /// Create a copy of ProdCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get scoring {
@@ -1334,6 +1396,8 @@ class __$$ProdCharacteristicImplCopyWithImpl<$Res>
       $Res Function(_$ProdCharacteristicImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of ProdCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -1697,7 +1761,7 @@ class _$ProdCharacteristicImpl extends _ProdCharacteristic {
             (identical(other.scoring, scoring) || other.scoring == scoring));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -1719,7 +1783,9 @@ class _$ProdCharacteristicImpl extends _ProdCharacteristic {
       const DeepCollectionEquality().hash(_image),
       scoring);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of ProdCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$ProdCharacteristicImplCopyWith<_$ProdCharacteristicImpl> get copyWith =>
@@ -1758,13 +1824,11 @@ abstract class _ProdCharacteristic extends ProdCharacteristic {
   factory _ProdCharacteristic.fromJson(Map<String, dynamic> json) =
       _$ProdCharacteristicImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -1772,9 +1836,9 @@ abstract class _ProdCharacteristic extends ProdCharacteristic {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -1789,93 +1853,97 @@ abstract class _ProdCharacteristic extends ProdCharacteristic {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [height] Where applicable, the height can be specified using a numerical
   /// value and its unit of measurement The unit of measurement shall be
   /// specified in accordance with ISO 11240 and the resulting terminology The
   ///  symbol and the symbol identifier shall be used.
-  Quantity? get height;
   @override
+  Quantity? get height;
 
   /// [width] Where applicable, the width can be specified using a numerical
   /// value and its unit of measurement The unit of measurement shall be
   /// specified in accordance with ISO 11240 and the resulting terminology The
   ///  symbol and the symbol identifier shall be used.
-  Quantity? get width;
   @override
+  Quantity? get width;
 
   /// [depth] Where applicable, the depth can be specified using a numerical
   /// value and its unit of measurement The unit of measurement shall be
   /// specified in accordance with ISO 11240 and the resulting terminology The
   ///  symbol and the symbol identifier shall be used.
-  Quantity? get depth;
   @override
+  Quantity? get depth;
 
   /// [weight] Where applicable, the weight can be specified using a numerical
   /// value and its unit of measurement The unit of measurement shall be
   /// specified in accordance with ISO 11240 and the resulting terminology The
   ///  symbol and the symbol identifier shall be used.
-  Quantity? get weight;
   @override
+  Quantity? get weight;
 
   /// [nominalVolume] Where applicable, the nominal volume can be specified
   /// using a numerical value and its unit of measurement The unit of
   /// measurement shall be specified in accordance with ISO 11240 and the
   ///  resulting terminology The symbol and the symbol identifier shall be used.
-  Quantity? get nominalVolume;
   @override
+  Quantity? get nominalVolume;
 
   /// [externalDiameter] Where applicable, the external diameter can be
   /// specified using a numerical value and its unit of measurement The unit of
   /// measurement shall be specified in accordance with ISO 11240 and the
   ///  resulting terminology The symbol and the symbol identifier shall be used.
-  Quantity? get externalDiameter;
   @override
+  Quantity? get externalDiameter;
 
   /// [shape] Where applicable, the shape can be specified An appropriate
   /// controlled vocabulary shall be used The term and the term identifier shall
   ///  be used.
-  String? get shape;
   @override
+  String? get shape;
 
   /// [shapeElement] Extensions for shape
+  @override
   @JsonKey(name: '_shape')
   Element? get shapeElement;
-  @override
 
   /// [color] Where applicable, the color can be specified An appropriate
   /// controlled vocabulary shall be used The term and the term identifier shall
   ///  be used.
-  List<String>? get color;
   @override
+  List<String>? get color;
 
   /// [colorElement] Extensions for color
+  @override
   @JsonKey(name: '_color')
   List<Element?>? get colorElement;
-  @override
 
   /// [imprint] Where applicable, the imprint can be specified as text.
-  List<String>? get imprint;
   @override
+  List<String>? get imprint;
 
   /// [imprintElement] Extensions for imprint
+  @override
   @JsonKey(name: '_imprint')
   List<Element?>? get imprintElement;
-  @override
 
   /// [image] Where applicable, the image can be provided The format of the
   ///  image attachment shall be specified by regional implementations.
-  List<Attachment>? get image;
   @override
+  List<Attachment>? get image;
 
   /// [scoring] Where applicable, the scoring can be specified An appropriate
   /// controlled vocabulary shall be used The term and the term identifier shall
   ///  be used.
-  CodeableConcept? get scoring;
   @override
-  @JsonKey(ignore: true)
+  CodeableConcept? get scoring;
+
+  /// Create a copy of ProdCharacteristic
+  /// with the given fields replaced by the non-null parameter values.
+  @override
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$ProdCharacteristicImplCopyWith<_$ProdCharacteristicImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1955,8 +2023,12 @@ mixin _$MarketingStatus {
   @JsonKey(name: '_restoreDate')
   Element? get restoreDateElement => throw _privateConstructorUsedError;
 
+  /// Serializes this MarketingStatus to a JSON map.
   Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
+
+  /// Create a copy of MarketingStatus
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   $MarketingStatusCopyWith<MarketingStatus> get copyWith =>
       throw _privateConstructorUsedError;
 }
@@ -1995,6 +2067,8 @@ class _$MarketingStatusCopyWithImpl<$Res, $Val extends MarketingStatus>
   // ignore: unused_field
   final $Res Function($Val) _then;
 
+  /// Create a copy of MarketingStatus
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2048,6 +2122,8 @@ class _$MarketingStatusCopyWithImpl<$Res, $Val extends MarketingStatus>
     ) as $Val);
   }
 
+  /// Create a copy of MarketingStatus
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get country {
@@ -2060,6 +2136,8 @@ class _$MarketingStatusCopyWithImpl<$Res, $Val extends MarketingStatus>
     });
   }
 
+  /// Create a copy of MarketingStatus
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res>? get jurisdiction {
@@ -2072,6 +2150,8 @@ class _$MarketingStatusCopyWithImpl<$Res, $Val extends MarketingStatus>
     });
   }
 
+  /// Create a copy of MarketingStatus
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $CodeableConceptCopyWith<$Res> get status {
@@ -2080,6 +2160,8 @@ class _$MarketingStatusCopyWithImpl<$Res, $Val extends MarketingStatus>
     });
   }
 
+  /// Create a copy of MarketingStatus
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $PeriodCopyWith<$Res>? get dateRange {
@@ -2092,6 +2174,8 @@ class _$MarketingStatusCopyWithImpl<$Res, $Val extends MarketingStatus>
     });
   }
 
+  /// Create a copy of MarketingStatus
+  /// with the given fields replaced by the non-null parameter values.
   @override
   @pragma('vm:prefer-inline')
   $ElementCopyWith<$Res>? get restoreDateElement {
@@ -2144,6 +2228,8 @@ class __$$MarketingStatusImplCopyWithImpl<$Res>
       _$MarketingStatusImpl _value, $Res Function(_$MarketingStatusImpl) _then)
       : super(_value, _then);
 
+  /// Create a copy of MarketingStatus
+  /// with the given fields replaced by the non-null parameter values.
   @pragma('vm:prefer-inline')
   @override
   $Res call({
@@ -2358,7 +2444,7 @@ class _$MarketingStatusImpl extends _MarketingStatus {
                 other.restoreDateElement == restoreDateElement));
   }
 
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   int get hashCode => Object.hash(
       runtimeType,
@@ -2372,7 +2458,9 @@ class _$MarketingStatusImpl extends _MarketingStatus {
       restoreDate,
       restoreDateElement);
 
-  @JsonKey(ignore: true)
+  /// Create a copy of MarketingStatus
+  /// with the given fields replaced by the non-null parameter values.
+  @JsonKey(includeFromJson: false, includeToJson: false)
   @override
   @pragma('vm:prefer-inline')
   _$$MarketingStatusImplCopyWith<_$MarketingStatusImpl> get copyWith =>
@@ -2404,13 +2492,11 @@ abstract class _MarketingStatus extends MarketingStatus {
   factory _MarketingStatus.fromJson(Map<String, dynamic> json) =
       _$MarketingStatusImpl.fromJson;
 
-  @override
-
   /// [id] Unique id for the element within a resource (for internal
   ///  references). This may be any string value that does not contain spaces.
+  @override
   @JsonKey(name: 'id')
   String? get fhirId;
-  @override
 
   /// [extension_] May be used to represent additional information that is not
   /// part of the basic definition of the element. To make the use of extensions
@@ -2418,9 +2504,9 @@ abstract class _MarketingStatus extends MarketingStatus {
   /// definition and use of extensions. Though any implementer can define an
   /// extension, there is a set of requirements that SHALL be met as part of the
   ///  definition of the extension.
+  @override
   @JsonKey(name: 'extension')
   List<FhirExtension>? get extension_;
-  @override
 
   /// [modifierExtension] May be used to represent additional information that
   /// is not part of the basic definition of the element and that modifies the
@@ -2435,28 +2521,28 @@ abstract class _MarketingStatus extends MarketingStatus {
   /// Modifier extensions SHALL NOT change the meaning of any elements on
   /// Resource or DomainResource (including cannot change the meaning of
   ///  modifierExtension itself).
-  List<FhirExtension>? get modifierExtension;
   @override
+  List<FhirExtension>? get modifierExtension;
 
   /// [country] The country in which the marketing authorisation has been
   /// granted shall be specified It should be specified using the ISO 3166 ‑ 1
   ///  alpha-2 code elements.
-  CodeableConcept? get country;
   @override
+  CodeableConcept? get country;
 
   /// [jurisdiction] Where a Medicines Regulatory Agency has granted a
   /// marketing authorisation for which specific provisions within a
   /// jurisdiction apply, the jurisdiction can be specified using an appropriate
   /// controlled terminology The controlled term and the controlled term
   ///  identifier shall be specified.
-  CodeableConcept? get jurisdiction;
   @override
+  CodeableConcept? get jurisdiction;
 
   /// [status] This attribute provides information on the status of the
   /// marketing of the medicinal product See ISO/TS 20443 for more information
   ///  and examples.
-  CodeableConcept get status;
   @override
+  CodeableConcept get status;
 
   /// [dateRange] The date when the Medicinal Product is placed on the market
   /// by the Marketing Authorisation Holder (or where applicable, the
@@ -2465,8 +2551,8 @@ abstract class _MarketingStatus extends MarketingStatus {
   /// specified using the ISO 8601 date format NOTE “Placed on the market”
   /// refers to the release of the Medicinal Product into the distribution
   ///  chain.
-  Period? get dateRange;
   @override
+  Period? get dateRange;
 
   /// [restoreDate] The date when the Medicinal Product is placed on the market
   /// by the Marketing Authorisation Holder (or where applicable, the
@@ -2475,14 +2561,18 @@ abstract class _MarketingStatus extends MarketingStatus {
   /// specified using the ISO 8601 date format NOTE “Placed on the market”
   /// refers to the release of the Medicinal Product into the distribution
   ///  chain.
-  FhirDateTime? get restoreDate;
   @override
+  FhirDateTime? get restoreDate;
 
   /// [restoreDateElement] Extensions for restoreDate
+  @override
   @JsonKey(name: '_restoreDate')
   Element? get restoreDateElement;
+
+  /// Create a copy of MarketingStatus
+  /// with the given fields replaced by the non-null parameter values.
   @override
-  @JsonKey(ignore: true)
+  @JsonKey(includeFromJson: false, includeToJson: false)
   _$$MarketingStatusImplCopyWith<_$MarketingStatusImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

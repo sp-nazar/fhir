@@ -12,7 +12,7 @@ _$AdverseEventImpl _$$AdverseEventImplFromJson(Map<String, dynamic> json) =>
               _$R4ResourceTypeEnumMap, json['resourceType'],
               unknownValue: R4ResourceType.AdverseEvent) ??
           R4ResourceType.AdverseEvent,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] as String?,
       meta: json['meta'] == null
           ? null
@@ -114,61 +114,69 @@ _$AdverseEventImpl _$$AdverseEventImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$AdverseEventImplToJson(_$AdverseEventImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$R4ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId);
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull('identifier', instance.identifier?.toJson());
-  writeNotNull('actuality', instance.actuality?.toJson());
-  writeNotNull('_actuality', instance.actualityElement?.toJson());
-  writeNotNull('category', instance.category?.map((e) => e.toJson()).toList());
-  writeNotNull('event', instance.event?.toJson());
-  val['subject'] = instance.subject.toJson();
-  writeNotNull('encounter', instance.encounter?.toJson());
-  writeNotNull('date', instance.date?.toJson());
-  writeNotNull('_date', instance.dateElement?.toJson());
-  writeNotNull('detected', instance.detected?.toJson());
-  writeNotNull('_detected', instance.detectedElement?.toJson());
-  writeNotNull('recordedDate', instance.recordedDate?.toJson());
-  writeNotNull('_recordedDate', instance.recordedDateElement?.toJson());
-  writeNotNull('resultingCondition',
-      instance.resultingCondition?.map((e) => e.toJson()).toList());
-  writeNotNull('location', instance.location?.toJson());
-  writeNotNull('seriousness', instance.seriousness?.toJson());
-  writeNotNull('severity', instance.severity?.toJson());
-  writeNotNull('outcome', instance.outcome?.toJson());
-  writeNotNull('recorder', instance.recorder?.toJson());
-  writeNotNull(
-      'contributor', instance.contributor?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'suspectEntity', instance.suspectEntity?.map((e) => e.toJson()).toList());
-  writeNotNull('subjectMedicalHistory',
-      instance.subjectMedicalHistory?.map((e) => e.toJson()).toList());
-  writeNotNull('referenceDocument',
-      instance.referenceDocument?.map((e) => e.toJson()).toList());
-  writeNotNull('study', instance.study?.map((e) => e.toJson()).toList());
-  return val;
-}
+Map<String, dynamic> _$$AdverseEventImplToJson(_$AdverseEventImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$R4ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.identifier?.toJson() case final value?) 'identifier': value,
+      if (instance.actuality?.toJson() case final value?) 'actuality': value,
+      if (instance.actualityElement?.toJson() case final value?)
+        '_actuality': value,
+      if (instance.category?.map((e) => e.toJson()).toList() case final value?)
+        'category': value,
+      if (instance.event?.toJson() case final value?) 'event': value,
+      'subject': instance.subject.toJson(),
+      if (instance.encounter?.toJson() case final value?) 'encounter': value,
+      if (instance.date?.toJson() case final value?) 'date': value,
+      if (instance.dateElement?.toJson() case final value?) '_date': value,
+      if (instance.detected?.toJson() case final value?) 'detected': value,
+      if (instance.detectedElement?.toJson() case final value?)
+        '_detected': value,
+      if (instance.recordedDate?.toJson() case final value?)
+        'recordedDate': value,
+      if (instance.recordedDateElement?.toJson() case final value?)
+        '_recordedDate': value,
+      if (instance.resultingCondition?.map((e) => e.toJson()).toList()
+          case final value?)
+        'resultingCondition': value,
+      if (instance.location?.toJson() case final value?) 'location': value,
+      if (instance.seriousness?.toJson() case final value?)
+        'seriousness': value,
+      if (instance.severity?.toJson() case final value?) 'severity': value,
+      if (instance.outcome?.toJson() case final value?) 'outcome': value,
+      if (instance.recorder?.toJson() case final value?) 'recorder': value,
+      if (instance.contributor?.map((e) => e.toJson()).toList()
+          case final value?)
+        'contributor': value,
+      if (instance.suspectEntity?.map((e) => e.toJson()).toList()
+          case final value?)
+        'suspectEntity': value,
+      if (instance.subjectMedicalHistory?.map((e) => e.toJson()).toList()
+          case final value?)
+        'subjectMedicalHistory': value,
+      if (instance.referenceDocument?.map((e) => e.toJson()).toList()
+          case final value?)
+        'referenceDocument': value,
+      if (instance.study?.map((e) => e.toJson()).toList() case final value?)
+        'study': value,
+    };
 
 const _$R4ResourceTypeEnumMap = {
   R4ResourceType.Account: 'Account',
@@ -333,25 +341,19 @@ _$AdverseEventSuspectEntityImpl _$$AdverseEventSuspectEntityImplFromJson(
     );
 
 Map<String, dynamic> _$$AdverseEventSuspectEntityImplToJson(
-    _$AdverseEventSuspectEntityImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  val['instance'] = instance.instance.toJson();
-  writeNotNull(
-      'causality', instance.causality?.map((e) => e.toJson()).toList());
-  return val;
-}
+        _$AdverseEventSuspectEntityImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      'instance': instance.instance.toJson(),
+      if (instance.causality?.map((e) => e.toJson()).toList() case final value?)
+        'causality': value,
+    };
 
 _$AdverseEventCausalityImpl _$$AdverseEventCausalityImplFromJson(
         Map<String, dynamic> json) =>
@@ -381,28 +383,23 @@ _$AdverseEventCausalityImpl _$$AdverseEventCausalityImplFromJson(
     );
 
 Map<String, dynamic> _$$AdverseEventCausalityImplToJson(
-    _$AdverseEventCausalityImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull('assessment', instance.assessment?.toJson());
-  writeNotNull('productRelatedness', instance.productRelatedness);
-  writeNotNull(
-      '_productRelatedness', instance.productRelatednessElement?.toJson());
-  writeNotNull('author', instance.author?.toJson());
-  writeNotNull('method', instance.method?.toJson());
-  return val;
-}
+        _$AdverseEventCausalityImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.assessment?.toJson() case final value?) 'assessment': value,
+      if (instance.productRelatedness case final value?)
+        'productRelatedness': value,
+      if (instance.productRelatednessElement?.toJson() case final value?)
+        '_productRelatedness': value,
+      if (instance.author?.toJson() case final value?) 'author': value,
+      if (instance.method?.toJson() case final value?) 'method': value,
+    };
 
 _$AllergyIntoleranceImpl _$$AllergyIntoleranceImplFromJson(
         Map<String, dynamic> json) =>
@@ -411,7 +408,7 @@ _$AllergyIntoleranceImpl _$$AllergyIntoleranceImplFromJson(
               _$R4ResourceTypeEnumMap, json['resourceType'],
               unknownValue: R4ResourceType.AllergyIntolerance) ??
           R4ResourceType.AllergyIntolerance,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] as String?,
       meta: json['meta'] == null
           ? null
@@ -520,61 +517,74 @@ _$AllergyIntoleranceImpl _$$AllergyIntoleranceImplFromJson(
     );
 
 Map<String, dynamic> _$$AllergyIntoleranceImplToJson(
-    _$AllergyIntoleranceImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$R4ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId);
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'identifier', instance.identifier?.map((e) => e.toJson()).toList());
-  writeNotNull('clinicalStatus', instance.clinicalStatus?.toJson());
-  writeNotNull('verificationStatus', instance.verificationStatus?.toJson());
-  writeNotNull('type', instance.type?.toJson());
-  writeNotNull('_type', instance.typeElement?.toJson());
-  writeNotNull('category', instance.category?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      '_category', instance.categoryElement?.map((e) => e?.toJson()).toList());
-  writeNotNull('criticality', instance.criticality?.toJson());
-  writeNotNull('_criticality', instance.criticalityElement?.toJson());
-  writeNotNull('code', instance.code?.toJson());
-  val['patient'] = instance.patient.toJson();
-  writeNotNull('encounter', instance.encounter?.toJson());
-  writeNotNull('onsetDateTime', instance.onsetDateTime?.toJson());
-  writeNotNull('_onsetDateTime', instance.onsetDateTimeElement?.toJson());
-  writeNotNull('onsetAge', instance.onsetAge?.toJson());
-  writeNotNull('onsetPeriod', instance.onsetPeriod?.toJson());
-  writeNotNull('onsetRange', instance.onsetRange?.toJson());
-  writeNotNull('onsetString', instance.onsetString);
-  writeNotNull('_onsetString', instance.onsetStringElement?.toJson());
-  writeNotNull('recordedDate', instance.recordedDate?.toJson());
-  writeNotNull('_recordedDate', instance.recordedDateElement?.toJson());
-  writeNotNull('recorder', instance.recorder?.toJson());
-  writeNotNull('asserter', instance.asserter?.toJson());
-  writeNotNull('lastOccurrence', instance.lastOccurrence?.toJson());
-  writeNotNull('_lastOccurrence', instance.lastOccurrenceElement?.toJson());
-  writeNotNull('note', instance.note?.map((e) => e.toJson()).toList());
-  writeNotNull('reaction', instance.reaction?.map((e) => e.toJson()).toList());
-  return val;
-}
+        _$AllergyIntoleranceImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$R4ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.identifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'identifier': value,
+      if (instance.clinicalStatus?.toJson() case final value?)
+        'clinicalStatus': value,
+      if (instance.verificationStatus?.toJson() case final value?)
+        'verificationStatus': value,
+      if (instance.type?.toJson() case final value?) 'type': value,
+      if (instance.typeElement?.toJson() case final value?) '_type': value,
+      if (instance.category?.map((e) => e.toJson()).toList() case final value?)
+        'category': value,
+      if (instance.categoryElement?.map((e) => e?.toJson()).toList()
+          case final value?)
+        '_category': value,
+      if (instance.criticality?.toJson() case final value?)
+        'criticality': value,
+      if (instance.criticalityElement?.toJson() case final value?)
+        '_criticality': value,
+      if (instance.code?.toJson() case final value?) 'code': value,
+      'patient': instance.patient.toJson(),
+      if (instance.encounter?.toJson() case final value?) 'encounter': value,
+      if (instance.onsetDateTime?.toJson() case final value?)
+        'onsetDateTime': value,
+      if (instance.onsetDateTimeElement?.toJson() case final value?)
+        '_onsetDateTime': value,
+      if (instance.onsetAge?.toJson() case final value?) 'onsetAge': value,
+      if (instance.onsetPeriod?.toJson() case final value?)
+        'onsetPeriod': value,
+      if (instance.onsetRange?.toJson() case final value?) 'onsetRange': value,
+      if (instance.onsetString case final value?) 'onsetString': value,
+      if (instance.onsetStringElement?.toJson() case final value?)
+        '_onsetString': value,
+      if (instance.recordedDate?.toJson() case final value?)
+        'recordedDate': value,
+      if (instance.recordedDateElement?.toJson() case final value?)
+        '_recordedDate': value,
+      if (instance.recorder?.toJson() case final value?) 'recorder': value,
+      if (instance.asserter?.toJson() case final value?) 'asserter': value,
+      if (instance.lastOccurrence?.toJson() case final value?)
+        'lastOccurrence': value,
+      if (instance.lastOccurrenceElement?.toJson() case final value?)
+        '_lastOccurrence': value,
+      if (instance.note?.map((e) => e.toJson()).toList() case final value?)
+        'note': value,
+      if (instance.reaction?.map((e) => e.toJson()).toList() case final value?)
+        'reaction': value,
+    };
 
 _$AllergyIntoleranceReactionImpl _$$AllergyIntoleranceReactionImplFromJson(
         Map<String, dynamic> json) =>
@@ -617,32 +627,30 @@ _$AllergyIntoleranceReactionImpl _$$AllergyIntoleranceReactionImplFromJson(
     );
 
 Map<String, dynamic> _$$AllergyIntoleranceReactionImplToJson(
-    _$AllergyIntoleranceReactionImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull('substance', instance.substance?.toJson());
-  val['manifestation'] = instance.manifestation.map((e) => e.toJson()).toList();
-  writeNotNull('description', instance.description);
-  writeNotNull('_description', instance.descriptionElement?.toJson());
-  writeNotNull('onset', instance.onset?.toJson());
-  writeNotNull('_onset', instance.onsetElement?.toJson());
-  writeNotNull('severity', instance.severity?.toJson());
-  writeNotNull('_severity', instance.severityElement?.toJson());
-  writeNotNull('exposureRoute', instance.exposureRoute?.toJson());
-  writeNotNull('note', instance.note?.map((e) => e.toJson()).toList());
-  return val;
-}
+        _$AllergyIntoleranceReactionImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.substance?.toJson() case final value?) 'substance': value,
+      'manifestation': instance.manifestation.map((e) => e.toJson()).toList(),
+      if (instance.description case final value?) 'description': value,
+      if (instance.descriptionElement?.toJson() case final value?)
+        '_description': value,
+      if (instance.onset?.toJson() case final value?) 'onset': value,
+      if (instance.onsetElement?.toJson() case final value?) '_onset': value,
+      if (instance.severity?.toJson() case final value?) 'severity': value,
+      if (instance.severityElement?.toJson() case final value?)
+        '_severity': value,
+      if (instance.exposureRoute?.toJson() case final value?)
+        'exposureRoute': value,
+      if (instance.note?.map((e) => e.toJson()).toList() case final value?)
+        'note': value,
+    };
 
 _$ClinicalImpressionImpl _$$ClinicalImpressionImplFromJson(
         Map<String, dynamic> json) =>
@@ -651,7 +659,7 @@ _$ClinicalImpressionImpl _$$ClinicalImpressionImplFromJson(
               _$R4ResourceTypeEnumMap, json['resourceType'],
               unknownValue: R4ResourceType.ClinicalImpression) ??
           R4ResourceType.ClinicalImpression,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] as String?,
       meta: json['meta'] == null
           ? null
@@ -760,66 +768,77 @@ _$ClinicalImpressionImpl _$$ClinicalImpressionImplFromJson(
     );
 
 Map<String, dynamic> _$$ClinicalImpressionImplToJson(
-    _$ClinicalImpressionImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$R4ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId);
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'identifier', instance.identifier?.map((e) => e.toJson()).toList());
-  writeNotNull('status', instance.status?.toJson());
-  writeNotNull('_status', instance.statusElement?.toJson());
-  writeNotNull('statusReason', instance.statusReason?.toJson());
-  writeNotNull('code', instance.code?.toJson());
-  writeNotNull('description', instance.description);
-  writeNotNull('_description', instance.descriptionElement?.toJson());
-  val['subject'] = instance.subject.toJson();
-  writeNotNull('encounter', instance.encounter?.toJson());
-  writeNotNull('effectiveDateTime', instance.effectiveDateTime?.toJson());
-  writeNotNull(
-      '_effectiveDateTime', instance.effectiveDateTimeElement?.toJson());
-  writeNotNull('effectivePeriod', instance.effectivePeriod?.toJson());
-  writeNotNull('date', instance.date?.toJson());
-  writeNotNull('_date', instance.dateElement?.toJson());
-  writeNotNull('assessor', instance.assessor?.toJson());
-  writeNotNull('previous', instance.previous?.toJson());
-  writeNotNull('problem', instance.problem?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'investigation', instance.investigation?.map((e) => e.toJson()).toList());
-  writeNotNull('protocol', instance.protocol?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      '_protocol', instance.protocolElement?.map((e) => e?.toJson()).toList());
-  writeNotNull('summary', instance.summary);
-  writeNotNull('_summary', instance.summaryElement?.toJson());
-  writeNotNull('finding', instance.finding?.map((e) => e.toJson()).toList());
-  writeNotNull('prognosisCodeableConcept',
-      instance.prognosisCodeableConcept?.map((e) => e.toJson()).toList());
-  writeNotNull('prognosisReference',
-      instance.prognosisReference?.map((e) => e.toJson()).toList());
-  writeNotNull('supportingInfo',
-      instance.supportingInfo?.map((e) => e.toJson()).toList());
-  writeNotNull('note', instance.note?.map((e) => e.toJson()).toList());
-  return val;
-}
+        _$ClinicalImpressionImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$R4ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.identifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'identifier': value,
+      if (instance.status?.toJson() case final value?) 'status': value,
+      if (instance.statusElement?.toJson() case final value?) '_status': value,
+      if (instance.statusReason?.toJson() case final value?)
+        'statusReason': value,
+      if (instance.code?.toJson() case final value?) 'code': value,
+      if (instance.description case final value?) 'description': value,
+      if (instance.descriptionElement?.toJson() case final value?)
+        '_description': value,
+      'subject': instance.subject.toJson(),
+      if (instance.encounter?.toJson() case final value?) 'encounter': value,
+      if (instance.effectiveDateTime?.toJson() case final value?)
+        'effectiveDateTime': value,
+      if (instance.effectiveDateTimeElement?.toJson() case final value?)
+        '_effectiveDateTime': value,
+      if (instance.effectivePeriod?.toJson() case final value?)
+        'effectivePeriod': value,
+      if (instance.date?.toJson() case final value?) 'date': value,
+      if (instance.dateElement?.toJson() case final value?) '_date': value,
+      if (instance.assessor?.toJson() case final value?) 'assessor': value,
+      if (instance.previous?.toJson() case final value?) 'previous': value,
+      if (instance.problem?.map((e) => e.toJson()).toList() case final value?)
+        'problem': value,
+      if (instance.investigation?.map((e) => e.toJson()).toList()
+          case final value?)
+        'investigation': value,
+      if (instance.protocol?.map((e) => e.toJson()).toList() case final value?)
+        'protocol': value,
+      if (instance.protocolElement?.map((e) => e?.toJson()).toList()
+          case final value?)
+        '_protocol': value,
+      if (instance.summary case final value?) 'summary': value,
+      if (instance.summaryElement?.toJson() case final value?)
+        '_summary': value,
+      if (instance.finding?.map((e) => e.toJson()).toList() case final value?)
+        'finding': value,
+      if (instance.prognosisCodeableConcept?.map((e) => e.toJson()).toList()
+          case final value?)
+        'prognosisCodeableConcept': value,
+      if (instance.prognosisReference?.map((e) => e.toJson()).toList()
+          case final value?)
+        'prognosisReference': value,
+      if (instance.supportingInfo?.map((e) => e.toJson()).toList()
+          case final value?)
+        'supportingInfo': value,
+      if (instance.note?.map((e) => e.toJson()).toList() case final value?)
+        'note': value,
+    };
 
 _$ClinicalImpressionInvestigationImpl
     _$$ClinicalImpressionInvestigationImplFromJson(Map<String, dynamic> json) =>
@@ -838,24 +857,19 @@ _$ClinicalImpressionInvestigationImpl
         );
 
 Map<String, dynamic> _$$ClinicalImpressionInvestigationImplToJson(
-    _$ClinicalImpressionInvestigationImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  val['code'] = instance.code.toJson();
-  writeNotNull('item', instance.item?.map((e) => e.toJson()).toList());
-  return val;
-}
+        _$ClinicalImpressionInvestigationImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      'code': instance.code.toJson(),
+      if (instance.item?.map((e) => e.toJson()).toList() case final value?)
+        'item': value,
+    };
 
 _$ClinicalImpressionFindingImpl _$$ClinicalImpressionFindingImplFromJson(
         Map<String, dynamic> json) =>
@@ -881,26 +895,22 @@ _$ClinicalImpressionFindingImpl _$$ClinicalImpressionFindingImplFromJson(
     );
 
 Map<String, dynamic> _$$ClinicalImpressionFindingImplToJson(
-    _$ClinicalImpressionFindingImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull('itemCodeableConcept', instance.itemCodeableConcept?.toJson());
-  writeNotNull('itemReference', instance.itemReference?.toJson());
-  writeNotNull('basis', instance.basis);
-  writeNotNull('_basis', instance.basisElement?.toJson());
-  return val;
-}
+        _$ClinicalImpressionFindingImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.itemCodeableConcept?.toJson() case final value?)
+        'itemCodeableConcept': value,
+      if (instance.itemReference?.toJson() case final value?)
+        'itemReference': value,
+      if (instance.basis case final value?) 'basis': value,
+      if (instance.basisElement?.toJson() case final value?) '_basis': value,
+    };
 
 _$ConditionImpl _$$ConditionImplFromJson(Map<String, dynamic> json) =>
     _$ConditionImpl(
@@ -908,7 +918,7 @@ _$ConditionImpl _$$ConditionImplFromJson(Map<String, dynamic> json) =>
               _$R4ResourceTypeEnumMap, json['resourceType'],
               unknownValue: R4ResourceType.Condition) ??
           R4ResourceType.Condition,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] as String?,
       meta: json['meta'] == null
           ? null
@@ -1025,64 +1035,79 @@ _$ConditionImpl _$$ConditionImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$ConditionImplToJson(_$ConditionImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$R4ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId);
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'identifier', instance.identifier?.map((e) => e.toJson()).toList());
-  writeNotNull('clinicalStatus', instance.clinicalStatus?.toJson());
-  writeNotNull('verificationStatus', instance.verificationStatus?.toJson());
-  writeNotNull('category', instance.category?.map((e) => e.toJson()).toList());
-  writeNotNull('severity', instance.severity?.toJson());
-  writeNotNull('code', instance.code?.toJson());
-  writeNotNull('bodySite', instance.bodySite?.map((e) => e.toJson()).toList());
-  val['subject'] = instance.subject.toJson();
-  writeNotNull('encounter', instance.encounter?.toJson());
-  writeNotNull('onsetDateTime', instance.onsetDateTime?.toJson());
-  writeNotNull('_onsetDateTime', instance.onsetDateTimeElement?.toJson());
-  writeNotNull('onsetAge', instance.onsetAge?.toJson());
-  writeNotNull('onsetPeriod', instance.onsetPeriod?.toJson());
-  writeNotNull('onsetRange', instance.onsetRange?.toJson());
-  writeNotNull('onsetString', instance.onsetString);
-  writeNotNull('_onsetString', instance.onsetStringElement?.toJson());
-  writeNotNull('abatementDateTime', instance.abatementDateTime?.toJson());
-  writeNotNull(
-      '_abatementDateTime', instance.abatementDateTimeElement?.toJson());
-  writeNotNull('abatementAge', instance.abatementAge?.toJson());
-  writeNotNull('abatementPeriod', instance.abatementPeriod?.toJson());
-  writeNotNull('abatementRange', instance.abatementRange?.toJson());
-  writeNotNull('abatementString', instance.abatementString);
-  writeNotNull('_abatementString', instance.abatementStringElement?.toJson());
-  writeNotNull('recordedDate', instance.recordedDate?.toJson());
-  writeNotNull('_recordedDate', instance.recordedDateElement?.toJson());
-  writeNotNull('recorder', instance.recorder?.toJson());
-  writeNotNull('asserter', instance.asserter?.toJson());
-  writeNotNull('stage', instance.stage?.map((e) => e.toJson()).toList());
-  writeNotNull('evidence', instance.evidence?.map((e) => e.toJson()).toList());
-  writeNotNull('note', instance.note?.map((e) => e.toJson()).toList());
-  return val;
-}
+Map<String, dynamic> _$$ConditionImplToJson(_$ConditionImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$R4ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.identifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'identifier': value,
+      if (instance.clinicalStatus?.toJson() case final value?)
+        'clinicalStatus': value,
+      if (instance.verificationStatus?.toJson() case final value?)
+        'verificationStatus': value,
+      if (instance.category?.map((e) => e.toJson()).toList() case final value?)
+        'category': value,
+      if (instance.severity?.toJson() case final value?) 'severity': value,
+      if (instance.code?.toJson() case final value?) 'code': value,
+      if (instance.bodySite?.map((e) => e.toJson()).toList() case final value?)
+        'bodySite': value,
+      'subject': instance.subject.toJson(),
+      if (instance.encounter?.toJson() case final value?) 'encounter': value,
+      if (instance.onsetDateTime?.toJson() case final value?)
+        'onsetDateTime': value,
+      if (instance.onsetDateTimeElement?.toJson() case final value?)
+        '_onsetDateTime': value,
+      if (instance.onsetAge?.toJson() case final value?) 'onsetAge': value,
+      if (instance.onsetPeriod?.toJson() case final value?)
+        'onsetPeriod': value,
+      if (instance.onsetRange?.toJson() case final value?) 'onsetRange': value,
+      if (instance.onsetString case final value?) 'onsetString': value,
+      if (instance.onsetStringElement?.toJson() case final value?)
+        '_onsetString': value,
+      if (instance.abatementDateTime?.toJson() case final value?)
+        'abatementDateTime': value,
+      if (instance.abatementDateTimeElement?.toJson() case final value?)
+        '_abatementDateTime': value,
+      if (instance.abatementAge?.toJson() case final value?)
+        'abatementAge': value,
+      if (instance.abatementPeriod?.toJson() case final value?)
+        'abatementPeriod': value,
+      if (instance.abatementRange?.toJson() case final value?)
+        'abatementRange': value,
+      if (instance.abatementString case final value?) 'abatementString': value,
+      if (instance.abatementStringElement?.toJson() case final value?)
+        '_abatementString': value,
+      if (instance.recordedDate?.toJson() case final value?)
+        'recordedDate': value,
+      if (instance.recordedDateElement?.toJson() case final value?)
+        '_recordedDate': value,
+      if (instance.recorder?.toJson() case final value?) 'recorder': value,
+      if (instance.asserter?.toJson() case final value?) 'asserter': value,
+      if (instance.stage?.map((e) => e.toJson()).toList() case final value?)
+        'stage': value,
+      if (instance.evidence?.map((e) => e.toJson()).toList() case final value?)
+        'evidence': value,
+      if (instance.note?.map((e) => e.toJson()).toList() case final value?)
+        'note': value,
+    };
 
 _$ConditionStageImpl _$$ConditionStageImplFromJson(Map<String, dynamic> json) =>
     _$ConditionStageImpl(
@@ -1105,26 +1130,21 @@ _$ConditionStageImpl _$$ConditionStageImplFromJson(Map<String, dynamic> json) =>
     );
 
 Map<String, dynamic> _$$ConditionStageImplToJson(
-    _$ConditionStageImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull('summary', instance.summary?.toJson());
-  writeNotNull(
-      'assessment', instance.assessment?.map((e) => e.toJson()).toList());
-  writeNotNull('type', instance.type?.toJson());
-  return val;
-}
+        _$ConditionStageImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.summary?.toJson() case final value?) 'summary': value,
+      if (instance.assessment?.map((e) => e.toJson()).toList()
+          case final value?)
+        'assessment': value,
+      if (instance.type?.toJson() case final value?) 'type': value,
+    };
 
 _$ConditionEvidenceImpl _$$ConditionEvidenceImplFromJson(
         Map<String, dynamic> json) =>
@@ -1145,24 +1165,20 @@ _$ConditionEvidenceImpl _$$ConditionEvidenceImplFromJson(
     );
 
 Map<String, dynamic> _$$ConditionEvidenceImplToJson(
-    _$ConditionEvidenceImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull('code', instance.code?.map((e) => e.toJson()).toList());
-  writeNotNull('detail', instance.detail?.map((e) => e.toJson()).toList());
-  return val;
-}
+        _$ConditionEvidenceImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.code?.map((e) => e.toJson()).toList() case final value?)
+        'code': value,
+      if (instance.detail?.map((e) => e.toJson()).toList() case final value?)
+        'detail': value,
+    };
 
 _$DetectedIssueImpl _$$DetectedIssueImplFromJson(Map<String, dynamic> json) =>
     _$DetectedIssueImpl(
@@ -1170,7 +1186,7 @@ _$DetectedIssueImpl _$$DetectedIssueImplFromJson(Map<String, dynamic> json) =>
               _$R4ResourceTypeEnumMap, json['resourceType'],
               unknownValue: R4ResourceType.DetectedIssue) ??
           R4ResourceType.DetectedIssue,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] as String?,
       meta: json['meta'] == null
           ? null
@@ -1252,54 +1268,58 @@ _$DetectedIssueImpl _$$DetectedIssueImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$DetectedIssueImplToJson(_$DetectedIssueImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$R4ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId);
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'identifier', instance.identifier?.map((e) => e.toJson()).toList());
-  writeNotNull('status', instance.status?.toJson());
-  writeNotNull('_status', instance.statusElement?.toJson());
-  writeNotNull('code', instance.code?.toJson());
-  writeNotNull('severity', instance.severity?.toJson());
-  writeNotNull('_severity', instance.severityElement?.toJson());
-  writeNotNull('patient', instance.patient?.toJson());
-  writeNotNull('identifiedDateTime', instance.identifiedDateTime?.toJson());
-  writeNotNull(
-      '_identifiedDateTime', instance.identifiedDateTimeElement?.toJson());
-  writeNotNull('identifiedPeriod', instance.identifiedPeriod?.toJson());
-  writeNotNull('author', instance.author?.toJson());
-  writeNotNull(
-      'implicated', instance.implicated?.map((e) => e.toJson()).toList());
-  writeNotNull('evidence', instance.evidence?.map((e) => e.toJson()).toList());
-  writeNotNull('detail', instance.detail);
-  writeNotNull('_detail', instance.detailElement?.toJson());
-  writeNotNull('reference', instance.reference?.toJson());
-  writeNotNull('_reference', instance.referenceElement?.toJson());
-  writeNotNull(
-      'mitigation', instance.mitigation?.map((e) => e.toJson()).toList());
-  return val;
-}
+Map<String, dynamic> _$$DetectedIssueImplToJson(_$DetectedIssueImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$R4ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.identifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'identifier': value,
+      if (instance.status?.toJson() case final value?) 'status': value,
+      if (instance.statusElement?.toJson() case final value?) '_status': value,
+      if (instance.code?.toJson() case final value?) 'code': value,
+      if (instance.severity?.toJson() case final value?) 'severity': value,
+      if (instance.severityElement?.toJson() case final value?)
+        '_severity': value,
+      if (instance.patient?.toJson() case final value?) 'patient': value,
+      if (instance.identifiedDateTime?.toJson() case final value?)
+        'identifiedDateTime': value,
+      if (instance.identifiedDateTimeElement?.toJson() case final value?)
+        '_identifiedDateTime': value,
+      if (instance.identifiedPeriod?.toJson() case final value?)
+        'identifiedPeriod': value,
+      if (instance.author?.toJson() case final value?) 'author': value,
+      if (instance.implicated?.map((e) => e.toJson()).toList()
+          case final value?)
+        'implicated': value,
+      if (instance.evidence?.map((e) => e.toJson()).toList() case final value?)
+        'evidence': value,
+      if (instance.detail case final value?) 'detail': value,
+      if (instance.detailElement?.toJson() case final value?) '_detail': value,
+      if (instance.reference?.toJson() case final value?) 'reference': value,
+      if (instance.referenceElement?.toJson() case final value?)
+        '_reference': value,
+      if (instance.mitigation?.map((e) => e.toJson()).toList()
+          case final value?)
+        'mitigation': value,
+    };
 
 _$DetectedIssueEvidenceImpl _$$DetectedIssueEvidenceImplFromJson(
         Map<String, dynamic> json) =>
@@ -1320,24 +1340,20 @@ _$DetectedIssueEvidenceImpl _$$DetectedIssueEvidenceImplFromJson(
     );
 
 Map<String, dynamic> _$$DetectedIssueEvidenceImplToJson(
-    _$DetectedIssueEvidenceImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull('code', instance.code?.map((e) => e.toJson()).toList());
-  writeNotNull('detail', instance.detail?.map((e) => e.toJson()).toList());
-  return val;
-}
+        _$DetectedIssueEvidenceImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.code?.map((e) => e.toJson()).toList() case final value?)
+        'code': value,
+      if (instance.detail?.map((e) => e.toJson()).toList() case final value?)
+        'detail': value,
+    };
 
 _$DetectedIssueMitigationImpl _$$DetectedIssueMitigationImplFromJson(
         Map<String, dynamic> json) =>
@@ -1362,26 +1378,20 @@ _$DetectedIssueMitigationImpl _$$DetectedIssueMitigationImplFromJson(
     );
 
 Map<String, dynamic> _$$DetectedIssueMitigationImplToJson(
-    _$DetectedIssueMitigationImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  val['action'] = instance.action.toJson();
-  writeNotNull('date', instance.date?.toJson());
-  writeNotNull('_date', instance.dateElement?.toJson());
-  writeNotNull('author', instance.author?.toJson());
-  return val;
-}
+        _$DetectedIssueMitigationImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      'action': instance.action.toJson(),
+      if (instance.date?.toJson() case final value?) 'date': value,
+      if (instance.dateElement?.toJson() case final value?) '_date': value,
+      if (instance.author?.toJson() case final value?) 'author': value,
+    };
 
 _$FamilyMemberHistoryImpl _$$FamilyMemberHistoryImplFromJson(
         Map<String, dynamic> json) =>
@@ -1390,7 +1400,7 @@ _$FamilyMemberHistoryImpl _$$FamilyMemberHistoryImplFromJson(
               _$R4ResourceTypeEnumMap, json['resourceType'],
               unknownValue: R4ResourceType.FamilyMemberHistory) ??
           R4ResourceType.FamilyMemberHistory,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] as String?,
       meta: json['meta'] == null
           ? null
@@ -1522,76 +1532,92 @@ _$FamilyMemberHistoryImpl _$$FamilyMemberHistoryImplFromJson(
     );
 
 Map<String, dynamic> _$$FamilyMemberHistoryImplToJson(
-    _$FamilyMemberHistoryImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$R4ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId);
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'identifier', instance.identifier?.map((e) => e.toJson()).toList());
-  writeNotNull('instantiatesCanonical',
-      instance.instantiatesCanonical?.map((e) => e.toJson()).toList());
-  writeNotNull('instantiatesUri',
-      instance.instantiatesUri?.map((e) => e.toJson()).toList());
-  writeNotNull('_instantiatesUri',
-      instance.instantiatesUriElement?.map((e) => e?.toJson()).toList());
-  writeNotNull('status', instance.status?.toJson());
-  writeNotNull('_status', instance.statusElement?.toJson());
-  writeNotNull('dataAbsentReason', instance.dataAbsentReason?.toJson());
-  val['patient'] = instance.patient.toJson();
-  writeNotNull('date', instance.date?.toJson());
-  writeNotNull('_date', instance.dateElement?.toJson());
-  writeNotNull('name', instance.name);
-  writeNotNull('_name', instance.nameElement?.toJson());
-  val['relationship'] = instance.relationship.toJson();
-  writeNotNull('sex', instance.sex?.toJson());
-  writeNotNull('bornPeriod', instance.bornPeriod?.toJson());
-  writeNotNull('bornDate', instance.bornDate?.toJson());
-  writeNotNull('_bornDate', instance.bornDateElement?.toJson());
-  writeNotNull('bornString', instance.bornString);
-  writeNotNull('_bornString', instance.bornStringElement?.toJson());
-  writeNotNull('ageAge', instance.ageAge?.toJson());
-  writeNotNull('ageRange', instance.ageRange?.toJson());
-  writeNotNull('ageString', instance.ageString);
-  writeNotNull('_ageString', instance.ageStringElement?.toJson());
-  writeNotNull('estimatedAge', instance.estimatedAge?.toJson());
-  writeNotNull('_estimatedAge', instance.estimatedAgeElement?.toJson());
-  writeNotNull('deceasedBoolean', instance.deceasedBoolean?.toJson());
-  writeNotNull('_deceasedBoolean', instance.deceasedBooleanElement?.toJson());
-  writeNotNull('deceasedAge', instance.deceasedAge?.toJson());
-  writeNotNull('deceasedRange', instance.deceasedRange?.toJson());
-  writeNotNull('deceasedDate', instance.deceasedDate?.toJson());
-  writeNotNull('_deceasedDate', instance.deceasedDateElement?.toJson());
-  writeNotNull('deceasedString', instance.deceasedString);
-  writeNotNull('_deceasedString', instance.deceasedStringElement?.toJson());
-  writeNotNull(
-      'reasonCode', instance.reasonCode?.map((e) => e.toJson()).toList());
-  writeNotNull('reasonReference',
-      instance.reasonReference?.map((e) => e.toJson()).toList());
-  writeNotNull('note', instance.note?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'condition', instance.condition?.map((e) => e.toJson()).toList());
-  return val;
-}
+        _$FamilyMemberHistoryImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$R4ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.identifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'identifier': value,
+      if (instance.instantiatesCanonical?.map((e) => e.toJson()).toList()
+          case final value?)
+        'instantiatesCanonical': value,
+      if (instance.instantiatesUri?.map((e) => e.toJson()).toList()
+          case final value?)
+        'instantiatesUri': value,
+      if (instance.instantiatesUriElement?.map((e) => e?.toJson()).toList()
+          case final value?)
+        '_instantiatesUri': value,
+      if (instance.status?.toJson() case final value?) 'status': value,
+      if (instance.statusElement?.toJson() case final value?) '_status': value,
+      if (instance.dataAbsentReason?.toJson() case final value?)
+        'dataAbsentReason': value,
+      'patient': instance.patient.toJson(),
+      if (instance.date?.toJson() case final value?) 'date': value,
+      if (instance.dateElement?.toJson() case final value?) '_date': value,
+      if (instance.name case final value?) 'name': value,
+      if (instance.nameElement?.toJson() case final value?) '_name': value,
+      'relationship': instance.relationship.toJson(),
+      if (instance.sex?.toJson() case final value?) 'sex': value,
+      if (instance.bornPeriod?.toJson() case final value?) 'bornPeriod': value,
+      if (instance.bornDate?.toJson() case final value?) 'bornDate': value,
+      if (instance.bornDateElement?.toJson() case final value?)
+        '_bornDate': value,
+      if (instance.bornString case final value?) 'bornString': value,
+      if (instance.bornStringElement?.toJson() case final value?)
+        '_bornString': value,
+      if (instance.ageAge?.toJson() case final value?) 'ageAge': value,
+      if (instance.ageRange?.toJson() case final value?) 'ageRange': value,
+      if (instance.ageString case final value?) 'ageString': value,
+      if (instance.ageStringElement?.toJson() case final value?)
+        '_ageString': value,
+      if (instance.estimatedAge?.toJson() case final value?)
+        'estimatedAge': value,
+      if (instance.estimatedAgeElement?.toJson() case final value?)
+        '_estimatedAge': value,
+      if (instance.deceasedBoolean?.toJson() case final value?)
+        'deceasedBoolean': value,
+      if (instance.deceasedBooleanElement?.toJson() case final value?)
+        '_deceasedBoolean': value,
+      if (instance.deceasedAge?.toJson() case final value?)
+        'deceasedAge': value,
+      if (instance.deceasedRange?.toJson() case final value?)
+        'deceasedRange': value,
+      if (instance.deceasedDate?.toJson() case final value?)
+        'deceasedDate': value,
+      if (instance.deceasedDateElement?.toJson() case final value?)
+        '_deceasedDate': value,
+      if (instance.deceasedString case final value?) 'deceasedString': value,
+      if (instance.deceasedStringElement?.toJson() case final value?)
+        '_deceasedString': value,
+      if (instance.reasonCode?.map((e) => e.toJson()).toList()
+          case final value?)
+        'reasonCode': value,
+      if (instance.reasonReference?.map((e) => e.toJson()).toList()
+          case final value?)
+        'reasonReference': value,
+      if (instance.note?.map((e) => e.toJson()).toList() case final value?)
+        'note': value,
+      if (instance.condition?.map((e) => e.toJson()).toList() case final value?)
+        'condition': value,
+    };
 
 _$FamilyMemberHistoryConditionImpl _$$FamilyMemberHistoryConditionImplFromJson(
         Map<String, dynamic> json) =>
@@ -1633,33 +1659,31 @@ _$FamilyMemberHistoryConditionImpl _$$FamilyMemberHistoryConditionImplFromJson(
     );
 
 Map<String, dynamic> _$$FamilyMemberHistoryConditionImplToJson(
-    _$FamilyMemberHistoryConditionImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  val['code'] = instance.code.toJson();
-  writeNotNull('outcome', instance.outcome?.toJson());
-  writeNotNull('contributedToDeath', instance.contributedToDeath?.toJson());
-  writeNotNull(
-      '_contributedToDeath', instance.contributedToDeathElement?.toJson());
-  writeNotNull('onsetAge', instance.onsetAge?.toJson());
-  writeNotNull('onsetRange', instance.onsetRange?.toJson());
-  writeNotNull('onsetPeriod', instance.onsetPeriod?.toJson());
-  writeNotNull('onsetString', instance.onsetString);
-  writeNotNull('_onsetString', instance.onsetStringElement?.toJson());
-  writeNotNull('note', instance.note?.map((e) => e.toJson()).toList());
-  return val;
-}
+        _$FamilyMemberHistoryConditionImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      'code': instance.code.toJson(),
+      if (instance.outcome?.toJson() case final value?) 'outcome': value,
+      if (instance.contributedToDeath?.toJson() case final value?)
+        'contributedToDeath': value,
+      if (instance.contributedToDeathElement?.toJson() case final value?)
+        '_contributedToDeath': value,
+      if (instance.onsetAge?.toJson() case final value?) 'onsetAge': value,
+      if (instance.onsetRange?.toJson() case final value?) 'onsetRange': value,
+      if (instance.onsetPeriod?.toJson() case final value?)
+        'onsetPeriod': value,
+      if (instance.onsetString case final value?) 'onsetString': value,
+      if (instance.onsetStringElement?.toJson() case final value?)
+        '_onsetString': value,
+      if (instance.note?.map((e) => e.toJson()).toList() case final value?)
+        'note': value,
+    };
 
 _$ProcedureImpl _$$ProcedureImplFromJson(Map<String, dynamic> json) =>
     _$ProcedureImpl(
@@ -1667,7 +1691,7 @@ _$ProcedureImpl _$$ProcedureImplFromJson(Map<String, dynamic> json) =>
               _$R4ResourceTypeEnumMap, json['resourceType'],
               unknownValue: R4ResourceType.Procedure) ??
           R4ResourceType.Procedure,
-      dbId: json['dbId'] as int?,
+      dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] as String?,
       meta: json['meta'] == null
           ? null
@@ -1802,80 +1826,99 @@ _$ProcedureImpl _$$ProcedureImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$ProcedureImplToJson(_$ProcedureImpl instance) {
-  final val = <String, dynamic>{
-    'resourceType': _$R4ResourceTypeEnumMap[instance.resourceType]!,
-  };
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId);
-  writeNotNull('meta', instance.meta?.toJson());
-  writeNotNull('implicitRules', instance.implicitRules?.toJson());
-  writeNotNull('_implicitRules', instance.implicitRulesElement?.toJson());
-  writeNotNull('language', instance.language?.toJson());
-  writeNotNull('_language', instance.languageElement?.toJson());
-  writeNotNull('text', instance.text?.toJson());
-  writeNotNull(
-      'contained', instance.contained?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'identifier', instance.identifier?.map((e) => e.toJson()).toList());
-  writeNotNull('instantiatesCanonical',
-      instance.instantiatesCanonical?.map((e) => e.toJson()).toList());
-  writeNotNull('instantiatesUri',
-      instance.instantiatesUri?.map((e) => e.toJson()).toList());
-  writeNotNull('_instantiatesUri',
-      instance.instantiatesUriElement?.map((e) => e?.toJson()).toList());
-  writeNotNull('basedOn', instance.basedOn?.map((e) => e.toJson()).toList());
-  writeNotNull('partOf', instance.partOf?.map((e) => e.toJson()).toList());
-  writeNotNull('status', instance.status?.toJson());
-  writeNotNull('_status', instance.statusElement?.toJson());
-  writeNotNull('statusReason', instance.statusReason?.toJson());
-  writeNotNull('category', instance.category?.toJson());
-  writeNotNull('code', instance.code?.toJson());
-  val['subject'] = instance.subject.toJson();
-  writeNotNull('encounter', instance.encounter?.toJson());
-  writeNotNull('performedDateTime', instance.performedDateTime?.toJson());
-  writeNotNull(
-      '_performedDateTime', instance.performedDateTimeElement?.toJson());
-  writeNotNull('performedPeriod', instance.performedPeriod?.toJson());
-  writeNotNull('performedString', instance.performedString);
-  writeNotNull('_performedString', instance.performedStringElement?.toJson());
-  writeNotNull('performedAge', instance.performedAge?.toJson());
-  writeNotNull('performedRange', instance.performedRange?.toJson());
-  writeNotNull('recorder', instance.recorder?.toJson());
-  writeNotNull('asserter', instance.asserter?.toJson());
-  writeNotNull(
-      'performer', instance.performer?.map((e) => e.toJson()).toList());
-  writeNotNull('location', instance.location?.toJson());
-  writeNotNull(
-      'reasonCode', instance.reasonCode?.map((e) => e.toJson()).toList());
-  writeNotNull('reasonReference',
-      instance.reasonReference?.map((e) => e.toJson()).toList());
-  writeNotNull('bodySite', instance.bodySite?.map((e) => e.toJson()).toList());
-  writeNotNull('outcome', instance.outcome?.toJson());
-  writeNotNull('report', instance.report?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'complication', instance.complication?.map((e) => e.toJson()).toList());
-  writeNotNull('complicationDetail',
-      instance.complicationDetail?.map((e) => e.toJson()).toList());
-  writeNotNull('followUp', instance.followUp?.map((e) => e.toJson()).toList());
-  writeNotNull('note', instance.note?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'focalDevice', instance.focalDevice?.map((e) => e.toJson()).toList());
-  writeNotNull(
-      'usedReference', instance.usedReference?.map((e) => e.toJson()).toList());
-  writeNotNull('usedCode', instance.usedCode?.map((e) => e.toJson()).toList());
-  return val;
-}
+Map<String, dynamic> _$$ProcedureImplToJson(_$ProcedureImpl instance) =>
+    <String, dynamic>{
+      'resourceType': _$R4ResourceTypeEnumMap[instance.resourceType]!,
+      if (instance.fhirId case final value?) 'id': value,
+      if (instance.meta?.toJson() case final value?) 'meta': value,
+      if (instance.implicitRules?.toJson() case final value?)
+        'implicitRules': value,
+      if (instance.implicitRulesElement?.toJson() case final value?)
+        '_implicitRules': value,
+      if (instance.language?.toJson() case final value?) 'language': value,
+      if (instance.languageElement?.toJson() case final value?)
+        '_language': value,
+      if (instance.text?.toJson() case final value?) 'text': value,
+      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
+        'contained': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.identifier?.map((e) => e.toJson()).toList()
+          case final value?)
+        'identifier': value,
+      if (instance.instantiatesCanonical?.map((e) => e.toJson()).toList()
+          case final value?)
+        'instantiatesCanonical': value,
+      if (instance.instantiatesUri?.map((e) => e.toJson()).toList()
+          case final value?)
+        'instantiatesUri': value,
+      if (instance.instantiatesUriElement?.map((e) => e?.toJson()).toList()
+          case final value?)
+        '_instantiatesUri': value,
+      if (instance.basedOn?.map((e) => e.toJson()).toList() case final value?)
+        'basedOn': value,
+      if (instance.partOf?.map((e) => e.toJson()).toList() case final value?)
+        'partOf': value,
+      if (instance.status?.toJson() case final value?) 'status': value,
+      if (instance.statusElement?.toJson() case final value?) '_status': value,
+      if (instance.statusReason?.toJson() case final value?)
+        'statusReason': value,
+      if (instance.category?.toJson() case final value?) 'category': value,
+      if (instance.code?.toJson() case final value?) 'code': value,
+      'subject': instance.subject.toJson(),
+      if (instance.encounter?.toJson() case final value?) 'encounter': value,
+      if (instance.performedDateTime?.toJson() case final value?)
+        'performedDateTime': value,
+      if (instance.performedDateTimeElement?.toJson() case final value?)
+        '_performedDateTime': value,
+      if (instance.performedPeriod?.toJson() case final value?)
+        'performedPeriod': value,
+      if (instance.performedString case final value?) 'performedString': value,
+      if (instance.performedStringElement?.toJson() case final value?)
+        '_performedString': value,
+      if (instance.performedAge?.toJson() case final value?)
+        'performedAge': value,
+      if (instance.performedRange?.toJson() case final value?)
+        'performedRange': value,
+      if (instance.recorder?.toJson() case final value?) 'recorder': value,
+      if (instance.asserter?.toJson() case final value?) 'asserter': value,
+      if (instance.performer?.map((e) => e.toJson()).toList() case final value?)
+        'performer': value,
+      if (instance.location?.toJson() case final value?) 'location': value,
+      if (instance.reasonCode?.map((e) => e.toJson()).toList()
+          case final value?)
+        'reasonCode': value,
+      if (instance.reasonReference?.map((e) => e.toJson()).toList()
+          case final value?)
+        'reasonReference': value,
+      if (instance.bodySite?.map((e) => e.toJson()).toList() case final value?)
+        'bodySite': value,
+      if (instance.outcome?.toJson() case final value?) 'outcome': value,
+      if (instance.report?.map((e) => e.toJson()).toList() case final value?)
+        'report': value,
+      if (instance.complication?.map((e) => e.toJson()).toList()
+          case final value?)
+        'complication': value,
+      if (instance.complicationDetail?.map((e) => e.toJson()).toList()
+          case final value?)
+        'complicationDetail': value,
+      if (instance.followUp?.map((e) => e.toJson()).toList() case final value?)
+        'followUp': value,
+      if (instance.note?.map((e) => e.toJson()).toList() case final value?)
+        'note': value,
+      if (instance.focalDevice?.map((e) => e.toJson()).toList()
+          case final value?)
+        'focalDevice': value,
+      if (instance.usedReference?.map((e) => e.toJson()).toList()
+          case final value?)
+        'usedReference': value,
+      if (instance.usedCode?.map((e) => e.toJson()).toList() case final value?)
+        'usedCode': value,
+    };
 
 _$ProcedurePerformerImpl _$$ProcedurePerformerImplFromJson(
         Map<String, dynamic> json) =>
@@ -1897,25 +1940,19 @@ _$ProcedurePerformerImpl _$$ProcedurePerformerImplFromJson(
     );
 
 Map<String, dynamic> _$$ProcedurePerformerImplToJson(
-    _$ProcedurePerformerImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull('function', instance.function?.toJson());
-  val['actor'] = instance.actor.toJson();
-  writeNotNull('onBehalfOf', instance.onBehalfOf?.toJson());
-  return val;
-}
+        _$ProcedurePerformerImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.function?.toJson() case final value?) 'function': value,
+      'actor': instance.actor.toJson(),
+      if (instance.onBehalfOf?.toJson() case final value?) 'onBehalfOf': value,
+    };
 
 _$ProcedureFocalDeviceImpl _$$ProcedureFocalDeviceImplFromJson(
         Map<String, dynamic> json) =>
@@ -1935,21 +1972,15 @@ _$ProcedureFocalDeviceImpl _$$ProcedureFocalDeviceImplFromJson(
     );
 
 Map<String, dynamic> _$$ProcedureFocalDeviceImplToJson(
-    _$ProcedureFocalDeviceImpl instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('id', instance.fhirId?.toJson());
-  writeNotNull(
-      'extension', instance.extension_?.map((e) => e.toJson()).toList());
-  writeNotNull('modifierExtension',
-      instance.modifierExtension?.map((e) => e.toJson()).toList());
-  writeNotNull('action', instance.action?.toJson());
-  val['manipulated'] = instance.manipulated.toJson();
-  return val;
-}
+        _$ProcedureFocalDeviceImpl instance) =>
+    <String, dynamic>{
+      if (instance.fhirId?.toJson() case final value?) 'id': value,
+      if (instance.extension_?.map((e) => e.toJson()).toList()
+          case final value?)
+        'extension': value,
+      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
+          case final value?)
+        'modifierExtension': value,
+      if (instance.action?.toJson() case final value?) 'action': value,
+      'manipulated': instance.manipulated.toJson(),
+    };
