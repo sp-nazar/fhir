@@ -85,7 +85,7 @@ class ProcessRequest with Resource, _$ProcessRequest {
 }
 
 @freezed
-class ProcessRequestItem with _$ProcessRequestItem {
+sealed class ProcessRequestItem with _$ProcessRequestItem {
   const ProcessRequestItem._();
   const factory ProcessRequestItem({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -196,7 +196,7 @@ class ProcessResponse with Resource, _$ProcessResponse {
 }
 
 @freezed
-class ProcessResponseNotes with _$ProcessResponseNotes {
+sealed class ProcessResponseNotes with _$ProcessResponseNotes {
   const ProcessResponseNotes._();
   const factory ProcessResponseNotes({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -308,7 +308,7 @@ class SupplyRequest with Resource, _$SupplyRequest {
 }
 
 @freezed
-class SupplyRequestWhen with _$SupplyRequestWhen {
+sealed class SupplyRequestWhen with _$SupplyRequestWhen {
   const SupplyRequestWhen._();
   const factory SupplyRequestWhen({
     @JsonKey(name: 'id') FhirId? fhirId,

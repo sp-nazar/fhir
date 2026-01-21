@@ -1,5 +1,5 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -9,11883 +9,9176 @@ part of 'misc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-ImplementationGuide _$ImplementationGuideFromJson(Map<String, dynamic> json) {
-  return _ImplementationGuide.fromJson(json);
-}
 
 /// @nodoc
 mixin _$ImplementationGuide {
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide)
-  Dstu2ResourceType get resourceType => throw _privateConstructorUsedError;
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  int? get dbId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  FhirMeta? get meta => throw _privateConstructorUsedError;
-  FhirUri? get implicitRules => throw _privateConstructorUsedError;
-  @JsonKey(name: '_implicitRules')
-  Element? get implicitRulesElement => throw _privateConstructorUsedError;
-  FhirCode? get language => throw _privateConstructorUsedError;
-  @JsonKey(name: '_language')
-  Element? get languageElement => throw _privateConstructorUsedError;
-  Narrative? get text => throw _privateConstructorUsedError;
-  List<Resource>? get contained => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  FhirUri get url => throw _privateConstructorUsedError;
-  @JsonKey(name: '_url')
-  Element? get urlElement => throw _privateConstructorUsedError;
-  String? get version => throw _privateConstructorUsedError;
-  @JsonKey(name: '_version')
-  Element? get versionElement => throw _privateConstructorUsedError;
-  String get name => throw _privateConstructorUsedError;
-  @JsonKey(name: '_name')
-  Element? get nameElement => throw _privateConstructorUsedError;
-  @JsonKey(required: true, unknownEnumValue: ImplementationGuideStatus.unknown)
-  ImplementationGuideStatus get status => throw _privateConstructorUsedError;
-  @JsonKey(name: '_status')
-  Element? get statusElement => throw _privateConstructorUsedError;
-  FhirBoolean? get experimental => throw _privateConstructorUsedError;
-  @JsonKey(name: '_experimental')
-  Element? get experimentalElement => throw _privateConstructorUsedError;
-  String? get publisher => throw _privateConstructorUsedError;
-  @JsonKey(name: '_publisher')
-  Element? get publisherElement => throw _privateConstructorUsedError;
-  List<ImplementationGuideContact>? get contact =>
-      throw _privateConstructorUsedError;
-  FhirDateTime? get date => throw _privateConstructorUsedError;
-  @JsonKey(name: '_date')
-  Element? get dateElement => throw _privateConstructorUsedError;
-  String? get description => throw _privateConstructorUsedError;
-  @JsonKey(name: '_description')
-  Element? get descriptionElement => throw _privateConstructorUsedError;
-  List<CodeableConcept>? get useContext => throw _privateConstructorUsedError;
-  String? get copyright => throw _privateConstructorUsedError;
-  @JsonKey(name: '_copyright')
-  Element? get copyrightElement => throw _privateConstructorUsedError;
-  FhirId? get fhirVersion => throw _privateConstructorUsedError;
-  @JsonKey(name: '_fhirVersion')
-  List<Element?>? get fhirVersionElement => throw _privateConstructorUsedError;
-  List<ImplementationGuideDependency>? get dependency =>
-      throw _privateConstructorUsedError;
-  List<ImplementationGuidePackage> get package =>
-      throw _privateConstructorUsedError;
-  List<ImplementationGuideGlobal>? get global =>
-      throw _privateConstructorUsedError;
-  List<FhirUri>? get binary => throw _privateConstructorUsedError;
-  ImplementationGuidePage get page => throw _privateConstructorUsedError;
+
+@JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide) Dstu2ResourceType get resourceType;@JsonKey(includeFromJson: true, includeToJson: false) int? get dbId;@JsonKey(name: 'id') FhirId? get fhirId; FhirMeta? get meta; FhirUri? get implicitRules;@JsonKey(name: '_implicitRules') Element? get implicitRulesElement; FhirCode? get language;@JsonKey(name: '_language') Element? get languageElement; Narrative? get text; List<Resource>? get contained;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; FhirUri get url;@JsonKey(name: '_url') Element? get urlElement; String? get version;@JsonKey(name: '_version') Element? get versionElement; String get name;@JsonKey(name: '_name') Element? get nameElement;@JsonKey(required: true, unknownEnumValue: ImplementationGuideStatus.unknown) ImplementationGuideStatus get status;@JsonKey(name: '_status') Element? get statusElement; FhirBoolean? get experimental;@JsonKey(name: '_experimental') Element? get experimentalElement; String? get publisher;@JsonKey(name: '_publisher') Element? get publisherElement; List<ImplementationGuideContact>? get contact; FhirDateTime? get date;@JsonKey(name: '_date') Element? get dateElement; String? get description;@JsonKey(name: '_description') Element? get descriptionElement; List<CodeableConcept>? get useContext; String? get copyright;@JsonKey(name: '_copyright') Element? get copyrightElement; FhirId? get fhirVersion;@JsonKey(name: '_fhirVersion') List<Element?>? get fhirVersionElement; List<ImplementationGuideDependency>? get dependency; List<ImplementationGuidePackage> get package; List<ImplementationGuideGlobal>? get global; List<FhirUri>? get binary; ImplementationGuidePage get page;
+/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ImplementationGuideCopyWith<ImplementationGuide> get copyWith => _$ImplementationGuideCopyWithImpl<ImplementationGuide>(this as ImplementationGuide, _$identity);
 
   /// Serializes this ImplementationGuide to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $ImplementationGuideCopyWith<ImplementationGuide> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ImplementationGuide&&(identical(other.resourceType, resourceType) || other.resourceType == resourceType)&&(identical(other.dbId, dbId) || other.dbId == dbId)&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&(identical(other.meta, meta) || other.meta == meta)&&(identical(other.implicitRules, implicitRules) || other.implicitRules == implicitRules)&&(identical(other.implicitRulesElement, implicitRulesElement) || other.implicitRulesElement == implicitRulesElement)&&(identical(other.language, language) || other.language == language)&&(identical(other.languageElement, languageElement) || other.languageElement == languageElement)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other.contained, contained)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.url, url) || other.url == url)&&(identical(other.urlElement, urlElement) || other.urlElement == urlElement)&&(identical(other.version, version) || other.version == version)&&(identical(other.versionElement, versionElement) || other.versionElement == versionElement)&&(identical(other.name, name) || other.name == name)&&(identical(other.nameElement, nameElement) || other.nameElement == nameElement)&&(identical(other.status, status) || other.status == status)&&(identical(other.statusElement, statusElement) || other.statusElement == statusElement)&&(identical(other.experimental, experimental) || other.experimental == experimental)&&(identical(other.experimentalElement, experimentalElement) || other.experimentalElement == experimentalElement)&&(identical(other.publisher, publisher) || other.publisher == publisher)&&(identical(other.publisherElement, publisherElement) || other.publisherElement == publisherElement)&&const DeepCollectionEquality().equals(other.contact, contact)&&(identical(other.date, date) || other.date == date)&&(identical(other.dateElement, dateElement) || other.dateElement == dateElement)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&const DeepCollectionEquality().equals(other.useContext, useContext)&&(identical(other.copyright, copyright) || other.copyright == copyright)&&(identical(other.copyrightElement, copyrightElement) || other.copyrightElement == copyrightElement)&&(identical(other.fhirVersion, fhirVersion) || other.fhirVersion == fhirVersion)&&const DeepCollectionEquality().equals(other.fhirVersionElement, fhirVersionElement)&&const DeepCollectionEquality().equals(other.dependency, dependency)&&const DeepCollectionEquality().equals(other.package, package)&&const DeepCollectionEquality().equals(other.global, global)&&const DeepCollectionEquality().equals(other.binary, binary)&&(identical(other.page, page) || other.page == page));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,resourceType,dbId,fhirId,meta,implicitRules,implicitRulesElement,language,languageElement,text,const DeepCollectionEquality().hash(contained),const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),url,urlElement,version,versionElement,name,nameElement,status,statusElement,experimental,experimentalElement,publisher,publisherElement,const DeepCollectionEquality().hash(contact),date,dateElement,description,descriptionElement,const DeepCollectionEquality().hash(useContext),copyright,copyrightElement,fhirVersion,const DeepCollectionEquality().hash(fhirVersionElement),const DeepCollectionEquality().hash(dependency),const DeepCollectionEquality().hash(package),const DeepCollectionEquality().hash(global),const DeepCollectionEquality().hash(binary),page]);
+
+@override
+String toString() {
+  return 'ImplementationGuide(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, url: $url, urlElement: $urlElement, version: $version, versionElement: $versionElement, name: $name, nameElement: $nameElement, status: $status, statusElement: $statusElement, experimental: $experimental, experimentalElement: $experimentalElement, publisher: $publisher, publisherElement: $publisherElement, contact: $contact, date: $date, dateElement: $dateElement, description: $description, descriptionElement: $descriptionElement, useContext: $useContext, copyright: $copyright, copyrightElement: $copyrightElement, fhirVersion: $fhirVersion, fhirVersionElement: $fhirVersionElement, dependency: $dependency, package: $package, global: $global, binary: $binary, page: $page)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ImplementationGuideCopyWith<$Res> {
-  factory $ImplementationGuideCopyWith(
-          ImplementationGuide value, $Res Function(ImplementationGuide) then) =
-      _$ImplementationGuideCopyWithImpl<$Res, ImplementationGuide>;
-  @useResult
-  $Res call(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide)
-      Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) int? dbId,
-      @JsonKey(name: 'id') FhirId? fhirId,
-      FhirMeta? meta,
-      FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') Element? implicitRulesElement,
-      FhirCode? language,
-      @JsonKey(name: '_language') Element? languageElement,
-      Narrative? text,
-      List<Resource>? contained,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      FhirUri url,
-      @JsonKey(name: '_url') Element? urlElement,
-      String? version,
-      @JsonKey(name: '_version') Element? versionElement,
-      String name,
-      @JsonKey(name: '_name') Element? nameElement,
-      @JsonKey(
-          required: true, unknownEnumValue: ImplementationGuideStatus.unknown)
-      ImplementationGuideStatus status,
-      @JsonKey(name: '_status') Element? statusElement,
-      FhirBoolean? experimental,
-      @JsonKey(name: '_experimental') Element? experimentalElement,
-      String? publisher,
-      @JsonKey(name: '_publisher') Element? publisherElement,
-      List<ImplementationGuideContact>? contact,
-      FhirDateTime? date,
-      @JsonKey(name: '_date') Element? dateElement,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      List<CodeableConcept>? useContext,
-      String? copyright,
-      @JsonKey(name: '_copyright') Element? copyrightElement,
-      FhirId? fhirVersion,
-      @JsonKey(name: '_fhirVersion') List<Element?>? fhirVersionElement,
-      List<ImplementationGuideDependency>? dependency,
-      List<ImplementationGuidePackage> package,
-      List<ImplementationGuideGlobal>? global,
-      List<FhirUri>? binary,
-      ImplementationGuidePage page});
+abstract mixin class $ImplementationGuideCopyWith<$Res>  {
+  factory $ImplementationGuideCopyWith(ImplementationGuide value, $Res Function(ImplementationGuide) _then) = _$ImplementationGuideCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide) Dstu2ResourceType resourceType,@JsonKey(includeFromJson: true, includeToJson: false) int? dbId,@JsonKey(name: 'id') FhirId? fhirId, FhirMeta? meta, FhirUri? implicitRules,@JsonKey(name: '_implicitRules') Element? implicitRulesElement, FhirCode? language,@JsonKey(name: '_language') Element? languageElement, Narrative? text, List<Resource>? contained,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, FhirUri url,@JsonKey(name: '_url') Element? urlElement, String? version,@JsonKey(name: '_version') Element? versionElement, String name,@JsonKey(name: '_name') Element? nameElement,@JsonKey(required: true, unknownEnumValue: ImplementationGuideStatus.unknown) ImplementationGuideStatus status,@JsonKey(name: '_status') Element? statusElement, FhirBoolean? experimental,@JsonKey(name: '_experimental') Element? experimentalElement, String? publisher,@JsonKey(name: '_publisher') Element? publisherElement, List<ImplementationGuideContact>? contact, FhirDateTime? date,@JsonKey(name: '_date') Element? dateElement, String? description,@JsonKey(name: '_description') Element? descriptionElement, List<CodeableConcept>? useContext, String? copyright,@JsonKey(name: '_copyright') Element? copyrightElement, FhirId? fhirVersion,@JsonKey(name: '_fhirVersion') List<Element?>? fhirVersionElement, List<ImplementationGuideDependency>? dependency, List<ImplementationGuidePackage> package, List<ImplementationGuideGlobal>? global, List<FhirUri>? binary, ImplementationGuidePage page
+});
 
-  $FhirMetaCopyWith<$Res>? get meta;
-  $ElementCopyWith<$Res>? get implicitRulesElement;
-  $ElementCopyWith<$Res>? get languageElement;
-  $NarrativeCopyWith<$Res>? get text;
-  $ElementCopyWith<$Res>? get urlElement;
-  $ElementCopyWith<$Res>? get versionElement;
-  $ElementCopyWith<$Res>? get nameElement;
-  $ElementCopyWith<$Res>? get statusElement;
-  $ElementCopyWith<$Res>? get experimentalElement;
-  $ElementCopyWith<$Res>? get publisherElement;
-  $ElementCopyWith<$Res>? get dateElement;
-  $ElementCopyWith<$Res>? get descriptionElement;
-  $ElementCopyWith<$Res>? get copyrightElement;
-  $ImplementationGuidePageCopyWith<$Res> get page;
+
+$FhirMetaCopyWith<$Res>? get meta;$ElementCopyWith<$Res>? get implicitRulesElement;$ElementCopyWith<$Res>? get languageElement;$NarrativeCopyWith<$Res>? get text;$ElementCopyWith<$Res>? get urlElement;$ElementCopyWith<$Res>? get versionElement;$ElementCopyWith<$Res>? get nameElement;$ElementCopyWith<$Res>? get statusElement;$ElementCopyWith<$Res>? get experimentalElement;$ElementCopyWith<$Res>? get publisherElement;$ElementCopyWith<$Res>? get dateElement;$ElementCopyWith<$Res>? get descriptionElement;$ElementCopyWith<$Res>? get copyrightElement;$ImplementationGuidePageCopyWith<$Res> get page;
+
 }
-
 /// @nodoc
-class _$ImplementationGuideCopyWithImpl<$Res, $Val extends ImplementationGuide>
+class _$ImplementationGuideCopyWithImpl<$Res>
     implements $ImplementationGuideCopyWith<$Res> {
-  _$ImplementationGuideCopyWithImpl(this._value, this._then);
+  _$ImplementationGuideCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ImplementationGuide _self;
+  final $Res Function(ImplementationGuide) _then;
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? resourceType = null,
-    Object? dbId = freezed,
-    Object? fhirId = freezed,
-    Object? meta = freezed,
-    Object? implicitRules = freezed,
-    Object? implicitRulesElement = freezed,
-    Object? language = freezed,
-    Object? languageElement = freezed,
-    Object? text = freezed,
-    Object? contained = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? url = null,
-    Object? urlElement = freezed,
-    Object? version = freezed,
-    Object? versionElement = freezed,
-    Object? name = null,
-    Object? nameElement = freezed,
-    Object? status = null,
-    Object? statusElement = freezed,
-    Object? experimental = freezed,
-    Object? experimentalElement = freezed,
-    Object? publisher = freezed,
-    Object? publisherElement = freezed,
-    Object? contact = freezed,
-    Object? date = freezed,
-    Object? dateElement = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? useContext = freezed,
-    Object? copyright = freezed,
-    Object? copyrightElement = freezed,
-    Object? fhirVersion = freezed,
-    Object? fhirVersionElement = freezed,
-    Object? dependency = freezed,
-    Object? package = null,
-    Object? global = freezed,
-    Object? binary = freezed,
-    Object? page = null,
-  }) {
-    return _then(_value.copyWith(
-      resourceType: null == resourceType
-          ? _value.resourceType
-          : resourceType // ignore: cast_nullable_to_non_nullable
-              as Dstu2ResourceType,
-      dbId: freezed == dbId
-          ? _value.dbId
-          : dbId // ignore: cast_nullable_to_non_nullable
-              as int?,
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      meta: freezed == meta
-          ? _value.meta
-          : meta // ignore: cast_nullable_to_non_nullable
-              as FhirMeta?,
-      implicitRules: freezed == implicitRules
-          ? _value.implicitRules
-          : implicitRules // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      implicitRulesElement: freezed == implicitRulesElement
-          ? _value.implicitRulesElement
-          : implicitRulesElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      languageElement: freezed == languageElement
-          ? _value.languageElement
-          : languageElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as Narrative?,
-      contained: freezed == contained
-          ? _value.contained
-          : contained // ignore: cast_nullable_to_non_nullable
-              as List<Resource>?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      url: null == url
-          ? _value.url
-          : url // ignore: cast_nullable_to_non_nullable
-              as FhirUri,
-      urlElement: freezed == urlElement
-          ? _value.urlElement
-          : urlElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      version: freezed == version
-          ? _value.version
-          : version // ignore: cast_nullable_to_non_nullable
-              as String?,
-      versionElement: freezed == versionElement
-          ? _value.versionElement
-          : versionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      nameElement: freezed == nameElement
-          ? _value.nameElement
-          : nameElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as ImplementationGuideStatus,
-      statusElement: freezed == statusElement
-          ? _value.statusElement
-          : statusElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      experimental: freezed == experimental
-          ? _value.experimental
-          : experimental // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      experimentalElement: freezed == experimentalElement
-          ? _value.experimentalElement
-          : experimentalElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      publisher: freezed == publisher
-          ? _value.publisher
-          : publisher // ignore: cast_nullable_to_non_nullable
-              as String?,
-      publisherElement: freezed == publisherElement
-          ? _value.publisherElement
-          : publisherElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      contact: freezed == contact
-          ? _value.contact
-          : contact // ignore: cast_nullable_to_non_nullable
-              as List<ImplementationGuideContact>?,
-      date: freezed == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime?,
-      dateElement: freezed == dateElement
-          ? _value.dateElement
-          : dateElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      useContext: freezed == useContext
-          ? _value.useContext
-          : useContext // ignore: cast_nullable_to_non_nullable
-              as List<CodeableConcept>?,
-      copyright: freezed == copyright
-          ? _value.copyright
-          : copyright // ignore: cast_nullable_to_non_nullable
-              as String?,
-      copyrightElement: freezed == copyrightElement
-          ? _value.copyrightElement
-          : copyrightElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      fhirVersion: freezed == fhirVersion
-          ? _value.fhirVersion
-          : fhirVersion // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      fhirVersionElement: freezed == fhirVersionElement
-          ? _value.fhirVersionElement
-          : fhirVersionElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      dependency: freezed == dependency
-          ? _value.dependency
-          : dependency // ignore: cast_nullable_to_non_nullable
-              as List<ImplementationGuideDependency>?,
-      package: null == package
-          ? _value.package
-          : package // ignore: cast_nullable_to_non_nullable
-              as List<ImplementationGuidePackage>,
-      global: freezed == global
-          ? _value.global
-          : global // ignore: cast_nullable_to_non_nullable
-              as List<ImplementationGuideGlobal>?,
-      binary: freezed == binary
-          ? _value.binary
-          : binary // ignore: cast_nullable_to_non_nullable
-              as List<FhirUri>?,
-      page: null == page
-          ? _value.page
-          : page // ignore: cast_nullable_to_non_nullable
-              as ImplementationGuidePage,
-    ) as $Val);
+/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? resourceType = null,Object? dbId = freezed,Object? fhirId = freezed,Object? meta = freezed,Object? implicitRules = freezed,Object? implicitRulesElement = freezed,Object? language = freezed,Object? languageElement = freezed,Object? text = freezed,Object? contained = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? url = null,Object? urlElement = freezed,Object? version = freezed,Object? versionElement = freezed,Object? name = null,Object? nameElement = freezed,Object? status = null,Object? statusElement = freezed,Object? experimental = freezed,Object? experimentalElement = freezed,Object? publisher = freezed,Object? publisherElement = freezed,Object? contact = freezed,Object? date = freezed,Object? dateElement = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? useContext = freezed,Object? copyright = freezed,Object? copyrightElement = freezed,Object? fhirVersion = freezed,Object? fhirVersionElement = freezed,Object? dependency = freezed,Object? package = null,Object? global = freezed,Object? binary = freezed,Object? page = null,}) {
+  return _then(_self.copyWith(
+resourceType: null == resourceType ? _self.resourceType : resourceType // ignore: cast_nullable_to_non_nullable
+as Dstu2ResourceType,dbId: freezed == dbId ? _self.dbId : dbId // ignore: cast_nullable_to_non_nullable
+as int?,fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,meta: freezed == meta ? _self.meta : meta // ignore: cast_nullable_to_non_nullable
+as FhirMeta?,implicitRules: freezed == implicitRules ? _self.implicitRules : implicitRules // ignore: cast_nullable_to_non_nullable
+as FhirUri?,implicitRulesElement: freezed == implicitRulesElement ? _self.implicitRulesElement : implicitRulesElement // ignore: cast_nullable_to_non_nullable
+as Element?,language: freezed == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
+as FhirCode?,languageElement: freezed == languageElement ? _self.languageElement : languageElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as Narrative?,contained: freezed == contained ? _self.contained : contained // ignore: cast_nullable_to_non_nullable
+as List<Resource>?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as FhirUri,urlElement: freezed == urlElement ? _self.urlElement : urlElement // ignore: cast_nullable_to_non_nullable
+as Element?,version: freezed == version ? _self.version : version // ignore: cast_nullable_to_non_nullable
+as String?,versionElement: freezed == versionElement ? _self.versionElement : versionElement // ignore: cast_nullable_to_non_nullable
+as Element?,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,nameElement: freezed == nameElement ? _self.nameElement : nameElement // ignore: cast_nullable_to_non_nullable
+as Element?,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as ImplementationGuideStatus,statusElement: freezed == statusElement ? _self.statusElement : statusElement // ignore: cast_nullable_to_non_nullable
+as Element?,experimental: freezed == experimental ? _self.experimental : experimental // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,experimentalElement: freezed == experimentalElement ? _self.experimentalElement : experimentalElement // ignore: cast_nullable_to_non_nullable
+as Element?,publisher: freezed == publisher ? _self.publisher : publisher // ignore: cast_nullable_to_non_nullable
+as String?,publisherElement: freezed == publisherElement ? _self.publisherElement : publisherElement // ignore: cast_nullable_to_non_nullable
+as Element?,contact: freezed == contact ? _self.contact : contact // ignore: cast_nullable_to_non_nullable
+as List<ImplementationGuideContact>?,date: freezed == date ? _self.date : date // ignore: cast_nullable_to_non_nullable
+as FhirDateTime?,dateElement: freezed == dateElement ? _self.dateElement : dateElement // ignore: cast_nullable_to_non_nullable
+as Element?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,useContext: freezed == useContext ? _self.useContext : useContext // ignore: cast_nullable_to_non_nullable
+as List<CodeableConcept>?,copyright: freezed == copyright ? _self.copyright : copyright // ignore: cast_nullable_to_non_nullable
+as String?,copyrightElement: freezed == copyrightElement ? _self.copyrightElement : copyrightElement // ignore: cast_nullable_to_non_nullable
+as Element?,fhirVersion: freezed == fhirVersion ? _self.fhirVersion : fhirVersion // ignore: cast_nullable_to_non_nullable
+as FhirId?,fhirVersionElement: freezed == fhirVersionElement ? _self.fhirVersionElement : fhirVersionElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,dependency: freezed == dependency ? _self.dependency : dependency // ignore: cast_nullable_to_non_nullable
+as List<ImplementationGuideDependency>?,package: null == package ? _self.package : package // ignore: cast_nullable_to_non_nullable
+as List<ImplementationGuidePackage>,global: freezed == global ? _self.global : global // ignore: cast_nullable_to_non_nullable
+as List<ImplementationGuideGlobal>?,binary: freezed == binary ? _self.binary : binary // ignore: cast_nullable_to_non_nullable
+as List<FhirUri>?,page: null == page ? _self.page : page // ignore: cast_nullable_to_non_nullable
+as ImplementationGuidePage,
+  ));
+}
+/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirMetaCopyWith<$Res>? get meta {
+    if (_self.meta == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $FhirMetaCopyWith<$Res>? get meta {
-    if (_value.meta == null) {
-      return null;
-    }
-
-    return $FhirMetaCopyWith<$Res>(_value.meta!, (value) {
-      return _then(_value.copyWith(meta: value) as $Val);
-    });
+  return $FhirMetaCopyWith<$Res>(_self.meta!, (value) {
+    return _then(_self.copyWith(meta: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get implicitRulesElement {
+    if (_self.implicitRulesElement == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get implicitRulesElement {
-    if (_value.implicitRulesElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.implicitRulesElement!, (value) {
-      return _then(_value.copyWith(implicitRulesElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.implicitRulesElement!, (value) {
+    return _then(_self.copyWith(implicitRulesElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get languageElement {
+    if (_self.languageElement == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get languageElement {
-    if (_value.languageElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.languageElement!, (value) {
-      return _then(_value.copyWith(languageElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.languageElement!, (value) {
+    return _then(_self.copyWith(languageElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NarrativeCopyWith<$Res>? get text {
+    if (_self.text == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $NarrativeCopyWith<$Res>? get text {
-    if (_value.text == null) {
-      return null;
-    }
-
-    return $NarrativeCopyWith<$Res>(_value.text!, (value) {
-      return _then(_value.copyWith(text: value) as $Val);
-    });
+  return $NarrativeCopyWith<$Res>(_self.text!, (value) {
+    return _then(_self.copyWith(text: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get urlElement {
+    if (_self.urlElement == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get urlElement {
-    if (_value.urlElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.urlElement!, (value) {
-      return _then(_value.copyWith(urlElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.urlElement!, (value) {
+    return _then(_self.copyWith(urlElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get versionElement {
+    if (_self.versionElement == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get versionElement {
-    if (_value.versionElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.versionElement!, (value) {
-      return _then(_value.copyWith(versionElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.versionElement!, (value) {
+    return _then(_self.copyWith(versionElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get nameElement {
+    if (_self.nameElement == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get nameElement {
-    if (_value.nameElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.nameElement!, (value) {
-      return _then(_value.copyWith(nameElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.nameElement!, (value) {
+    return _then(_self.copyWith(nameElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get statusElement {
+    if (_self.statusElement == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get statusElement {
-    if (_value.statusElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.statusElement!, (value) {
-      return _then(_value.copyWith(statusElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.statusElement!, (value) {
+    return _then(_self.copyWith(statusElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get experimentalElement {
+    if (_self.experimentalElement == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get experimentalElement {
-    if (_value.experimentalElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.experimentalElement!, (value) {
-      return _then(_value.copyWith(experimentalElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.experimentalElement!, (value) {
+    return _then(_self.copyWith(experimentalElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get publisherElement {
+    if (_self.publisherElement == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get publisherElement {
-    if (_value.publisherElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.publisherElement!, (value) {
-      return _then(_value.copyWith(publisherElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.publisherElement!, (value) {
+    return _then(_self.copyWith(publisherElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dateElement {
+    if (_self.dateElement == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get dateElement {
-    if (_value.dateElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.dateElement!, (value) {
-      return _then(_value.copyWith(dateElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.dateElement!, (value) {
+    return _then(_self.copyWith(dateElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get descriptionElement {
-    if (_value.descriptionElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.descriptionElement!, (value) {
-      return _then(_value.copyWith(descriptionElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get copyrightElement {
+    if (_self.copyrightElement == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get copyrightElement {
-    if (_value.copyrightElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.copyrightElement!, (value) {
-      return _then(_value.copyWith(copyrightElement: value) as $Val);
-    });
-  }
-
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ImplementationGuidePageCopyWith<$Res> get page {
-    return $ImplementationGuidePageCopyWith<$Res>(_value.page, (value) {
-      return _then(_value.copyWith(page: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.copyrightElement!, (value) {
+    return _then(_self.copyWith(copyrightElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ImplementationGuidePageCopyWith<$Res> get page {
+  
+  return $ImplementationGuidePageCopyWith<$Res>(_self.page, (value) {
+    return _then(_self.copyWith(page: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$ImplementationGuideImplCopyWith<$Res>
-    implements $ImplementationGuideCopyWith<$Res> {
-  factory _$$ImplementationGuideImplCopyWith(_$ImplementationGuideImpl value,
-          $Res Function(_$ImplementationGuideImpl) then) =
-      __$$ImplementationGuideImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide)
-      Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) int? dbId,
-      @JsonKey(name: 'id') FhirId? fhirId,
-      FhirMeta? meta,
-      FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') Element? implicitRulesElement,
-      FhirCode? language,
-      @JsonKey(name: '_language') Element? languageElement,
-      Narrative? text,
-      List<Resource>? contained,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      FhirUri url,
-      @JsonKey(name: '_url') Element? urlElement,
-      String? version,
-      @JsonKey(name: '_version') Element? versionElement,
-      String name,
-      @JsonKey(name: '_name') Element? nameElement,
-      @JsonKey(
-          required: true, unknownEnumValue: ImplementationGuideStatus.unknown)
-      ImplementationGuideStatus status,
-      @JsonKey(name: '_status') Element? statusElement,
-      FhirBoolean? experimental,
-      @JsonKey(name: '_experimental') Element? experimentalElement,
-      String? publisher,
-      @JsonKey(name: '_publisher') Element? publisherElement,
-      List<ImplementationGuideContact>? contact,
-      FhirDateTime? date,
-      @JsonKey(name: '_date') Element? dateElement,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      List<CodeableConcept>? useContext,
-      String? copyright,
-      @JsonKey(name: '_copyright') Element? copyrightElement,
-      FhirId? fhirVersion,
-      @JsonKey(name: '_fhirVersion') List<Element?>? fhirVersionElement,
-      List<ImplementationGuideDependency>? dependency,
-      List<ImplementationGuidePackage> package,
-      List<ImplementationGuideGlobal>? global,
-      List<FhirUri>? binary,
-      ImplementationGuidePage page});
 
-  @override
-  $FhirMetaCopyWith<$Res>? get meta;
-  @override
-  $ElementCopyWith<$Res>? get implicitRulesElement;
-  @override
-  $ElementCopyWith<$Res>? get languageElement;
-  @override
-  $NarrativeCopyWith<$Res>? get text;
-  @override
-  $ElementCopyWith<$Res>? get urlElement;
-  @override
-  $ElementCopyWith<$Res>? get versionElement;
-  @override
-  $ElementCopyWith<$Res>? get nameElement;
-  @override
-  $ElementCopyWith<$Res>? get statusElement;
-  @override
-  $ElementCopyWith<$Res>? get experimentalElement;
-  @override
-  $ElementCopyWith<$Res>? get publisherElement;
-  @override
-  $ElementCopyWith<$Res>? get dateElement;
-  @override
-  $ElementCopyWith<$Res>? get descriptionElement;
-  @override
-  $ElementCopyWith<$Res>? get copyrightElement;
-  @override
-  $ImplementationGuidePageCopyWith<$Res> get page;
+/// Adds pattern-matching-related methods to [ImplementationGuide].
+extension ImplementationGuidePatterns on ImplementationGuide {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ImplementationGuide value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ImplementationGuide() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ImplementationGuide value)  $default,){
+final _that = this;
+switch (_that) {
+case _ImplementationGuide():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ImplementationGuide value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ImplementationGuide() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirUri url, @JsonKey(name: '_url')  Element? urlElement,  String? version, @JsonKey(name: '_version')  Element? versionElement,  String name, @JsonKey(name: '_name')  Element? nameElement, @JsonKey(required: true, unknownEnumValue: ImplementationGuideStatus.unknown)  ImplementationGuideStatus status, @JsonKey(name: '_status')  Element? statusElement,  FhirBoolean? experimental, @JsonKey(name: '_experimental')  Element? experimentalElement,  String? publisher, @JsonKey(name: '_publisher')  Element? publisherElement,  List<ImplementationGuideContact>? contact,  FhirDateTime? date, @JsonKey(name: '_date')  Element? dateElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  List<CodeableConcept>? useContext,  String? copyright, @JsonKey(name: '_copyright')  Element? copyrightElement,  FhirId? fhirVersion, @JsonKey(name: '_fhirVersion')  List<Element?>? fhirVersionElement,  List<ImplementationGuideDependency>? dependency,  List<ImplementationGuidePackage> package,  List<ImplementationGuideGlobal>? global,  List<FhirUri>? binary,  ImplementationGuidePage page)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ImplementationGuide() when $default != null:
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.url,_that.urlElement,_that.version,_that.versionElement,_that.name,_that.nameElement,_that.status,_that.statusElement,_that.experimental,_that.experimentalElement,_that.publisher,_that.publisherElement,_that.contact,_that.date,_that.dateElement,_that.description,_that.descriptionElement,_that.useContext,_that.copyright,_that.copyrightElement,_that.fhirVersion,_that.fhirVersionElement,_that.dependency,_that.package,_that.global,_that.binary,_that.page);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirUri url, @JsonKey(name: '_url')  Element? urlElement,  String? version, @JsonKey(name: '_version')  Element? versionElement,  String name, @JsonKey(name: '_name')  Element? nameElement, @JsonKey(required: true, unknownEnumValue: ImplementationGuideStatus.unknown)  ImplementationGuideStatus status, @JsonKey(name: '_status')  Element? statusElement,  FhirBoolean? experimental, @JsonKey(name: '_experimental')  Element? experimentalElement,  String? publisher, @JsonKey(name: '_publisher')  Element? publisherElement,  List<ImplementationGuideContact>? contact,  FhirDateTime? date, @JsonKey(name: '_date')  Element? dateElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  List<CodeableConcept>? useContext,  String? copyright, @JsonKey(name: '_copyright')  Element? copyrightElement,  FhirId? fhirVersion, @JsonKey(name: '_fhirVersion')  List<Element?>? fhirVersionElement,  List<ImplementationGuideDependency>? dependency,  List<ImplementationGuidePackage> package,  List<ImplementationGuideGlobal>? global,  List<FhirUri>? binary,  ImplementationGuidePage page)  $default,) {final _that = this;
+switch (_that) {
+case _ImplementationGuide():
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.url,_that.urlElement,_that.version,_that.versionElement,_that.name,_that.nameElement,_that.status,_that.statusElement,_that.experimental,_that.experimentalElement,_that.publisher,_that.publisherElement,_that.contact,_that.date,_that.dateElement,_that.description,_that.descriptionElement,_that.useContext,_that.copyright,_that.copyrightElement,_that.fhirVersion,_that.fhirVersionElement,_that.dependency,_that.package,_that.global,_that.binary,_that.page);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirUri url, @JsonKey(name: '_url')  Element? urlElement,  String? version, @JsonKey(name: '_version')  Element? versionElement,  String name, @JsonKey(name: '_name')  Element? nameElement, @JsonKey(required: true, unknownEnumValue: ImplementationGuideStatus.unknown)  ImplementationGuideStatus status, @JsonKey(name: '_status')  Element? statusElement,  FhirBoolean? experimental, @JsonKey(name: '_experimental')  Element? experimentalElement,  String? publisher, @JsonKey(name: '_publisher')  Element? publisherElement,  List<ImplementationGuideContact>? contact,  FhirDateTime? date, @JsonKey(name: '_date')  Element? dateElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  List<CodeableConcept>? useContext,  String? copyright, @JsonKey(name: '_copyright')  Element? copyrightElement,  FhirId? fhirVersion, @JsonKey(name: '_fhirVersion')  List<Element?>? fhirVersionElement,  List<ImplementationGuideDependency>? dependency,  List<ImplementationGuidePackage> package,  List<ImplementationGuideGlobal>? global,  List<FhirUri>? binary,  ImplementationGuidePage page)?  $default,) {final _that = this;
+switch (_that) {
+case _ImplementationGuide() when $default != null:
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.url,_that.urlElement,_that.version,_that.versionElement,_that.name,_that.nameElement,_that.status,_that.statusElement,_that.experimental,_that.experimentalElement,_that.publisher,_that.publisherElement,_that.contact,_that.date,_that.dateElement,_that.description,_that.descriptionElement,_that.useContext,_that.copyright,_that.copyrightElement,_that.fhirVersion,_that.fhirVersionElement,_that.dependency,_that.package,_that.global,_that.binary,_that.page);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$ImplementationGuideImplCopyWithImpl<$Res>
-    extends _$ImplementationGuideCopyWithImpl<$Res, _$ImplementationGuideImpl>
-    implements _$$ImplementationGuideImplCopyWith<$Res> {
-  __$$ImplementationGuideImplCopyWithImpl(_$ImplementationGuideImpl _value,
-      $Res Function(_$ImplementationGuideImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? resourceType = null,
-    Object? dbId = freezed,
-    Object? fhirId = freezed,
-    Object? meta = freezed,
-    Object? implicitRules = freezed,
-    Object? implicitRulesElement = freezed,
-    Object? language = freezed,
-    Object? languageElement = freezed,
-    Object? text = freezed,
-    Object? contained = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? url = null,
-    Object? urlElement = freezed,
-    Object? version = freezed,
-    Object? versionElement = freezed,
-    Object? name = null,
-    Object? nameElement = freezed,
-    Object? status = null,
-    Object? statusElement = freezed,
-    Object? experimental = freezed,
-    Object? experimentalElement = freezed,
-    Object? publisher = freezed,
-    Object? publisherElement = freezed,
-    Object? contact = freezed,
-    Object? date = freezed,
-    Object? dateElement = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? useContext = freezed,
-    Object? copyright = freezed,
-    Object? copyrightElement = freezed,
-    Object? fhirVersion = freezed,
-    Object? fhirVersionElement = freezed,
-    Object? dependency = freezed,
-    Object? package = null,
-    Object? global = freezed,
-    Object? binary = freezed,
-    Object? page = null,
-  }) {
-    return _then(_$ImplementationGuideImpl(
-      resourceType: null == resourceType
-          ? _value.resourceType
-          : resourceType // ignore: cast_nullable_to_non_nullable
-              as Dstu2ResourceType,
-      dbId: freezed == dbId
-          ? _value.dbId
-          : dbId // ignore: cast_nullable_to_non_nullable
-              as int?,
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      meta: freezed == meta
-          ? _value.meta
-          : meta // ignore: cast_nullable_to_non_nullable
-              as FhirMeta?,
-      implicitRules: freezed == implicitRules
-          ? _value.implicitRules
-          : implicitRules // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      implicitRulesElement: freezed == implicitRulesElement
-          ? _value.implicitRulesElement
-          : implicitRulesElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      languageElement: freezed == languageElement
-          ? _value.languageElement
-          : languageElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as Narrative?,
-      contained: freezed == contained
-          ? _value._contained
-          : contained // ignore: cast_nullable_to_non_nullable
-              as List<Resource>?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      url: null == url
-          ? _value.url
-          : url // ignore: cast_nullable_to_non_nullable
-              as FhirUri,
-      urlElement: freezed == urlElement
-          ? _value.urlElement
-          : urlElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      version: freezed == version
-          ? _value.version
-          : version // ignore: cast_nullable_to_non_nullable
-              as String?,
-      versionElement: freezed == versionElement
-          ? _value.versionElement
-          : versionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      nameElement: freezed == nameElement
-          ? _value.nameElement
-          : nameElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as ImplementationGuideStatus,
-      statusElement: freezed == statusElement
-          ? _value.statusElement
-          : statusElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      experimental: freezed == experimental
-          ? _value.experimental
-          : experimental // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      experimentalElement: freezed == experimentalElement
-          ? _value.experimentalElement
-          : experimentalElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      publisher: freezed == publisher
-          ? _value.publisher
-          : publisher // ignore: cast_nullable_to_non_nullable
-              as String?,
-      publisherElement: freezed == publisherElement
-          ? _value.publisherElement
-          : publisherElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      contact: freezed == contact
-          ? _value._contact
-          : contact // ignore: cast_nullable_to_non_nullable
-              as List<ImplementationGuideContact>?,
-      date: freezed == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime?,
-      dateElement: freezed == dateElement
-          ? _value.dateElement
-          : dateElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      useContext: freezed == useContext
-          ? _value._useContext
-          : useContext // ignore: cast_nullable_to_non_nullable
-              as List<CodeableConcept>?,
-      copyright: freezed == copyright
-          ? _value.copyright
-          : copyright // ignore: cast_nullable_to_non_nullable
-              as String?,
-      copyrightElement: freezed == copyrightElement
-          ? _value.copyrightElement
-          : copyrightElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      fhirVersion: freezed == fhirVersion
-          ? _value.fhirVersion
-          : fhirVersion // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      fhirVersionElement: freezed == fhirVersionElement
-          ? _value._fhirVersionElement
-          : fhirVersionElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      dependency: freezed == dependency
-          ? _value._dependency
-          : dependency // ignore: cast_nullable_to_non_nullable
-              as List<ImplementationGuideDependency>?,
-      package: null == package
-          ? _value._package
-          : package // ignore: cast_nullable_to_non_nullable
-              as List<ImplementationGuidePackage>,
-      global: freezed == global
-          ? _value._global
-          : global // ignore: cast_nullable_to_non_nullable
-              as List<ImplementationGuideGlobal>?,
-      binary: freezed == binary
-          ? _value._binary
-          : binary // ignore: cast_nullable_to_non_nullable
-              as List<FhirUri>?,
-      page: null == page
-          ? _value.page
-          : page // ignore: cast_nullable_to_non_nullable
-              as ImplementationGuidePage,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$ImplementationGuideImpl extends _ImplementationGuide {
-  const _$ImplementationGuideImpl(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide)
-      this.resourceType = Dstu2ResourceType.ImplementationGuide,
-      @JsonKey(includeFromJson: true, includeToJson: false) this.dbId,
-      @JsonKey(name: 'id') this.fhirId,
-      this.meta,
-      this.implicitRules,
-      @JsonKey(name: '_implicitRules') this.implicitRulesElement,
-      this.language,
-      @JsonKey(name: '_language') this.languageElement,
-      this.text,
-      final List<Resource>? contained,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required this.url,
-      @JsonKey(name: '_url') this.urlElement,
-      this.version,
-      @JsonKey(name: '_version') this.versionElement,
-      required this.name,
-      @JsonKey(name: '_name') this.nameElement,
-      @JsonKey(
-          required: true, unknownEnumValue: ImplementationGuideStatus.unknown)
-      required this.status,
-      @JsonKey(name: '_status') this.statusElement,
-      this.experimental,
-      @JsonKey(name: '_experimental') this.experimentalElement,
-      this.publisher,
-      @JsonKey(name: '_publisher') this.publisherElement,
-      final List<ImplementationGuideContact>? contact,
-      this.date,
-      @JsonKey(name: '_date') this.dateElement,
-      this.description,
-      @JsonKey(name: '_description') this.descriptionElement,
-      final List<CodeableConcept>? useContext,
-      this.copyright,
-      @JsonKey(name: '_copyright') this.copyrightElement,
-      this.fhirVersion,
-      @JsonKey(name: '_fhirVersion') final List<Element?>? fhirVersionElement,
-      final List<ImplementationGuideDependency>? dependency,
-      required final List<ImplementationGuidePackage> package,
-      final List<ImplementationGuideGlobal>? global,
-      final List<FhirUri>? binary,
-      required this.page})
-      : _contained = contained,
-        _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _contact = contact,
-        _useContext = useContext,
-        _fhirVersionElement = fhirVersionElement,
-        _dependency = dependency,
-        _package = package,
-        _global = global,
-        _binary = binary,
-        super._();
 
-  factory _$ImplementationGuideImpl.fromJson(Map<String, dynamic> json) =>
-      _$$ImplementationGuideImplFromJson(json);
+class _ImplementationGuide extends ImplementationGuide {
+  const _ImplementationGuide({@JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide) this.resourceType = Dstu2ResourceType.ImplementationGuide, @JsonKey(includeFromJson: true, includeToJson: false) this.dbId, @JsonKey(name: 'id') this.fhirId, this.meta, this.implicitRules, @JsonKey(name: '_implicitRules') this.implicitRulesElement, this.language, @JsonKey(name: '_language') this.languageElement, this.text, final  List<Resource>? contained, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, required this.url, @JsonKey(name: '_url') this.urlElement, this.version, @JsonKey(name: '_version') this.versionElement, required this.name, @JsonKey(name: '_name') this.nameElement, @JsonKey(required: true, unknownEnumValue: ImplementationGuideStatus.unknown) required this.status, @JsonKey(name: '_status') this.statusElement, this.experimental, @JsonKey(name: '_experimental') this.experimentalElement, this.publisher, @JsonKey(name: '_publisher') this.publisherElement, final  List<ImplementationGuideContact>? contact, this.date, @JsonKey(name: '_date') this.dateElement, this.description, @JsonKey(name: '_description') this.descriptionElement, final  List<CodeableConcept>? useContext, this.copyright, @JsonKey(name: '_copyright') this.copyrightElement, this.fhirVersion, @JsonKey(name: '_fhirVersion') final  List<Element?>? fhirVersionElement, final  List<ImplementationGuideDependency>? dependency, required final  List<ImplementationGuidePackage> package, final  List<ImplementationGuideGlobal>? global, final  List<FhirUri>? binary, required this.page}): _contained = contained,_extension_ = extension_,_modifierExtension = modifierExtension,_contact = contact,_useContext = useContext,_fhirVersionElement = fhirVersionElement,_dependency = dependency,_package = package,_global = global,_binary = binary,super._();
+  factory _ImplementationGuide.fromJson(Map<String, dynamic> json) => _$ImplementationGuideFromJson(json);
 
-  @override
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide)
-  final Dstu2ResourceType resourceType;
-  @override
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  final int? dbId;
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  @override
-  final FhirMeta? meta;
-  @override
-  final FhirUri? implicitRules;
-  @override
-  @JsonKey(name: '_implicitRules')
-  final Element? implicitRulesElement;
-  @override
-  final FhirCode? language;
-  @override
-  @JsonKey(name: '_language')
-  final Element? languageElement;
-  @override
-  final Narrative? text;
-  final List<Resource>? _contained;
-  @override
-  List<Resource>? get contained {
-    final value = _contained;
-    if (value == null) return null;
-    if (_contained is EqualUnmodifiableListView) return _contained;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final FhirUri url;
-  @override
-  @JsonKey(name: '_url')
-  final Element? urlElement;
-  @override
-  final String? version;
-  @override
-  @JsonKey(name: '_version')
-  final Element? versionElement;
-  @override
-  final String name;
-  @override
-  @JsonKey(name: '_name')
-  final Element? nameElement;
-  @override
-  @JsonKey(required: true, unknownEnumValue: ImplementationGuideStatus.unknown)
-  final ImplementationGuideStatus status;
-  @override
-  @JsonKey(name: '_status')
-  final Element? statusElement;
-  @override
-  final FhirBoolean? experimental;
-  @override
-  @JsonKey(name: '_experimental')
-  final Element? experimentalElement;
-  @override
-  final String? publisher;
-  @override
-  @JsonKey(name: '_publisher')
-  final Element? publisherElement;
-  final List<ImplementationGuideContact>? _contact;
-  @override
-  List<ImplementationGuideContact>? get contact {
-    final value = _contact;
-    if (value == null) return null;
-    if (_contact is EqualUnmodifiableListView) return _contact;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final FhirDateTime? date;
-  @override
-  @JsonKey(name: '_date')
-  final Element? dateElement;
-  @override
-  final String? description;
-  @override
-  @JsonKey(name: '_description')
-  final Element? descriptionElement;
-  final List<CodeableConcept>? _useContext;
-  @override
-  List<CodeableConcept>? get useContext {
-    final value = _useContext;
-    if (value == null) return null;
-    if (_useContext is EqualUnmodifiableListView) return _useContext;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final String? copyright;
-  @override
-  @JsonKey(name: '_copyright')
-  final Element? copyrightElement;
-  @override
-  final FhirId? fhirVersion;
-  final List<Element?>? _fhirVersionElement;
-  @override
-  @JsonKey(name: '_fhirVersion')
-  List<Element?>? get fhirVersionElement {
-    final value = _fhirVersionElement;
-    if (value == null) return null;
-    if (_fhirVersionElement is EqualUnmodifiableListView)
-      return _fhirVersionElement;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<ImplementationGuideDependency>? _dependency;
-  @override
-  List<ImplementationGuideDependency>? get dependency {
-    final value = _dependency;
-    if (value == null) return null;
-    if (_dependency is EqualUnmodifiableListView) return _dependency;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<ImplementationGuidePackage> _package;
-  @override
-  List<ImplementationGuidePackage> get package {
-    if (_package is EqualUnmodifiableListView) return _package;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_package);
-  }
-
-  final List<ImplementationGuideGlobal>? _global;
-  @override
-  List<ImplementationGuideGlobal>? get global {
-    final value = _global;
-    if (value == null) return null;
-    if (_global is EqualUnmodifiableListView) return _global;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirUri>? _binary;
-  @override
-  List<FhirUri>? get binary {
-    final value = _binary;
-    if (value == null) return null;
-    if (_binary is EqualUnmodifiableListView) return _binary;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final ImplementationGuidePage page;
-
-  @override
-  String toString() {
-    return 'ImplementationGuide(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, url: $url, urlElement: $urlElement, version: $version, versionElement: $versionElement, name: $name, nameElement: $nameElement, status: $status, statusElement: $statusElement, experimental: $experimental, experimentalElement: $experimentalElement, publisher: $publisher, publisherElement: $publisherElement, contact: $contact, date: $date, dateElement: $dateElement, description: $description, descriptionElement: $descriptionElement, useContext: $useContext, copyright: $copyright, copyrightElement: $copyrightElement, fhirVersion: $fhirVersion, fhirVersionElement: $fhirVersionElement, dependency: $dependency, package: $package, global: $global, binary: $binary, page: $page)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ImplementationGuideImpl &&
-            (identical(other.resourceType, resourceType) ||
-                other.resourceType == resourceType) &&
-            (identical(other.dbId, dbId) || other.dbId == dbId) &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            (identical(other.meta, meta) || other.meta == meta) &&
-            (identical(other.implicitRules, implicitRules) ||
-                other.implicitRules == implicitRules) &&
-            (identical(other.implicitRulesElement, implicitRulesElement) ||
-                other.implicitRulesElement == implicitRulesElement) &&
-            (identical(other.language, language) ||
-                other.language == language) &&
-            (identical(other.languageElement, languageElement) ||
-                other.languageElement == languageElement) &&
-            (identical(other.text, text) || other.text == text) &&
-            const DeepCollectionEquality()
-                .equals(other._contained, _contained) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.url, url) || other.url == url) &&
-            (identical(other.urlElement, urlElement) ||
-                other.urlElement == urlElement) &&
-            (identical(other.version, version) || other.version == version) &&
-            (identical(other.versionElement, versionElement) ||
-                other.versionElement == versionElement) &&
-            (identical(other.name, name) || other.name == name) &&
-            (identical(other.nameElement, nameElement) ||
-                other.nameElement == nameElement) &&
-            (identical(other.status, status) || other.status == status) &&
-            (identical(other.statusElement, statusElement) ||
-                other.statusElement == statusElement) &&
-            (identical(other.experimental, experimental) ||
-                other.experimental == experimental) &&
-            (identical(other.experimentalElement, experimentalElement) ||
-                other.experimentalElement == experimentalElement) &&
-            (identical(other.publisher, publisher) ||
-                other.publisher == publisher) &&
-            (identical(other.publisherElement, publisherElement) ||
-                other.publisherElement == publisherElement) &&
-            const DeepCollectionEquality().equals(other._contact, _contact) &&
-            (identical(other.date, date) || other.date == date) &&
-            (identical(other.dateElement, dateElement) ||
-                other.dateElement == dateElement) &&
-            (identical(other.description, description) ||
-                other.description == description) &&
-            (identical(other.descriptionElement, descriptionElement) ||
-                other.descriptionElement == descriptionElement) &&
-            const DeepCollectionEquality()
-                .equals(other._useContext, _useContext) &&
-            (identical(other.copyright, copyright) ||
-                other.copyright == copyright) &&
-            (identical(other.copyrightElement, copyrightElement) ||
-                other.copyrightElement == copyrightElement) &&
-            (identical(other.fhirVersion, fhirVersion) ||
-                other.fhirVersion == fhirVersion) &&
-            const DeepCollectionEquality()
-                .equals(other._fhirVersionElement, _fhirVersionElement) &&
-            const DeepCollectionEquality()
-                .equals(other._dependency, _dependency) &&
-            const DeepCollectionEquality().equals(other._package, _package) &&
-            const DeepCollectionEquality().equals(other._global, _global) &&
-            const DeepCollectionEquality().equals(other._binary, _binary) &&
-            (identical(other.page, page) || other.page == page));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hashAll([
-        runtimeType,
-        resourceType,
-        dbId,
-        fhirId,
-        meta,
-        implicitRules,
-        implicitRulesElement,
-        language,
-        languageElement,
-        text,
-        const DeepCollectionEquality().hash(_contained),
-        const DeepCollectionEquality().hash(_extension_),
-        const DeepCollectionEquality().hash(_modifierExtension),
-        url,
-        urlElement,
-        version,
-        versionElement,
-        name,
-        nameElement,
-        status,
-        statusElement,
-        experimental,
-        experimentalElement,
-        publisher,
-        publisherElement,
-        const DeepCollectionEquality().hash(_contact),
-        date,
-        dateElement,
-        description,
-        descriptionElement,
-        const DeepCollectionEquality().hash(_useContext),
-        copyright,
-        copyrightElement,
-        fhirVersion,
-        const DeepCollectionEquality().hash(_fhirVersionElement),
-        const DeepCollectionEquality().hash(_dependency),
-        const DeepCollectionEquality().hash(_package),
-        const DeepCollectionEquality().hash(_global),
-        const DeepCollectionEquality().hash(_binary),
-        page
-      ]);
-
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ImplementationGuideImplCopyWith<_$ImplementationGuideImpl> get copyWith =>
-      __$$ImplementationGuideImplCopyWithImpl<_$ImplementationGuideImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$ImplementationGuideImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide) final  Dstu2ResourceType resourceType;
+@override@JsonKey(includeFromJson: true, includeToJson: false) final  int? dbId;
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+@override final  FhirMeta? meta;
+@override final  FhirUri? implicitRules;
+@override@JsonKey(name: '_implicitRules') final  Element? implicitRulesElement;
+@override final  FhirCode? language;
+@override@JsonKey(name: '_language') final  Element? languageElement;
+@override final  Narrative? text;
+ final  List<Resource>? _contained;
+@override List<Resource>? get contained {
+  final value = _contained;
+  if (value == null) return null;
+  if (_contained is EqualUnmodifiableListView) return _contained;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _ImplementationGuide extends ImplementationGuide {
-  const factory _ImplementationGuide(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide)
-      final Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) final int? dbId,
-      @JsonKey(name: 'id') final FhirId? fhirId,
-      final FhirMeta? meta,
-      final FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') final Element? implicitRulesElement,
-      final FhirCode? language,
-      @JsonKey(name: '_language') final Element? languageElement,
-      final Narrative? text,
-      final List<Resource>? contained,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required final FhirUri url,
-      @JsonKey(name: '_url') final Element? urlElement,
-      final String? version,
-      @JsonKey(name: '_version') final Element? versionElement,
-      required final String name,
-      @JsonKey(name: '_name') final Element? nameElement,
-      @JsonKey(
-          required: true, unknownEnumValue: ImplementationGuideStatus.unknown)
-      required final ImplementationGuideStatus status,
-      @JsonKey(name: '_status') final Element? statusElement,
-      final FhirBoolean? experimental,
-      @JsonKey(name: '_experimental') final Element? experimentalElement,
-      final String? publisher,
-      @JsonKey(name: '_publisher') final Element? publisherElement,
-      final List<ImplementationGuideContact>? contact,
-      final FhirDateTime? date,
-      @JsonKey(name: '_date') final Element? dateElement,
-      final String? description,
-      @JsonKey(name: '_description') final Element? descriptionElement,
-      final List<CodeableConcept>? useContext,
-      final String? copyright,
-      @JsonKey(name: '_copyright') final Element? copyrightElement,
-      final FhirId? fhirVersion,
-      @JsonKey(name: '_fhirVersion') final List<Element?>? fhirVersionElement,
-      final List<ImplementationGuideDependency>? dependency,
-      required final List<ImplementationGuidePackage> package,
-      final List<ImplementationGuideGlobal>? global,
-      final List<FhirUri>? binary,
-      required final ImplementationGuidePage page}) = _$ImplementationGuideImpl;
-  const _ImplementationGuide._() : super._();
-
-  factory _ImplementationGuide.fromJson(Map<String, dynamic> json) =
-      _$ImplementationGuideImpl.fromJson;
-
-  @override
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide)
-  Dstu2ResourceType get resourceType;
-  @override
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  int? get dbId;
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  FhirMeta? get meta;
-  @override
-  FhirUri? get implicitRules;
-  @override
-  @JsonKey(name: '_implicitRules')
-  Element? get implicitRulesElement;
-  @override
-  FhirCode? get language;
-  @override
-  @JsonKey(name: '_language')
-  Element? get languageElement;
-  @override
-  Narrative? get text;
-  @override
-  List<Resource>? get contained;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  FhirUri get url;
-  @override
-  @JsonKey(name: '_url')
-  Element? get urlElement;
-  @override
-  String? get version;
-  @override
-  @JsonKey(name: '_version')
-  Element? get versionElement;
-  @override
-  String get name;
-  @override
-  @JsonKey(name: '_name')
-  Element? get nameElement;
-  @override
-  @JsonKey(required: true, unknownEnumValue: ImplementationGuideStatus.unknown)
-  ImplementationGuideStatus get status;
-  @override
-  @JsonKey(name: '_status')
-  Element? get statusElement;
-  @override
-  FhirBoolean? get experimental;
-  @override
-  @JsonKey(name: '_experimental')
-  Element? get experimentalElement;
-  @override
-  String? get publisher;
-  @override
-  @JsonKey(name: '_publisher')
-  Element? get publisherElement;
-  @override
-  List<ImplementationGuideContact>? get contact;
-  @override
-  FhirDateTime? get date;
-  @override
-  @JsonKey(name: '_date')
-  Element? get dateElement;
-  @override
-  String? get description;
-  @override
-  @JsonKey(name: '_description')
-  Element? get descriptionElement;
-  @override
-  List<CodeableConcept>? get useContext;
-  @override
-  String? get copyright;
-  @override
-  @JsonKey(name: '_copyright')
-  Element? get copyrightElement;
-  @override
-  FhirId? get fhirVersion;
-  @override
-  @JsonKey(name: '_fhirVersion')
-  List<Element?>? get fhirVersionElement;
-  @override
-  List<ImplementationGuideDependency>? get dependency;
-  @override
-  List<ImplementationGuidePackage> get package;
-  @override
-  List<ImplementationGuideGlobal>? get global;
-  @override
-  List<FhirUri>? get binary;
-  @override
-  ImplementationGuidePage get page;
-
-  /// Create a copy of ImplementationGuide
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$ImplementationGuideImplCopyWith<_$ImplementationGuideImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-ImplementationGuideContact _$ImplementationGuideContactFromJson(
-    Map<String, dynamic> json) {
-  return _ImplementationGuideContact.fromJson(json);
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+@override final  FhirUri url;
+@override@JsonKey(name: '_url') final  Element? urlElement;
+@override final  String? version;
+@override@JsonKey(name: '_version') final  Element? versionElement;
+@override final  String name;
+@override@JsonKey(name: '_name') final  Element? nameElement;
+@override@JsonKey(required: true, unknownEnumValue: ImplementationGuideStatus.unknown) final  ImplementationGuideStatus status;
+@override@JsonKey(name: '_status') final  Element? statusElement;
+@override final  FhirBoolean? experimental;
+@override@JsonKey(name: '_experimental') final  Element? experimentalElement;
+@override final  String? publisher;
+@override@JsonKey(name: '_publisher') final  Element? publisherElement;
+ final  List<ImplementationGuideContact>? _contact;
+@override List<ImplementationGuideContact>? get contact {
+  final value = _contact;
+  if (value == null) return null;
+  if (_contact is EqualUnmodifiableListView) return _contact;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  FhirDateTime? date;
+@override@JsonKey(name: '_date') final  Element? dateElement;
+@override final  String? description;
+@override@JsonKey(name: '_description') final  Element? descriptionElement;
+ final  List<CodeableConcept>? _useContext;
+@override List<CodeableConcept>? get useContext {
+  final value = _useContext;
+  if (value == null) return null;
+  if (_useContext is EqualUnmodifiableListView) return _useContext;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  String? copyright;
+@override@JsonKey(name: '_copyright') final  Element? copyrightElement;
+@override final  FhirId? fhirVersion;
+ final  List<Element?>? _fhirVersionElement;
+@override@JsonKey(name: '_fhirVersion') List<Element?>? get fhirVersionElement {
+  final value = _fhirVersionElement;
+  if (value == null) return null;
+  if (_fhirVersionElement is EqualUnmodifiableListView) return _fhirVersionElement;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+ final  List<ImplementationGuideDependency>? _dependency;
+@override List<ImplementationGuideDependency>? get dependency {
+  final value = _dependency;
+  if (value == null) return null;
+  if (_dependency is EqualUnmodifiableListView) return _dependency;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+ final  List<ImplementationGuidePackage> _package;
+@override List<ImplementationGuidePackage> get package {
+  if (_package is EqualUnmodifiableListView) return _package;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_package);
+}
+
+ final  List<ImplementationGuideGlobal>? _global;
+@override List<ImplementationGuideGlobal>? get global {
+  final value = _global;
+  if (value == null) return null;
+  if (_global is EqualUnmodifiableListView) return _global;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+ final  List<FhirUri>? _binary;
+@override List<FhirUri>? get binary {
+  final value = _binary;
+  if (value == null) return null;
+  if (_binary is EqualUnmodifiableListView) return _binary;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  ImplementationGuidePage page;
+
+/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ImplementationGuideCopyWith<_ImplementationGuide> get copyWith => __$ImplementationGuideCopyWithImpl<_ImplementationGuide>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$ImplementationGuideToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ImplementationGuide&&(identical(other.resourceType, resourceType) || other.resourceType == resourceType)&&(identical(other.dbId, dbId) || other.dbId == dbId)&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&(identical(other.meta, meta) || other.meta == meta)&&(identical(other.implicitRules, implicitRules) || other.implicitRules == implicitRules)&&(identical(other.implicitRulesElement, implicitRulesElement) || other.implicitRulesElement == implicitRulesElement)&&(identical(other.language, language) || other.language == language)&&(identical(other.languageElement, languageElement) || other.languageElement == languageElement)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other._contained, _contained)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.url, url) || other.url == url)&&(identical(other.urlElement, urlElement) || other.urlElement == urlElement)&&(identical(other.version, version) || other.version == version)&&(identical(other.versionElement, versionElement) || other.versionElement == versionElement)&&(identical(other.name, name) || other.name == name)&&(identical(other.nameElement, nameElement) || other.nameElement == nameElement)&&(identical(other.status, status) || other.status == status)&&(identical(other.statusElement, statusElement) || other.statusElement == statusElement)&&(identical(other.experimental, experimental) || other.experimental == experimental)&&(identical(other.experimentalElement, experimentalElement) || other.experimentalElement == experimentalElement)&&(identical(other.publisher, publisher) || other.publisher == publisher)&&(identical(other.publisherElement, publisherElement) || other.publisherElement == publisherElement)&&const DeepCollectionEquality().equals(other._contact, _contact)&&(identical(other.date, date) || other.date == date)&&(identical(other.dateElement, dateElement) || other.dateElement == dateElement)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&const DeepCollectionEquality().equals(other._useContext, _useContext)&&(identical(other.copyright, copyright) || other.copyright == copyright)&&(identical(other.copyrightElement, copyrightElement) || other.copyrightElement == copyrightElement)&&(identical(other.fhirVersion, fhirVersion) || other.fhirVersion == fhirVersion)&&const DeepCollectionEquality().equals(other._fhirVersionElement, _fhirVersionElement)&&const DeepCollectionEquality().equals(other._dependency, _dependency)&&const DeepCollectionEquality().equals(other._package, _package)&&const DeepCollectionEquality().equals(other._global, _global)&&const DeepCollectionEquality().equals(other._binary, _binary)&&(identical(other.page, page) || other.page == page));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,resourceType,dbId,fhirId,meta,implicitRules,implicitRulesElement,language,languageElement,text,const DeepCollectionEquality().hash(_contained),const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),url,urlElement,version,versionElement,name,nameElement,status,statusElement,experimental,experimentalElement,publisher,publisherElement,const DeepCollectionEquality().hash(_contact),date,dateElement,description,descriptionElement,const DeepCollectionEquality().hash(_useContext),copyright,copyrightElement,fhirVersion,const DeepCollectionEquality().hash(_fhirVersionElement),const DeepCollectionEquality().hash(_dependency),const DeepCollectionEquality().hash(_package),const DeepCollectionEquality().hash(_global),const DeepCollectionEquality().hash(_binary),page]);
+
+@override
+String toString() {
+  return 'ImplementationGuide(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, url: $url, urlElement: $urlElement, version: $version, versionElement: $versionElement, name: $name, nameElement: $nameElement, status: $status, statusElement: $statusElement, experimental: $experimental, experimentalElement: $experimentalElement, publisher: $publisher, publisherElement: $publisherElement, contact: $contact, date: $date, dateElement: $dateElement, description: $description, descriptionElement: $descriptionElement, useContext: $useContext, copyright: $copyright, copyrightElement: $copyrightElement, fhirVersion: $fhirVersion, fhirVersionElement: $fhirVersionElement, dependency: $dependency, package: $package, global: $global, binary: $binary, page: $page)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ImplementationGuideCopyWith<$Res> implements $ImplementationGuideCopyWith<$Res> {
+  factory _$ImplementationGuideCopyWith(_ImplementationGuide value, $Res Function(_ImplementationGuide) _then) = __$ImplementationGuideCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(unknownEnumValue: Dstu2ResourceType.ImplementationGuide) Dstu2ResourceType resourceType,@JsonKey(includeFromJson: true, includeToJson: false) int? dbId,@JsonKey(name: 'id') FhirId? fhirId, FhirMeta? meta, FhirUri? implicitRules,@JsonKey(name: '_implicitRules') Element? implicitRulesElement, FhirCode? language,@JsonKey(name: '_language') Element? languageElement, Narrative? text, List<Resource>? contained,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, FhirUri url,@JsonKey(name: '_url') Element? urlElement, String? version,@JsonKey(name: '_version') Element? versionElement, String name,@JsonKey(name: '_name') Element? nameElement,@JsonKey(required: true, unknownEnumValue: ImplementationGuideStatus.unknown) ImplementationGuideStatus status,@JsonKey(name: '_status') Element? statusElement, FhirBoolean? experimental,@JsonKey(name: '_experimental') Element? experimentalElement, String? publisher,@JsonKey(name: '_publisher') Element? publisherElement, List<ImplementationGuideContact>? contact, FhirDateTime? date,@JsonKey(name: '_date') Element? dateElement, String? description,@JsonKey(name: '_description') Element? descriptionElement, List<CodeableConcept>? useContext, String? copyright,@JsonKey(name: '_copyright') Element? copyrightElement, FhirId? fhirVersion,@JsonKey(name: '_fhirVersion') List<Element?>? fhirVersionElement, List<ImplementationGuideDependency>? dependency, List<ImplementationGuidePackage> package, List<ImplementationGuideGlobal>? global, List<FhirUri>? binary, ImplementationGuidePage page
+});
+
+
+@override $FhirMetaCopyWith<$Res>? get meta;@override $ElementCopyWith<$Res>? get implicitRulesElement;@override $ElementCopyWith<$Res>? get languageElement;@override $NarrativeCopyWith<$Res>? get text;@override $ElementCopyWith<$Res>? get urlElement;@override $ElementCopyWith<$Res>? get versionElement;@override $ElementCopyWith<$Res>? get nameElement;@override $ElementCopyWith<$Res>? get statusElement;@override $ElementCopyWith<$Res>? get experimentalElement;@override $ElementCopyWith<$Res>? get publisherElement;@override $ElementCopyWith<$Res>? get dateElement;@override $ElementCopyWith<$Res>? get descriptionElement;@override $ElementCopyWith<$Res>? get copyrightElement;@override $ImplementationGuidePageCopyWith<$Res> get page;
+
+}
+/// @nodoc
+class __$ImplementationGuideCopyWithImpl<$Res>
+    implements _$ImplementationGuideCopyWith<$Res> {
+  __$ImplementationGuideCopyWithImpl(this._self, this._then);
+
+  final _ImplementationGuide _self;
+  final $Res Function(_ImplementationGuide) _then;
+
+/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? resourceType = null,Object? dbId = freezed,Object? fhirId = freezed,Object? meta = freezed,Object? implicitRules = freezed,Object? implicitRulesElement = freezed,Object? language = freezed,Object? languageElement = freezed,Object? text = freezed,Object? contained = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? url = null,Object? urlElement = freezed,Object? version = freezed,Object? versionElement = freezed,Object? name = null,Object? nameElement = freezed,Object? status = null,Object? statusElement = freezed,Object? experimental = freezed,Object? experimentalElement = freezed,Object? publisher = freezed,Object? publisherElement = freezed,Object? contact = freezed,Object? date = freezed,Object? dateElement = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? useContext = freezed,Object? copyright = freezed,Object? copyrightElement = freezed,Object? fhirVersion = freezed,Object? fhirVersionElement = freezed,Object? dependency = freezed,Object? package = null,Object? global = freezed,Object? binary = freezed,Object? page = null,}) {
+  return _then(_ImplementationGuide(
+resourceType: null == resourceType ? _self.resourceType : resourceType // ignore: cast_nullable_to_non_nullable
+as Dstu2ResourceType,dbId: freezed == dbId ? _self.dbId : dbId // ignore: cast_nullable_to_non_nullable
+as int?,fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,meta: freezed == meta ? _self.meta : meta // ignore: cast_nullable_to_non_nullable
+as FhirMeta?,implicitRules: freezed == implicitRules ? _self.implicitRules : implicitRules // ignore: cast_nullable_to_non_nullable
+as FhirUri?,implicitRulesElement: freezed == implicitRulesElement ? _self.implicitRulesElement : implicitRulesElement // ignore: cast_nullable_to_non_nullable
+as Element?,language: freezed == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
+as FhirCode?,languageElement: freezed == languageElement ? _self.languageElement : languageElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as Narrative?,contained: freezed == contained ? _self._contained : contained // ignore: cast_nullable_to_non_nullable
+as List<Resource>?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as FhirUri,urlElement: freezed == urlElement ? _self.urlElement : urlElement // ignore: cast_nullable_to_non_nullable
+as Element?,version: freezed == version ? _self.version : version // ignore: cast_nullable_to_non_nullable
+as String?,versionElement: freezed == versionElement ? _self.versionElement : versionElement // ignore: cast_nullable_to_non_nullable
+as Element?,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,nameElement: freezed == nameElement ? _self.nameElement : nameElement // ignore: cast_nullable_to_non_nullable
+as Element?,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as ImplementationGuideStatus,statusElement: freezed == statusElement ? _self.statusElement : statusElement // ignore: cast_nullable_to_non_nullable
+as Element?,experimental: freezed == experimental ? _self.experimental : experimental // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,experimentalElement: freezed == experimentalElement ? _self.experimentalElement : experimentalElement // ignore: cast_nullable_to_non_nullable
+as Element?,publisher: freezed == publisher ? _self.publisher : publisher // ignore: cast_nullable_to_non_nullable
+as String?,publisherElement: freezed == publisherElement ? _self.publisherElement : publisherElement // ignore: cast_nullable_to_non_nullable
+as Element?,contact: freezed == contact ? _self._contact : contact // ignore: cast_nullable_to_non_nullable
+as List<ImplementationGuideContact>?,date: freezed == date ? _self.date : date // ignore: cast_nullable_to_non_nullable
+as FhirDateTime?,dateElement: freezed == dateElement ? _self.dateElement : dateElement // ignore: cast_nullable_to_non_nullable
+as Element?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,useContext: freezed == useContext ? _self._useContext : useContext // ignore: cast_nullable_to_non_nullable
+as List<CodeableConcept>?,copyright: freezed == copyright ? _self.copyright : copyright // ignore: cast_nullable_to_non_nullable
+as String?,copyrightElement: freezed == copyrightElement ? _self.copyrightElement : copyrightElement // ignore: cast_nullable_to_non_nullable
+as Element?,fhirVersion: freezed == fhirVersion ? _self.fhirVersion : fhirVersion // ignore: cast_nullable_to_non_nullable
+as FhirId?,fhirVersionElement: freezed == fhirVersionElement ? _self._fhirVersionElement : fhirVersionElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,dependency: freezed == dependency ? _self._dependency : dependency // ignore: cast_nullable_to_non_nullable
+as List<ImplementationGuideDependency>?,package: null == package ? _self._package : package // ignore: cast_nullable_to_non_nullable
+as List<ImplementationGuidePackage>,global: freezed == global ? _self._global : global // ignore: cast_nullable_to_non_nullable
+as List<ImplementationGuideGlobal>?,binary: freezed == binary ? _self._binary : binary // ignore: cast_nullable_to_non_nullable
+as List<FhirUri>?,page: null == page ? _self.page : page // ignore: cast_nullable_to_non_nullable
+as ImplementationGuidePage,
+  ));
+}
+
+/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirMetaCopyWith<$Res>? get meta {
+    if (_self.meta == null) {
+    return null;
+  }
+
+  return $FhirMetaCopyWith<$Res>(_self.meta!, (value) {
+    return _then(_self.copyWith(meta: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get implicitRulesElement {
+    if (_self.implicitRulesElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.implicitRulesElement!, (value) {
+    return _then(_self.copyWith(implicitRulesElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get languageElement {
+    if (_self.languageElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.languageElement!, (value) {
+    return _then(_self.copyWith(languageElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NarrativeCopyWith<$Res>? get text {
+    if (_self.text == null) {
+    return null;
+  }
+
+  return $NarrativeCopyWith<$Res>(_self.text!, (value) {
+    return _then(_self.copyWith(text: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get urlElement {
+    if (_self.urlElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.urlElement!, (value) {
+    return _then(_self.copyWith(urlElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get versionElement {
+    if (_self.versionElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.versionElement!, (value) {
+    return _then(_self.copyWith(versionElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get nameElement {
+    if (_self.nameElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.nameElement!, (value) {
+    return _then(_self.copyWith(nameElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get statusElement {
+    if (_self.statusElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.statusElement!, (value) {
+    return _then(_self.copyWith(statusElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get experimentalElement {
+    if (_self.experimentalElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.experimentalElement!, (value) {
+    return _then(_self.copyWith(experimentalElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get publisherElement {
+    if (_self.publisherElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.publisherElement!, (value) {
+    return _then(_self.copyWith(publisherElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dateElement {
+    if (_self.dateElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.dateElement!, (value) {
+    return _then(_self.copyWith(dateElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get copyrightElement {
+    if (_self.copyrightElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.copyrightElement!, (value) {
+    return _then(_self.copyWith(copyrightElement: value));
+  });
+}/// Create a copy of ImplementationGuide
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ImplementationGuidePageCopyWith<$Res> get page {
+  
+  return $ImplementationGuidePageCopyWith<$Res>(_self.page, (value) {
+    return _then(_self.copyWith(page: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$ImplementationGuideContact {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  String? get name => throw _privateConstructorUsedError;
-  List<ContactPoint>? get telecom => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; String? get name; List<ContactPoint>? get telecom;
+/// Create a copy of ImplementationGuideContact
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ImplementationGuideContactCopyWith<ImplementationGuideContact> get copyWith => _$ImplementationGuideContactCopyWithImpl<ImplementationGuideContact>(this as ImplementationGuideContact, _$identity);
 
   /// Serializes this ImplementationGuideContact to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of ImplementationGuideContact
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $ImplementationGuideContactCopyWith<ImplementationGuideContact>
-      get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ImplementationGuideContact&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.name, name) || other.name == name)&&const DeepCollectionEquality().equals(other.telecom, telecom));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),name,const DeepCollectionEquality().hash(telecom));
+
+@override
+String toString() {
+  return 'ImplementationGuideContact(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, telecom: $telecom)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ImplementationGuideContactCopyWith<$Res> {
-  factory $ImplementationGuideContactCopyWith(ImplementationGuideContact value,
-          $Res Function(ImplementationGuideContact) then) =
-      _$ImplementationGuideContactCopyWithImpl<$Res,
-          ImplementationGuideContact>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      String? name,
-      List<ContactPoint>? telecom});
-}
+abstract mixin class $ImplementationGuideContactCopyWith<$Res>  {
+  factory $ImplementationGuideContactCopyWith(ImplementationGuideContact value, $Res Function(ImplementationGuideContact) _then) = _$ImplementationGuideContactCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, String? name, List<ContactPoint>? telecom
+});
 
+
+
+
+}
 /// @nodoc
-class _$ImplementationGuideContactCopyWithImpl<$Res,
-        $Val extends ImplementationGuideContact>
+class _$ImplementationGuideContactCopyWithImpl<$Res>
     implements $ImplementationGuideContactCopyWith<$Res> {
-  _$ImplementationGuideContactCopyWithImpl(this._value, this._then);
+  _$ImplementationGuideContactCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ImplementationGuideContact _self;
+  final $Res Function(ImplementationGuideContact) _then;
 
-  /// Create a copy of ImplementationGuideContact
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? name = freezed,
-    Object? telecom = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      telecom: freezed == telecom
-          ? _value.telecom
-          : telecom // ignore: cast_nullable_to_non_nullable
-              as List<ContactPoint>?,
-    ) as $Val);
-  }
+/// Create a copy of ImplementationGuideContact
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? name = freezed,Object? telecom = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String?,telecom: freezed == telecom ? _self.telecom : telecom // ignore: cast_nullable_to_non_nullable
+as List<ContactPoint>?,
+  ));
 }
 
-/// @nodoc
-abstract class _$$ImplementationGuideContactImplCopyWith<$Res>
-    implements $ImplementationGuideContactCopyWith<$Res> {
-  factory _$$ImplementationGuideContactImplCopyWith(
-          _$ImplementationGuideContactImpl value,
-          $Res Function(_$ImplementationGuideContactImpl) then) =
-      __$$ImplementationGuideContactImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      String? name,
-      List<ContactPoint>? telecom});
 }
 
-/// @nodoc
-class __$$ImplementationGuideContactImplCopyWithImpl<$Res>
-    extends _$ImplementationGuideContactCopyWithImpl<$Res,
-        _$ImplementationGuideContactImpl>
-    implements _$$ImplementationGuideContactImplCopyWith<$Res> {
-  __$$ImplementationGuideContactImplCopyWithImpl(
-      _$ImplementationGuideContactImpl _value,
-      $Res Function(_$ImplementationGuideContactImpl) _then)
-      : super(_value, _then);
 
-  /// Create a copy of ImplementationGuideContact
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? name = freezed,
-    Object? telecom = freezed,
-  }) {
-    return _then(_$ImplementationGuideContactImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      telecom: freezed == telecom
-          ? _value._telecom
-          : telecom // ignore: cast_nullable_to_non_nullable
-              as List<ContactPoint>?,
-    ));
-  }
+/// Adds pattern-matching-related methods to [ImplementationGuideContact].
+extension ImplementationGuideContactPatterns on ImplementationGuideContact {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ImplementationGuideContact value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ImplementationGuideContact() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ImplementationGuideContact value)  $default,){
+final _that = this;
+switch (_that) {
+case _ImplementationGuideContact():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ImplementationGuideContact value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ImplementationGuideContact() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String? name,  List<ContactPoint>? telecom)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ImplementationGuideContact() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.telecom);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String? name,  List<ContactPoint>? telecom)  $default,) {final _that = this;
+switch (_that) {
+case _ImplementationGuideContact():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.telecom);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String? name,  List<ContactPoint>? telecom)?  $default,) {final _that = this;
+switch (_that) {
+case _ImplementationGuideContact() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.telecom);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$ImplementationGuideContactImpl extends _ImplementationGuideContact {
-  const _$ImplementationGuideContactImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      this.name,
-      final List<ContactPoint>? telecom})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _telecom = telecom,
-        super._();
 
-  factory _$ImplementationGuideContactImpl.fromJson(
-          Map<String, dynamic> json) =>
-      _$$ImplementationGuideContactImplFromJson(json);
+class _ImplementationGuideContact extends ImplementationGuideContact {
+  const _ImplementationGuideContact({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, this.name, final  List<ContactPoint>? telecom}): _extension_ = extension_,_modifierExtension = modifierExtension,_telecom = telecom,super._();
+  factory _ImplementationGuideContact.fromJson(Map<String, dynamic> json) => _$ImplementationGuideContactFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final String? name;
-  final List<ContactPoint>? _telecom;
-  @override
-  List<ContactPoint>? get telecom {
-    final value = _telecom;
-    if (value == null) return null;
-    if (_telecom is EqualUnmodifiableListView) return _telecom;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  String toString() {
-    return 'ImplementationGuideContact(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, telecom: $telecom)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ImplementationGuideContactImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.name, name) || other.name == name) &&
-            const DeepCollectionEquality().equals(other._telecom, _telecom));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      name,
-      const DeepCollectionEquality().hash(_telecom));
-
-  /// Create a copy of ImplementationGuideContact
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ImplementationGuideContactImplCopyWith<_$ImplementationGuideContactImpl>
-      get copyWith => __$$ImplementationGuideContactImplCopyWithImpl<
-          _$ImplementationGuideContactImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$ImplementationGuideContactImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _ImplementationGuideContact extends ImplementationGuideContact {
-  const factory _ImplementationGuideContact(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final String? name,
-      final List<ContactPoint>? telecom}) = _$ImplementationGuideContactImpl;
-  const _ImplementationGuideContact._() : super._();
-
-  factory _ImplementationGuideContact.fromJson(Map<String, dynamic> json) =
-      _$ImplementationGuideContactImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  String? get name;
-  @override
-  List<ContactPoint>? get telecom;
-
-  /// Create a copy of ImplementationGuideContact
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$ImplementationGuideContactImplCopyWith<_$ImplementationGuideContactImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-ImplementationGuideDependency _$ImplementationGuideDependencyFromJson(
-    Map<String, dynamic> json) {
-  return _ImplementationGuideDependency.fromJson(json);
+@override final  String? name;
+ final  List<ContactPoint>? _telecom;
+@override List<ContactPoint>? get telecom {
+  final value = _telecom;
+  if (value == null) return null;
+  if (_telecom is EqualUnmodifiableListView) return _telecom;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+
+/// Create a copy of ImplementationGuideContact
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ImplementationGuideContactCopyWith<_ImplementationGuideContact> get copyWith => __$ImplementationGuideContactCopyWithImpl<_ImplementationGuideContact>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$ImplementationGuideContactToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ImplementationGuideContact&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.name, name) || other.name == name)&&const DeepCollectionEquality().equals(other._telecom, _telecom));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),name,const DeepCollectionEquality().hash(_telecom));
+
+@override
+String toString() {
+  return 'ImplementationGuideContact(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, telecom: $telecom)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ImplementationGuideContactCopyWith<$Res> implements $ImplementationGuideContactCopyWith<$Res> {
+  factory _$ImplementationGuideContactCopyWith(_ImplementationGuideContact value, $Res Function(_ImplementationGuideContact) _then) = __$ImplementationGuideContactCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, String? name, List<ContactPoint>? telecom
+});
+
+
+
+
+}
+/// @nodoc
+class __$ImplementationGuideContactCopyWithImpl<$Res>
+    implements _$ImplementationGuideContactCopyWith<$Res> {
+  __$ImplementationGuideContactCopyWithImpl(this._self, this._then);
+
+  final _ImplementationGuideContact _self;
+  final $Res Function(_ImplementationGuideContact) _then;
+
+/// Create a copy of ImplementationGuideContact
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? name = freezed,Object? telecom = freezed,}) {
+  return _then(_ImplementationGuideContact(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String?,telecom: freezed == telecom ? _self._telecom : telecom // ignore: cast_nullable_to_non_nullable
+as List<ContactPoint>?,
+  ));
+}
+
+
+}
+
 
 /// @nodoc
 mixin _$ImplementationGuideDependency {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: DependencyType.unknown)
-  DependencyType get type => throw _privateConstructorUsedError;
-  FhirUri get uri => throw _privateConstructorUsedError;
-  @JsonKey(name: '_uri')
-  Element? get uriElement => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension;@JsonKey(unknownEnumValue: DependencyType.unknown) DependencyType get type; FhirUri get uri;@JsonKey(name: '_uri') Element? get uriElement;
+/// Create a copy of ImplementationGuideDependency
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ImplementationGuideDependencyCopyWith<ImplementationGuideDependency> get copyWith => _$ImplementationGuideDependencyCopyWithImpl<ImplementationGuideDependency>(this as ImplementationGuideDependency, _$identity);
 
   /// Serializes this ImplementationGuideDependency to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of ImplementationGuideDependency
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $ImplementationGuideDependencyCopyWith<ImplementationGuideDependency>
-      get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ImplementationGuideDependency&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.type, type) || other.type == type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.uriElement, uriElement) || other.uriElement == uriElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),type,uri,uriElement);
+
+@override
+String toString() {
+  return 'ImplementationGuideDependency(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, type: $type, uri: $uri, uriElement: $uriElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ImplementationGuideDependencyCopyWith<$Res> {
-  factory $ImplementationGuideDependencyCopyWith(
-          ImplementationGuideDependency value,
-          $Res Function(ImplementationGuideDependency) then) =
-      _$ImplementationGuideDependencyCopyWithImpl<$Res,
-          ImplementationGuideDependency>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(unknownEnumValue: DependencyType.unknown) DependencyType type,
-      FhirUri uri,
-      @JsonKey(name: '_uri') Element? uriElement});
+abstract mixin class $ImplementationGuideDependencyCopyWith<$Res>  {
+  factory $ImplementationGuideDependencyCopyWith(ImplementationGuideDependency value, $Res Function(ImplementationGuideDependency) _then) = _$ImplementationGuideDependencyCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(unknownEnumValue: DependencyType.unknown) DependencyType type, FhirUri uri,@JsonKey(name: '_uri') Element? uriElement
+});
 
-  $ElementCopyWith<$Res>? get uriElement;
+
+$ElementCopyWith<$Res>? get uriElement;
+
 }
-
 /// @nodoc
-class _$ImplementationGuideDependencyCopyWithImpl<$Res,
-        $Val extends ImplementationGuideDependency>
+class _$ImplementationGuideDependencyCopyWithImpl<$Res>
     implements $ImplementationGuideDependencyCopyWith<$Res> {
-  _$ImplementationGuideDependencyCopyWithImpl(this._value, this._then);
+  _$ImplementationGuideDependencyCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ImplementationGuideDependency _self;
+  final $Res Function(ImplementationGuideDependency) _then;
 
-  /// Create a copy of ImplementationGuideDependency
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? type = null,
-    Object? uri = null,
-    Object? uriElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as DependencyType,
-      uri: null == uri
-          ? _value.uri
-          : uri // ignore: cast_nullable_to_non_nullable
-              as FhirUri,
-      uriElement: freezed == uriElement
-          ? _value.uriElement
-          : uriElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of ImplementationGuideDependency
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? type = null,Object? uri = null,Object? uriElement = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as DependencyType,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
+as FhirUri,uriElement: freezed == uriElement ? _self.uriElement : uriElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of ImplementationGuideDependency
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get uriElement {
+    if (_self.uriElement == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuideDependency
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get uriElement {
-    if (_value.uriElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.uriElement!, (value) {
-      return _then(_value.copyWith(uriElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.uriElement!, (value) {
+    return _then(_self.copyWith(uriElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$ImplementationGuideDependencyImplCopyWith<$Res>
-    implements $ImplementationGuideDependencyCopyWith<$Res> {
-  factory _$$ImplementationGuideDependencyImplCopyWith(
-          _$ImplementationGuideDependencyImpl value,
-          $Res Function(_$ImplementationGuideDependencyImpl) then) =
-      __$$ImplementationGuideDependencyImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(unknownEnumValue: DependencyType.unknown) DependencyType type,
-      FhirUri uri,
-      @JsonKey(name: '_uri') Element? uriElement});
 
-  @override
-  $ElementCopyWith<$Res>? get uriElement;
+/// Adds pattern-matching-related methods to [ImplementationGuideDependency].
+extension ImplementationGuideDependencyPatterns on ImplementationGuideDependency {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ImplementationGuideDependency value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ImplementationGuideDependency() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ImplementationGuideDependency value)  $default,){
+final _that = this;
+switch (_that) {
+case _ImplementationGuideDependency():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ImplementationGuideDependency value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ImplementationGuideDependency() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(unknownEnumValue: DependencyType.unknown)  DependencyType type,  FhirUri uri, @JsonKey(name: '_uri')  Element? uriElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ImplementationGuideDependency() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.type,_that.uri,_that.uriElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(unknownEnumValue: DependencyType.unknown)  DependencyType type,  FhirUri uri, @JsonKey(name: '_uri')  Element? uriElement)  $default,) {final _that = this;
+switch (_that) {
+case _ImplementationGuideDependency():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.type,_that.uri,_that.uriElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(unknownEnumValue: DependencyType.unknown)  DependencyType type,  FhirUri uri, @JsonKey(name: '_uri')  Element? uriElement)?  $default,) {final _that = this;
+switch (_that) {
+case _ImplementationGuideDependency() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.type,_that.uri,_that.uriElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$ImplementationGuideDependencyImplCopyWithImpl<$Res>
-    extends _$ImplementationGuideDependencyCopyWithImpl<$Res,
-        _$ImplementationGuideDependencyImpl>
-    implements _$$ImplementationGuideDependencyImplCopyWith<$Res> {
-  __$$ImplementationGuideDependencyImplCopyWithImpl(
-      _$ImplementationGuideDependencyImpl _value,
-      $Res Function(_$ImplementationGuideDependencyImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of ImplementationGuideDependency
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? type = null,
-    Object? uri = null,
-    Object? uriElement = freezed,
-  }) {
-    return _then(_$ImplementationGuideDependencyImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as DependencyType,
-      uri: null == uri
-          ? _value.uri
-          : uri // ignore: cast_nullable_to_non_nullable
-              as FhirUri,
-      uriElement: freezed == uriElement
-          ? _value.uriElement
-          : uriElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$ImplementationGuideDependencyImpl
-    extends _ImplementationGuideDependency {
-  const _$ImplementationGuideDependencyImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      @JsonKey(unknownEnumValue: DependencyType.unknown) required this.type,
-      required this.uri,
-      @JsonKey(name: '_uri') this.uriElement})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        super._();
 
-  factory _$ImplementationGuideDependencyImpl.fromJson(
-          Map<String, dynamic> json) =>
-      _$$ImplementationGuideDependencyImplFromJson(json);
+class _ImplementationGuideDependency extends ImplementationGuideDependency {
+  const _ImplementationGuideDependency({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, @JsonKey(unknownEnumValue: DependencyType.unknown) required this.type, required this.uri, @JsonKey(name: '_uri') this.uriElement}): _extension_ = extension_,_modifierExtension = modifierExtension,super._();
+  factory _ImplementationGuideDependency.fromJson(Map<String, dynamic> json) => _$ImplementationGuideDependencyFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  @JsonKey(unknownEnumValue: DependencyType.unknown)
-  final DependencyType type;
-  @override
-  final FhirUri uri;
-  @override
-  @JsonKey(name: '_uri')
-  final Element? uriElement;
-
-  @override
-  String toString() {
-    return 'ImplementationGuideDependency(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, type: $type, uri: $uri, uriElement: $uriElement)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ImplementationGuideDependencyImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.type, type) || other.type == type) &&
-            (identical(other.uri, uri) || other.uri == uri) &&
-            (identical(other.uriElement, uriElement) ||
-                other.uriElement == uriElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      type,
-      uri,
-      uriElement);
-
-  /// Create a copy of ImplementationGuideDependency
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ImplementationGuideDependencyImplCopyWith<
-          _$ImplementationGuideDependencyImpl>
-      get copyWith => __$$ImplementationGuideDependencyImplCopyWithImpl<
-          _$ImplementationGuideDependencyImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$ImplementationGuideDependencyImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _ImplementationGuideDependency
-    extends ImplementationGuideDependency {
-  const factory _ImplementationGuideDependency(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          final List<FhirExtension>? modifierExtension,
-          @JsonKey(unknownEnumValue: DependencyType.unknown)
-          required final DependencyType type,
-          required final FhirUri uri,
-          @JsonKey(name: '_uri') final Element? uriElement}) =
-      _$ImplementationGuideDependencyImpl;
-  const _ImplementationGuideDependency._() : super._();
-
-  factory _ImplementationGuideDependency.fromJson(Map<String, dynamic> json) =
-      _$ImplementationGuideDependencyImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  @JsonKey(unknownEnumValue: DependencyType.unknown)
-  DependencyType get type;
-  @override
-  FhirUri get uri;
-  @override
-  @JsonKey(name: '_uri')
-  Element? get uriElement;
-
-  /// Create a copy of ImplementationGuideDependency
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$ImplementationGuideDependencyImplCopyWith<
-          _$ImplementationGuideDependencyImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-ImplementationGuidePackage _$ImplementationGuidePackageFromJson(
-    Map<String, dynamic> json) {
-  return _ImplementationGuidePackage.fromJson(json);
+@override@JsonKey(unknownEnumValue: DependencyType.unknown) final  DependencyType type;
+@override final  FhirUri uri;
+@override@JsonKey(name: '_uri') final  Element? uriElement;
+
+/// Create a copy of ImplementationGuideDependency
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ImplementationGuideDependencyCopyWith<_ImplementationGuideDependency> get copyWith => __$ImplementationGuideDependencyCopyWithImpl<_ImplementationGuideDependency>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$ImplementationGuideDependencyToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ImplementationGuideDependency&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.type, type) || other.type == type)&&(identical(other.uri, uri) || other.uri == uri)&&(identical(other.uriElement, uriElement) || other.uriElement == uriElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),type,uri,uriElement);
+
+@override
+String toString() {
+  return 'ImplementationGuideDependency(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, type: $type, uri: $uri, uriElement: $uriElement)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ImplementationGuideDependencyCopyWith<$Res> implements $ImplementationGuideDependencyCopyWith<$Res> {
+  factory _$ImplementationGuideDependencyCopyWith(_ImplementationGuideDependency value, $Res Function(_ImplementationGuideDependency) _then) = __$ImplementationGuideDependencyCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(unknownEnumValue: DependencyType.unknown) DependencyType type, FhirUri uri,@JsonKey(name: '_uri') Element? uriElement
+});
+
+
+@override $ElementCopyWith<$Res>? get uriElement;
+
+}
+/// @nodoc
+class __$ImplementationGuideDependencyCopyWithImpl<$Res>
+    implements _$ImplementationGuideDependencyCopyWith<$Res> {
+  __$ImplementationGuideDependencyCopyWithImpl(this._self, this._then);
+
+  final _ImplementationGuideDependency _self;
+  final $Res Function(_ImplementationGuideDependency) _then;
+
+/// Create a copy of ImplementationGuideDependency
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? type = null,Object? uri = null,Object? uriElement = freezed,}) {
+  return _then(_ImplementationGuideDependency(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as DependencyType,uri: null == uri ? _self.uri : uri // ignore: cast_nullable_to_non_nullable
+as FhirUri,uriElement: freezed == uriElement ? _self.uriElement : uriElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of ImplementationGuideDependency
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get uriElement {
+    if (_self.uriElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.uriElement!, (value) {
+    return _then(_self.copyWith(uriElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$ImplementationGuidePackage {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  String get name => throw _privateConstructorUsedError;
-  String? get description => throw _privateConstructorUsedError;
-  @JsonKey(required: true)
-  List<ImplementationGuidePackageResource> get resource =>
-      throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; String get name; String? get description;@JsonKey(required: true) List<ImplementationGuidePackageResource> get resource;
+/// Create a copy of ImplementationGuidePackage
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ImplementationGuidePackageCopyWith<ImplementationGuidePackage> get copyWith => _$ImplementationGuidePackageCopyWithImpl<ImplementationGuidePackage>(this as ImplementationGuidePackage, _$identity);
 
   /// Serializes this ImplementationGuidePackage to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of ImplementationGuidePackage
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $ImplementationGuidePackageCopyWith<ImplementationGuidePackage>
-      get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ImplementationGuidePackage&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other.resource, resource));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),name,description,const DeepCollectionEquality().hash(resource));
+
+@override
+String toString() {
+  return 'ImplementationGuidePackage(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, description: $description, resource: $resource)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ImplementationGuidePackageCopyWith<$Res> {
-  factory $ImplementationGuidePackageCopyWith(ImplementationGuidePackage value,
-          $Res Function(ImplementationGuidePackage) then) =
-      _$ImplementationGuidePackageCopyWithImpl<$Res,
-          ImplementationGuidePackage>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      String name,
-      String? description,
-      @JsonKey(required: true)
-      List<ImplementationGuidePackageResource> resource});
-}
+abstract mixin class $ImplementationGuidePackageCopyWith<$Res>  {
+  factory $ImplementationGuidePackageCopyWith(ImplementationGuidePackage value, $Res Function(ImplementationGuidePackage) _then) = _$ImplementationGuidePackageCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, String name, String? description,@JsonKey(required: true) List<ImplementationGuidePackageResource> resource
+});
 
+
+
+
+}
 /// @nodoc
-class _$ImplementationGuidePackageCopyWithImpl<$Res,
-        $Val extends ImplementationGuidePackage>
+class _$ImplementationGuidePackageCopyWithImpl<$Res>
     implements $ImplementationGuidePackageCopyWith<$Res> {
-  _$ImplementationGuidePackageCopyWithImpl(this._value, this._then);
+  _$ImplementationGuidePackageCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ImplementationGuidePackage _self;
+  final $Res Function(ImplementationGuidePackage) _then;
 
-  /// Create a copy of ImplementationGuidePackage
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? name = null,
-    Object? description = freezed,
-    Object? resource = null,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      resource: null == resource
-          ? _value.resource
-          : resource // ignore: cast_nullable_to_non_nullable
-              as List<ImplementationGuidePackageResource>,
-    ) as $Val);
-  }
+/// Create a copy of ImplementationGuidePackage
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? name = null,Object? description = freezed,Object? resource = null,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,resource: null == resource ? _self.resource : resource // ignore: cast_nullable_to_non_nullable
+as List<ImplementationGuidePackageResource>,
+  ));
 }
 
-/// @nodoc
-abstract class _$$ImplementationGuidePackageImplCopyWith<$Res>
-    implements $ImplementationGuidePackageCopyWith<$Res> {
-  factory _$$ImplementationGuidePackageImplCopyWith(
-          _$ImplementationGuidePackageImpl value,
-          $Res Function(_$ImplementationGuidePackageImpl) then) =
-      __$$ImplementationGuidePackageImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      String name,
-      String? description,
-      @JsonKey(required: true)
-      List<ImplementationGuidePackageResource> resource});
 }
 
-/// @nodoc
-class __$$ImplementationGuidePackageImplCopyWithImpl<$Res>
-    extends _$ImplementationGuidePackageCopyWithImpl<$Res,
-        _$ImplementationGuidePackageImpl>
-    implements _$$ImplementationGuidePackageImplCopyWith<$Res> {
-  __$$ImplementationGuidePackageImplCopyWithImpl(
-      _$ImplementationGuidePackageImpl _value,
-      $Res Function(_$ImplementationGuidePackageImpl) _then)
-      : super(_value, _then);
 
-  /// Create a copy of ImplementationGuidePackage
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? name = null,
-    Object? description = freezed,
-    Object? resource = null,
-  }) {
-    return _then(_$ImplementationGuidePackageImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      resource: null == resource
-          ? _value._resource
-          : resource // ignore: cast_nullable_to_non_nullable
-              as List<ImplementationGuidePackageResource>,
-    ));
-  }
+/// Adds pattern-matching-related methods to [ImplementationGuidePackage].
+extension ImplementationGuidePackagePatterns on ImplementationGuidePackage {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ImplementationGuidePackage value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ImplementationGuidePackage() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ImplementationGuidePackage value)  $default,){
+final _that = this;
+switch (_that) {
+case _ImplementationGuidePackage():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ImplementationGuidePackage value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ImplementationGuidePackage() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String name,  String? description, @JsonKey(required: true)  List<ImplementationGuidePackageResource> resource)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ImplementationGuidePackage() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.description,_that.resource);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String name,  String? description, @JsonKey(required: true)  List<ImplementationGuidePackageResource> resource)  $default,) {final _that = this;
+switch (_that) {
+case _ImplementationGuidePackage():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.description,_that.resource);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String name,  String? description, @JsonKey(required: true)  List<ImplementationGuidePackageResource> resource)?  $default,) {final _that = this;
+switch (_that) {
+case _ImplementationGuidePackage() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.description,_that.resource);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$ImplementationGuidePackageImpl extends _ImplementationGuidePackage {
-  const _$ImplementationGuidePackageImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required this.name,
-      this.description,
-      @JsonKey(required: true)
-      required final List<ImplementationGuidePackageResource> resource})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _resource = resource,
-        super._();
 
-  factory _$ImplementationGuidePackageImpl.fromJson(
-          Map<String, dynamic> json) =>
-      _$$ImplementationGuidePackageImplFromJson(json);
+class _ImplementationGuidePackage extends ImplementationGuidePackage {
+  const _ImplementationGuidePackage({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, required this.name, this.description, @JsonKey(required: true) required final  List<ImplementationGuidePackageResource> resource}): _extension_ = extension_,_modifierExtension = modifierExtension,_resource = resource,super._();
+  factory _ImplementationGuidePackage.fromJson(Map<String, dynamic> json) => _$ImplementationGuidePackageFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final String name;
-  @override
-  final String? description;
-  final List<ImplementationGuidePackageResource> _resource;
-  @override
-  @JsonKey(required: true)
-  List<ImplementationGuidePackageResource> get resource {
-    if (_resource is EqualUnmodifiableListView) return _resource;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_resource);
-  }
-
-  @override
-  String toString() {
-    return 'ImplementationGuidePackage(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, description: $description, resource: $resource)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ImplementationGuidePackageImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.name, name) || other.name == name) &&
-            (identical(other.description, description) ||
-                other.description == description) &&
-            const DeepCollectionEquality().equals(other._resource, _resource));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      name,
-      description,
-      const DeepCollectionEquality().hash(_resource));
-
-  /// Create a copy of ImplementationGuidePackage
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ImplementationGuidePackageImplCopyWith<_$ImplementationGuidePackageImpl>
-      get copyWith => __$$ImplementationGuidePackageImplCopyWithImpl<
-          _$ImplementationGuidePackageImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$ImplementationGuidePackageImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _ImplementationGuidePackage extends ImplementationGuidePackage {
-  const factory _ImplementationGuidePackage(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          final List<FhirExtension>? modifierExtension,
-          required final String name,
-          final String? description,
-          @JsonKey(required: true)
-          required final List<ImplementationGuidePackageResource> resource}) =
-      _$ImplementationGuidePackageImpl;
-  const _ImplementationGuidePackage._() : super._();
-
-  factory _ImplementationGuidePackage.fromJson(Map<String, dynamic> json) =
-      _$ImplementationGuidePackageImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  String get name;
-  @override
-  String? get description;
-  @override
-  @JsonKey(required: true)
-  List<ImplementationGuidePackageResource> get resource;
-
-  /// Create a copy of ImplementationGuidePackage
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$ImplementationGuidePackageImplCopyWith<_$ImplementationGuidePackageImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-ImplementationGuideGlobal _$ImplementationGuideGlobalFromJson(
-    Map<String, dynamic> json) {
-  return _ImplementationGuideGlobal.fromJson(json);
+@override final  String name;
+@override final  String? description;
+ final  List<ImplementationGuidePackageResource> _resource;
+@override@JsonKey(required: true) List<ImplementationGuidePackageResource> get resource {
+  if (_resource is EqualUnmodifiableListView) return _resource;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_resource);
 }
+
+
+/// Create a copy of ImplementationGuidePackage
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ImplementationGuidePackageCopyWith<_ImplementationGuidePackage> get copyWith => __$ImplementationGuidePackageCopyWithImpl<_ImplementationGuidePackage>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$ImplementationGuidePackageToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ImplementationGuidePackage&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&const DeepCollectionEquality().equals(other._resource, _resource));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),name,description,const DeepCollectionEquality().hash(_resource));
+
+@override
+String toString() {
+  return 'ImplementationGuidePackage(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, description: $description, resource: $resource)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ImplementationGuidePackageCopyWith<$Res> implements $ImplementationGuidePackageCopyWith<$Res> {
+  factory _$ImplementationGuidePackageCopyWith(_ImplementationGuidePackage value, $Res Function(_ImplementationGuidePackage) _then) = __$ImplementationGuidePackageCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, String name, String? description,@JsonKey(required: true) List<ImplementationGuidePackageResource> resource
+});
+
+
+
+
+}
+/// @nodoc
+class __$ImplementationGuidePackageCopyWithImpl<$Res>
+    implements _$ImplementationGuidePackageCopyWith<$Res> {
+  __$ImplementationGuidePackageCopyWithImpl(this._self, this._then);
+
+  final _ImplementationGuidePackage _self;
+  final $Res Function(_ImplementationGuidePackage) _then;
+
+/// Create a copy of ImplementationGuidePackage
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? name = null,Object? description = freezed,Object? resource = null,}) {
+  return _then(_ImplementationGuidePackage(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,resource: null == resource ? _self._resource : resource // ignore: cast_nullable_to_non_nullable
+as List<ImplementationGuidePackageResource>,
+  ));
+}
+
+
+}
+
 
 /// @nodoc
 mixin _$ImplementationGuideGlobal {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  FhirCode get type => throw _privateConstructorUsedError;
-  @JsonKey(name: '_type')
-  Element? get typeElement => throw _privateConstructorUsedError;
-  Reference get profile => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; FhirCode get type;@JsonKey(name: '_type') Element? get typeElement; Reference get profile;
+/// Create a copy of ImplementationGuideGlobal
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ImplementationGuideGlobalCopyWith<ImplementationGuideGlobal> get copyWith => _$ImplementationGuideGlobalCopyWithImpl<ImplementationGuideGlobal>(this as ImplementationGuideGlobal, _$identity);
 
   /// Serializes this ImplementationGuideGlobal to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of ImplementationGuideGlobal
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $ImplementationGuideGlobalCopyWith<ImplementationGuideGlobal> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ImplementationGuideGlobal&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.type, type) || other.type == type)&&(identical(other.typeElement, typeElement) || other.typeElement == typeElement)&&(identical(other.profile, profile) || other.profile == profile));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),type,typeElement,profile);
+
+@override
+String toString() {
+  return 'ImplementationGuideGlobal(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, type: $type, typeElement: $typeElement, profile: $profile)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ImplementationGuideGlobalCopyWith<$Res> {
-  factory $ImplementationGuideGlobalCopyWith(ImplementationGuideGlobal value,
-          $Res Function(ImplementationGuideGlobal) then) =
-      _$ImplementationGuideGlobalCopyWithImpl<$Res, ImplementationGuideGlobal>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      FhirCode type,
-      @JsonKey(name: '_type') Element? typeElement,
-      Reference profile});
+abstract mixin class $ImplementationGuideGlobalCopyWith<$Res>  {
+  factory $ImplementationGuideGlobalCopyWith(ImplementationGuideGlobal value, $Res Function(ImplementationGuideGlobal) _then) = _$ImplementationGuideGlobalCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, FhirCode type,@JsonKey(name: '_type') Element? typeElement, Reference profile
+});
 
-  $ElementCopyWith<$Res>? get typeElement;
-  $ReferenceCopyWith<$Res> get profile;
+
+$ElementCopyWith<$Res>? get typeElement;$ReferenceCopyWith<$Res> get profile;
+
 }
-
 /// @nodoc
-class _$ImplementationGuideGlobalCopyWithImpl<$Res,
-        $Val extends ImplementationGuideGlobal>
+class _$ImplementationGuideGlobalCopyWithImpl<$Res>
     implements $ImplementationGuideGlobalCopyWith<$Res> {
-  _$ImplementationGuideGlobalCopyWithImpl(this._value, this._then);
+  _$ImplementationGuideGlobalCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ImplementationGuideGlobal _self;
+  final $Res Function(ImplementationGuideGlobal) _then;
 
-  /// Create a copy of ImplementationGuideGlobal
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? type = null,
-    Object? typeElement = freezed,
-    Object? profile = null,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as FhirCode,
-      typeElement: freezed == typeElement
-          ? _value.typeElement
-          : typeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      profile: null == profile
-          ? _value.profile
-          : profile // ignore: cast_nullable_to_non_nullable
-              as Reference,
-    ) as $Val);
+/// Create a copy of ImplementationGuideGlobal
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? type = null,Object? typeElement = freezed,Object? profile = null,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as FhirCode,typeElement: freezed == typeElement ? _self.typeElement : typeElement // ignore: cast_nullable_to_non_nullable
+as Element?,profile: null == profile ? _self.profile : profile // ignore: cast_nullable_to_non_nullable
+as Reference,
+  ));
+}
+/// Create a copy of ImplementationGuideGlobal
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get typeElement {
+    if (_self.typeElement == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuideGlobal
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get typeElement {
-    if (_value.typeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.typeElement!, (value) {
-      return _then(_value.copyWith(typeElement: value) as $Val);
-    });
-  }
-
-  /// Create a copy of ImplementationGuideGlobal
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res> get profile {
-    return $ReferenceCopyWith<$Res>(_value.profile, (value) {
-      return _then(_value.copyWith(profile: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.typeElement!, (value) {
+    return _then(_self.copyWith(typeElement: value));
+  });
+}/// Create a copy of ImplementationGuideGlobal
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res> get profile {
+  
+  return $ReferenceCopyWith<$Res>(_self.profile, (value) {
+    return _then(_self.copyWith(profile: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$ImplementationGuideGlobalImplCopyWith<$Res>
-    implements $ImplementationGuideGlobalCopyWith<$Res> {
-  factory _$$ImplementationGuideGlobalImplCopyWith(
-          _$ImplementationGuideGlobalImpl value,
-          $Res Function(_$ImplementationGuideGlobalImpl) then) =
-      __$$ImplementationGuideGlobalImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      FhirCode type,
-      @JsonKey(name: '_type') Element? typeElement,
-      Reference profile});
 
-  @override
-  $ElementCopyWith<$Res>? get typeElement;
-  @override
-  $ReferenceCopyWith<$Res> get profile;
+/// Adds pattern-matching-related methods to [ImplementationGuideGlobal].
+extension ImplementationGuideGlobalPatterns on ImplementationGuideGlobal {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ImplementationGuideGlobal value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ImplementationGuideGlobal() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ImplementationGuideGlobal value)  $default,){
+final _that = this;
+switch (_that) {
+case _ImplementationGuideGlobal():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ImplementationGuideGlobal value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ImplementationGuideGlobal() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirCode type, @JsonKey(name: '_type')  Element? typeElement,  Reference profile)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ImplementationGuideGlobal() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.type,_that.typeElement,_that.profile);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirCode type, @JsonKey(name: '_type')  Element? typeElement,  Reference profile)  $default,) {final _that = this;
+switch (_that) {
+case _ImplementationGuideGlobal():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.type,_that.typeElement,_that.profile);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirCode type, @JsonKey(name: '_type')  Element? typeElement,  Reference profile)?  $default,) {final _that = this;
+switch (_that) {
+case _ImplementationGuideGlobal() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.type,_that.typeElement,_that.profile);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$ImplementationGuideGlobalImplCopyWithImpl<$Res>
-    extends _$ImplementationGuideGlobalCopyWithImpl<$Res,
-        _$ImplementationGuideGlobalImpl>
-    implements _$$ImplementationGuideGlobalImplCopyWith<$Res> {
-  __$$ImplementationGuideGlobalImplCopyWithImpl(
-      _$ImplementationGuideGlobalImpl _value,
-      $Res Function(_$ImplementationGuideGlobalImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of ImplementationGuideGlobal
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? type = null,
-    Object? typeElement = freezed,
-    Object? profile = null,
-  }) {
-    return _then(_$ImplementationGuideGlobalImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as FhirCode,
-      typeElement: freezed == typeElement
-          ? _value.typeElement
-          : typeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      profile: null == profile
-          ? _value.profile
-          : profile // ignore: cast_nullable_to_non_nullable
-              as Reference,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$ImplementationGuideGlobalImpl extends _ImplementationGuideGlobal {
-  const _$ImplementationGuideGlobalImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required this.type,
-      @JsonKey(name: '_type') this.typeElement,
-      required this.profile})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        super._();
 
-  factory _$ImplementationGuideGlobalImpl.fromJson(Map<String, dynamic> json) =>
-      _$$ImplementationGuideGlobalImplFromJson(json);
+class _ImplementationGuideGlobal extends ImplementationGuideGlobal {
+  const _ImplementationGuideGlobal({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, required this.type, @JsonKey(name: '_type') this.typeElement, required this.profile}): _extension_ = extension_,_modifierExtension = modifierExtension,super._();
+  factory _ImplementationGuideGlobal.fromJson(Map<String, dynamic> json) => _$ImplementationGuideGlobalFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final FhirCode type;
-  @override
-  @JsonKey(name: '_type')
-  final Element? typeElement;
-  @override
-  final Reference profile;
-
-  @override
-  String toString() {
-    return 'ImplementationGuideGlobal(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, type: $type, typeElement: $typeElement, profile: $profile)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ImplementationGuideGlobalImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.type, type) || other.type == type) &&
-            (identical(other.typeElement, typeElement) ||
-                other.typeElement == typeElement) &&
-            (identical(other.profile, profile) || other.profile == profile));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      type,
-      typeElement,
-      profile);
-
-  /// Create a copy of ImplementationGuideGlobal
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ImplementationGuideGlobalImplCopyWith<_$ImplementationGuideGlobalImpl>
-      get copyWith => __$$ImplementationGuideGlobalImplCopyWithImpl<
-          _$ImplementationGuideGlobalImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$ImplementationGuideGlobalImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _ImplementationGuideGlobal extends ImplementationGuideGlobal {
-  const factory _ImplementationGuideGlobal(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required final FhirCode type,
-      @JsonKey(name: '_type') final Element? typeElement,
-      required final Reference profile}) = _$ImplementationGuideGlobalImpl;
-  const _ImplementationGuideGlobal._() : super._();
-
-  factory _ImplementationGuideGlobal.fromJson(Map<String, dynamic> json) =
-      _$ImplementationGuideGlobalImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  FhirCode get type;
-  @override
-  @JsonKey(name: '_type')
-  Element? get typeElement;
-  @override
-  Reference get profile;
-
-  /// Create a copy of ImplementationGuideGlobal
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$ImplementationGuideGlobalImplCopyWith<_$ImplementationGuideGlobalImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-ImplementationGuidePage _$ImplementationGuidePageFromJson(
-    Map<String, dynamic> json) {
-  return _ImplementationGuidePage.fromJson(json);
+@override final  FhirCode type;
+@override@JsonKey(name: '_type') final  Element? typeElement;
+@override final  Reference profile;
+
+/// Create a copy of ImplementationGuideGlobal
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ImplementationGuideGlobalCopyWith<_ImplementationGuideGlobal> get copyWith => __$ImplementationGuideGlobalCopyWithImpl<_ImplementationGuideGlobal>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$ImplementationGuideGlobalToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ImplementationGuideGlobal&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.type, type) || other.type == type)&&(identical(other.typeElement, typeElement) || other.typeElement == typeElement)&&(identical(other.profile, profile) || other.profile == profile));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),type,typeElement,profile);
+
+@override
+String toString() {
+  return 'ImplementationGuideGlobal(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, type: $type, typeElement: $typeElement, profile: $profile)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ImplementationGuideGlobalCopyWith<$Res> implements $ImplementationGuideGlobalCopyWith<$Res> {
+  factory _$ImplementationGuideGlobalCopyWith(_ImplementationGuideGlobal value, $Res Function(_ImplementationGuideGlobal) _then) = __$ImplementationGuideGlobalCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, FhirCode type,@JsonKey(name: '_type') Element? typeElement, Reference profile
+});
+
+
+@override $ElementCopyWith<$Res>? get typeElement;@override $ReferenceCopyWith<$Res> get profile;
+
+}
+/// @nodoc
+class __$ImplementationGuideGlobalCopyWithImpl<$Res>
+    implements _$ImplementationGuideGlobalCopyWith<$Res> {
+  __$ImplementationGuideGlobalCopyWithImpl(this._self, this._then);
+
+  final _ImplementationGuideGlobal _self;
+  final $Res Function(_ImplementationGuideGlobal) _then;
+
+/// Create a copy of ImplementationGuideGlobal
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? type = null,Object? typeElement = freezed,Object? profile = null,}) {
+  return _then(_ImplementationGuideGlobal(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as FhirCode,typeElement: freezed == typeElement ? _self.typeElement : typeElement // ignore: cast_nullable_to_non_nullable
+as Element?,profile: null == profile ? _self.profile : profile // ignore: cast_nullable_to_non_nullable
+as Reference,
+  ));
+}
+
+/// Create a copy of ImplementationGuideGlobal
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get typeElement {
+    if (_self.typeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.typeElement!, (value) {
+    return _then(_self.copyWith(typeElement: value));
+  });
+}/// Create a copy of ImplementationGuideGlobal
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res> get profile {
+  
+  return $ReferenceCopyWith<$Res>(_self.profile, (value) {
+    return _then(_self.copyWith(profile: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$ImplementationGuidePage {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  FhirUri get source => throw _privateConstructorUsedError;
-  String get name => throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: PageKind.unknown)
-  PageKind get kind => throw _privateConstructorUsedError;
-  List<FhirCode>? get type => throw _privateConstructorUsedError;
-  List<String>? get package => throw _privateConstructorUsedError;
-  FhirCode? get format => throw _privateConstructorUsedError;
-  List<ImplementationGuidePage>? get page => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; FhirUri get source; String get name;@JsonKey(unknownEnumValue: PageKind.unknown) PageKind get kind; List<FhirCode>? get type; List<String>? get package; FhirCode? get format; List<ImplementationGuidePage>? get page;
+/// Create a copy of ImplementationGuidePage
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ImplementationGuidePageCopyWith<ImplementationGuidePage> get copyWith => _$ImplementationGuidePageCopyWithImpl<ImplementationGuidePage>(this as ImplementationGuidePage, _$identity);
 
   /// Serializes this ImplementationGuidePage to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of ImplementationGuidePage
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $ImplementationGuidePageCopyWith<ImplementationGuidePage> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ImplementationGuidePage&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.source, source) || other.source == source)&&(identical(other.name, name) || other.name == name)&&(identical(other.kind, kind) || other.kind == kind)&&const DeepCollectionEquality().equals(other.type, type)&&const DeepCollectionEquality().equals(other.package, package)&&(identical(other.format, format) || other.format == format)&&const DeepCollectionEquality().equals(other.page, page));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),source,name,kind,const DeepCollectionEquality().hash(type),const DeepCollectionEquality().hash(package),format,const DeepCollectionEquality().hash(page));
+
+@override
+String toString() {
+  return 'ImplementationGuidePage(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, source: $source, name: $name, kind: $kind, type: $type, package: $package, format: $format, page: $page)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ImplementationGuidePageCopyWith<$Res> {
-  factory $ImplementationGuidePageCopyWith(ImplementationGuidePage value,
-          $Res Function(ImplementationGuidePage) then) =
-      _$ImplementationGuidePageCopyWithImpl<$Res, ImplementationGuidePage>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      FhirUri source,
-      String name,
-      @JsonKey(unknownEnumValue: PageKind.unknown) PageKind kind,
-      List<FhirCode>? type,
-      List<String>? package,
-      FhirCode? format,
-      List<ImplementationGuidePage>? page});
-}
+abstract mixin class $ImplementationGuidePageCopyWith<$Res>  {
+  factory $ImplementationGuidePageCopyWith(ImplementationGuidePage value, $Res Function(ImplementationGuidePage) _then) = _$ImplementationGuidePageCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, FhirUri source, String name,@JsonKey(unknownEnumValue: PageKind.unknown) PageKind kind, List<FhirCode>? type, List<String>? package, FhirCode? format, List<ImplementationGuidePage>? page
+});
 
+
+
+
+}
 /// @nodoc
-class _$ImplementationGuidePageCopyWithImpl<$Res,
-        $Val extends ImplementationGuidePage>
+class _$ImplementationGuidePageCopyWithImpl<$Res>
     implements $ImplementationGuidePageCopyWith<$Res> {
-  _$ImplementationGuidePageCopyWithImpl(this._value, this._then);
+  _$ImplementationGuidePageCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ImplementationGuidePage _self;
+  final $Res Function(ImplementationGuidePage) _then;
 
-  /// Create a copy of ImplementationGuidePage
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? source = null,
-    Object? name = null,
-    Object? kind = null,
-    Object? type = freezed,
-    Object? package = freezed,
-    Object? format = freezed,
-    Object? page = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      source: null == source
-          ? _value.source
-          : source // ignore: cast_nullable_to_non_nullable
-              as FhirUri,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      kind: null == kind
-          ? _value.kind
-          : kind // ignore: cast_nullable_to_non_nullable
-              as PageKind,
-      type: freezed == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as List<FhirCode>?,
-      package: freezed == package
-          ? _value.package
-          : package // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      format: freezed == format
-          ? _value.format
-          : format // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      page: freezed == page
-          ? _value.page
-          : page // ignore: cast_nullable_to_non_nullable
-              as List<ImplementationGuidePage>?,
-    ) as $Val);
-  }
+/// Create a copy of ImplementationGuidePage
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? source = null,Object? name = null,Object? kind = null,Object? type = freezed,Object? package = freezed,Object? format = freezed,Object? page = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,source: null == source ? _self.source : source // ignore: cast_nullable_to_non_nullable
+as FhirUri,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,kind: null == kind ? _self.kind : kind // ignore: cast_nullable_to_non_nullable
+as PageKind,type: freezed == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as List<FhirCode>?,package: freezed == package ? _self.package : package // ignore: cast_nullable_to_non_nullable
+as List<String>?,format: freezed == format ? _self.format : format // ignore: cast_nullable_to_non_nullable
+as FhirCode?,page: freezed == page ? _self.page : page // ignore: cast_nullable_to_non_nullable
+as List<ImplementationGuidePage>?,
+  ));
 }
 
-/// @nodoc
-abstract class _$$ImplementationGuidePageImplCopyWith<$Res>
-    implements $ImplementationGuidePageCopyWith<$Res> {
-  factory _$$ImplementationGuidePageImplCopyWith(
-          _$ImplementationGuidePageImpl value,
-          $Res Function(_$ImplementationGuidePageImpl) then) =
-      __$$ImplementationGuidePageImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      FhirUri source,
-      String name,
-      @JsonKey(unknownEnumValue: PageKind.unknown) PageKind kind,
-      List<FhirCode>? type,
-      List<String>? package,
-      FhirCode? format,
-      List<ImplementationGuidePage>? page});
 }
 
-/// @nodoc
-class __$$ImplementationGuidePageImplCopyWithImpl<$Res>
-    extends _$ImplementationGuidePageCopyWithImpl<$Res,
-        _$ImplementationGuidePageImpl>
-    implements _$$ImplementationGuidePageImplCopyWith<$Res> {
-  __$$ImplementationGuidePageImplCopyWithImpl(
-      _$ImplementationGuidePageImpl _value,
-      $Res Function(_$ImplementationGuidePageImpl) _then)
-      : super(_value, _then);
 
-  /// Create a copy of ImplementationGuidePage
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? source = null,
-    Object? name = null,
-    Object? kind = null,
-    Object? type = freezed,
-    Object? package = freezed,
-    Object? format = freezed,
-    Object? page = freezed,
-  }) {
-    return _then(_$ImplementationGuidePageImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      source: null == source
-          ? _value.source
-          : source // ignore: cast_nullable_to_non_nullable
-              as FhirUri,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      kind: null == kind
-          ? _value.kind
-          : kind // ignore: cast_nullable_to_non_nullable
-              as PageKind,
-      type: freezed == type
-          ? _value._type
-          : type // ignore: cast_nullable_to_non_nullable
-              as List<FhirCode>?,
-      package: freezed == package
-          ? _value._package
-          : package // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      format: freezed == format
-          ? _value.format
-          : format // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      page: freezed == page
-          ? _value._page
-          : page // ignore: cast_nullable_to_non_nullable
-              as List<ImplementationGuidePage>?,
-    ));
-  }
+/// Adds pattern-matching-related methods to [ImplementationGuidePage].
+extension ImplementationGuidePagePatterns on ImplementationGuidePage {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ImplementationGuidePage value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ImplementationGuidePage() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ImplementationGuidePage value)  $default,){
+final _that = this;
+switch (_that) {
+case _ImplementationGuidePage():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ImplementationGuidePage value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ImplementationGuidePage() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirUri source,  String name, @JsonKey(unknownEnumValue: PageKind.unknown)  PageKind kind,  List<FhirCode>? type,  List<String>? package,  FhirCode? format,  List<ImplementationGuidePage>? page)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ImplementationGuidePage() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.source,_that.name,_that.kind,_that.type,_that.package,_that.format,_that.page);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirUri source,  String name, @JsonKey(unknownEnumValue: PageKind.unknown)  PageKind kind,  List<FhirCode>? type,  List<String>? package,  FhirCode? format,  List<ImplementationGuidePage>? page)  $default,) {final _that = this;
+switch (_that) {
+case _ImplementationGuidePage():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.source,_that.name,_that.kind,_that.type,_that.package,_that.format,_that.page);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirUri source,  String name, @JsonKey(unknownEnumValue: PageKind.unknown)  PageKind kind,  List<FhirCode>? type,  List<String>? package,  FhirCode? format,  List<ImplementationGuidePage>? page)?  $default,) {final _that = this;
+switch (_that) {
+case _ImplementationGuidePage() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.source,_that.name,_that.kind,_that.type,_that.package,_that.format,_that.page);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$ImplementationGuidePageImpl extends _ImplementationGuidePage {
-  const _$ImplementationGuidePageImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required this.source,
-      required this.name,
-      @JsonKey(unknownEnumValue: PageKind.unknown) required this.kind,
-      final List<FhirCode>? type,
-      final List<String>? package,
-      this.format,
-      final List<ImplementationGuidePage>? page})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _type = type,
-        _package = package,
-        _page = page,
-        super._();
 
-  factory _$ImplementationGuidePageImpl.fromJson(Map<String, dynamic> json) =>
-      _$$ImplementationGuidePageImplFromJson(json);
+class _ImplementationGuidePage extends ImplementationGuidePage {
+  const _ImplementationGuidePage({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, required this.source, required this.name, @JsonKey(unknownEnumValue: PageKind.unknown) required this.kind, final  List<FhirCode>? type, final  List<String>? package, this.format, final  List<ImplementationGuidePage>? page}): _extension_ = extension_,_modifierExtension = modifierExtension,_type = type,_package = package,_page = page,super._();
+  factory _ImplementationGuidePage.fromJson(Map<String, dynamic> json) => _$ImplementationGuidePageFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final FhirUri source;
-  @override
-  final String name;
-  @override
-  @JsonKey(unknownEnumValue: PageKind.unknown)
-  final PageKind kind;
-  final List<FhirCode>? _type;
-  @override
-  List<FhirCode>? get type {
-    final value = _type;
-    if (value == null) return null;
-    if (_type is EqualUnmodifiableListView) return _type;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<String>? _package;
-  @override
-  List<String>? get package {
-    final value = _package;
-    if (value == null) return null;
-    if (_package is EqualUnmodifiableListView) return _package;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final FhirCode? format;
-  final List<ImplementationGuidePage>? _page;
-  @override
-  List<ImplementationGuidePage>? get page {
-    final value = _page;
-    if (value == null) return null;
-    if (_page is EqualUnmodifiableListView) return _page;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  String toString() {
-    return 'ImplementationGuidePage(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, source: $source, name: $name, kind: $kind, type: $type, package: $package, format: $format, page: $page)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ImplementationGuidePageImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.source, source) || other.source == source) &&
-            (identical(other.name, name) || other.name == name) &&
-            (identical(other.kind, kind) || other.kind == kind) &&
-            const DeepCollectionEquality().equals(other._type, _type) &&
-            const DeepCollectionEquality().equals(other._package, _package) &&
-            (identical(other.format, format) || other.format == format) &&
-            const DeepCollectionEquality().equals(other._page, _page));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      source,
-      name,
-      kind,
-      const DeepCollectionEquality().hash(_type),
-      const DeepCollectionEquality().hash(_package),
-      format,
-      const DeepCollectionEquality().hash(_page));
-
-  /// Create a copy of ImplementationGuidePage
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ImplementationGuidePageImplCopyWith<_$ImplementationGuidePageImpl>
-      get copyWith => __$$ImplementationGuidePageImplCopyWithImpl<
-          _$ImplementationGuidePageImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$ImplementationGuidePageImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _ImplementationGuidePage extends ImplementationGuidePage {
-  const factory _ImplementationGuidePage(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required final FhirUri source,
-      required final String name,
-      @JsonKey(unknownEnumValue: PageKind.unknown) required final PageKind kind,
-      final List<FhirCode>? type,
-      final List<String>? package,
-      final FhirCode? format,
-      final List<ImplementationGuidePage>?
-          page}) = _$ImplementationGuidePageImpl;
-  const _ImplementationGuidePage._() : super._();
-
-  factory _ImplementationGuidePage.fromJson(Map<String, dynamic> json) =
-      _$ImplementationGuidePageImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  FhirUri get source;
-  @override
-  String get name;
-  @override
-  @JsonKey(unknownEnumValue: PageKind.unknown)
-  PageKind get kind;
-  @override
-  List<FhirCode>? get type;
-  @override
-  List<String>? get package;
-  @override
-  FhirCode? get format;
-  @override
-  List<ImplementationGuidePage>? get page;
-
-  /// Create a copy of ImplementationGuidePage
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$ImplementationGuidePageImplCopyWith<_$ImplementationGuidePageImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-ImplementationGuidePackageResource _$ImplementationGuidePackageResourceFromJson(
-    Map<String, dynamic> json) {
-  return _ImplementationGuidePackageResource.fromJson(json);
+@override final  FhirUri source;
+@override final  String name;
+@override@JsonKey(unknownEnumValue: PageKind.unknown) final  PageKind kind;
+ final  List<FhirCode>? _type;
+@override List<FhirCode>? get type {
+  final value = _type;
+  if (value == null) return null;
+  if (_type is EqualUnmodifiableListView) return _type;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+ final  List<String>? _package;
+@override List<String>? get package {
+  final value = _package;
+  if (value == null) return null;
+  if (_package is EqualUnmodifiableListView) return _package;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  FhirCode? format;
+ final  List<ImplementationGuidePage>? _page;
+@override List<ImplementationGuidePage>? get page {
+  final value = _page;
+  if (value == null) return null;
+  if (_page is EqualUnmodifiableListView) return _page;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+
+/// Create a copy of ImplementationGuidePage
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ImplementationGuidePageCopyWith<_ImplementationGuidePage> get copyWith => __$ImplementationGuidePageCopyWithImpl<_ImplementationGuidePage>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$ImplementationGuidePageToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ImplementationGuidePage&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.source, source) || other.source == source)&&(identical(other.name, name) || other.name == name)&&(identical(other.kind, kind) || other.kind == kind)&&const DeepCollectionEquality().equals(other._type, _type)&&const DeepCollectionEquality().equals(other._package, _package)&&(identical(other.format, format) || other.format == format)&&const DeepCollectionEquality().equals(other._page, _page));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),source,name,kind,const DeepCollectionEquality().hash(_type),const DeepCollectionEquality().hash(_package),format,const DeepCollectionEquality().hash(_page));
+
+@override
+String toString() {
+  return 'ImplementationGuidePage(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, source: $source, name: $name, kind: $kind, type: $type, package: $package, format: $format, page: $page)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ImplementationGuidePageCopyWith<$Res> implements $ImplementationGuidePageCopyWith<$Res> {
+  factory _$ImplementationGuidePageCopyWith(_ImplementationGuidePage value, $Res Function(_ImplementationGuidePage) _then) = __$ImplementationGuidePageCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, FhirUri source, String name,@JsonKey(unknownEnumValue: PageKind.unknown) PageKind kind, List<FhirCode>? type, List<String>? package, FhirCode? format, List<ImplementationGuidePage>? page
+});
+
+
+
+
+}
+/// @nodoc
+class __$ImplementationGuidePageCopyWithImpl<$Res>
+    implements _$ImplementationGuidePageCopyWith<$Res> {
+  __$ImplementationGuidePageCopyWithImpl(this._self, this._then);
+
+  final _ImplementationGuidePage _self;
+  final $Res Function(_ImplementationGuidePage) _then;
+
+/// Create a copy of ImplementationGuidePage
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? source = null,Object? name = null,Object? kind = null,Object? type = freezed,Object? package = freezed,Object? format = freezed,Object? page = freezed,}) {
+  return _then(_ImplementationGuidePage(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,source: null == source ? _self.source : source // ignore: cast_nullable_to_non_nullable
+as FhirUri,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,kind: null == kind ? _self.kind : kind // ignore: cast_nullable_to_non_nullable
+as PageKind,type: freezed == type ? _self._type : type // ignore: cast_nullable_to_non_nullable
+as List<FhirCode>?,package: freezed == package ? _self._package : package // ignore: cast_nullable_to_non_nullable
+as List<String>?,format: freezed == format ? _self.format : format // ignore: cast_nullable_to_non_nullable
+as FhirCode?,page: freezed == page ? _self._page : page // ignore: cast_nullable_to_non_nullable
+as List<ImplementationGuidePage>?,
+  ));
+}
+
+
+}
+
 
 /// @nodoc
 mixin _$ImplementationGuidePackageResource {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: ResourcePurpose.unknown)
-  ResourcePurpose get purpose => throw _privateConstructorUsedError;
-  String? get name => throw _privateConstructorUsedError;
-  String? get description => throw _privateConstructorUsedError;
-  String? get acronym => throw _privateConstructorUsedError;
-  @JsonKey(name: '_acronym')
-  Element? get acronymElement => throw _privateConstructorUsedError;
-  FhirUri? get sourceUri => throw _privateConstructorUsedError;
-  Reference? get sourceReference => throw _privateConstructorUsedError;
-  Reference? get exampleFor => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension;@JsonKey(unknownEnumValue: ResourcePurpose.unknown) ResourcePurpose get purpose; String? get name; String? get description; String? get acronym;@JsonKey(name: '_acronym') Element? get acronymElement; FhirUri? get sourceUri; Reference? get sourceReference; Reference? get exampleFor;
+/// Create a copy of ImplementationGuidePackageResource
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ImplementationGuidePackageResourceCopyWith<ImplementationGuidePackageResource> get copyWith => _$ImplementationGuidePackageResourceCopyWithImpl<ImplementationGuidePackageResource>(this as ImplementationGuidePackageResource, _$identity);
 
   /// Serializes this ImplementationGuidePackageResource to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of ImplementationGuidePackageResource
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $ImplementationGuidePackageResourceCopyWith<
-          ImplementationGuidePackageResource>
-      get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ImplementationGuidePackageResource&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.purpose, purpose) || other.purpose == purpose)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.acronym, acronym) || other.acronym == acronym)&&(identical(other.acronymElement, acronymElement) || other.acronymElement == acronymElement)&&(identical(other.sourceUri, sourceUri) || other.sourceUri == sourceUri)&&(identical(other.sourceReference, sourceReference) || other.sourceReference == sourceReference)&&(identical(other.exampleFor, exampleFor) || other.exampleFor == exampleFor));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),purpose,name,description,acronym,acronymElement,sourceUri,sourceReference,exampleFor);
+
+@override
+String toString() {
+  return 'ImplementationGuidePackageResource(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, purpose: $purpose, name: $name, description: $description, acronym: $acronym, acronymElement: $acronymElement, sourceUri: $sourceUri, sourceReference: $sourceReference, exampleFor: $exampleFor)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ImplementationGuidePackageResourceCopyWith<$Res> {
-  factory $ImplementationGuidePackageResourceCopyWith(
-          ImplementationGuidePackageResource value,
-          $Res Function(ImplementationGuidePackageResource) then) =
-      _$ImplementationGuidePackageResourceCopyWithImpl<$Res,
-          ImplementationGuidePackageResource>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(unknownEnumValue: ResourcePurpose.unknown)
-      ResourcePurpose purpose,
-      String? name,
-      String? description,
-      String? acronym,
-      @JsonKey(name: '_acronym') Element? acronymElement,
-      FhirUri? sourceUri,
-      Reference? sourceReference,
-      Reference? exampleFor});
+abstract mixin class $ImplementationGuidePackageResourceCopyWith<$Res>  {
+  factory $ImplementationGuidePackageResourceCopyWith(ImplementationGuidePackageResource value, $Res Function(ImplementationGuidePackageResource) _then) = _$ImplementationGuidePackageResourceCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(unknownEnumValue: ResourcePurpose.unknown) ResourcePurpose purpose, String? name, String? description, String? acronym,@JsonKey(name: '_acronym') Element? acronymElement, FhirUri? sourceUri, Reference? sourceReference, Reference? exampleFor
+});
 
-  $ElementCopyWith<$Res>? get acronymElement;
-  $ReferenceCopyWith<$Res>? get sourceReference;
-  $ReferenceCopyWith<$Res>? get exampleFor;
+
+$ElementCopyWith<$Res>? get acronymElement;$ReferenceCopyWith<$Res>? get sourceReference;$ReferenceCopyWith<$Res>? get exampleFor;
+
 }
-
 /// @nodoc
-class _$ImplementationGuidePackageResourceCopyWithImpl<$Res,
-        $Val extends ImplementationGuidePackageResource>
+class _$ImplementationGuidePackageResourceCopyWithImpl<$Res>
     implements $ImplementationGuidePackageResourceCopyWith<$Res> {
-  _$ImplementationGuidePackageResourceCopyWithImpl(this._value, this._then);
+  _$ImplementationGuidePackageResourceCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ImplementationGuidePackageResource _self;
+  final $Res Function(ImplementationGuidePackageResource) _then;
 
-  /// Create a copy of ImplementationGuidePackageResource
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? purpose = null,
-    Object? name = freezed,
-    Object? description = freezed,
-    Object? acronym = freezed,
-    Object? acronymElement = freezed,
-    Object? sourceUri = freezed,
-    Object? sourceReference = freezed,
-    Object? exampleFor = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      purpose: null == purpose
-          ? _value.purpose
-          : purpose // ignore: cast_nullable_to_non_nullable
-              as ResourcePurpose,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      acronym: freezed == acronym
-          ? _value.acronym
-          : acronym // ignore: cast_nullable_to_non_nullable
-              as String?,
-      acronymElement: freezed == acronymElement
-          ? _value.acronymElement
-          : acronymElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      sourceUri: freezed == sourceUri
-          ? _value.sourceUri
-          : sourceUri // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      sourceReference: freezed == sourceReference
-          ? _value.sourceReference
-          : sourceReference // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      exampleFor: freezed == exampleFor
-          ? _value.exampleFor
-          : exampleFor // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-    ) as $Val);
+/// Create a copy of ImplementationGuidePackageResource
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? purpose = null,Object? name = freezed,Object? description = freezed,Object? acronym = freezed,Object? acronymElement = freezed,Object? sourceUri = freezed,Object? sourceReference = freezed,Object? exampleFor = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,purpose: null == purpose ? _self.purpose : purpose // ignore: cast_nullable_to_non_nullable
+as ResourcePurpose,name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,acronym: freezed == acronym ? _self.acronym : acronym // ignore: cast_nullable_to_non_nullable
+as String?,acronymElement: freezed == acronymElement ? _self.acronymElement : acronymElement // ignore: cast_nullable_to_non_nullable
+as Element?,sourceUri: freezed == sourceUri ? _self.sourceUri : sourceUri // ignore: cast_nullable_to_non_nullable
+as FhirUri?,sourceReference: freezed == sourceReference ? _self.sourceReference : sourceReference // ignore: cast_nullable_to_non_nullable
+as Reference?,exampleFor: freezed == exampleFor ? _self.exampleFor : exampleFor // ignore: cast_nullable_to_non_nullable
+as Reference?,
+  ));
+}
+/// Create a copy of ImplementationGuidePackageResource
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get acronymElement {
+    if (_self.acronymElement == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuidePackageResource
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get acronymElement {
-    if (_value.acronymElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.acronymElement!, (value) {
-      return _then(_value.copyWith(acronymElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.acronymElement!, (value) {
+    return _then(_self.copyWith(acronymElement: value));
+  });
+}/// Create a copy of ImplementationGuidePackageResource
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get sourceReference {
+    if (_self.sourceReference == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuidePackageResource
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get sourceReference {
-    if (_value.sourceReference == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.sourceReference!, (value) {
-      return _then(_value.copyWith(sourceReference: value) as $Val);
-    });
+  return $ReferenceCopyWith<$Res>(_self.sourceReference!, (value) {
+    return _then(_self.copyWith(sourceReference: value));
+  });
+}/// Create a copy of ImplementationGuidePackageResource
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get exampleFor {
+    if (_self.exampleFor == null) {
+    return null;
   }
 
-  /// Create a copy of ImplementationGuidePackageResource
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get exampleFor {
-    if (_value.exampleFor == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.exampleFor!, (value) {
-      return _then(_value.copyWith(exampleFor: value) as $Val);
-    });
-  }
+  return $ReferenceCopyWith<$Res>(_self.exampleFor!, (value) {
+    return _then(_self.copyWith(exampleFor: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$ImplementationGuidePackageResourceImplCopyWith<$Res>
-    implements $ImplementationGuidePackageResourceCopyWith<$Res> {
-  factory _$$ImplementationGuidePackageResourceImplCopyWith(
-          _$ImplementationGuidePackageResourceImpl value,
-          $Res Function(_$ImplementationGuidePackageResourceImpl) then) =
-      __$$ImplementationGuidePackageResourceImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(unknownEnumValue: ResourcePurpose.unknown)
-      ResourcePurpose purpose,
-      String? name,
-      String? description,
-      String? acronym,
-      @JsonKey(name: '_acronym') Element? acronymElement,
-      FhirUri? sourceUri,
-      Reference? sourceReference,
-      Reference? exampleFor});
 
-  @override
-  $ElementCopyWith<$Res>? get acronymElement;
-  @override
-  $ReferenceCopyWith<$Res>? get sourceReference;
-  @override
-  $ReferenceCopyWith<$Res>? get exampleFor;
+/// Adds pattern-matching-related methods to [ImplementationGuidePackageResource].
+extension ImplementationGuidePackageResourcePatterns on ImplementationGuidePackageResource {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ImplementationGuidePackageResource value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ImplementationGuidePackageResource() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ImplementationGuidePackageResource value)  $default,){
+final _that = this;
+switch (_that) {
+case _ImplementationGuidePackageResource():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ImplementationGuidePackageResource value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ImplementationGuidePackageResource() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(unknownEnumValue: ResourcePurpose.unknown)  ResourcePurpose purpose,  String? name,  String? description,  String? acronym, @JsonKey(name: '_acronym')  Element? acronymElement,  FhirUri? sourceUri,  Reference? sourceReference,  Reference? exampleFor)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ImplementationGuidePackageResource() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.purpose,_that.name,_that.description,_that.acronym,_that.acronymElement,_that.sourceUri,_that.sourceReference,_that.exampleFor);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(unknownEnumValue: ResourcePurpose.unknown)  ResourcePurpose purpose,  String? name,  String? description,  String? acronym, @JsonKey(name: '_acronym')  Element? acronymElement,  FhirUri? sourceUri,  Reference? sourceReference,  Reference? exampleFor)  $default,) {final _that = this;
+switch (_that) {
+case _ImplementationGuidePackageResource():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.purpose,_that.name,_that.description,_that.acronym,_that.acronymElement,_that.sourceUri,_that.sourceReference,_that.exampleFor);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(unknownEnumValue: ResourcePurpose.unknown)  ResourcePurpose purpose,  String? name,  String? description,  String? acronym, @JsonKey(name: '_acronym')  Element? acronymElement,  FhirUri? sourceUri,  Reference? sourceReference,  Reference? exampleFor)?  $default,) {final _that = this;
+switch (_that) {
+case _ImplementationGuidePackageResource() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.purpose,_that.name,_that.description,_that.acronym,_that.acronymElement,_that.sourceUri,_that.sourceReference,_that.exampleFor);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$ImplementationGuidePackageResourceImplCopyWithImpl<$Res>
-    extends _$ImplementationGuidePackageResourceCopyWithImpl<$Res,
-        _$ImplementationGuidePackageResourceImpl>
-    implements _$$ImplementationGuidePackageResourceImplCopyWith<$Res> {
-  __$$ImplementationGuidePackageResourceImplCopyWithImpl(
-      _$ImplementationGuidePackageResourceImpl _value,
-      $Res Function(_$ImplementationGuidePackageResourceImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of ImplementationGuidePackageResource
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? purpose = null,
-    Object? name = freezed,
-    Object? description = freezed,
-    Object? acronym = freezed,
-    Object? acronymElement = freezed,
-    Object? sourceUri = freezed,
-    Object? sourceReference = freezed,
-    Object? exampleFor = freezed,
-  }) {
-    return _then(_$ImplementationGuidePackageResourceImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      purpose: null == purpose
-          ? _value.purpose
-          : purpose // ignore: cast_nullable_to_non_nullable
-              as ResourcePurpose,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      acronym: freezed == acronym
-          ? _value.acronym
-          : acronym // ignore: cast_nullable_to_non_nullable
-              as String?,
-      acronymElement: freezed == acronymElement
-          ? _value.acronymElement
-          : acronymElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      sourceUri: freezed == sourceUri
-          ? _value.sourceUri
-          : sourceUri // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      sourceReference: freezed == sourceReference
-          ? _value.sourceReference
-          : sourceReference // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      exampleFor: freezed == exampleFor
-          ? _value.exampleFor
-          : exampleFor // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$ImplementationGuidePackageResourceImpl
-    extends _ImplementationGuidePackageResource {
-  const _$ImplementationGuidePackageResourceImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      @JsonKey(unknownEnumValue: ResourcePurpose.unknown) required this.purpose,
-      this.name,
-      this.description,
-      this.acronym,
-      @JsonKey(name: '_acronym') this.acronymElement,
-      this.sourceUri,
-      this.sourceReference,
-      this.exampleFor})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        super._();
 
-  factory _$ImplementationGuidePackageResourceImpl.fromJson(
-          Map<String, dynamic> json) =>
-      _$$ImplementationGuidePackageResourceImplFromJson(json);
+class _ImplementationGuidePackageResource extends ImplementationGuidePackageResource {
+  const _ImplementationGuidePackageResource({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, @JsonKey(unknownEnumValue: ResourcePurpose.unknown) required this.purpose, this.name, this.description, this.acronym, @JsonKey(name: '_acronym') this.acronymElement, this.sourceUri, this.sourceReference, this.exampleFor}): _extension_ = extension_,_modifierExtension = modifierExtension,super._();
+  factory _ImplementationGuidePackageResource.fromJson(Map<String, dynamic> json) => _$ImplementationGuidePackageResourceFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  @JsonKey(unknownEnumValue: ResourcePurpose.unknown)
-  final ResourcePurpose purpose;
-  @override
-  final String? name;
-  @override
-  final String? description;
-  @override
-  final String? acronym;
-  @override
-  @JsonKey(name: '_acronym')
-  final Element? acronymElement;
-  @override
-  final FhirUri? sourceUri;
-  @override
-  final Reference? sourceReference;
-  @override
-  final Reference? exampleFor;
-
-  @override
-  String toString() {
-    return 'ImplementationGuidePackageResource(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, purpose: $purpose, name: $name, description: $description, acronym: $acronym, acronymElement: $acronymElement, sourceUri: $sourceUri, sourceReference: $sourceReference, exampleFor: $exampleFor)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ImplementationGuidePackageResourceImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.purpose, purpose) || other.purpose == purpose) &&
-            (identical(other.name, name) || other.name == name) &&
-            (identical(other.description, description) ||
-                other.description == description) &&
-            (identical(other.acronym, acronym) || other.acronym == acronym) &&
-            (identical(other.acronymElement, acronymElement) ||
-                other.acronymElement == acronymElement) &&
-            (identical(other.sourceUri, sourceUri) ||
-                other.sourceUri == sourceUri) &&
-            (identical(other.sourceReference, sourceReference) ||
-                other.sourceReference == sourceReference) &&
-            (identical(other.exampleFor, exampleFor) ||
-                other.exampleFor == exampleFor));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      purpose,
-      name,
-      description,
-      acronym,
-      acronymElement,
-      sourceUri,
-      sourceReference,
-      exampleFor);
-
-  /// Create a copy of ImplementationGuidePackageResource
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ImplementationGuidePackageResourceImplCopyWith<
-          _$ImplementationGuidePackageResourceImpl>
-      get copyWith => __$$ImplementationGuidePackageResourceImplCopyWithImpl<
-          _$ImplementationGuidePackageResourceImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$ImplementationGuidePackageResourceImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _ImplementationGuidePackageResource
-    extends ImplementationGuidePackageResource {
-  const factory _ImplementationGuidePackageResource(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      @JsonKey(unknownEnumValue: ResourcePurpose.unknown)
-      required final ResourcePurpose purpose,
-      final String? name,
-      final String? description,
-      final String? acronym,
-      @JsonKey(name: '_acronym') final Element? acronymElement,
-      final FhirUri? sourceUri,
-      final Reference? sourceReference,
-      final Reference? exampleFor}) = _$ImplementationGuidePackageResourceImpl;
-  const _ImplementationGuidePackageResource._() : super._();
-
-  factory _ImplementationGuidePackageResource.fromJson(
-          Map<String, dynamic> json) =
-      _$ImplementationGuidePackageResourceImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  @JsonKey(unknownEnumValue: ResourcePurpose.unknown)
-  ResourcePurpose get purpose;
-  @override
-  String? get name;
-  @override
-  String? get description;
-  @override
-  String? get acronym;
-  @override
-  @JsonKey(name: '_acronym')
-  Element? get acronymElement;
-  @override
-  FhirUri? get sourceUri;
-  @override
-  Reference? get sourceReference;
-  @override
-  Reference? get exampleFor;
-
-  /// Create a copy of ImplementationGuidePackageResource
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$ImplementationGuidePackageResourceImplCopyWith<
-          _$ImplementationGuidePackageResourceImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TestScript _$TestScriptFromJson(Map<String, dynamic> json) {
-  return _TestScript.fromJson(json);
+@override@JsonKey(unknownEnumValue: ResourcePurpose.unknown) final  ResourcePurpose purpose;
+@override final  String? name;
+@override final  String? description;
+@override final  String? acronym;
+@override@JsonKey(name: '_acronym') final  Element? acronymElement;
+@override final  FhirUri? sourceUri;
+@override final  Reference? sourceReference;
+@override final  Reference? exampleFor;
+
+/// Create a copy of ImplementationGuidePackageResource
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ImplementationGuidePackageResourceCopyWith<_ImplementationGuidePackageResource> get copyWith => __$ImplementationGuidePackageResourceCopyWithImpl<_ImplementationGuidePackageResource>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$ImplementationGuidePackageResourceToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ImplementationGuidePackageResource&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.purpose, purpose) || other.purpose == purpose)&&(identical(other.name, name) || other.name == name)&&(identical(other.description, description) || other.description == description)&&(identical(other.acronym, acronym) || other.acronym == acronym)&&(identical(other.acronymElement, acronymElement) || other.acronymElement == acronymElement)&&(identical(other.sourceUri, sourceUri) || other.sourceUri == sourceUri)&&(identical(other.sourceReference, sourceReference) || other.sourceReference == sourceReference)&&(identical(other.exampleFor, exampleFor) || other.exampleFor == exampleFor));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),purpose,name,description,acronym,acronymElement,sourceUri,sourceReference,exampleFor);
+
+@override
+String toString() {
+  return 'ImplementationGuidePackageResource(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, purpose: $purpose, name: $name, description: $description, acronym: $acronym, acronymElement: $acronymElement, sourceUri: $sourceUri, sourceReference: $sourceReference, exampleFor: $exampleFor)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ImplementationGuidePackageResourceCopyWith<$Res> implements $ImplementationGuidePackageResourceCopyWith<$Res> {
+  factory _$ImplementationGuidePackageResourceCopyWith(_ImplementationGuidePackageResource value, $Res Function(_ImplementationGuidePackageResource) _then) = __$ImplementationGuidePackageResourceCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(unknownEnumValue: ResourcePurpose.unknown) ResourcePurpose purpose, String? name, String? description, String? acronym,@JsonKey(name: '_acronym') Element? acronymElement, FhirUri? sourceUri, Reference? sourceReference, Reference? exampleFor
+});
+
+
+@override $ElementCopyWith<$Res>? get acronymElement;@override $ReferenceCopyWith<$Res>? get sourceReference;@override $ReferenceCopyWith<$Res>? get exampleFor;
+
+}
+/// @nodoc
+class __$ImplementationGuidePackageResourceCopyWithImpl<$Res>
+    implements _$ImplementationGuidePackageResourceCopyWith<$Res> {
+  __$ImplementationGuidePackageResourceCopyWithImpl(this._self, this._then);
+
+  final _ImplementationGuidePackageResource _self;
+  final $Res Function(_ImplementationGuidePackageResource) _then;
+
+/// Create a copy of ImplementationGuidePackageResource
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? purpose = null,Object? name = freezed,Object? description = freezed,Object? acronym = freezed,Object? acronymElement = freezed,Object? sourceUri = freezed,Object? sourceReference = freezed,Object? exampleFor = freezed,}) {
+  return _then(_ImplementationGuidePackageResource(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,purpose: null == purpose ? _self.purpose : purpose // ignore: cast_nullable_to_non_nullable
+as ResourcePurpose,name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,acronym: freezed == acronym ? _self.acronym : acronym // ignore: cast_nullable_to_non_nullable
+as String?,acronymElement: freezed == acronymElement ? _self.acronymElement : acronymElement // ignore: cast_nullable_to_non_nullable
+as Element?,sourceUri: freezed == sourceUri ? _self.sourceUri : sourceUri // ignore: cast_nullable_to_non_nullable
+as FhirUri?,sourceReference: freezed == sourceReference ? _self.sourceReference : sourceReference // ignore: cast_nullable_to_non_nullable
+as Reference?,exampleFor: freezed == exampleFor ? _self.exampleFor : exampleFor // ignore: cast_nullable_to_non_nullable
+as Reference?,
+  ));
+}
+
+/// Create a copy of ImplementationGuidePackageResource
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get acronymElement {
+    if (_self.acronymElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.acronymElement!, (value) {
+    return _then(_self.copyWith(acronymElement: value));
+  });
+}/// Create a copy of ImplementationGuidePackageResource
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get sourceReference {
+    if (_self.sourceReference == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.sourceReference!, (value) {
+    return _then(_self.copyWith(sourceReference: value));
+  });
+}/// Create a copy of ImplementationGuidePackageResource
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get exampleFor {
+    if (_self.exampleFor == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.exampleFor!, (value) {
+    return _then(_self.copyWith(exampleFor: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$TestScript {
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript)
-  Dstu2ResourceType get resourceType => throw _privateConstructorUsedError;
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  int? get dbId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  FhirMeta? get meta => throw _privateConstructorUsedError;
-  FhirUri? get implicitRules => throw _privateConstructorUsedError;
-  @JsonKey(name: '_implicitRules')
-  Element? get implicitRulesElement => throw _privateConstructorUsedError;
-  FhirCode? get language => throw _privateConstructorUsedError;
-  @JsonKey(name: '_language')
-  Element? get languageElement => throw _privateConstructorUsedError;
-  Narrative? get text => throw _privateConstructorUsedError;
-  List<Resource>? get contained => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  FhirUri get url => throw _privateConstructorUsedError;
-  @JsonKey(name: '_url')
-  Element? get urlElement => throw _privateConstructorUsedError;
-  String? get version => throw _privateConstructorUsedError;
-  String get name => throw _privateConstructorUsedError;
-  @JsonKey(name: '_name')
-  Element? get nameElement => throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: TestScriptStatus.unknown)
-  TestScriptStatus get status => throw _privateConstructorUsedError;
-  @JsonKey(name: '_status')
-  Element? get statusElement => throw _privateConstructorUsedError;
-  Identifier? get identifier => throw _privateConstructorUsedError;
-  FhirBoolean? get experimental => throw _privateConstructorUsedError;
-  @JsonKey(name: '_experimental')
-  Element? get experimentalElement => throw _privateConstructorUsedError;
-  String? get publisher => throw _privateConstructorUsedError;
-  @JsonKey(name: '_publisher')
-  Element? get publisherElement => throw _privateConstructorUsedError;
-  List<TestScriptContact>? get contact => throw _privateConstructorUsedError;
-  FhirDateTime? get date => throw _privateConstructorUsedError;
-  @JsonKey(name: '_date')
-  Element? get dateElement => throw _privateConstructorUsedError;
-  String? get description => throw _privateConstructorUsedError;
-  @JsonKey(name: '_description')
-  Element? get descriptionElement => throw _privateConstructorUsedError;
-  List<CodeableConcept>? get useContext => throw _privateConstructorUsedError;
-  String? get requirements => throw _privateConstructorUsedError;
-  String? get copyright => throw _privateConstructorUsedError;
-  @JsonKey(name: '_copyright')
-  Element? get copyrightElement => throw _privateConstructorUsedError;
-  TestScriptMetadata? get metadata => throw _privateConstructorUsedError;
-  FhirBoolean? get multiserver => throw _privateConstructorUsedError;
-  List<TestScriptFixture>? get fixture => throw _privateConstructorUsedError;
-  List<Reference>? get profile => throw _privateConstructorUsedError;
-  List<TestScriptVariable>? get variable => throw _privateConstructorUsedError;
-  TestScriptSetup? get setup => throw _privateConstructorUsedError;
-  List<TestScriptTest>? get test => throw _privateConstructorUsedError;
-  TestScriptTeardown? get teardown => throw _privateConstructorUsedError;
+
+@JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript) Dstu2ResourceType get resourceType;@JsonKey(includeFromJson: true, includeToJson: false) int? get dbId;@JsonKey(name: 'id') FhirId? get fhirId; FhirMeta? get meta; FhirUri? get implicitRules;@JsonKey(name: '_implicitRules') Element? get implicitRulesElement; FhirCode? get language;@JsonKey(name: '_language') Element? get languageElement; Narrative? get text; List<Resource>? get contained;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; FhirUri get url;@JsonKey(name: '_url') Element? get urlElement; String? get version; String get name;@JsonKey(name: '_name') Element? get nameElement;@JsonKey(unknownEnumValue: TestScriptStatus.unknown) TestScriptStatus get status;@JsonKey(name: '_status') Element? get statusElement; Identifier? get identifier; FhirBoolean? get experimental;@JsonKey(name: '_experimental') Element? get experimentalElement; String? get publisher;@JsonKey(name: '_publisher') Element? get publisherElement; List<TestScriptContact>? get contact; FhirDateTime? get date;@JsonKey(name: '_date') Element? get dateElement; String? get description;@JsonKey(name: '_description') Element? get descriptionElement; List<CodeableConcept>? get useContext; String? get requirements; String? get copyright;@JsonKey(name: '_copyright') Element? get copyrightElement; TestScriptMetadata? get metadata; FhirBoolean? get multiserver; List<TestScriptFixture>? get fixture; List<Reference>? get profile; List<TestScriptVariable>? get variable; TestScriptSetup? get setup; List<TestScriptTest>? get test; TestScriptTeardown? get teardown;
+/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptCopyWith<TestScript> get copyWith => _$TestScriptCopyWithImpl<TestScript>(this as TestScript, _$identity);
 
   /// Serializes this TestScript to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptCopyWith<TestScript> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScript&&(identical(other.resourceType, resourceType) || other.resourceType == resourceType)&&(identical(other.dbId, dbId) || other.dbId == dbId)&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&(identical(other.meta, meta) || other.meta == meta)&&(identical(other.implicitRules, implicitRules) || other.implicitRules == implicitRules)&&(identical(other.implicitRulesElement, implicitRulesElement) || other.implicitRulesElement == implicitRulesElement)&&(identical(other.language, language) || other.language == language)&&(identical(other.languageElement, languageElement) || other.languageElement == languageElement)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other.contained, contained)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.url, url) || other.url == url)&&(identical(other.urlElement, urlElement) || other.urlElement == urlElement)&&(identical(other.version, version) || other.version == version)&&(identical(other.name, name) || other.name == name)&&(identical(other.nameElement, nameElement) || other.nameElement == nameElement)&&(identical(other.status, status) || other.status == status)&&(identical(other.statusElement, statusElement) || other.statusElement == statusElement)&&(identical(other.identifier, identifier) || other.identifier == identifier)&&(identical(other.experimental, experimental) || other.experimental == experimental)&&(identical(other.experimentalElement, experimentalElement) || other.experimentalElement == experimentalElement)&&(identical(other.publisher, publisher) || other.publisher == publisher)&&(identical(other.publisherElement, publisherElement) || other.publisherElement == publisherElement)&&const DeepCollectionEquality().equals(other.contact, contact)&&(identical(other.date, date) || other.date == date)&&(identical(other.dateElement, dateElement) || other.dateElement == dateElement)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&const DeepCollectionEquality().equals(other.useContext, useContext)&&(identical(other.requirements, requirements) || other.requirements == requirements)&&(identical(other.copyright, copyright) || other.copyright == copyright)&&(identical(other.copyrightElement, copyrightElement) || other.copyrightElement == copyrightElement)&&(identical(other.metadata, metadata) || other.metadata == metadata)&&(identical(other.multiserver, multiserver) || other.multiserver == multiserver)&&const DeepCollectionEquality().equals(other.fixture, fixture)&&const DeepCollectionEquality().equals(other.profile, profile)&&const DeepCollectionEquality().equals(other.variable, variable)&&(identical(other.setup, setup) || other.setup == setup)&&const DeepCollectionEquality().equals(other.test, test)&&(identical(other.teardown, teardown) || other.teardown == teardown));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,resourceType,dbId,fhirId,meta,implicitRules,implicitRulesElement,language,languageElement,text,const DeepCollectionEquality().hash(contained),const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),url,urlElement,version,name,nameElement,status,statusElement,identifier,experimental,experimentalElement,publisher,publisherElement,const DeepCollectionEquality().hash(contact),date,dateElement,description,descriptionElement,const DeepCollectionEquality().hash(useContext),requirements,copyright,copyrightElement,metadata,multiserver,const DeepCollectionEquality().hash(fixture),const DeepCollectionEquality().hash(profile),const DeepCollectionEquality().hash(variable),setup,const DeepCollectionEquality().hash(test),teardown]);
+
+@override
+String toString() {
+  return 'TestScript(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, url: $url, urlElement: $urlElement, version: $version, name: $name, nameElement: $nameElement, status: $status, statusElement: $statusElement, identifier: $identifier, experimental: $experimental, experimentalElement: $experimentalElement, publisher: $publisher, publisherElement: $publisherElement, contact: $contact, date: $date, dateElement: $dateElement, description: $description, descriptionElement: $descriptionElement, useContext: $useContext, requirements: $requirements, copyright: $copyright, copyrightElement: $copyrightElement, metadata: $metadata, multiserver: $multiserver, fixture: $fixture, profile: $profile, variable: $variable, setup: $setup, test: $test, teardown: $teardown)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptCopyWith<$Res> {
-  factory $TestScriptCopyWith(
-          TestScript value, $Res Function(TestScript) then) =
-      _$TestScriptCopyWithImpl<$Res, TestScript>;
-  @useResult
-  $Res call(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript)
-      Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) int? dbId,
-      @JsonKey(name: 'id') FhirId? fhirId,
-      FhirMeta? meta,
-      FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') Element? implicitRulesElement,
-      FhirCode? language,
-      @JsonKey(name: '_language') Element? languageElement,
-      Narrative? text,
-      List<Resource>? contained,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      FhirUri url,
-      @JsonKey(name: '_url') Element? urlElement,
-      String? version,
-      String name,
-      @JsonKey(name: '_name') Element? nameElement,
-      @JsonKey(unknownEnumValue: TestScriptStatus.unknown)
-      TestScriptStatus status,
-      @JsonKey(name: '_status') Element? statusElement,
-      Identifier? identifier,
-      FhirBoolean? experimental,
-      @JsonKey(name: '_experimental') Element? experimentalElement,
-      String? publisher,
-      @JsonKey(name: '_publisher') Element? publisherElement,
-      List<TestScriptContact>? contact,
-      FhirDateTime? date,
-      @JsonKey(name: '_date') Element? dateElement,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      List<CodeableConcept>? useContext,
-      String? requirements,
-      String? copyright,
-      @JsonKey(name: '_copyright') Element? copyrightElement,
-      TestScriptMetadata? metadata,
-      FhirBoolean? multiserver,
-      List<TestScriptFixture>? fixture,
-      List<Reference>? profile,
-      List<TestScriptVariable>? variable,
-      TestScriptSetup? setup,
-      List<TestScriptTest>? test,
-      TestScriptTeardown? teardown});
+abstract mixin class $TestScriptCopyWith<$Res>  {
+  factory $TestScriptCopyWith(TestScript value, $Res Function(TestScript) _then) = _$TestScriptCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript) Dstu2ResourceType resourceType,@JsonKey(includeFromJson: true, includeToJson: false) int? dbId,@JsonKey(name: 'id') FhirId? fhirId, FhirMeta? meta, FhirUri? implicitRules,@JsonKey(name: '_implicitRules') Element? implicitRulesElement, FhirCode? language,@JsonKey(name: '_language') Element? languageElement, Narrative? text, List<Resource>? contained,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, FhirUri url,@JsonKey(name: '_url') Element? urlElement, String? version, String name,@JsonKey(name: '_name') Element? nameElement,@JsonKey(unknownEnumValue: TestScriptStatus.unknown) TestScriptStatus status,@JsonKey(name: '_status') Element? statusElement, Identifier? identifier, FhirBoolean? experimental,@JsonKey(name: '_experimental') Element? experimentalElement, String? publisher,@JsonKey(name: '_publisher') Element? publisherElement, List<TestScriptContact>? contact, FhirDateTime? date,@JsonKey(name: '_date') Element? dateElement, String? description,@JsonKey(name: '_description') Element? descriptionElement, List<CodeableConcept>? useContext, String? requirements, String? copyright,@JsonKey(name: '_copyright') Element? copyrightElement, TestScriptMetadata? metadata, FhirBoolean? multiserver, List<TestScriptFixture>? fixture, List<Reference>? profile, List<TestScriptVariable>? variable, TestScriptSetup? setup, List<TestScriptTest>? test, TestScriptTeardown? teardown
+});
 
-  $FhirMetaCopyWith<$Res>? get meta;
-  $ElementCopyWith<$Res>? get implicitRulesElement;
-  $ElementCopyWith<$Res>? get languageElement;
-  $NarrativeCopyWith<$Res>? get text;
-  $ElementCopyWith<$Res>? get urlElement;
-  $ElementCopyWith<$Res>? get nameElement;
-  $ElementCopyWith<$Res>? get statusElement;
-  $IdentifierCopyWith<$Res>? get identifier;
-  $ElementCopyWith<$Res>? get experimentalElement;
-  $ElementCopyWith<$Res>? get publisherElement;
-  $ElementCopyWith<$Res>? get dateElement;
-  $ElementCopyWith<$Res>? get descriptionElement;
-  $ElementCopyWith<$Res>? get copyrightElement;
-  $TestScriptMetadataCopyWith<$Res>? get metadata;
-  $TestScriptSetupCopyWith<$Res>? get setup;
-  $TestScriptTeardownCopyWith<$Res>? get teardown;
+
+$FhirMetaCopyWith<$Res>? get meta;$ElementCopyWith<$Res>? get implicitRulesElement;$ElementCopyWith<$Res>? get languageElement;$NarrativeCopyWith<$Res>? get text;$ElementCopyWith<$Res>? get urlElement;$ElementCopyWith<$Res>? get nameElement;$ElementCopyWith<$Res>? get statusElement;$IdentifierCopyWith<$Res>? get identifier;$ElementCopyWith<$Res>? get experimentalElement;$ElementCopyWith<$Res>? get publisherElement;$ElementCopyWith<$Res>? get dateElement;$ElementCopyWith<$Res>? get descriptionElement;$ElementCopyWith<$Res>? get copyrightElement;$TestScriptMetadataCopyWith<$Res>? get metadata;$TestScriptSetupCopyWith<$Res>? get setup;$TestScriptTeardownCopyWith<$Res>? get teardown;
+
 }
-
 /// @nodoc
-class _$TestScriptCopyWithImpl<$Res, $Val extends TestScript>
+class _$TestScriptCopyWithImpl<$Res>
     implements $TestScriptCopyWith<$Res> {
-  _$TestScriptCopyWithImpl(this._value, this._then);
+  _$TestScriptCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScript _self;
+  final $Res Function(TestScript) _then;
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? resourceType = null,
-    Object? dbId = freezed,
-    Object? fhirId = freezed,
-    Object? meta = freezed,
-    Object? implicitRules = freezed,
-    Object? implicitRulesElement = freezed,
-    Object? language = freezed,
-    Object? languageElement = freezed,
-    Object? text = freezed,
-    Object? contained = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? url = null,
-    Object? urlElement = freezed,
-    Object? version = freezed,
-    Object? name = null,
-    Object? nameElement = freezed,
-    Object? status = null,
-    Object? statusElement = freezed,
-    Object? identifier = freezed,
-    Object? experimental = freezed,
-    Object? experimentalElement = freezed,
-    Object? publisher = freezed,
-    Object? publisherElement = freezed,
-    Object? contact = freezed,
-    Object? date = freezed,
-    Object? dateElement = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? useContext = freezed,
-    Object? requirements = freezed,
-    Object? copyright = freezed,
-    Object? copyrightElement = freezed,
-    Object? metadata = freezed,
-    Object? multiserver = freezed,
-    Object? fixture = freezed,
-    Object? profile = freezed,
-    Object? variable = freezed,
-    Object? setup = freezed,
-    Object? test = freezed,
-    Object? teardown = freezed,
-  }) {
-    return _then(_value.copyWith(
-      resourceType: null == resourceType
-          ? _value.resourceType
-          : resourceType // ignore: cast_nullable_to_non_nullable
-              as Dstu2ResourceType,
-      dbId: freezed == dbId
-          ? _value.dbId
-          : dbId // ignore: cast_nullable_to_non_nullable
-              as int?,
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      meta: freezed == meta
-          ? _value.meta
-          : meta // ignore: cast_nullable_to_non_nullable
-              as FhirMeta?,
-      implicitRules: freezed == implicitRules
-          ? _value.implicitRules
-          : implicitRules // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      implicitRulesElement: freezed == implicitRulesElement
-          ? _value.implicitRulesElement
-          : implicitRulesElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      languageElement: freezed == languageElement
-          ? _value.languageElement
-          : languageElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as Narrative?,
-      contained: freezed == contained
-          ? _value.contained
-          : contained // ignore: cast_nullable_to_non_nullable
-              as List<Resource>?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      url: null == url
-          ? _value.url
-          : url // ignore: cast_nullable_to_non_nullable
-              as FhirUri,
-      urlElement: freezed == urlElement
-          ? _value.urlElement
-          : urlElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      version: freezed == version
-          ? _value.version
-          : version // ignore: cast_nullable_to_non_nullable
-              as String?,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      nameElement: freezed == nameElement
-          ? _value.nameElement
-          : nameElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as TestScriptStatus,
-      statusElement: freezed == statusElement
-          ? _value.statusElement
-          : statusElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      identifier: freezed == identifier
-          ? _value.identifier
-          : identifier // ignore: cast_nullable_to_non_nullable
-              as Identifier?,
-      experimental: freezed == experimental
-          ? _value.experimental
-          : experimental // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      experimentalElement: freezed == experimentalElement
-          ? _value.experimentalElement
-          : experimentalElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      publisher: freezed == publisher
-          ? _value.publisher
-          : publisher // ignore: cast_nullable_to_non_nullable
-              as String?,
-      publisherElement: freezed == publisherElement
-          ? _value.publisherElement
-          : publisherElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      contact: freezed == contact
-          ? _value.contact
-          : contact // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptContact>?,
-      date: freezed == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime?,
-      dateElement: freezed == dateElement
-          ? _value.dateElement
-          : dateElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      useContext: freezed == useContext
-          ? _value.useContext
-          : useContext // ignore: cast_nullable_to_non_nullable
-              as List<CodeableConcept>?,
-      requirements: freezed == requirements
-          ? _value.requirements
-          : requirements // ignore: cast_nullable_to_non_nullable
-              as String?,
-      copyright: freezed == copyright
-          ? _value.copyright
-          : copyright // ignore: cast_nullable_to_non_nullable
-              as String?,
-      copyrightElement: freezed == copyrightElement
-          ? _value.copyrightElement
-          : copyrightElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      metadata: freezed == metadata
-          ? _value.metadata
-          : metadata // ignore: cast_nullable_to_non_nullable
-              as TestScriptMetadata?,
-      multiserver: freezed == multiserver
-          ? _value.multiserver
-          : multiserver // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      fixture: freezed == fixture
-          ? _value.fixture
-          : fixture // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptFixture>?,
-      profile: freezed == profile
-          ? _value.profile
-          : profile // ignore: cast_nullable_to_non_nullable
-              as List<Reference>?,
-      variable: freezed == variable
-          ? _value.variable
-          : variable // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptVariable>?,
-      setup: freezed == setup
-          ? _value.setup
-          : setup // ignore: cast_nullable_to_non_nullable
-              as TestScriptSetup?,
-      test: freezed == test
-          ? _value.test
-          : test // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptTest>?,
-      teardown: freezed == teardown
-          ? _value.teardown
-          : teardown // ignore: cast_nullable_to_non_nullable
-              as TestScriptTeardown?,
-    ) as $Val);
+/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? resourceType = null,Object? dbId = freezed,Object? fhirId = freezed,Object? meta = freezed,Object? implicitRules = freezed,Object? implicitRulesElement = freezed,Object? language = freezed,Object? languageElement = freezed,Object? text = freezed,Object? contained = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? url = null,Object? urlElement = freezed,Object? version = freezed,Object? name = null,Object? nameElement = freezed,Object? status = null,Object? statusElement = freezed,Object? identifier = freezed,Object? experimental = freezed,Object? experimentalElement = freezed,Object? publisher = freezed,Object? publisherElement = freezed,Object? contact = freezed,Object? date = freezed,Object? dateElement = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? useContext = freezed,Object? requirements = freezed,Object? copyright = freezed,Object? copyrightElement = freezed,Object? metadata = freezed,Object? multiserver = freezed,Object? fixture = freezed,Object? profile = freezed,Object? variable = freezed,Object? setup = freezed,Object? test = freezed,Object? teardown = freezed,}) {
+  return _then(_self.copyWith(
+resourceType: null == resourceType ? _self.resourceType : resourceType // ignore: cast_nullable_to_non_nullable
+as Dstu2ResourceType,dbId: freezed == dbId ? _self.dbId : dbId // ignore: cast_nullable_to_non_nullable
+as int?,fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,meta: freezed == meta ? _self.meta : meta // ignore: cast_nullable_to_non_nullable
+as FhirMeta?,implicitRules: freezed == implicitRules ? _self.implicitRules : implicitRules // ignore: cast_nullable_to_non_nullable
+as FhirUri?,implicitRulesElement: freezed == implicitRulesElement ? _self.implicitRulesElement : implicitRulesElement // ignore: cast_nullable_to_non_nullable
+as Element?,language: freezed == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
+as FhirCode?,languageElement: freezed == languageElement ? _self.languageElement : languageElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as Narrative?,contained: freezed == contained ? _self.contained : contained // ignore: cast_nullable_to_non_nullable
+as List<Resource>?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as FhirUri,urlElement: freezed == urlElement ? _self.urlElement : urlElement // ignore: cast_nullable_to_non_nullable
+as Element?,version: freezed == version ? _self.version : version // ignore: cast_nullable_to_non_nullable
+as String?,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,nameElement: freezed == nameElement ? _self.nameElement : nameElement // ignore: cast_nullable_to_non_nullable
+as Element?,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as TestScriptStatus,statusElement: freezed == statusElement ? _self.statusElement : statusElement // ignore: cast_nullable_to_non_nullable
+as Element?,identifier: freezed == identifier ? _self.identifier : identifier // ignore: cast_nullable_to_non_nullable
+as Identifier?,experimental: freezed == experimental ? _self.experimental : experimental // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,experimentalElement: freezed == experimentalElement ? _self.experimentalElement : experimentalElement // ignore: cast_nullable_to_non_nullable
+as Element?,publisher: freezed == publisher ? _self.publisher : publisher // ignore: cast_nullable_to_non_nullable
+as String?,publisherElement: freezed == publisherElement ? _self.publisherElement : publisherElement // ignore: cast_nullable_to_non_nullable
+as Element?,contact: freezed == contact ? _self.contact : contact // ignore: cast_nullable_to_non_nullable
+as List<TestScriptContact>?,date: freezed == date ? _self.date : date // ignore: cast_nullable_to_non_nullable
+as FhirDateTime?,dateElement: freezed == dateElement ? _self.dateElement : dateElement // ignore: cast_nullable_to_non_nullable
+as Element?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,useContext: freezed == useContext ? _self.useContext : useContext // ignore: cast_nullable_to_non_nullable
+as List<CodeableConcept>?,requirements: freezed == requirements ? _self.requirements : requirements // ignore: cast_nullable_to_non_nullable
+as String?,copyright: freezed == copyright ? _self.copyright : copyright // ignore: cast_nullable_to_non_nullable
+as String?,copyrightElement: freezed == copyrightElement ? _self.copyrightElement : copyrightElement // ignore: cast_nullable_to_non_nullable
+as Element?,metadata: freezed == metadata ? _self.metadata : metadata // ignore: cast_nullable_to_non_nullable
+as TestScriptMetadata?,multiserver: freezed == multiserver ? _self.multiserver : multiserver // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,fixture: freezed == fixture ? _self.fixture : fixture // ignore: cast_nullable_to_non_nullable
+as List<TestScriptFixture>?,profile: freezed == profile ? _self.profile : profile // ignore: cast_nullable_to_non_nullable
+as List<Reference>?,variable: freezed == variable ? _self.variable : variable // ignore: cast_nullable_to_non_nullable
+as List<TestScriptVariable>?,setup: freezed == setup ? _self.setup : setup // ignore: cast_nullable_to_non_nullable
+as TestScriptSetup?,test: freezed == test ? _self.test : test // ignore: cast_nullable_to_non_nullable
+as List<TestScriptTest>?,teardown: freezed == teardown ? _self.teardown : teardown // ignore: cast_nullable_to_non_nullable
+as TestScriptTeardown?,
+  ));
+}
+/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirMetaCopyWith<$Res>? get meta {
+    if (_self.meta == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $FhirMetaCopyWith<$Res>? get meta {
-    if (_value.meta == null) {
-      return null;
-    }
-
-    return $FhirMetaCopyWith<$Res>(_value.meta!, (value) {
-      return _then(_value.copyWith(meta: value) as $Val);
-    });
+  return $FhirMetaCopyWith<$Res>(_self.meta!, (value) {
+    return _then(_self.copyWith(meta: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get implicitRulesElement {
+    if (_self.implicitRulesElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get implicitRulesElement {
-    if (_value.implicitRulesElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.implicitRulesElement!, (value) {
-      return _then(_value.copyWith(implicitRulesElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.implicitRulesElement!, (value) {
+    return _then(_self.copyWith(implicitRulesElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get languageElement {
+    if (_self.languageElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get languageElement {
-    if (_value.languageElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.languageElement!, (value) {
-      return _then(_value.copyWith(languageElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.languageElement!, (value) {
+    return _then(_self.copyWith(languageElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NarrativeCopyWith<$Res>? get text {
+    if (_self.text == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $NarrativeCopyWith<$Res>? get text {
-    if (_value.text == null) {
-      return null;
-    }
-
-    return $NarrativeCopyWith<$Res>(_value.text!, (value) {
-      return _then(_value.copyWith(text: value) as $Val);
-    });
+  return $NarrativeCopyWith<$Res>(_self.text!, (value) {
+    return _then(_self.copyWith(text: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get urlElement {
+    if (_self.urlElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get urlElement {
-    if (_value.urlElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.urlElement!, (value) {
-      return _then(_value.copyWith(urlElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.urlElement!, (value) {
+    return _then(_self.copyWith(urlElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get nameElement {
+    if (_self.nameElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get nameElement {
-    if (_value.nameElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.nameElement!, (value) {
-      return _then(_value.copyWith(nameElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.nameElement!, (value) {
+    return _then(_self.copyWith(nameElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get statusElement {
+    if (_self.statusElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get statusElement {
-    if (_value.statusElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.statusElement!, (value) {
-      return _then(_value.copyWith(statusElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.statusElement!, (value) {
+    return _then(_self.copyWith(statusElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$IdentifierCopyWith<$Res>? get identifier {
+    if (_self.identifier == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $IdentifierCopyWith<$Res>? get identifier {
-    if (_value.identifier == null) {
-      return null;
-    }
-
-    return $IdentifierCopyWith<$Res>(_value.identifier!, (value) {
-      return _then(_value.copyWith(identifier: value) as $Val);
-    });
+  return $IdentifierCopyWith<$Res>(_self.identifier!, (value) {
+    return _then(_self.copyWith(identifier: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get experimentalElement {
+    if (_self.experimentalElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get experimentalElement {
-    if (_value.experimentalElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.experimentalElement!, (value) {
-      return _then(_value.copyWith(experimentalElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.experimentalElement!, (value) {
+    return _then(_self.copyWith(experimentalElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get publisherElement {
+    if (_self.publisherElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get publisherElement {
-    if (_value.publisherElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.publisherElement!, (value) {
-      return _then(_value.copyWith(publisherElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.publisherElement!, (value) {
+    return _then(_self.copyWith(publisherElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dateElement {
+    if (_self.dateElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get dateElement {
-    if (_value.dateElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.dateElement!, (value) {
-      return _then(_value.copyWith(dateElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.dateElement!, (value) {
+    return _then(_self.copyWith(dateElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get descriptionElement {
-    if (_value.descriptionElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.descriptionElement!, (value) {
-      return _then(_value.copyWith(descriptionElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get copyrightElement {
+    if (_self.copyrightElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get copyrightElement {
-    if (_value.copyrightElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.copyrightElement!, (value) {
-      return _then(_value.copyWith(copyrightElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.copyrightElement!, (value) {
+    return _then(_self.copyWith(copyrightElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptMetadataCopyWith<$Res>? get metadata {
+    if (_self.metadata == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $TestScriptMetadataCopyWith<$Res>? get metadata {
-    if (_value.metadata == null) {
-      return null;
-    }
-
-    return $TestScriptMetadataCopyWith<$Res>(_value.metadata!, (value) {
-      return _then(_value.copyWith(metadata: value) as $Val);
-    });
+  return $TestScriptMetadataCopyWith<$Res>(_self.metadata!, (value) {
+    return _then(_self.copyWith(metadata: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptSetupCopyWith<$Res>? get setup {
+    if (_self.setup == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $TestScriptSetupCopyWith<$Res>? get setup {
-    if (_value.setup == null) {
-      return null;
-    }
-
-    return $TestScriptSetupCopyWith<$Res>(_value.setup!, (value) {
-      return _then(_value.copyWith(setup: value) as $Val);
-    });
+  return $TestScriptSetupCopyWith<$Res>(_self.setup!, (value) {
+    return _then(_self.copyWith(setup: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptTeardownCopyWith<$Res>? get teardown {
+    if (_self.teardown == null) {
+    return null;
   }
 
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $TestScriptTeardownCopyWith<$Res>? get teardown {
-    if (_value.teardown == null) {
-      return null;
-    }
-
-    return $TestScriptTeardownCopyWith<$Res>(_value.teardown!, (value) {
-      return _then(_value.copyWith(teardown: value) as $Val);
-    });
-  }
+  return $TestScriptTeardownCopyWith<$Res>(_self.teardown!, (value) {
+    return _then(_self.copyWith(teardown: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$TestScriptImplCopyWith<$Res>
-    implements $TestScriptCopyWith<$Res> {
-  factory _$$TestScriptImplCopyWith(
-          _$TestScriptImpl value, $Res Function(_$TestScriptImpl) then) =
-      __$$TestScriptImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript)
-      Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) int? dbId,
-      @JsonKey(name: 'id') FhirId? fhirId,
-      FhirMeta? meta,
-      FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') Element? implicitRulesElement,
-      FhirCode? language,
-      @JsonKey(name: '_language') Element? languageElement,
-      Narrative? text,
-      List<Resource>? contained,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      FhirUri url,
-      @JsonKey(name: '_url') Element? urlElement,
-      String? version,
-      String name,
-      @JsonKey(name: '_name') Element? nameElement,
-      @JsonKey(unknownEnumValue: TestScriptStatus.unknown)
-      TestScriptStatus status,
-      @JsonKey(name: '_status') Element? statusElement,
-      Identifier? identifier,
-      FhirBoolean? experimental,
-      @JsonKey(name: '_experimental') Element? experimentalElement,
-      String? publisher,
-      @JsonKey(name: '_publisher') Element? publisherElement,
-      List<TestScriptContact>? contact,
-      FhirDateTime? date,
-      @JsonKey(name: '_date') Element? dateElement,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      List<CodeableConcept>? useContext,
-      String? requirements,
-      String? copyright,
-      @JsonKey(name: '_copyright') Element? copyrightElement,
-      TestScriptMetadata? metadata,
-      FhirBoolean? multiserver,
-      List<TestScriptFixture>? fixture,
-      List<Reference>? profile,
-      List<TestScriptVariable>? variable,
-      TestScriptSetup? setup,
-      List<TestScriptTest>? test,
-      TestScriptTeardown? teardown});
 
-  @override
-  $FhirMetaCopyWith<$Res>? get meta;
-  @override
-  $ElementCopyWith<$Res>? get implicitRulesElement;
-  @override
-  $ElementCopyWith<$Res>? get languageElement;
-  @override
-  $NarrativeCopyWith<$Res>? get text;
-  @override
-  $ElementCopyWith<$Res>? get urlElement;
-  @override
-  $ElementCopyWith<$Res>? get nameElement;
-  @override
-  $ElementCopyWith<$Res>? get statusElement;
-  @override
-  $IdentifierCopyWith<$Res>? get identifier;
-  @override
-  $ElementCopyWith<$Res>? get experimentalElement;
-  @override
-  $ElementCopyWith<$Res>? get publisherElement;
-  @override
-  $ElementCopyWith<$Res>? get dateElement;
-  @override
-  $ElementCopyWith<$Res>? get descriptionElement;
-  @override
-  $ElementCopyWith<$Res>? get copyrightElement;
-  @override
-  $TestScriptMetadataCopyWith<$Res>? get metadata;
-  @override
-  $TestScriptSetupCopyWith<$Res>? get setup;
-  @override
-  $TestScriptTeardownCopyWith<$Res>? get teardown;
+/// Adds pattern-matching-related methods to [TestScript].
+extension TestScriptPatterns on TestScript {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScript value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScript() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScript value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScript():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScript value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScript() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirUri url, @JsonKey(name: '_url')  Element? urlElement,  String? version,  String name, @JsonKey(name: '_name')  Element? nameElement, @JsonKey(unknownEnumValue: TestScriptStatus.unknown)  TestScriptStatus status, @JsonKey(name: '_status')  Element? statusElement,  Identifier? identifier,  FhirBoolean? experimental, @JsonKey(name: '_experimental')  Element? experimentalElement,  String? publisher, @JsonKey(name: '_publisher')  Element? publisherElement,  List<TestScriptContact>? contact,  FhirDateTime? date, @JsonKey(name: '_date')  Element? dateElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  List<CodeableConcept>? useContext,  String? requirements,  String? copyright, @JsonKey(name: '_copyright')  Element? copyrightElement,  TestScriptMetadata? metadata,  FhirBoolean? multiserver,  List<TestScriptFixture>? fixture,  List<Reference>? profile,  List<TestScriptVariable>? variable,  TestScriptSetup? setup,  List<TestScriptTest>? test,  TestScriptTeardown? teardown)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScript() when $default != null:
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.url,_that.urlElement,_that.version,_that.name,_that.nameElement,_that.status,_that.statusElement,_that.identifier,_that.experimental,_that.experimentalElement,_that.publisher,_that.publisherElement,_that.contact,_that.date,_that.dateElement,_that.description,_that.descriptionElement,_that.useContext,_that.requirements,_that.copyright,_that.copyrightElement,_that.metadata,_that.multiserver,_that.fixture,_that.profile,_that.variable,_that.setup,_that.test,_that.teardown);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirUri url, @JsonKey(name: '_url')  Element? urlElement,  String? version,  String name, @JsonKey(name: '_name')  Element? nameElement, @JsonKey(unknownEnumValue: TestScriptStatus.unknown)  TestScriptStatus status, @JsonKey(name: '_status')  Element? statusElement,  Identifier? identifier,  FhirBoolean? experimental, @JsonKey(name: '_experimental')  Element? experimentalElement,  String? publisher, @JsonKey(name: '_publisher')  Element? publisherElement,  List<TestScriptContact>? contact,  FhirDateTime? date, @JsonKey(name: '_date')  Element? dateElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  List<CodeableConcept>? useContext,  String? requirements,  String? copyright, @JsonKey(name: '_copyright')  Element? copyrightElement,  TestScriptMetadata? metadata,  FhirBoolean? multiserver,  List<TestScriptFixture>? fixture,  List<Reference>? profile,  List<TestScriptVariable>? variable,  TestScriptSetup? setup,  List<TestScriptTest>? test,  TestScriptTeardown? teardown)  $default,) {final _that = this;
+switch (_that) {
+case _TestScript():
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.url,_that.urlElement,_that.version,_that.name,_that.nameElement,_that.status,_that.statusElement,_that.identifier,_that.experimental,_that.experimentalElement,_that.publisher,_that.publisherElement,_that.contact,_that.date,_that.dateElement,_that.description,_that.descriptionElement,_that.useContext,_that.requirements,_that.copyright,_that.copyrightElement,_that.metadata,_that.multiserver,_that.fixture,_that.profile,_that.variable,_that.setup,_that.test,_that.teardown);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirUri url, @JsonKey(name: '_url')  Element? urlElement,  String? version,  String name, @JsonKey(name: '_name')  Element? nameElement, @JsonKey(unknownEnumValue: TestScriptStatus.unknown)  TestScriptStatus status, @JsonKey(name: '_status')  Element? statusElement,  Identifier? identifier,  FhirBoolean? experimental, @JsonKey(name: '_experimental')  Element? experimentalElement,  String? publisher, @JsonKey(name: '_publisher')  Element? publisherElement,  List<TestScriptContact>? contact,  FhirDateTime? date, @JsonKey(name: '_date')  Element? dateElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  List<CodeableConcept>? useContext,  String? requirements,  String? copyright, @JsonKey(name: '_copyright')  Element? copyrightElement,  TestScriptMetadata? metadata,  FhirBoolean? multiserver,  List<TestScriptFixture>? fixture,  List<Reference>? profile,  List<TestScriptVariable>? variable,  TestScriptSetup? setup,  List<TestScriptTest>? test,  TestScriptTeardown? teardown)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScript() when $default != null:
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.url,_that.urlElement,_that.version,_that.name,_that.nameElement,_that.status,_that.statusElement,_that.identifier,_that.experimental,_that.experimentalElement,_that.publisher,_that.publisherElement,_that.contact,_that.date,_that.dateElement,_that.description,_that.descriptionElement,_that.useContext,_that.requirements,_that.copyright,_that.copyrightElement,_that.metadata,_that.multiserver,_that.fixture,_that.profile,_that.variable,_that.setup,_that.test,_that.teardown);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$TestScriptImplCopyWithImpl<$Res>
-    extends _$TestScriptCopyWithImpl<$Res, _$TestScriptImpl>
-    implements _$$TestScriptImplCopyWith<$Res> {
-  __$$TestScriptImplCopyWithImpl(
-      _$TestScriptImpl _value, $Res Function(_$TestScriptImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? resourceType = null,
-    Object? dbId = freezed,
-    Object? fhirId = freezed,
-    Object? meta = freezed,
-    Object? implicitRules = freezed,
-    Object? implicitRulesElement = freezed,
-    Object? language = freezed,
-    Object? languageElement = freezed,
-    Object? text = freezed,
-    Object? contained = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? url = null,
-    Object? urlElement = freezed,
-    Object? version = freezed,
-    Object? name = null,
-    Object? nameElement = freezed,
-    Object? status = null,
-    Object? statusElement = freezed,
-    Object? identifier = freezed,
-    Object? experimental = freezed,
-    Object? experimentalElement = freezed,
-    Object? publisher = freezed,
-    Object? publisherElement = freezed,
-    Object? contact = freezed,
-    Object? date = freezed,
-    Object? dateElement = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? useContext = freezed,
-    Object? requirements = freezed,
-    Object? copyright = freezed,
-    Object? copyrightElement = freezed,
-    Object? metadata = freezed,
-    Object? multiserver = freezed,
-    Object? fixture = freezed,
-    Object? profile = freezed,
-    Object? variable = freezed,
-    Object? setup = freezed,
-    Object? test = freezed,
-    Object? teardown = freezed,
-  }) {
-    return _then(_$TestScriptImpl(
-      resourceType: null == resourceType
-          ? _value.resourceType
-          : resourceType // ignore: cast_nullable_to_non_nullable
-              as Dstu2ResourceType,
-      dbId: freezed == dbId
-          ? _value.dbId
-          : dbId // ignore: cast_nullable_to_non_nullable
-              as int?,
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      meta: freezed == meta
-          ? _value.meta
-          : meta // ignore: cast_nullable_to_non_nullable
-              as FhirMeta?,
-      implicitRules: freezed == implicitRules
-          ? _value.implicitRules
-          : implicitRules // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      implicitRulesElement: freezed == implicitRulesElement
-          ? _value.implicitRulesElement
-          : implicitRulesElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      languageElement: freezed == languageElement
-          ? _value.languageElement
-          : languageElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as Narrative?,
-      contained: freezed == contained
-          ? _value._contained
-          : contained // ignore: cast_nullable_to_non_nullable
-              as List<Resource>?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      url: null == url
-          ? _value.url
-          : url // ignore: cast_nullable_to_non_nullable
-              as FhirUri,
-      urlElement: freezed == urlElement
-          ? _value.urlElement
-          : urlElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      version: freezed == version
-          ? _value.version
-          : version // ignore: cast_nullable_to_non_nullable
-              as String?,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      nameElement: freezed == nameElement
-          ? _value.nameElement
-          : nameElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as TestScriptStatus,
-      statusElement: freezed == statusElement
-          ? _value.statusElement
-          : statusElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      identifier: freezed == identifier
-          ? _value.identifier
-          : identifier // ignore: cast_nullable_to_non_nullable
-              as Identifier?,
-      experimental: freezed == experimental
-          ? _value.experimental
-          : experimental // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      experimentalElement: freezed == experimentalElement
-          ? _value.experimentalElement
-          : experimentalElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      publisher: freezed == publisher
-          ? _value.publisher
-          : publisher // ignore: cast_nullable_to_non_nullable
-              as String?,
-      publisherElement: freezed == publisherElement
-          ? _value.publisherElement
-          : publisherElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      contact: freezed == contact
-          ? _value._contact
-          : contact // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptContact>?,
-      date: freezed == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime?,
-      dateElement: freezed == dateElement
-          ? _value.dateElement
-          : dateElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      useContext: freezed == useContext
-          ? _value._useContext
-          : useContext // ignore: cast_nullable_to_non_nullable
-              as List<CodeableConcept>?,
-      requirements: freezed == requirements
-          ? _value.requirements
-          : requirements // ignore: cast_nullable_to_non_nullable
-              as String?,
-      copyright: freezed == copyright
-          ? _value.copyright
-          : copyright // ignore: cast_nullable_to_non_nullable
-              as String?,
-      copyrightElement: freezed == copyrightElement
-          ? _value.copyrightElement
-          : copyrightElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      metadata: freezed == metadata
-          ? _value.metadata
-          : metadata // ignore: cast_nullable_to_non_nullable
-              as TestScriptMetadata?,
-      multiserver: freezed == multiserver
-          ? _value.multiserver
-          : multiserver // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      fixture: freezed == fixture
-          ? _value._fixture
-          : fixture // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptFixture>?,
-      profile: freezed == profile
-          ? _value._profile
-          : profile // ignore: cast_nullable_to_non_nullable
-              as List<Reference>?,
-      variable: freezed == variable
-          ? _value._variable
-          : variable // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptVariable>?,
-      setup: freezed == setup
-          ? _value.setup
-          : setup // ignore: cast_nullable_to_non_nullable
-              as TestScriptSetup?,
-      test: freezed == test
-          ? _value._test
-          : test // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptTest>?,
-      teardown: freezed == teardown
-          ? _value.teardown
-          : teardown // ignore: cast_nullable_to_non_nullable
-              as TestScriptTeardown?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptImpl extends _TestScript {
-  const _$TestScriptImpl(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript)
-      this.resourceType = Dstu2ResourceType.TestScript,
-      @JsonKey(includeFromJson: true, includeToJson: false) this.dbId,
-      @JsonKey(name: 'id') this.fhirId,
-      this.meta,
-      this.implicitRules,
-      @JsonKey(name: '_implicitRules') this.implicitRulesElement,
-      this.language,
-      @JsonKey(name: '_language') this.languageElement,
-      this.text,
-      final List<Resource>? contained,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required this.url,
-      @JsonKey(name: '_url') this.urlElement,
-      this.version,
-      required this.name,
-      @JsonKey(name: '_name') this.nameElement,
-      @JsonKey(unknownEnumValue: TestScriptStatus.unknown) required this.status,
-      @JsonKey(name: '_status') this.statusElement,
-      this.identifier,
-      this.experimental,
-      @JsonKey(name: '_experimental') this.experimentalElement,
-      this.publisher,
-      @JsonKey(name: '_publisher') this.publisherElement,
-      final List<TestScriptContact>? contact,
-      this.date,
-      @JsonKey(name: '_date') this.dateElement,
-      this.description,
-      @JsonKey(name: '_description') this.descriptionElement,
-      final List<CodeableConcept>? useContext,
-      this.requirements,
-      this.copyright,
-      @JsonKey(name: '_copyright') this.copyrightElement,
-      this.metadata,
-      this.multiserver,
-      final List<TestScriptFixture>? fixture,
-      final List<Reference>? profile,
-      final List<TestScriptVariable>? variable,
-      this.setup,
-      final List<TestScriptTest>? test,
-      this.teardown})
-      : _contained = contained,
-        _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _contact = contact,
-        _useContext = useContext,
-        _fixture = fixture,
-        _profile = profile,
-        _variable = variable,
-        _test = test,
-        super._();
 
-  factory _$TestScriptImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TestScriptImplFromJson(json);
+class _TestScript extends TestScript {
+  const _TestScript({@JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript) this.resourceType = Dstu2ResourceType.TestScript, @JsonKey(includeFromJson: true, includeToJson: false) this.dbId, @JsonKey(name: 'id') this.fhirId, this.meta, this.implicitRules, @JsonKey(name: '_implicitRules') this.implicitRulesElement, this.language, @JsonKey(name: '_language') this.languageElement, this.text, final  List<Resource>? contained, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, required this.url, @JsonKey(name: '_url') this.urlElement, this.version, required this.name, @JsonKey(name: '_name') this.nameElement, @JsonKey(unknownEnumValue: TestScriptStatus.unknown) required this.status, @JsonKey(name: '_status') this.statusElement, this.identifier, this.experimental, @JsonKey(name: '_experimental') this.experimentalElement, this.publisher, @JsonKey(name: '_publisher') this.publisherElement, final  List<TestScriptContact>? contact, this.date, @JsonKey(name: '_date') this.dateElement, this.description, @JsonKey(name: '_description') this.descriptionElement, final  List<CodeableConcept>? useContext, this.requirements, this.copyright, @JsonKey(name: '_copyright') this.copyrightElement, this.metadata, this.multiserver, final  List<TestScriptFixture>? fixture, final  List<Reference>? profile, final  List<TestScriptVariable>? variable, this.setup, final  List<TestScriptTest>? test, this.teardown}): _contained = contained,_extension_ = extension_,_modifierExtension = modifierExtension,_contact = contact,_useContext = useContext,_fixture = fixture,_profile = profile,_variable = variable,_test = test,super._();
+  factory _TestScript.fromJson(Map<String, dynamic> json) => _$TestScriptFromJson(json);
 
-  @override
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript)
-  final Dstu2ResourceType resourceType;
-  @override
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  final int? dbId;
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  @override
-  final FhirMeta? meta;
-  @override
-  final FhirUri? implicitRules;
-  @override
-  @JsonKey(name: '_implicitRules')
-  final Element? implicitRulesElement;
-  @override
-  final FhirCode? language;
-  @override
-  @JsonKey(name: '_language')
-  final Element? languageElement;
-  @override
-  final Narrative? text;
-  final List<Resource>? _contained;
-  @override
-  List<Resource>? get contained {
-    final value = _contained;
-    if (value == null) return null;
-    if (_contained is EqualUnmodifiableListView) return _contained;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final FhirUri url;
-  @override
-  @JsonKey(name: '_url')
-  final Element? urlElement;
-  @override
-  final String? version;
-  @override
-  final String name;
-  @override
-  @JsonKey(name: '_name')
-  final Element? nameElement;
-  @override
-  @JsonKey(unknownEnumValue: TestScriptStatus.unknown)
-  final TestScriptStatus status;
-  @override
-  @JsonKey(name: '_status')
-  final Element? statusElement;
-  @override
-  final Identifier? identifier;
-  @override
-  final FhirBoolean? experimental;
-  @override
-  @JsonKey(name: '_experimental')
-  final Element? experimentalElement;
-  @override
-  final String? publisher;
-  @override
-  @JsonKey(name: '_publisher')
-  final Element? publisherElement;
-  final List<TestScriptContact>? _contact;
-  @override
-  List<TestScriptContact>? get contact {
-    final value = _contact;
-    if (value == null) return null;
-    if (_contact is EqualUnmodifiableListView) return _contact;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final FhirDateTime? date;
-  @override
-  @JsonKey(name: '_date')
-  final Element? dateElement;
-  @override
-  final String? description;
-  @override
-  @JsonKey(name: '_description')
-  final Element? descriptionElement;
-  final List<CodeableConcept>? _useContext;
-  @override
-  List<CodeableConcept>? get useContext {
-    final value = _useContext;
-    if (value == null) return null;
-    if (_useContext is EqualUnmodifiableListView) return _useContext;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final String? requirements;
-  @override
-  final String? copyright;
-  @override
-  @JsonKey(name: '_copyright')
-  final Element? copyrightElement;
-  @override
-  final TestScriptMetadata? metadata;
-  @override
-  final FhirBoolean? multiserver;
-  final List<TestScriptFixture>? _fixture;
-  @override
-  List<TestScriptFixture>? get fixture {
-    final value = _fixture;
-    if (value == null) return null;
-    if (_fixture is EqualUnmodifiableListView) return _fixture;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<Reference>? _profile;
-  @override
-  List<Reference>? get profile {
-    final value = _profile;
-    if (value == null) return null;
-    if (_profile is EqualUnmodifiableListView) return _profile;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<TestScriptVariable>? _variable;
-  @override
-  List<TestScriptVariable>? get variable {
-    final value = _variable;
-    if (value == null) return null;
-    if (_variable is EqualUnmodifiableListView) return _variable;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final TestScriptSetup? setup;
-  final List<TestScriptTest>? _test;
-  @override
-  List<TestScriptTest>? get test {
-    final value = _test;
-    if (value == null) return null;
-    if (_test is EqualUnmodifiableListView) return _test;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final TestScriptTeardown? teardown;
-
-  @override
-  String toString() {
-    return 'TestScript(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, url: $url, urlElement: $urlElement, version: $version, name: $name, nameElement: $nameElement, status: $status, statusElement: $statusElement, identifier: $identifier, experimental: $experimental, experimentalElement: $experimentalElement, publisher: $publisher, publisherElement: $publisherElement, contact: $contact, date: $date, dateElement: $dateElement, description: $description, descriptionElement: $descriptionElement, useContext: $useContext, requirements: $requirements, copyright: $copyright, copyrightElement: $copyrightElement, metadata: $metadata, multiserver: $multiserver, fixture: $fixture, profile: $profile, variable: $variable, setup: $setup, test: $test, teardown: $teardown)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptImpl &&
-            (identical(other.resourceType, resourceType) ||
-                other.resourceType == resourceType) &&
-            (identical(other.dbId, dbId) || other.dbId == dbId) &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            (identical(other.meta, meta) || other.meta == meta) &&
-            (identical(other.implicitRules, implicitRules) ||
-                other.implicitRules == implicitRules) &&
-            (identical(other.implicitRulesElement, implicitRulesElement) ||
-                other.implicitRulesElement == implicitRulesElement) &&
-            (identical(other.language, language) ||
-                other.language == language) &&
-            (identical(other.languageElement, languageElement) ||
-                other.languageElement == languageElement) &&
-            (identical(other.text, text) || other.text == text) &&
-            const DeepCollectionEquality()
-                .equals(other._contained, _contained) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.url, url) || other.url == url) &&
-            (identical(other.urlElement, urlElement) ||
-                other.urlElement == urlElement) &&
-            (identical(other.version, version) || other.version == version) &&
-            (identical(other.name, name) || other.name == name) &&
-            (identical(other.nameElement, nameElement) ||
-                other.nameElement == nameElement) &&
-            (identical(other.status, status) || other.status == status) &&
-            (identical(other.statusElement, statusElement) ||
-                other.statusElement == statusElement) &&
-            (identical(other.identifier, identifier) ||
-                other.identifier == identifier) &&
-            (identical(other.experimental, experimental) ||
-                other.experimental == experimental) &&
-            (identical(other.experimentalElement, experimentalElement) ||
-                other.experimentalElement == experimentalElement) &&
-            (identical(other.publisher, publisher) ||
-                other.publisher == publisher) &&
-            (identical(other.publisherElement, publisherElement) ||
-                other.publisherElement == publisherElement) &&
-            const DeepCollectionEquality().equals(other._contact, _contact) &&
-            (identical(other.date, date) || other.date == date) &&
-            (identical(other.dateElement, dateElement) ||
-                other.dateElement == dateElement) &&
-            (identical(other.description, description) ||
-                other.description == description) &&
-            (identical(other.descriptionElement, descriptionElement) ||
-                other.descriptionElement == descriptionElement) &&
-            const DeepCollectionEquality()
-                .equals(other._useContext, _useContext) &&
-            (identical(other.requirements, requirements) ||
-                other.requirements == requirements) &&
-            (identical(other.copyright, copyright) ||
-                other.copyright == copyright) &&
-            (identical(other.copyrightElement, copyrightElement) ||
-                other.copyrightElement == copyrightElement) &&
-            (identical(other.metadata, metadata) ||
-                other.metadata == metadata) &&
-            (identical(other.multiserver, multiserver) ||
-                other.multiserver == multiserver) &&
-            const DeepCollectionEquality().equals(other._fixture, _fixture) &&
-            const DeepCollectionEquality().equals(other._profile, _profile) &&
-            const DeepCollectionEquality().equals(other._variable, _variable) &&
-            (identical(other.setup, setup) || other.setup == setup) &&
-            const DeepCollectionEquality().equals(other._test, _test) &&
-            (identical(other.teardown, teardown) ||
-                other.teardown == teardown));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hashAll([
-        runtimeType,
-        resourceType,
-        dbId,
-        fhirId,
-        meta,
-        implicitRules,
-        implicitRulesElement,
-        language,
-        languageElement,
-        text,
-        const DeepCollectionEquality().hash(_contained),
-        const DeepCollectionEquality().hash(_extension_),
-        const DeepCollectionEquality().hash(_modifierExtension),
-        url,
-        urlElement,
-        version,
-        name,
-        nameElement,
-        status,
-        statusElement,
-        identifier,
-        experimental,
-        experimentalElement,
-        publisher,
-        publisherElement,
-        const DeepCollectionEquality().hash(_contact),
-        date,
-        dateElement,
-        description,
-        descriptionElement,
-        const DeepCollectionEquality().hash(_useContext),
-        requirements,
-        copyright,
-        copyrightElement,
-        metadata,
-        multiserver,
-        const DeepCollectionEquality().hash(_fixture),
-        const DeepCollectionEquality().hash(_profile),
-        const DeepCollectionEquality().hash(_variable),
-        setup,
-        const DeepCollectionEquality().hash(_test),
-        teardown
-      ]);
-
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptImplCopyWith<_$TestScriptImpl> get copyWith =>
-      __$$TestScriptImplCopyWithImpl<_$TestScriptImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript) final  Dstu2ResourceType resourceType;
+@override@JsonKey(includeFromJson: true, includeToJson: false) final  int? dbId;
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+@override final  FhirMeta? meta;
+@override final  FhirUri? implicitRules;
+@override@JsonKey(name: '_implicitRules') final  Element? implicitRulesElement;
+@override final  FhirCode? language;
+@override@JsonKey(name: '_language') final  Element? languageElement;
+@override final  Narrative? text;
+ final  List<Resource>? _contained;
+@override List<Resource>? get contained {
+  final value = _contained;
+  if (value == null) return null;
+  if (_contained is EqualUnmodifiableListView) return _contained;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScript extends TestScript {
-  const factory _TestScript(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript)
-      final Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) final int? dbId,
-      @JsonKey(name: 'id') final FhirId? fhirId,
-      final FhirMeta? meta,
-      final FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') final Element? implicitRulesElement,
-      final FhirCode? language,
-      @JsonKey(name: '_language') final Element? languageElement,
-      final Narrative? text,
-      final List<Resource>? contained,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required final FhirUri url,
-      @JsonKey(name: '_url') final Element? urlElement,
-      final String? version,
-      required final String name,
-      @JsonKey(name: '_name') final Element? nameElement,
-      @JsonKey(unknownEnumValue: TestScriptStatus.unknown)
-      required final TestScriptStatus status,
-      @JsonKey(name: '_status') final Element? statusElement,
-      final Identifier? identifier,
-      final FhirBoolean? experimental,
-      @JsonKey(name: '_experimental') final Element? experimentalElement,
-      final String? publisher,
-      @JsonKey(name: '_publisher') final Element? publisherElement,
-      final List<TestScriptContact>? contact,
-      final FhirDateTime? date,
-      @JsonKey(name: '_date') final Element? dateElement,
-      final String? description,
-      @JsonKey(name: '_description') final Element? descriptionElement,
-      final List<CodeableConcept>? useContext,
-      final String? requirements,
-      final String? copyright,
-      @JsonKey(name: '_copyright') final Element? copyrightElement,
-      final TestScriptMetadata? metadata,
-      final FhirBoolean? multiserver,
-      final List<TestScriptFixture>? fixture,
-      final List<Reference>? profile,
-      final List<TestScriptVariable>? variable,
-      final TestScriptSetup? setup,
-      final List<TestScriptTest>? test,
-      final TestScriptTeardown? teardown}) = _$TestScriptImpl;
-  const _TestScript._() : super._();
-
-  factory _TestScript.fromJson(Map<String, dynamic> json) =
-      _$TestScriptImpl.fromJson;
-
-  @override
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript)
-  Dstu2ResourceType get resourceType;
-  @override
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  int? get dbId;
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  FhirMeta? get meta;
-  @override
-  FhirUri? get implicitRules;
-  @override
-  @JsonKey(name: '_implicitRules')
-  Element? get implicitRulesElement;
-  @override
-  FhirCode? get language;
-  @override
-  @JsonKey(name: '_language')
-  Element? get languageElement;
-  @override
-  Narrative? get text;
-  @override
-  List<Resource>? get contained;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  FhirUri get url;
-  @override
-  @JsonKey(name: '_url')
-  Element? get urlElement;
-  @override
-  String? get version;
-  @override
-  String get name;
-  @override
-  @JsonKey(name: '_name')
-  Element? get nameElement;
-  @override
-  @JsonKey(unknownEnumValue: TestScriptStatus.unknown)
-  TestScriptStatus get status;
-  @override
-  @JsonKey(name: '_status')
-  Element? get statusElement;
-  @override
-  Identifier? get identifier;
-  @override
-  FhirBoolean? get experimental;
-  @override
-  @JsonKey(name: '_experimental')
-  Element? get experimentalElement;
-  @override
-  String? get publisher;
-  @override
-  @JsonKey(name: '_publisher')
-  Element? get publisherElement;
-  @override
-  List<TestScriptContact>? get contact;
-  @override
-  FhirDateTime? get date;
-  @override
-  @JsonKey(name: '_date')
-  Element? get dateElement;
-  @override
-  String? get description;
-  @override
-  @JsonKey(name: '_description')
-  Element? get descriptionElement;
-  @override
-  List<CodeableConcept>? get useContext;
-  @override
-  String? get requirements;
-  @override
-  String? get copyright;
-  @override
-  @JsonKey(name: '_copyright')
-  Element? get copyrightElement;
-  @override
-  TestScriptMetadata? get metadata;
-  @override
-  FhirBoolean? get multiserver;
-  @override
-  List<TestScriptFixture>? get fixture;
-  @override
-  List<Reference>? get profile;
-  @override
-  List<TestScriptVariable>? get variable;
-  @override
-  TestScriptSetup? get setup;
-  @override
-  List<TestScriptTest>? get test;
-  @override
-  TestScriptTeardown? get teardown;
-
-  /// Create a copy of TestScript
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptImplCopyWith<_$TestScriptImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TestScriptContact _$TestScriptContactFromJson(Map<String, dynamic> json) {
-  return _TestScriptContact.fromJson(json);
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+@override final  FhirUri url;
+@override@JsonKey(name: '_url') final  Element? urlElement;
+@override final  String? version;
+@override final  String name;
+@override@JsonKey(name: '_name') final  Element? nameElement;
+@override@JsonKey(unknownEnumValue: TestScriptStatus.unknown) final  TestScriptStatus status;
+@override@JsonKey(name: '_status') final  Element? statusElement;
+@override final  Identifier? identifier;
+@override final  FhirBoolean? experimental;
+@override@JsonKey(name: '_experimental') final  Element? experimentalElement;
+@override final  String? publisher;
+@override@JsonKey(name: '_publisher') final  Element? publisherElement;
+ final  List<TestScriptContact>? _contact;
+@override List<TestScriptContact>? get contact {
+  final value = _contact;
+  if (value == null) return null;
+  if (_contact is EqualUnmodifiableListView) return _contact;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  FhirDateTime? date;
+@override@JsonKey(name: '_date') final  Element? dateElement;
+@override final  String? description;
+@override@JsonKey(name: '_description') final  Element? descriptionElement;
+ final  List<CodeableConcept>? _useContext;
+@override List<CodeableConcept>? get useContext {
+  final value = _useContext;
+  if (value == null) return null;
+  if (_useContext is EqualUnmodifiableListView) return _useContext;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  String? requirements;
+@override final  String? copyright;
+@override@JsonKey(name: '_copyright') final  Element? copyrightElement;
+@override final  TestScriptMetadata? metadata;
+@override final  FhirBoolean? multiserver;
+ final  List<TestScriptFixture>? _fixture;
+@override List<TestScriptFixture>? get fixture {
+  final value = _fixture;
+  if (value == null) return null;
+  if (_fixture is EqualUnmodifiableListView) return _fixture;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+ final  List<Reference>? _profile;
+@override List<Reference>? get profile {
+  final value = _profile;
+  if (value == null) return null;
+  if (_profile is EqualUnmodifiableListView) return _profile;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+ final  List<TestScriptVariable>? _variable;
+@override List<TestScriptVariable>? get variable {
+  final value = _variable;
+  if (value == null) return null;
+  if (_variable is EqualUnmodifiableListView) return _variable;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  TestScriptSetup? setup;
+ final  List<TestScriptTest>? _test;
+@override List<TestScriptTest>? get test {
+  final value = _test;
+  if (value == null) return null;
+  if (_test is EqualUnmodifiableListView) return _test;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  TestScriptTeardown? teardown;
+
+/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptCopyWith<_TestScript> get copyWith => __$TestScriptCopyWithImpl<_TestScript>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScript&&(identical(other.resourceType, resourceType) || other.resourceType == resourceType)&&(identical(other.dbId, dbId) || other.dbId == dbId)&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&(identical(other.meta, meta) || other.meta == meta)&&(identical(other.implicitRules, implicitRules) || other.implicitRules == implicitRules)&&(identical(other.implicitRulesElement, implicitRulesElement) || other.implicitRulesElement == implicitRulesElement)&&(identical(other.language, language) || other.language == language)&&(identical(other.languageElement, languageElement) || other.languageElement == languageElement)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other._contained, _contained)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.url, url) || other.url == url)&&(identical(other.urlElement, urlElement) || other.urlElement == urlElement)&&(identical(other.version, version) || other.version == version)&&(identical(other.name, name) || other.name == name)&&(identical(other.nameElement, nameElement) || other.nameElement == nameElement)&&(identical(other.status, status) || other.status == status)&&(identical(other.statusElement, statusElement) || other.statusElement == statusElement)&&(identical(other.identifier, identifier) || other.identifier == identifier)&&(identical(other.experimental, experimental) || other.experimental == experimental)&&(identical(other.experimentalElement, experimentalElement) || other.experimentalElement == experimentalElement)&&(identical(other.publisher, publisher) || other.publisher == publisher)&&(identical(other.publisherElement, publisherElement) || other.publisherElement == publisherElement)&&const DeepCollectionEquality().equals(other._contact, _contact)&&(identical(other.date, date) || other.date == date)&&(identical(other.dateElement, dateElement) || other.dateElement == dateElement)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&const DeepCollectionEquality().equals(other._useContext, _useContext)&&(identical(other.requirements, requirements) || other.requirements == requirements)&&(identical(other.copyright, copyright) || other.copyright == copyright)&&(identical(other.copyrightElement, copyrightElement) || other.copyrightElement == copyrightElement)&&(identical(other.metadata, metadata) || other.metadata == metadata)&&(identical(other.multiserver, multiserver) || other.multiserver == multiserver)&&const DeepCollectionEquality().equals(other._fixture, _fixture)&&const DeepCollectionEquality().equals(other._profile, _profile)&&const DeepCollectionEquality().equals(other._variable, _variable)&&(identical(other.setup, setup) || other.setup == setup)&&const DeepCollectionEquality().equals(other._test, _test)&&(identical(other.teardown, teardown) || other.teardown == teardown));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,resourceType,dbId,fhirId,meta,implicitRules,implicitRulesElement,language,languageElement,text,const DeepCollectionEquality().hash(_contained),const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),url,urlElement,version,name,nameElement,status,statusElement,identifier,experimental,experimentalElement,publisher,publisherElement,const DeepCollectionEquality().hash(_contact),date,dateElement,description,descriptionElement,const DeepCollectionEquality().hash(_useContext),requirements,copyright,copyrightElement,metadata,multiserver,const DeepCollectionEquality().hash(_fixture),const DeepCollectionEquality().hash(_profile),const DeepCollectionEquality().hash(_variable),setup,const DeepCollectionEquality().hash(_test),teardown]);
+
+@override
+String toString() {
+  return 'TestScript(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, url: $url, urlElement: $urlElement, version: $version, name: $name, nameElement: $nameElement, status: $status, statusElement: $statusElement, identifier: $identifier, experimental: $experimental, experimentalElement: $experimentalElement, publisher: $publisher, publisherElement: $publisherElement, contact: $contact, date: $date, dateElement: $dateElement, description: $description, descriptionElement: $descriptionElement, useContext: $useContext, requirements: $requirements, copyright: $copyright, copyrightElement: $copyrightElement, metadata: $metadata, multiserver: $multiserver, fixture: $fixture, profile: $profile, variable: $variable, setup: $setup, test: $test, teardown: $teardown)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptCopyWith<$Res> implements $TestScriptCopyWith<$Res> {
+  factory _$TestScriptCopyWith(_TestScript value, $Res Function(_TestScript) _then) = __$TestScriptCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(unknownEnumValue: Dstu2ResourceType.TestScript) Dstu2ResourceType resourceType,@JsonKey(includeFromJson: true, includeToJson: false) int? dbId,@JsonKey(name: 'id') FhirId? fhirId, FhirMeta? meta, FhirUri? implicitRules,@JsonKey(name: '_implicitRules') Element? implicitRulesElement, FhirCode? language,@JsonKey(name: '_language') Element? languageElement, Narrative? text, List<Resource>? contained,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, FhirUri url,@JsonKey(name: '_url') Element? urlElement, String? version, String name,@JsonKey(name: '_name') Element? nameElement,@JsonKey(unknownEnumValue: TestScriptStatus.unknown) TestScriptStatus status,@JsonKey(name: '_status') Element? statusElement, Identifier? identifier, FhirBoolean? experimental,@JsonKey(name: '_experimental') Element? experimentalElement, String? publisher,@JsonKey(name: '_publisher') Element? publisherElement, List<TestScriptContact>? contact, FhirDateTime? date,@JsonKey(name: '_date') Element? dateElement, String? description,@JsonKey(name: '_description') Element? descriptionElement, List<CodeableConcept>? useContext, String? requirements, String? copyright,@JsonKey(name: '_copyright') Element? copyrightElement, TestScriptMetadata? metadata, FhirBoolean? multiserver, List<TestScriptFixture>? fixture, List<Reference>? profile, List<TestScriptVariable>? variable, TestScriptSetup? setup, List<TestScriptTest>? test, TestScriptTeardown? teardown
+});
+
+
+@override $FhirMetaCopyWith<$Res>? get meta;@override $ElementCopyWith<$Res>? get implicitRulesElement;@override $ElementCopyWith<$Res>? get languageElement;@override $NarrativeCopyWith<$Res>? get text;@override $ElementCopyWith<$Res>? get urlElement;@override $ElementCopyWith<$Res>? get nameElement;@override $ElementCopyWith<$Res>? get statusElement;@override $IdentifierCopyWith<$Res>? get identifier;@override $ElementCopyWith<$Res>? get experimentalElement;@override $ElementCopyWith<$Res>? get publisherElement;@override $ElementCopyWith<$Res>? get dateElement;@override $ElementCopyWith<$Res>? get descriptionElement;@override $ElementCopyWith<$Res>? get copyrightElement;@override $TestScriptMetadataCopyWith<$Res>? get metadata;@override $TestScriptSetupCopyWith<$Res>? get setup;@override $TestScriptTeardownCopyWith<$Res>? get teardown;
+
+}
+/// @nodoc
+class __$TestScriptCopyWithImpl<$Res>
+    implements _$TestScriptCopyWith<$Res> {
+  __$TestScriptCopyWithImpl(this._self, this._then);
+
+  final _TestScript _self;
+  final $Res Function(_TestScript) _then;
+
+/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? resourceType = null,Object? dbId = freezed,Object? fhirId = freezed,Object? meta = freezed,Object? implicitRules = freezed,Object? implicitRulesElement = freezed,Object? language = freezed,Object? languageElement = freezed,Object? text = freezed,Object? contained = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? url = null,Object? urlElement = freezed,Object? version = freezed,Object? name = null,Object? nameElement = freezed,Object? status = null,Object? statusElement = freezed,Object? identifier = freezed,Object? experimental = freezed,Object? experimentalElement = freezed,Object? publisher = freezed,Object? publisherElement = freezed,Object? contact = freezed,Object? date = freezed,Object? dateElement = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? useContext = freezed,Object? requirements = freezed,Object? copyright = freezed,Object? copyrightElement = freezed,Object? metadata = freezed,Object? multiserver = freezed,Object? fixture = freezed,Object? profile = freezed,Object? variable = freezed,Object? setup = freezed,Object? test = freezed,Object? teardown = freezed,}) {
+  return _then(_TestScript(
+resourceType: null == resourceType ? _self.resourceType : resourceType // ignore: cast_nullable_to_non_nullable
+as Dstu2ResourceType,dbId: freezed == dbId ? _self.dbId : dbId // ignore: cast_nullable_to_non_nullable
+as int?,fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,meta: freezed == meta ? _self.meta : meta // ignore: cast_nullable_to_non_nullable
+as FhirMeta?,implicitRules: freezed == implicitRules ? _self.implicitRules : implicitRules // ignore: cast_nullable_to_non_nullable
+as FhirUri?,implicitRulesElement: freezed == implicitRulesElement ? _self.implicitRulesElement : implicitRulesElement // ignore: cast_nullable_to_non_nullable
+as Element?,language: freezed == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
+as FhirCode?,languageElement: freezed == languageElement ? _self.languageElement : languageElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as Narrative?,contained: freezed == contained ? _self._contained : contained // ignore: cast_nullable_to_non_nullable
+as List<Resource>?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as FhirUri,urlElement: freezed == urlElement ? _self.urlElement : urlElement // ignore: cast_nullable_to_non_nullable
+as Element?,version: freezed == version ? _self.version : version // ignore: cast_nullable_to_non_nullable
+as String?,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,nameElement: freezed == nameElement ? _self.nameElement : nameElement // ignore: cast_nullable_to_non_nullable
+as Element?,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as TestScriptStatus,statusElement: freezed == statusElement ? _self.statusElement : statusElement // ignore: cast_nullable_to_non_nullable
+as Element?,identifier: freezed == identifier ? _self.identifier : identifier // ignore: cast_nullable_to_non_nullable
+as Identifier?,experimental: freezed == experimental ? _self.experimental : experimental // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,experimentalElement: freezed == experimentalElement ? _self.experimentalElement : experimentalElement // ignore: cast_nullable_to_non_nullable
+as Element?,publisher: freezed == publisher ? _self.publisher : publisher // ignore: cast_nullable_to_non_nullable
+as String?,publisherElement: freezed == publisherElement ? _self.publisherElement : publisherElement // ignore: cast_nullable_to_non_nullable
+as Element?,contact: freezed == contact ? _self._contact : contact // ignore: cast_nullable_to_non_nullable
+as List<TestScriptContact>?,date: freezed == date ? _self.date : date // ignore: cast_nullable_to_non_nullable
+as FhirDateTime?,dateElement: freezed == dateElement ? _self.dateElement : dateElement // ignore: cast_nullable_to_non_nullable
+as Element?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,useContext: freezed == useContext ? _self._useContext : useContext // ignore: cast_nullable_to_non_nullable
+as List<CodeableConcept>?,requirements: freezed == requirements ? _self.requirements : requirements // ignore: cast_nullable_to_non_nullable
+as String?,copyright: freezed == copyright ? _self.copyright : copyright // ignore: cast_nullable_to_non_nullable
+as String?,copyrightElement: freezed == copyrightElement ? _self.copyrightElement : copyrightElement // ignore: cast_nullable_to_non_nullable
+as Element?,metadata: freezed == metadata ? _self.metadata : metadata // ignore: cast_nullable_to_non_nullable
+as TestScriptMetadata?,multiserver: freezed == multiserver ? _self.multiserver : multiserver // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,fixture: freezed == fixture ? _self._fixture : fixture // ignore: cast_nullable_to_non_nullable
+as List<TestScriptFixture>?,profile: freezed == profile ? _self._profile : profile // ignore: cast_nullable_to_non_nullable
+as List<Reference>?,variable: freezed == variable ? _self._variable : variable // ignore: cast_nullable_to_non_nullable
+as List<TestScriptVariable>?,setup: freezed == setup ? _self.setup : setup // ignore: cast_nullable_to_non_nullable
+as TestScriptSetup?,test: freezed == test ? _self._test : test // ignore: cast_nullable_to_non_nullable
+as List<TestScriptTest>?,teardown: freezed == teardown ? _self.teardown : teardown // ignore: cast_nullable_to_non_nullable
+as TestScriptTeardown?,
+  ));
+}
+
+/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirMetaCopyWith<$Res>? get meta {
+    if (_self.meta == null) {
+    return null;
+  }
+
+  return $FhirMetaCopyWith<$Res>(_self.meta!, (value) {
+    return _then(_self.copyWith(meta: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get implicitRulesElement {
+    if (_self.implicitRulesElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.implicitRulesElement!, (value) {
+    return _then(_self.copyWith(implicitRulesElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get languageElement {
+    if (_self.languageElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.languageElement!, (value) {
+    return _then(_self.copyWith(languageElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NarrativeCopyWith<$Res>? get text {
+    if (_self.text == null) {
+    return null;
+  }
+
+  return $NarrativeCopyWith<$Res>(_self.text!, (value) {
+    return _then(_self.copyWith(text: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get urlElement {
+    if (_self.urlElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.urlElement!, (value) {
+    return _then(_self.copyWith(urlElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get nameElement {
+    if (_self.nameElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.nameElement!, (value) {
+    return _then(_self.copyWith(nameElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get statusElement {
+    if (_self.statusElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.statusElement!, (value) {
+    return _then(_self.copyWith(statusElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$IdentifierCopyWith<$Res>? get identifier {
+    if (_self.identifier == null) {
+    return null;
+  }
+
+  return $IdentifierCopyWith<$Res>(_self.identifier!, (value) {
+    return _then(_self.copyWith(identifier: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get experimentalElement {
+    if (_self.experimentalElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.experimentalElement!, (value) {
+    return _then(_self.copyWith(experimentalElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get publisherElement {
+    if (_self.publisherElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.publisherElement!, (value) {
+    return _then(_self.copyWith(publisherElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dateElement {
+    if (_self.dateElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.dateElement!, (value) {
+    return _then(_self.copyWith(dateElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get copyrightElement {
+    if (_self.copyrightElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.copyrightElement!, (value) {
+    return _then(_self.copyWith(copyrightElement: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptMetadataCopyWith<$Res>? get metadata {
+    if (_self.metadata == null) {
+    return null;
+  }
+
+  return $TestScriptMetadataCopyWith<$Res>(_self.metadata!, (value) {
+    return _then(_self.copyWith(metadata: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptSetupCopyWith<$Res>? get setup {
+    if (_self.setup == null) {
+    return null;
+  }
+
+  return $TestScriptSetupCopyWith<$Res>(_self.setup!, (value) {
+    return _then(_self.copyWith(setup: value));
+  });
+}/// Create a copy of TestScript
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptTeardownCopyWith<$Res>? get teardown {
+    if (_self.teardown == null) {
+    return null;
+  }
+
+  return $TestScriptTeardownCopyWith<$Res>(_self.teardown!, (value) {
+    return _then(_self.copyWith(teardown: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$TestScriptContact {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  String? get name => throw _privateConstructorUsedError;
-  List<ContactPoint>? get telecom => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; String? get name; List<ContactPoint>? get telecom;
+/// Create a copy of TestScriptContact
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptContactCopyWith<TestScriptContact> get copyWith => _$TestScriptContactCopyWithImpl<TestScriptContact>(this as TestScriptContact, _$identity);
 
   /// Serializes this TestScriptContact to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScriptContact
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptContactCopyWith<TestScriptContact> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScriptContact&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.name, name) || other.name == name)&&const DeepCollectionEquality().equals(other.telecom, telecom));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),name,const DeepCollectionEquality().hash(telecom));
+
+@override
+String toString() {
+  return 'TestScriptContact(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, telecom: $telecom)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptContactCopyWith<$Res> {
-  factory $TestScriptContactCopyWith(
-          TestScriptContact value, $Res Function(TestScriptContact) then) =
-      _$TestScriptContactCopyWithImpl<$Res, TestScriptContact>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      String? name,
-      List<ContactPoint>? telecom});
-}
+abstract mixin class $TestScriptContactCopyWith<$Res>  {
+  factory $TestScriptContactCopyWith(TestScriptContact value, $Res Function(TestScriptContact) _then) = _$TestScriptContactCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, String? name, List<ContactPoint>? telecom
+});
 
+
+
+
+}
 /// @nodoc
-class _$TestScriptContactCopyWithImpl<$Res, $Val extends TestScriptContact>
+class _$TestScriptContactCopyWithImpl<$Res>
     implements $TestScriptContactCopyWith<$Res> {
-  _$TestScriptContactCopyWithImpl(this._value, this._then);
+  _$TestScriptContactCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScriptContact _self;
+  final $Res Function(TestScriptContact) _then;
 
-  /// Create a copy of TestScriptContact
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? name = freezed,
-    Object? telecom = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      telecom: freezed == telecom
-          ? _value.telecom
-          : telecom // ignore: cast_nullable_to_non_nullable
-              as List<ContactPoint>?,
-    ) as $Val);
-  }
+/// Create a copy of TestScriptContact
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? name = freezed,Object? telecom = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String?,telecom: freezed == telecom ? _self.telecom : telecom // ignore: cast_nullable_to_non_nullable
+as List<ContactPoint>?,
+  ));
 }
 
-/// @nodoc
-abstract class _$$TestScriptContactImplCopyWith<$Res>
-    implements $TestScriptContactCopyWith<$Res> {
-  factory _$$TestScriptContactImplCopyWith(_$TestScriptContactImpl value,
-          $Res Function(_$TestScriptContactImpl) then) =
-      __$$TestScriptContactImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      String? name,
-      List<ContactPoint>? telecom});
 }
 
-/// @nodoc
-class __$$TestScriptContactImplCopyWithImpl<$Res>
-    extends _$TestScriptContactCopyWithImpl<$Res, _$TestScriptContactImpl>
-    implements _$$TestScriptContactImplCopyWith<$Res> {
-  __$$TestScriptContactImplCopyWithImpl(_$TestScriptContactImpl _value,
-      $Res Function(_$TestScriptContactImpl) _then)
-      : super(_value, _then);
 
-  /// Create a copy of TestScriptContact
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? name = freezed,
-    Object? telecom = freezed,
-  }) {
-    return _then(_$TestScriptContactImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      telecom: freezed == telecom
-          ? _value._telecom
-          : telecom // ignore: cast_nullable_to_non_nullable
-              as List<ContactPoint>?,
-    ));
-  }
+/// Adds pattern-matching-related methods to [TestScriptContact].
+extension TestScriptContactPatterns on TestScriptContact {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScriptContact value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScriptContact() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScriptContact value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptContact():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScriptContact value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptContact() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String? name,  List<ContactPoint>? telecom)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScriptContact() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.telecom);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String? name,  List<ContactPoint>? telecom)  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptContact():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.telecom);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String? name,  List<ContactPoint>? telecom)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptContact() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.telecom);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptContactImpl extends _TestScriptContact {
-  const _$TestScriptContactImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      this.name,
-      final List<ContactPoint>? telecom})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _telecom = telecom,
-        super._();
 
-  factory _$TestScriptContactImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TestScriptContactImplFromJson(json);
+class _TestScriptContact extends TestScriptContact {
+  const _TestScriptContact({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, this.name, final  List<ContactPoint>? telecom}): _extension_ = extension_,_modifierExtension = modifierExtension,_telecom = telecom,super._();
+  factory _TestScriptContact.fromJson(Map<String, dynamic> json) => _$TestScriptContactFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final String? name;
-  final List<ContactPoint>? _telecom;
-  @override
-  List<ContactPoint>? get telecom {
-    final value = _telecom;
-    if (value == null) return null;
-    if (_telecom is EqualUnmodifiableListView) return _telecom;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  String toString() {
-    return 'TestScriptContact(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, telecom: $telecom)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptContactImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.name, name) || other.name == name) &&
-            const DeepCollectionEquality().equals(other._telecom, _telecom));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      name,
-      const DeepCollectionEquality().hash(_telecom));
-
-  /// Create a copy of TestScriptContact
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptContactImplCopyWith<_$TestScriptContactImpl> get copyWith =>
-      __$$TestScriptContactImplCopyWithImpl<_$TestScriptContactImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptContactImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScriptContact extends TestScriptContact {
-  const factory _TestScriptContact(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final String? name,
-      final List<ContactPoint>? telecom}) = _$TestScriptContactImpl;
-  const _TestScriptContact._() : super._();
-
-  factory _TestScriptContact.fromJson(Map<String, dynamic> json) =
-      _$TestScriptContactImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  String? get name;
-  @override
-  List<ContactPoint>? get telecom;
-
-  /// Create a copy of TestScriptContact
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptContactImplCopyWith<_$TestScriptContactImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TestScriptMetadata _$TestScriptMetadataFromJson(Map<String, dynamic> json) {
-  return _TestScriptMetadata.fromJson(json);
+@override final  String? name;
+ final  List<ContactPoint>? _telecom;
+@override List<ContactPoint>? get telecom {
+  final value = _telecom;
+  if (value == null) return null;
+  if (_telecom is EqualUnmodifiableListView) return _telecom;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+
+/// Create a copy of TestScriptContact
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptContactCopyWith<_TestScriptContact> get copyWith => __$TestScriptContactCopyWithImpl<_TestScriptContact>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptContactToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScriptContact&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.name, name) || other.name == name)&&const DeepCollectionEquality().equals(other._telecom, _telecom));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),name,const DeepCollectionEquality().hash(_telecom));
+
+@override
+String toString() {
+  return 'TestScriptContact(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, telecom: $telecom)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptContactCopyWith<$Res> implements $TestScriptContactCopyWith<$Res> {
+  factory _$TestScriptContactCopyWith(_TestScriptContact value, $Res Function(_TestScriptContact) _then) = __$TestScriptContactCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, String? name, List<ContactPoint>? telecom
+});
+
+
+
+
+}
+/// @nodoc
+class __$TestScriptContactCopyWithImpl<$Res>
+    implements _$TestScriptContactCopyWith<$Res> {
+  __$TestScriptContactCopyWithImpl(this._self, this._then);
+
+  final _TestScriptContact _self;
+  final $Res Function(_TestScriptContact) _then;
+
+/// Create a copy of TestScriptContact
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? name = freezed,Object? telecom = freezed,}) {
+  return _then(_TestScriptContact(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String?,telecom: freezed == telecom ? _self._telecom : telecom // ignore: cast_nullable_to_non_nullable
+as List<ContactPoint>?,
+  ));
+}
+
+
+}
+
 
 /// @nodoc
 mixin _$TestScriptMetadata {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  List<TestScriptMetadataLink>? get link => throw _privateConstructorUsedError;
-  @JsonKey(required: true)
-  List<TestScriptMetadataCapability> get capability =>
-      throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; List<TestScriptMetadataLink>? get link;@JsonKey(required: true) List<TestScriptMetadataCapability> get capability;
+/// Create a copy of TestScriptMetadata
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptMetadataCopyWith<TestScriptMetadata> get copyWith => _$TestScriptMetadataCopyWithImpl<TestScriptMetadata>(this as TestScriptMetadata, _$identity);
 
   /// Serializes this TestScriptMetadata to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScriptMetadata
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptMetadataCopyWith<TestScriptMetadata> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScriptMetadata&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&const DeepCollectionEquality().equals(other.link, link)&&const DeepCollectionEquality().equals(other.capability, capability));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),const DeepCollectionEquality().hash(link),const DeepCollectionEquality().hash(capability));
+
+@override
+String toString() {
+  return 'TestScriptMetadata(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, link: $link, capability: $capability)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptMetadataCopyWith<$Res> {
-  factory $TestScriptMetadataCopyWith(
-          TestScriptMetadata value, $Res Function(TestScriptMetadata) then) =
-      _$TestScriptMetadataCopyWithImpl<$Res, TestScriptMetadata>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      List<TestScriptMetadataLink>? link,
-      @JsonKey(required: true) List<TestScriptMetadataCapability> capability});
-}
+abstract mixin class $TestScriptMetadataCopyWith<$Res>  {
+  factory $TestScriptMetadataCopyWith(TestScriptMetadata value, $Res Function(TestScriptMetadata) _then) = _$TestScriptMetadataCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, List<TestScriptMetadataLink>? link,@JsonKey(required: true) List<TestScriptMetadataCapability> capability
+});
 
+
+
+
+}
 /// @nodoc
-class _$TestScriptMetadataCopyWithImpl<$Res, $Val extends TestScriptMetadata>
+class _$TestScriptMetadataCopyWithImpl<$Res>
     implements $TestScriptMetadataCopyWith<$Res> {
-  _$TestScriptMetadataCopyWithImpl(this._value, this._then);
+  _$TestScriptMetadataCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScriptMetadata _self;
+  final $Res Function(TestScriptMetadata) _then;
 
-  /// Create a copy of TestScriptMetadata
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? link = freezed,
-    Object? capability = null,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      link: freezed == link
-          ? _value.link
-          : link // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptMetadataLink>?,
-      capability: null == capability
-          ? _value.capability
-          : capability // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptMetadataCapability>,
-    ) as $Val);
-  }
+/// Create a copy of TestScriptMetadata
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? link = freezed,Object? capability = null,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,link: freezed == link ? _self.link : link // ignore: cast_nullable_to_non_nullable
+as List<TestScriptMetadataLink>?,capability: null == capability ? _self.capability : capability // ignore: cast_nullable_to_non_nullable
+as List<TestScriptMetadataCapability>,
+  ));
 }
 
-/// @nodoc
-abstract class _$$TestScriptMetadataImplCopyWith<$Res>
-    implements $TestScriptMetadataCopyWith<$Res> {
-  factory _$$TestScriptMetadataImplCopyWith(_$TestScriptMetadataImpl value,
-          $Res Function(_$TestScriptMetadataImpl) then) =
-      __$$TestScriptMetadataImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      List<TestScriptMetadataLink>? link,
-      @JsonKey(required: true) List<TestScriptMetadataCapability> capability});
 }
 
-/// @nodoc
-class __$$TestScriptMetadataImplCopyWithImpl<$Res>
-    extends _$TestScriptMetadataCopyWithImpl<$Res, _$TestScriptMetadataImpl>
-    implements _$$TestScriptMetadataImplCopyWith<$Res> {
-  __$$TestScriptMetadataImplCopyWithImpl(_$TestScriptMetadataImpl _value,
-      $Res Function(_$TestScriptMetadataImpl) _then)
-      : super(_value, _then);
 
-  /// Create a copy of TestScriptMetadata
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? link = freezed,
-    Object? capability = null,
-  }) {
-    return _then(_$TestScriptMetadataImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      link: freezed == link
-          ? _value._link
-          : link // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptMetadataLink>?,
-      capability: null == capability
-          ? _value._capability
-          : capability // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptMetadataCapability>,
-    ));
-  }
+/// Adds pattern-matching-related methods to [TestScriptMetadata].
+extension TestScriptMetadataPatterns on TestScriptMetadata {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScriptMetadata value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScriptMetadata() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScriptMetadata value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptMetadata():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScriptMetadata value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptMetadata() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<TestScriptMetadataLink>? link, @JsonKey(required: true)  List<TestScriptMetadataCapability> capability)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScriptMetadata() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.link,_that.capability);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<TestScriptMetadataLink>? link, @JsonKey(required: true)  List<TestScriptMetadataCapability> capability)  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptMetadata():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.link,_that.capability);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<TestScriptMetadataLink>? link, @JsonKey(required: true)  List<TestScriptMetadataCapability> capability)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptMetadata() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.link,_that.capability);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptMetadataImpl extends _TestScriptMetadata {
-  const _$TestScriptMetadataImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final List<TestScriptMetadataLink>? link,
-      @JsonKey(required: true)
-      required final List<TestScriptMetadataCapability> capability})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _link = link,
-        _capability = capability,
-        super._();
 
-  factory _$TestScriptMetadataImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TestScriptMetadataImplFromJson(json);
+class _TestScriptMetadata extends TestScriptMetadata {
+  const _TestScriptMetadata({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, final  List<TestScriptMetadataLink>? link, @JsonKey(required: true) required final  List<TestScriptMetadataCapability> capability}): _extension_ = extension_,_modifierExtension = modifierExtension,_link = link,_capability = capability,super._();
+  factory _TestScriptMetadata.fromJson(Map<String, dynamic> json) => _$TestScriptMetadataFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<TestScriptMetadataLink>? _link;
-  @override
-  List<TestScriptMetadataLink>? get link {
-    final value = _link;
-    if (value == null) return null;
-    if (_link is EqualUnmodifiableListView) return _link;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<TestScriptMetadataCapability> _capability;
-  @override
-  @JsonKey(required: true)
-  List<TestScriptMetadataCapability> get capability {
-    if (_capability is EqualUnmodifiableListView) return _capability;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_capability);
-  }
-
-  @override
-  String toString() {
-    return 'TestScriptMetadata(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, link: $link, capability: $capability)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptMetadataImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            const DeepCollectionEquality().equals(other._link, _link) &&
-            const DeepCollectionEquality()
-                .equals(other._capability, _capability));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      const DeepCollectionEquality().hash(_link),
-      const DeepCollectionEquality().hash(_capability));
-
-  /// Create a copy of TestScriptMetadata
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptMetadataImplCopyWith<_$TestScriptMetadataImpl> get copyWith =>
-      __$$TestScriptMetadataImplCopyWithImpl<_$TestScriptMetadataImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptMetadataImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScriptMetadata extends TestScriptMetadata {
-  const factory _TestScriptMetadata(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          final List<FhirExtension>? modifierExtension,
-          final List<TestScriptMetadataLink>? link,
-          @JsonKey(required: true)
-          required final List<TestScriptMetadataCapability> capability}) =
-      _$TestScriptMetadataImpl;
-  const _TestScriptMetadata._() : super._();
-
-  factory _TestScriptMetadata.fromJson(Map<String, dynamic> json) =
-      _$TestScriptMetadataImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  List<TestScriptMetadataLink>? get link;
-  @override
-  @JsonKey(required: true)
-  List<TestScriptMetadataCapability> get capability;
-
-  /// Create a copy of TestScriptMetadata
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptMetadataImplCopyWith<_$TestScriptMetadataImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TestScriptMetadataLink _$TestScriptMetadataLinkFromJson(
-    Map<String, dynamic> json) {
-  return _TestScriptMetadataLink.fromJson(json);
+ final  List<TestScriptMetadataLink>? _link;
+@override List<TestScriptMetadataLink>? get link {
+  final value = _link;
+  if (value == null) return null;
+  if (_link is EqualUnmodifiableListView) return _link;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+ final  List<TestScriptMetadataCapability> _capability;
+@override@JsonKey(required: true) List<TestScriptMetadataCapability> get capability {
+  if (_capability is EqualUnmodifiableListView) return _capability;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_capability);
+}
+
+
+/// Create a copy of TestScriptMetadata
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptMetadataCopyWith<_TestScriptMetadata> get copyWith => __$TestScriptMetadataCopyWithImpl<_TestScriptMetadata>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptMetadataToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScriptMetadata&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&const DeepCollectionEquality().equals(other._link, _link)&&const DeepCollectionEquality().equals(other._capability, _capability));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),const DeepCollectionEquality().hash(_link),const DeepCollectionEquality().hash(_capability));
+
+@override
+String toString() {
+  return 'TestScriptMetadata(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, link: $link, capability: $capability)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptMetadataCopyWith<$Res> implements $TestScriptMetadataCopyWith<$Res> {
+  factory _$TestScriptMetadataCopyWith(_TestScriptMetadata value, $Res Function(_TestScriptMetadata) _then) = __$TestScriptMetadataCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, List<TestScriptMetadataLink>? link,@JsonKey(required: true) List<TestScriptMetadataCapability> capability
+});
+
+
+
+
+}
+/// @nodoc
+class __$TestScriptMetadataCopyWithImpl<$Res>
+    implements _$TestScriptMetadataCopyWith<$Res> {
+  __$TestScriptMetadataCopyWithImpl(this._self, this._then);
+
+  final _TestScriptMetadata _self;
+  final $Res Function(_TestScriptMetadata) _then;
+
+/// Create a copy of TestScriptMetadata
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? link = freezed,Object? capability = null,}) {
+  return _then(_TestScriptMetadata(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,link: freezed == link ? _self._link : link // ignore: cast_nullable_to_non_nullable
+as List<TestScriptMetadataLink>?,capability: null == capability ? _self._capability : capability // ignore: cast_nullable_to_non_nullable
+as List<TestScriptMetadataCapability>,
+  ));
+}
+
+
+}
+
 
 /// @nodoc
 mixin _$TestScriptMetadataLink {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  FhirUri get url => throw _privateConstructorUsedError;
-  @JsonKey(name: '_url')
-  Element? get urlElement => throw _privateConstructorUsedError;
-  String? get description => throw _privateConstructorUsedError;
-  @JsonKey(name: '_description')
-  Element? get descriptionElement => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; FhirUri get url;@JsonKey(name: '_url') Element? get urlElement; String? get description;@JsonKey(name: '_description') Element? get descriptionElement;
+/// Create a copy of TestScriptMetadataLink
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptMetadataLinkCopyWith<TestScriptMetadataLink> get copyWith => _$TestScriptMetadataLinkCopyWithImpl<TestScriptMetadataLink>(this as TestScriptMetadataLink, _$identity);
 
   /// Serializes this TestScriptMetadataLink to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScriptMetadataLink
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptMetadataLinkCopyWith<TestScriptMetadataLink> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScriptMetadataLink&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.url, url) || other.url == url)&&(identical(other.urlElement, urlElement) || other.urlElement == urlElement)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),url,urlElement,description,descriptionElement);
+
+@override
+String toString() {
+  return 'TestScriptMetadataLink(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, url: $url, urlElement: $urlElement, description: $description, descriptionElement: $descriptionElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptMetadataLinkCopyWith<$Res> {
-  factory $TestScriptMetadataLinkCopyWith(TestScriptMetadataLink value,
-          $Res Function(TestScriptMetadataLink) then) =
-      _$TestScriptMetadataLinkCopyWithImpl<$Res, TestScriptMetadataLink>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      FhirUri url,
-      @JsonKey(name: '_url') Element? urlElement,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement});
+abstract mixin class $TestScriptMetadataLinkCopyWith<$Res>  {
+  factory $TestScriptMetadataLinkCopyWith(TestScriptMetadataLink value, $Res Function(TestScriptMetadataLink) _then) = _$TestScriptMetadataLinkCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, FhirUri url,@JsonKey(name: '_url') Element? urlElement, String? description,@JsonKey(name: '_description') Element? descriptionElement
+});
 
-  $ElementCopyWith<$Res>? get urlElement;
-  $ElementCopyWith<$Res>? get descriptionElement;
+
+$ElementCopyWith<$Res>? get urlElement;$ElementCopyWith<$Res>? get descriptionElement;
+
 }
-
 /// @nodoc
-class _$TestScriptMetadataLinkCopyWithImpl<$Res,
-        $Val extends TestScriptMetadataLink>
+class _$TestScriptMetadataLinkCopyWithImpl<$Res>
     implements $TestScriptMetadataLinkCopyWith<$Res> {
-  _$TestScriptMetadataLinkCopyWithImpl(this._value, this._then);
+  _$TestScriptMetadataLinkCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScriptMetadataLink _self;
+  final $Res Function(TestScriptMetadataLink) _then;
 
-  /// Create a copy of TestScriptMetadataLink
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? url = null,
-    Object? urlElement = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      url: null == url
-          ? _value.url
-          : url // ignore: cast_nullable_to_non_nullable
-              as FhirUri,
-      urlElement: freezed == urlElement
-          ? _value.urlElement
-          : urlElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of TestScriptMetadataLink
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? url = null,Object? urlElement = freezed,Object? description = freezed,Object? descriptionElement = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as FhirUri,urlElement: freezed == urlElement ? _self.urlElement : urlElement // ignore: cast_nullable_to_non_nullable
+as Element?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of TestScriptMetadataLink
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get urlElement {
+    if (_self.urlElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptMetadataLink
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get urlElement {
-    if (_value.urlElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.urlElement!, (value) {
-      return _then(_value.copyWith(urlElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.urlElement!, (value) {
+    return _then(_self.copyWith(urlElement: value));
+  });
+}/// Create a copy of TestScriptMetadataLink
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptMetadataLink
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get descriptionElement {
-    if (_value.descriptionElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.descriptionElement!, (value) {
-      return _then(_value.copyWith(descriptionElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$TestScriptMetadataLinkImplCopyWith<$Res>
-    implements $TestScriptMetadataLinkCopyWith<$Res> {
-  factory _$$TestScriptMetadataLinkImplCopyWith(
-          _$TestScriptMetadataLinkImpl value,
-          $Res Function(_$TestScriptMetadataLinkImpl) then) =
-      __$$TestScriptMetadataLinkImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      FhirUri url,
-      @JsonKey(name: '_url') Element? urlElement,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement});
 
-  @override
-  $ElementCopyWith<$Res>? get urlElement;
-  @override
-  $ElementCopyWith<$Res>? get descriptionElement;
+/// Adds pattern-matching-related methods to [TestScriptMetadataLink].
+extension TestScriptMetadataLinkPatterns on TestScriptMetadataLink {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScriptMetadataLink value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScriptMetadataLink() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScriptMetadataLink value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptMetadataLink():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScriptMetadataLink value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptMetadataLink() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirUri url, @JsonKey(name: '_url')  Element? urlElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScriptMetadataLink() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.url,_that.urlElement,_that.description,_that.descriptionElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirUri url, @JsonKey(name: '_url')  Element? urlElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement)  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptMetadataLink():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.url,_that.urlElement,_that.description,_that.descriptionElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirUri url, @JsonKey(name: '_url')  Element? urlElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptMetadataLink() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.url,_that.urlElement,_that.description,_that.descriptionElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$TestScriptMetadataLinkImplCopyWithImpl<$Res>
-    extends _$TestScriptMetadataLinkCopyWithImpl<$Res,
-        _$TestScriptMetadataLinkImpl>
-    implements _$$TestScriptMetadataLinkImplCopyWith<$Res> {
-  __$$TestScriptMetadataLinkImplCopyWithImpl(
-      _$TestScriptMetadataLinkImpl _value,
-      $Res Function(_$TestScriptMetadataLinkImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of TestScriptMetadataLink
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? url = null,
-    Object? urlElement = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-  }) {
-    return _then(_$TestScriptMetadataLinkImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      url: null == url
-          ? _value.url
-          : url // ignore: cast_nullable_to_non_nullable
-              as FhirUri,
-      urlElement: freezed == urlElement
-          ? _value.urlElement
-          : urlElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptMetadataLinkImpl extends _TestScriptMetadataLink {
-  const _$TestScriptMetadataLinkImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required this.url,
-      @JsonKey(name: '_url') this.urlElement,
-      this.description,
-      @JsonKey(name: '_description') this.descriptionElement})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        super._();
 
-  factory _$TestScriptMetadataLinkImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TestScriptMetadataLinkImplFromJson(json);
+class _TestScriptMetadataLink extends TestScriptMetadataLink {
+  const _TestScriptMetadataLink({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, required this.url, @JsonKey(name: '_url') this.urlElement, this.description, @JsonKey(name: '_description') this.descriptionElement}): _extension_ = extension_,_modifierExtension = modifierExtension,super._();
+  factory _TestScriptMetadataLink.fromJson(Map<String, dynamic> json) => _$TestScriptMetadataLinkFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final FhirUri url;
-  @override
-  @JsonKey(name: '_url')
-  final Element? urlElement;
-  @override
-  final String? description;
-  @override
-  @JsonKey(name: '_description')
-  final Element? descriptionElement;
-
-  @override
-  String toString() {
-    return 'TestScriptMetadataLink(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, url: $url, urlElement: $urlElement, description: $description, descriptionElement: $descriptionElement)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptMetadataLinkImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.url, url) || other.url == url) &&
-            (identical(other.urlElement, urlElement) ||
-                other.urlElement == urlElement) &&
-            (identical(other.description, description) ||
-                other.description == description) &&
-            (identical(other.descriptionElement, descriptionElement) ||
-                other.descriptionElement == descriptionElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      url,
-      urlElement,
-      description,
-      descriptionElement);
-
-  /// Create a copy of TestScriptMetadataLink
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptMetadataLinkImplCopyWith<_$TestScriptMetadataLinkImpl>
-      get copyWith => __$$TestScriptMetadataLinkImplCopyWithImpl<
-          _$TestScriptMetadataLinkImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptMetadataLinkImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScriptMetadataLink extends TestScriptMetadataLink {
-  const factory _TestScriptMetadataLink(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          final List<FhirExtension>? modifierExtension,
-          required final FhirUri url,
-          @JsonKey(name: '_url') final Element? urlElement,
-          final String? description,
-          @JsonKey(name: '_description') final Element? descriptionElement}) =
-      _$TestScriptMetadataLinkImpl;
-  const _TestScriptMetadataLink._() : super._();
-
-  factory _TestScriptMetadataLink.fromJson(Map<String, dynamic> json) =
-      _$TestScriptMetadataLinkImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  FhirUri get url;
-  @override
-  @JsonKey(name: '_url')
-  Element? get urlElement;
-  @override
-  String? get description;
-  @override
-  @JsonKey(name: '_description')
-  Element? get descriptionElement;
-
-  /// Create a copy of TestScriptMetadataLink
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptMetadataLinkImplCopyWith<_$TestScriptMetadataLinkImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TestScriptMetadataCapability _$TestScriptMetadataCapabilityFromJson(
-    Map<String, dynamic> json) {
-  return _TestScriptMetadataCapability.fromJson(json);
+@override final  FhirUri url;
+@override@JsonKey(name: '_url') final  Element? urlElement;
+@override final  String? description;
+@override@JsonKey(name: '_description') final  Element? descriptionElement;
+
+/// Create a copy of TestScriptMetadataLink
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptMetadataLinkCopyWith<_TestScriptMetadataLink> get copyWith => __$TestScriptMetadataLinkCopyWithImpl<_TestScriptMetadataLink>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptMetadataLinkToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScriptMetadataLink&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.url, url) || other.url == url)&&(identical(other.urlElement, urlElement) || other.urlElement == urlElement)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),url,urlElement,description,descriptionElement);
+
+@override
+String toString() {
+  return 'TestScriptMetadataLink(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, url: $url, urlElement: $urlElement, description: $description, descriptionElement: $descriptionElement)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptMetadataLinkCopyWith<$Res> implements $TestScriptMetadataLinkCopyWith<$Res> {
+  factory _$TestScriptMetadataLinkCopyWith(_TestScriptMetadataLink value, $Res Function(_TestScriptMetadataLink) _then) = __$TestScriptMetadataLinkCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, FhirUri url,@JsonKey(name: '_url') Element? urlElement, String? description,@JsonKey(name: '_description') Element? descriptionElement
+});
+
+
+@override $ElementCopyWith<$Res>? get urlElement;@override $ElementCopyWith<$Res>? get descriptionElement;
+
+}
+/// @nodoc
+class __$TestScriptMetadataLinkCopyWithImpl<$Res>
+    implements _$TestScriptMetadataLinkCopyWith<$Res> {
+  __$TestScriptMetadataLinkCopyWithImpl(this._self, this._then);
+
+  final _TestScriptMetadataLink _self;
+  final $Res Function(_TestScriptMetadataLink) _then;
+
+/// Create a copy of TestScriptMetadataLink
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? url = null,Object? urlElement = freezed,Object? description = freezed,Object? descriptionElement = freezed,}) {
+  return _then(_TestScriptMetadataLink(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as FhirUri,urlElement: freezed == urlElement ? _self.urlElement : urlElement // ignore: cast_nullable_to_non_nullable
+as Element?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of TestScriptMetadataLink
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get urlElement {
+    if (_self.urlElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.urlElement!, (value) {
+    return _then(_self.copyWith(urlElement: value));
+  });
+}/// Create a copy of TestScriptMetadataLink
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$TestScriptMetadataCapability {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  @JsonKey(name: 'required')
-  FhirBoolean? get required_ => throw _privateConstructorUsedError;
-  @JsonKey(name: '_required')
-  Element? get requiredElement => throw _privateConstructorUsedError;
-  FhirBoolean? get validated => throw _privateConstructorUsedError;
-  @JsonKey(name: '_validated')
-  Element? get validatedElement => throw _privateConstructorUsedError;
-  String? get description => throw _privateConstructorUsedError;
-  @JsonKey(name: '_description')
-  Element? get descriptionElement => throw _privateConstructorUsedError;
-  FhirInteger? get destination => throw _privateConstructorUsedError;
-  @JsonKey(name: '_destination')
-  Element? get destinationElement => throw _privateConstructorUsedError;
-  List<FhirUri>? get link => throw _privateConstructorUsedError;
-  @JsonKey(name: '_link')
-  List<Element?>? get linkElement => throw _privateConstructorUsedError;
-  Reference get conformance => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension;@JsonKey(name: 'required') FhirBoolean? get required_;@JsonKey(name: '_required') Element? get requiredElement; FhirBoolean? get validated;@JsonKey(name: '_validated') Element? get validatedElement; String? get description;@JsonKey(name: '_description') Element? get descriptionElement; FhirInteger? get destination;@JsonKey(name: '_destination') Element? get destinationElement; List<FhirUri>? get link;@JsonKey(name: '_link') List<Element?>? get linkElement; Reference get conformance;
+/// Create a copy of TestScriptMetadataCapability
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptMetadataCapabilityCopyWith<TestScriptMetadataCapability> get copyWith => _$TestScriptMetadataCapabilityCopyWithImpl<TestScriptMetadataCapability>(this as TestScriptMetadataCapability, _$identity);
 
   /// Serializes this TestScriptMetadataCapability to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScriptMetadataCapability
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptMetadataCapabilityCopyWith<TestScriptMetadataCapability>
-      get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScriptMetadataCapability&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.required_, required_) || other.required_ == required_)&&(identical(other.requiredElement, requiredElement) || other.requiredElement == requiredElement)&&(identical(other.validated, validated) || other.validated == validated)&&(identical(other.validatedElement, validatedElement) || other.validatedElement == validatedElement)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&(identical(other.destination, destination) || other.destination == destination)&&(identical(other.destinationElement, destinationElement) || other.destinationElement == destinationElement)&&const DeepCollectionEquality().equals(other.link, link)&&const DeepCollectionEquality().equals(other.linkElement, linkElement)&&(identical(other.conformance, conformance) || other.conformance == conformance));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),required_,requiredElement,validated,validatedElement,description,descriptionElement,destination,destinationElement,const DeepCollectionEquality().hash(link),const DeepCollectionEquality().hash(linkElement),conformance);
+
+@override
+String toString() {
+  return 'TestScriptMetadataCapability(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, required_: $required_, requiredElement: $requiredElement, validated: $validated, validatedElement: $validatedElement, description: $description, descriptionElement: $descriptionElement, destination: $destination, destinationElement: $destinationElement, link: $link, linkElement: $linkElement, conformance: $conformance)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptMetadataCapabilityCopyWith<$Res> {
-  factory $TestScriptMetadataCapabilityCopyWith(
-          TestScriptMetadataCapability value,
-          $Res Function(TestScriptMetadataCapability) then) =
-      _$TestScriptMetadataCapabilityCopyWithImpl<$Res,
-          TestScriptMetadataCapability>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'required') FhirBoolean? required_,
-      @JsonKey(name: '_required') Element? requiredElement,
-      FhirBoolean? validated,
-      @JsonKey(name: '_validated') Element? validatedElement,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      FhirInteger? destination,
-      @JsonKey(name: '_destination') Element? destinationElement,
-      List<FhirUri>? link,
-      @JsonKey(name: '_link') List<Element?>? linkElement,
-      Reference conformance});
+abstract mixin class $TestScriptMetadataCapabilityCopyWith<$Res>  {
+  factory $TestScriptMetadataCapabilityCopyWith(TestScriptMetadataCapability value, $Res Function(TestScriptMetadataCapability) _then) = _$TestScriptMetadataCapabilityCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(name: 'required') FhirBoolean? required_,@JsonKey(name: '_required') Element? requiredElement, FhirBoolean? validated,@JsonKey(name: '_validated') Element? validatedElement, String? description,@JsonKey(name: '_description') Element? descriptionElement, FhirInteger? destination,@JsonKey(name: '_destination') Element? destinationElement, List<FhirUri>? link,@JsonKey(name: '_link') List<Element?>? linkElement, Reference conformance
+});
 
-  $ElementCopyWith<$Res>? get requiredElement;
-  $ElementCopyWith<$Res>? get validatedElement;
-  $ElementCopyWith<$Res>? get descriptionElement;
-  $ElementCopyWith<$Res>? get destinationElement;
-  $ReferenceCopyWith<$Res> get conformance;
+
+$ElementCopyWith<$Res>? get requiredElement;$ElementCopyWith<$Res>? get validatedElement;$ElementCopyWith<$Res>? get descriptionElement;$ElementCopyWith<$Res>? get destinationElement;$ReferenceCopyWith<$Res> get conformance;
+
 }
-
 /// @nodoc
-class _$TestScriptMetadataCapabilityCopyWithImpl<$Res,
-        $Val extends TestScriptMetadataCapability>
+class _$TestScriptMetadataCapabilityCopyWithImpl<$Res>
     implements $TestScriptMetadataCapabilityCopyWith<$Res> {
-  _$TestScriptMetadataCapabilityCopyWithImpl(this._value, this._then);
+  _$TestScriptMetadataCapabilityCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScriptMetadataCapability _self;
+  final $Res Function(TestScriptMetadataCapability) _then;
 
-  /// Create a copy of TestScriptMetadataCapability
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? required_ = freezed,
-    Object? requiredElement = freezed,
-    Object? validated = freezed,
-    Object? validatedElement = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? destination = freezed,
-    Object? destinationElement = freezed,
-    Object? link = freezed,
-    Object? linkElement = freezed,
-    Object? conformance = null,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      required_: freezed == required_
-          ? _value.required_
-          : required_ // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      requiredElement: freezed == requiredElement
-          ? _value.requiredElement
-          : requiredElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      validated: freezed == validated
-          ? _value.validated
-          : validated // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      validatedElement: freezed == validatedElement
-          ? _value.validatedElement
-          : validatedElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      destination: freezed == destination
-          ? _value.destination
-          : destination // ignore: cast_nullable_to_non_nullable
-              as FhirInteger?,
-      destinationElement: freezed == destinationElement
-          ? _value.destinationElement
-          : destinationElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      link: freezed == link
-          ? _value.link
-          : link // ignore: cast_nullable_to_non_nullable
-              as List<FhirUri>?,
-      linkElement: freezed == linkElement
-          ? _value.linkElement
-          : linkElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      conformance: null == conformance
-          ? _value.conformance
-          : conformance // ignore: cast_nullable_to_non_nullable
-              as Reference,
-    ) as $Val);
+/// Create a copy of TestScriptMetadataCapability
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? required_ = freezed,Object? requiredElement = freezed,Object? validated = freezed,Object? validatedElement = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? destination = freezed,Object? destinationElement = freezed,Object? link = freezed,Object? linkElement = freezed,Object? conformance = null,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,required_: freezed == required_ ? _self.required_ : required_ // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,requiredElement: freezed == requiredElement ? _self.requiredElement : requiredElement // ignore: cast_nullable_to_non_nullable
+as Element?,validated: freezed == validated ? _self.validated : validated // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,validatedElement: freezed == validatedElement ? _self.validatedElement : validatedElement // ignore: cast_nullable_to_non_nullable
+as Element?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,destination: freezed == destination ? _self.destination : destination // ignore: cast_nullable_to_non_nullable
+as FhirInteger?,destinationElement: freezed == destinationElement ? _self.destinationElement : destinationElement // ignore: cast_nullable_to_non_nullable
+as Element?,link: freezed == link ? _self.link : link // ignore: cast_nullable_to_non_nullable
+as List<FhirUri>?,linkElement: freezed == linkElement ? _self.linkElement : linkElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,conformance: null == conformance ? _self.conformance : conformance // ignore: cast_nullable_to_non_nullable
+as Reference,
+  ));
+}
+/// Create a copy of TestScriptMetadataCapability
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get requiredElement {
+    if (_self.requiredElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptMetadataCapability
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get requiredElement {
-    if (_value.requiredElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.requiredElement!, (value) {
-      return _then(_value.copyWith(requiredElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.requiredElement!, (value) {
+    return _then(_self.copyWith(requiredElement: value));
+  });
+}/// Create a copy of TestScriptMetadataCapability
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get validatedElement {
+    if (_self.validatedElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptMetadataCapability
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get validatedElement {
-    if (_value.validatedElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.validatedElement!, (value) {
-      return _then(_value.copyWith(validatedElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.validatedElement!, (value) {
+    return _then(_self.copyWith(validatedElement: value));
+  });
+}/// Create a copy of TestScriptMetadataCapability
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptMetadataCapability
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get descriptionElement {
-    if (_value.descriptionElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.descriptionElement!, (value) {
-      return _then(_value.copyWith(descriptionElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}/// Create a copy of TestScriptMetadataCapability
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get destinationElement {
+    if (_self.destinationElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptMetadataCapability
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get destinationElement {
-    if (_value.destinationElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.destinationElement!, (value) {
-      return _then(_value.copyWith(destinationElement: value) as $Val);
-    });
-  }
-
-  /// Create a copy of TestScriptMetadataCapability
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res> get conformance {
-    return $ReferenceCopyWith<$Res>(_value.conformance, (value) {
-      return _then(_value.copyWith(conformance: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.destinationElement!, (value) {
+    return _then(_self.copyWith(destinationElement: value));
+  });
+}/// Create a copy of TestScriptMetadataCapability
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res> get conformance {
+  
+  return $ReferenceCopyWith<$Res>(_self.conformance, (value) {
+    return _then(_self.copyWith(conformance: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$TestScriptMetadataCapabilityImplCopyWith<$Res>
-    implements $TestScriptMetadataCapabilityCopyWith<$Res> {
-  factory _$$TestScriptMetadataCapabilityImplCopyWith(
-          _$TestScriptMetadataCapabilityImpl value,
-          $Res Function(_$TestScriptMetadataCapabilityImpl) then) =
-      __$$TestScriptMetadataCapabilityImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'required') FhirBoolean? required_,
-      @JsonKey(name: '_required') Element? requiredElement,
-      FhirBoolean? validated,
-      @JsonKey(name: '_validated') Element? validatedElement,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      FhirInteger? destination,
-      @JsonKey(name: '_destination') Element? destinationElement,
-      List<FhirUri>? link,
-      @JsonKey(name: '_link') List<Element?>? linkElement,
-      Reference conformance});
 
-  @override
-  $ElementCopyWith<$Res>? get requiredElement;
-  @override
-  $ElementCopyWith<$Res>? get validatedElement;
-  @override
-  $ElementCopyWith<$Res>? get descriptionElement;
-  @override
-  $ElementCopyWith<$Res>? get destinationElement;
-  @override
-  $ReferenceCopyWith<$Res> get conformance;
+/// Adds pattern-matching-related methods to [TestScriptMetadataCapability].
+extension TestScriptMetadataCapabilityPatterns on TestScriptMetadataCapability {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScriptMetadataCapability value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScriptMetadataCapability() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScriptMetadataCapability value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptMetadataCapability():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScriptMetadataCapability value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptMetadataCapability() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'required')  FhirBoolean? required_, @JsonKey(name: '_required')  Element? requiredElement,  FhirBoolean? validated, @JsonKey(name: '_validated')  Element? validatedElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  FhirInteger? destination, @JsonKey(name: '_destination')  Element? destinationElement,  List<FhirUri>? link, @JsonKey(name: '_link')  List<Element?>? linkElement,  Reference conformance)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScriptMetadataCapability() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.required_,_that.requiredElement,_that.validated,_that.validatedElement,_that.description,_that.descriptionElement,_that.destination,_that.destinationElement,_that.link,_that.linkElement,_that.conformance);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'required')  FhirBoolean? required_, @JsonKey(name: '_required')  Element? requiredElement,  FhirBoolean? validated, @JsonKey(name: '_validated')  Element? validatedElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  FhirInteger? destination, @JsonKey(name: '_destination')  Element? destinationElement,  List<FhirUri>? link, @JsonKey(name: '_link')  List<Element?>? linkElement,  Reference conformance)  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptMetadataCapability():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.required_,_that.requiredElement,_that.validated,_that.validatedElement,_that.description,_that.descriptionElement,_that.destination,_that.destinationElement,_that.link,_that.linkElement,_that.conformance);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'required')  FhirBoolean? required_, @JsonKey(name: '_required')  Element? requiredElement,  FhirBoolean? validated, @JsonKey(name: '_validated')  Element? validatedElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  FhirInteger? destination, @JsonKey(name: '_destination')  Element? destinationElement,  List<FhirUri>? link, @JsonKey(name: '_link')  List<Element?>? linkElement,  Reference conformance)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptMetadataCapability() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.required_,_that.requiredElement,_that.validated,_that.validatedElement,_that.description,_that.descriptionElement,_that.destination,_that.destinationElement,_that.link,_that.linkElement,_that.conformance);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$TestScriptMetadataCapabilityImplCopyWithImpl<$Res>
-    extends _$TestScriptMetadataCapabilityCopyWithImpl<$Res,
-        _$TestScriptMetadataCapabilityImpl>
-    implements _$$TestScriptMetadataCapabilityImplCopyWith<$Res> {
-  __$$TestScriptMetadataCapabilityImplCopyWithImpl(
-      _$TestScriptMetadataCapabilityImpl _value,
-      $Res Function(_$TestScriptMetadataCapabilityImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of TestScriptMetadataCapability
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? required_ = freezed,
-    Object? requiredElement = freezed,
-    Object? validated = freezed,
-    Object? validatedElement = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? destination = freezed,
-    Object? destinationElement = freezed,
-    Object? link = freezed,
-    Object? linkElement = freezed,
-    Object? conformance = null,
-  }) {
-    return _then(_$TestScriptMetadataCapabilityImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      required_: freezed == required_
-          ? _value.required_
-          : required_ // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      requiredElement: freezed == requiredElement
-          ? _value.requiredElement
-          : requiredElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      validated: freezed == validated
-          ? _value.validated
-          : validated // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      validatedElement: freezed == validatedElement
-          ? _value.validatedElement
-          : validatedElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      destination: freezed == destination
-          ? _value.destination
-          : destination // ignore: cast_nullable_to_non_nullable
-              as FhirInteger?,
-      destinationElement: freezed == destinationElement
-          ? _value.destinationElement
-          : destinationElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      link: freezed == link
-          ? _value._link
-          : link // ignore: cast_nullable_to_non_nullable
-              as List<FhirUri>?,
-      linkElement: freezed == linkElement
-          ? _value._linkElement
-          : linkElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      conformance: null == conformance
-          ? _value.conformance
-          : conformance // ignore: cast_nullable_to_non_nullable
-              as Reference,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptMetadataCapabilityImpl extends _TestScriptMetadataCapability {
-  const _$TestScriptMetadataCapabilityImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'required') this.required_,
-      @JsonKey(name: '_required') this.requiredElement,
-      this.validated,
-      @JsonKey(name: '_validated') this.validatedElement,
-      this.description,
-      @JsonKey(name: '_description') this.descriptionElement,
-      this.destination,
-      @JsonKey(name: '_destination') this.destinationElement,
-      final List<FhirUri>? link,
-      @JsonKey(name: '_link') final List<Element?>? linkElement,
-      required this.conformance})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _link = link,
-        _linkElement = linkElement,
-        super._();
 
-  factory _$TestScriptMetadataCapabilityImpl.fromJson(
-          Map<String, dynamic> json) =>
-      _$$TestScriptMetadataCapabilityImplFromJson(json);
+class _TestScriptMetadataCapability extends TestScriptMetadataCapability {
+  const _TestScriptMetadataCapability({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, @JsonKey(name: 'required') this.required_, @JsonKey(name: '_required') this.requiredElement, this.validated, @JsonKey(name: '_validated') this.validatedElement, this.description, @JsonKey(name: '_description') this.descriptionElement, this.destination, @JsonKey(name: '_destination') this.destinationElement, final  List<FhirUri>? link, @JsonKey(name: '_link') final  List<Element?>? linkElement, required this.conformance}): _extension_ = extension_,_modifierExtension = modifierExtension,_link = link,_linkElement = linkElement,super._();
+  factory _TestScriptMetadataCapability.fromJson(Map<String, dynamic> json) => _$TestScriptMetadataCapabilityFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  @JsonKey(name: 'required')
-  final FhirBoolean? required_;
-  @override
-  @JsonKey(name: '_required')
-  final Element? requiredElement;
-  @override
-  final FhirBoolean? validated;
-  @override
-  @JsonKey(name: '_validated')
-  final Element? validatedElement;
-  @override
-  final String? description;
-  @override
-  @JsonKey(name: '_description')
-  final Element? descriptionElement;
-  @override
-  final FhirInteger? destination;
-  @override
-  @JsonKey(name: '_destination')
-  final Element? destinationElement;
-  final List<FhirUri>? _link;
-  @override
-  List<FhirUri>? get link {
-    final value = _link;
-    if (value == null) return null;
-    if (_link is EqualUnmodifiableListView) return _link;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<Element?>? _linkElement;
-  @override
-  @JsonKey(name: '_link')
-  List<Element?>? get linkElement {
-    final value = _linkElement;
-    if (value == null) return null;
-    if (_linkElement is EqualUnmodifiableListView) return _linkElement;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Reference conformance;
-
-  @override
-  String toString() {
-    return 'TestScriptMetadataCapability(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, required_: $required_, requiredElement: $requiredElement, validated: $validated, validatedElement: $validatedElement, description: $description, descriptionElement: $descriptionElement, destination: $destination, destinationElement: $destinationElement, link: $link, linkElement: $linkElement, conformance: $conformance)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptMetadataCapabilityImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.required_, required_) ||
-                other.required_ == required_) &&
-            (identical(other.requiredElement, requiredElement) ||
-                other.requiredElement == requiredElement) &&
-            (identical(other.validated, validated) ||
-                other.validated == validated) &&
-            (identical(other.validatedElement, validatedElement) ||
-                other.validatedElement == validatedElement) &&
-            (identical(other.description, description) ||
-                other.description == description) &&
-            (identical(other.descriptionElement, descriptionElement) ||
-                other.descriptionElement == descriptionElement) &&
-            (identical(other.destination, destination) ||
-                other.destination == destination) &&
-            (identical(other.destinationElement, destinationElement) ||
-                other.destinationElement == destinationElement) &&
-            const DeepCollectionEquality().equals(other._link, _link) &&
-            const DeepCollectionEquality()
-                .equals(other._linkElement, _linkElement) &&
-            (identical(other.conformance, conformance) ||
-                other.conformance == conformance));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      required_,
-      requiredElement,
-      validated,
-      validatedElement,
-      description,
-      descriptionElement,
-      destination,
-      destinationElement,
-      const DeepCollectionEquality().hash(_link),
-      const DeepCollectionEquality().hash(_linkElement),
-      conformance);
-
-  /// Create a copy of TestScriptMetadataCapability
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptMetadataCapabilityImplCopyWith<
-          _$TestScriptMetadataCapabilityImpl>
-      get copyWith => __$$TestScriptMetadataCapabilityImplCopyWithImpl<
-          _$TestScriptMetadataCapabilityImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptMetadataCapabilityImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScriptMetadataCapability
-    extends TestScriptMetadataCapability {
-  const factory _TestScriptMetadataCapability(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          final List<FhirExtension>? modifierExtension,
-          @JsonKey(name: 'required') final FhirBoolean? required_,
-          @JsonKey(name: '_required') final Element? requiredElement,
-          final FhirBoolean? validated,
-          @JsonKey(name: '_validated') final Element? validatedElement,
-          final String? description,
-          @JsonKey(name: '_description') final Element? descriptionElement,
-          final FhirInteger? destination,
-          @JsonKey(name: '_destination') final Element? destinationElement,
-          final List<FhirUri>? link,
-          @JsonKey(name: '_link') final List<Element?>? linkElement,
-          required final Reference conformance}) =
-      _$TestScriptMetadataCapabilityImpl;
-  const _TestScriptMetadataCapability._() : super._();
-
-  factory _TestScriptMetadataCapability.fromJson(Map<String, dynamic> json) =
-      _$TestScriptMetadataCapabilityImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  @JsonKey(name: 'required')
-  FhirBoolean? get required_;
-  @override
-  @JsonKey(name: '_required')
-  Element? get requiredElement;
-  @override
-  FhirBoolean? get validated;
-  @override
-  @JsonKey(name: '_validated')
-  Element? get validatedElement;
-  @override
-  String? get description;
-  @override
-  @JsonKey(name: '_description')
-  Element? get descriptionElement;
-  @override
-  FhirInteger? get destination;
-  @override
-  @JsonKey(name: '_destination')
-  Element? get destinationElement;
-  @override
-  List<FhirUri>? get link;
-  @override
-  @JsonKey(name: '_link')
-  List<Element?>? get linkElement;
-  @override
-  Reference get conformance;
-
-  /// Create a copy of TestScriptMetadataCapability
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptMetadataCapabilityImplCopyWith<
-          _$TestScriptMetadataCapabilityImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TestScriptFixture _$TestScriptFixtureFromJson(Map<String, dynamic> json) {
-  return _TestScriptFixture.fromJson(json);
+@override@JsonKey(name: 'required') final  FhirBoolean? required_;
+@override@JsonKey(name: '_required') final  Element? requiredElement;
+@override final  FhirBoolean? validated;
+@override@JsonKey(name: '_validated') final  Element? validatedElement;
+@override final  String? description;
+@override@JsonKey(name: '_description') final  Element? descriptionElement;
+@override final  FhirInteger? destination;
+@override@JsonKey(name: '_destination') final  Element? destinationElement;
+ final  List<FhirUri>? _link;
+@override List<FhirUri>? get link {
+  final value = _link;
+  if (value == null) return null;
+  if (_link is EqualUnmodifiableListView) return _link;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+ final  List<Element?>? _linkElement;
+@override@JsonKey(name: '_link') List<Element?>? get linkElement {
+  final value = _linkElement;
+  if (value == null) return null;
+  if (_linkElement is EqualUnmodifiableListView) return _linkElement;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  Reference conformance;
+
+/// Create a copy of TestScriptMetadataCapability
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptMetadataCapabilityCopyWith<_TestScriptMetadataCapability> get copyWith => __$TestScriptMetadataCapabilityCopyWithImpl<_TestScriptMetadataCapability>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptMetadataCapabilityToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScriptMetadataCapability&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.required_, required_) || other.required_ == required_)&&(identical(other.requiredElement, requiredElement) || other.requiredElement == requiredElement)&&(identical(other.validated, validated) || other.validated == validated)&&(identical(other.validatedElement, validatedElement) || other.validatedElement == validatedElement)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&(identical(other.destination, destination) || other.destination == destination)&&(identical(other.destinationElement, destinationElement) || other.destinationElement == destinationElement)&&const DeepCollectionEquality().equals(other._link, _link)&&const DeepCollectionEquality().equals(other._linkElement, _linkElement)&&(identical(other.conformance, conformance) || other.conformance == conformance));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),required_,requiredElement,validated,validatedElement,description,descriptionElement,destination,destinationElement,const DeepCollectionEquality().hash(_link),const DeepCollectionEquality().hash(_linkElement),conformance);
+
+@override
+String toString() {
+  return 'TestScriptMetadataCapability(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, required_: $required_, requiredElement: $requiredElement, validated: $validated, validatedElement: $validatedElement, description: $description, descriptionElement: $descriptionElement, destination: $destination, destinationElement: $destinationElement, link: $link, linkElement: $linkElement, conformance: $conformance)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptMetadataCapabilityCopyWith<$Res> implements $TestScriptMetadataCapabilityCopyWith<$Res> {
+  factory _$TestScriptMetadataCapabilityCopyWith(_TestScriptMetadataCapability value, $Res Function(_TestScriptMetadataCapability) _then) = __$TestScriptMetadataCapabilityCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(name: 'required') FhirBoolean? required_,@JsonKey(name: '_required') Element? requiredElement, FhirBoolean? validated,@JsonKey(name: '_validated') Element? validatedElement, String? description,@JsonKey(name: '_description') Element? descriptionElement, FhirInteger? destination,@JsonKey(name: '_destination') Element? destinationElement, List<FhirUri>? link,@JsonKey(name: '_link') List<Element?>? linkElement, Reference conformance
+});
+
+
+@override $ElementCopyWith<$Res>? get requiredElement;@override $ElementCopyWith<$Res>? get validatedElement;@override $ElementCopyWith<$Res>? get descriptionElement;@override $ElementCopyWith<$Res>? get destinationElement;@override $ReferenceCopyWith<$Res> get conformance;
+
+}
+/// @nodoc
+class __$TestScriptMetadataCapabilityCopyWithImpl<$Res>
+    implements _$TestScriptMetadataCapabilityCopyWith<$Res> {
+  __$TestScriptMetadataCapabilityCopyWithImpl(this._self, this._then);
+
+  final _TestScriptMetadataCapability _self;
+  final $Res Function(_TestScriptMetadataCapability) _then;
+
+/// Create a copy of TestScriptMetadataCapability
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? required_ = freezed,Object? requiredElement = freezed,Object? validated = freezed,Object? validatedElement = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? destination = freezed,Object? destinationElement = freezed,Object? link = freezed,Object? linkElement = freezed,Object? conformance = null,}) {
+  return _then(_TestScriptMetadataCapability(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,required_: freezed == required_ ? _self.required_ : required_ // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,requiredElement: freezed == requiredElement ? _self.requiredElement : requiredElement // ignore: cast_nullable_to_non_nullable
+as Element?,validated: freezed == validated ? _self.validated : validated // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,validatedElement: freezed == validatedElement ? _self.validatedElement : validatedElement // ignore: cast_nullable_to_non_nullable
+as Element?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,destination: freezed == destination ? _self.destination : destination // ignore: cast_nullable_to_non_nullable
+as FhirInteger?,destinationElement: freezed == destinationElement ? _self.destinationElement : destinationElement // ignore: cast_nullable_to_non_nullable
+as Element?,link: freezed == link ? _self._link : link // ignore: cast_nullable_to_non_nullable
+as List<FhirUri>?,linkElement: freezed == linkElement ? _self._linkElement : linkElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,conformance: null == conformance ? _self.conformance : conformance // ignore: cast_nullable_to_non_nullable
+as Reference,
+  ));
+}
+
+/// Create a copy of TestScriptMetadataCapability
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get requiredElement {
+    if (_self.requiredElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.requiredElement!, (value) {
+    return _then(_self.copyWith(requiredElement: value));
+  });
+}/// Create a copy of TestScriptMetadataCapability
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get validatedElement {
+    if (_self.validatedElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.validatedElement!, (value) {
+    return _then(_self.copyWith(validatedElement: value));
+  });
+}/// Create a copy of TestScriptMetadataCapability
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}/// Create a copy of TestScriptMetadataCapability
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get destinationElement {
+    if (_self.destinationElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.destinationElement!, (value) {
+    return _then(_self.copyWith(destinationElement: value));
+  });
+}/// Create a copy of TestScriptMetadataCapability
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res> get conformance {
+  
+  return $ReferenceCopyWith<$Res>(_self.conformance, (value) {
+    return _then(_self.copyWith(conformance: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$TestScriptFixture {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  FhirBoolean? get autocreate => throw _privateConstructorUsedError;
-  @JsonKey(name: '_autocreate')
-  Element? get autocreateElement => throw _privateConstructorUsedError;
-  FhirBoolean? get autodelete => throw _privateConstructorUsedError;
-  @JsonKey(name: '_autodelete')
-  Element? get autodeleteElement => throw _privateConstructorUsedError;
-  Reference? get resource => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; FhirBoolean? get autocreate;@JsonKey(name: '_autocreate') Element? get autocreateElement; FhirBoolean? get autodelete;@JsonKey(name: '_autodelete') Element? get autodeleteElement; Reference? get resource;
+/// Create a copy of TestScriptFixture
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptFixtureCopyWith<TestScriptFixture> get copyWith => _$TestScriptFixtureCopyWithImpl<TestScriptFixture>(this as TestScriptFixture, _$identity);
 
   /// Serializes this TestScriptFixture to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScriptFixture
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptFixtureCopyWith<TestScriptFixture> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScriptFixture&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.autocreate, autocreate) || other.autocreate == autocreate)&&(identical(other.autocreateElement, autocreateElement) || other.autocreateElement == autocreateElement)&&(identical(other.autodelete, autodelete) || other.autodelete == autodelete)&&(identical(other.autodeleteElement, autodeleteElement) || other.autodeleteElement == autodeleteElement)&&(identical(other.resource, resource) || other.resource == resource));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),autocreate,autocreateElement,autodelete,autodeleteElement,resource);
+
+@override
+String toString() {
+  return 'TestScriptFixture(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, autocreate: $autocreate, autocreateElement: $autocreateElement, autodelete: $autodelete, autodeleteElement: $autodeleteElement, resource: $resource)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptFixtureCopyWith<$Res> {
-  factory $TestScriptFixtureCopyWith(
-          TestScriptFixture value, $Res Function(TestScriptFixture) then) =
-      _$TestScriptFixtureCopyWithImpl<$Res, TestScriptFixture>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      FhirBoolean? autocreate,
-      @JsonKey(name: '_autocreate') Element? autocreateElement,
-      FhirBoolean? autodelete,
-      @JsonKey(name: '_autodelete') Element? autodeleteElement,
-      Reference? resource});
+abstract mixin class $TestScriptFixtureCopyWith<$Res>  {
+  factory $TestScriptFixtureCopyWith(TestScriptFixture value, $Res Function(TestScriptFixture) _then) = _$TestScriptFixtureCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, FhirBoolean? autocreate,@JsonKey(name: '_autocreate') Element? autocreateElement, FhirBoolean? autodelete,@JsonKey(name: '_autodelete') Element? autodeleteElement, Reference? resource
+});
 
-  $ElementCopyWith<$Res>? get autocreateElement;
-  $ElementCopyWith<$Res>? get autodeleteElement;
-  $ReferenceCopyWith<$Res>? get resource;
+
+$ElementCopyWith<$Res>? get autocreateElement;$ElementCopyWith<$Res>? get autodeleteElement;$ReferenceCopyWith<$Res>? get resource;
+
 }
-
 /// @nodoc
-class _$TestScriptFixtureCopyWithImpl<$Res, $Val extends TestScriptFixture>
+class _$TestScriptFixtureCopyWithImpl<$Res>
     implements $TestScriptFixtureCopyWith<$Res> {
-  _$TestScriptFixtureCopyWithImpl(this._value, this._then);
+  _$TestScriptFixtureCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScriptFixture _self;
+  final $Res Function(TestScriptFixture) _then;
 
-  /// Create a copy of TestScriptFixture
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? autocreate = freezed,
-    Object? autocreateElement = freezed,
-    Object? autodelete = freezed,
-    Object? autodeleteElement = freezed,
-    Object? resource = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      autocreate: freezed == autocreate
-          ? _value.autocreate
-          : autocreate // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      autocreateElement: freezed == autocreateElement
-          ? _value.autocreateElement
-          : autocreateElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      autodelete: freezed == autodelete
-          ? _value.autodelete
-          : autodelete // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      autodeleteElement: freezed == autodeleteElement
-          ? _value.autodeleteElement
-          : autodeleteElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      resource: freezed == resource
-          ? _value.resource
-          : resource // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-    ) as $Val);
+/// Create a copy of TestScriptFixture
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? autocreate = freezed,Object? autocreateElement = freezed,Object? autodelete = freezed,Object? autodeleteElement = freezed,Object? resource = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,autocreate: freezed == autocreate ? _self.autocreate : autocreate // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,autocreateElement: freezed == autocreateElement ? _self.autocreateElement : autocreateElement // ignore: cast_nullable_to_non_nullable
+as Element?,autodelete: freezed == autodelete ? _self.autodelete : autodelete // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,autodeleteElement: freezed == autodeleteElement ? _self.autodeleteElement : autodeleteElement // ignore: cast_nullable_to_non_nullable
+as Element?,resource: freezed == resource ? _self.resource : resource // ignore: cast_nullable_to_non_nullable
+as Reference?,
+  ));
+}
+/// Create a copy of TestScriptFixture
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get autocreateElement {
+    if (_self.autocreateElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptFixture
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get autocreateElement {
-    if (_value.autocreateElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.autocreateElement!, (value) {
-      return _then(_value.copyWith(autocreateElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.autocreateElement!, (value) {
+    return _then(_self.copyWith(autocreateElement: value));
+  });
+}/// Create a copy of TestScriptFixture
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get autodeleteElement {
+    if (_self.autodeleteElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptFixture
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get autodeleteElement {
-    if (_value.autodeleteElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.autodeleteElement!, (value) {
-      return _then(_value.copyWith(autodeleteElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.autodeleteElement!, (value) {
+    return _then(_self.copyWith(autodeleteElement: value));
+  });
+}/// Create a copy of TestScriptFixture
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get resource {
+    if (_self.resource == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptFixture
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get resource {
-    if (_value.resource == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.resource!, (value) {
-      return _then(_value.copyWith(resource: value) as $Val);
-    });
-  }
+  return $ReferenceCopyWith<$Res>(_self.resource!, (value) {
+    return _then(_self.copyWith(resource: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$TestScriptFixtureImplCopyWith<$Res>
-    implements $TestScriptFixtureCopyWith<$Res> {
-  factory _$$TestScriptFixtureImplCopyWith(_$TestScriptFixtureImpl value,
-          $Res Function(_$TestScriptFixtureImpl) then) =
-      __$$TestScriptFixtureImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      FhirBoolean? autocreate,
-      @JsonKey(name: '_autocreate') Element? autocreateElement,
-      FhirBoolean? autodelete,
-      @JsonKey(name: '_autodelete') Element? autodeleteElement,
-      Reference? resource});
 
-  @override
-  $ElementCopyWith<$Res>? get autocreateElement;
-  @override
-  $ElementCopyWith<$Res>? get autodeleteElement;
-  @override
-  $ReferenceCopyWith<$Res>? get resource;
+/// Adds pattern-matching-related methods to [TestScriptFixture].
+extension TestScriptFixturePatterns on TestScriptFixture {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScriptFixture value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScriptFixture() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScriptFixture value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptFixture():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScriptFixture value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptFixture() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirBoolean? autocreate, @JsonKey(name: '_autocreate')  Element? autocreateElement,  FhirBoolean? autodelete, @JsonKey(name: '_autodelete')  Element? autodeleteElement,  Reference? resource)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScriptFixture() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.autocreate,_that.autocreateElement,_that.autodelete,_that.autodeleteElement,_that.resource);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirBoolean? autocreate, @JsonKey(name: '_autocreate')  Element? autocreateElement,  FhirBoolean? autodelete, @JsonKey(name: '_autodelete')  Element? autodeleteElement,  Reference? resource)  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptFixture():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.autocreate,_that.autocreateElement,_that.autodelete,_that.autodeleteElement,_that.resource);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  FhirBoolean? autocreate, @JsonKey(name: '_autocreate')  Element? autocreateElement,  FhirBoolean? autodelete, @JsonKey(name: '_autodelete')  Element? autodeleteElement,  Reference? resource)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptFixture() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.autocreate,_that.autocreateElement,_that.autodelete,_that.autodeleteElement,_that.resource);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$TestScriptFixtureImplCopyWithImpl<$Res>
-    extends _$TestScriptFixtureCopyWithImpl<$Res, _$TestScriptFixtureImpl>
-    implements _$$TestScriptFixtureImplCopyWith<$Res> {
-  __$$TestScriptFixtureImplCopyWithImpl(_$TestScriptFixtureImpl _value,
-      $Res Function(_$TestScriptFixtureImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of TestScriptFixture
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? autocreate = freezed,
-    Object? autocreateElement = freezed,
-    Object? autodelete = freezed,
-    Object? autodeleteElement = freezed,
-    Object? resource = freezed,
-  }) {
-    return _then(_$TestScriptFixtureImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      autocreate: freezed == autocreate
-          ? _value.autocreate
-          : autocreate // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      autocreateElement: freezed == autocreateElement
-          ? _value.autocreateElement
-          : autocreateElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      autodelete: freezed == autodelete
-          ? _value.autodelete
-          : autodelete // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      autodeleteElement: freezed == autodeleteElement
-          ? _value.autodeleteElement
-          : autodeleteElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      resource: freezed == resource
-          ? _value.resource
-          : resource // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptFixtureImpl extends _TestScriptFixture {
-  const _$TestScriptFixtureImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      this.autocreate,
-      @JsonKey(name: '_autocreate') this.autocreateElement,
-      this.autodelete,
-      @JsonKey(name: '_autodelete') this.autodeleteElement,
-      this.resource})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        super._();
 
-  factory _$TestScriptFixtureImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TestScriptFixtureImplFromJson(json);
+class _TestScriptFixture extends TestScriptFixture {
+  const _TestScriptFixture({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, this.autocreate, @JsonKey(name: '_autocreate') this.autocreateElement, this.autodelete, @JsonKey(name: '_autodelete') this.autodeleteElement, this.resource}): _extension_ = extension_,_modifierExtension = modifierExtension,super._();
+  factory _TestScriptFixture.fromJson(Map<String, dynamic> json) => _$TestScriptFixtureFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final FhirBoolean? autocreate;
-  @override
-  @JsonKey(name: '_autocreate')
-  final Element? autocreateElement;
-  @override
-  final FhirBoolean? autodelete;
-  @override
-  @JsonKey(name: '_autodelete')
-  final Element? autodeleteElement;
-  @override
-  final Reference? resource;
-
-  @override
-  String toString() {
-    return 'TestScriptFixture(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, autocreate: $autocreate, autocreateElement: $autocreateElement, autodelete: $autodelete, autodeleteElement: $autodeleteElement, resource: $resource)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptFixtureImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.autocreate, autocreate) ||
-                other.autocreate == autocreate) &&
-            (identical(other.autocreateElement, autocreateElement) ||
-                other.autocreateElement == autocreateElement) &&
-            (identical(other.autodelete, autodelete) ||
-                other.autodelete == autodelete) &&
-            (identical(other.autodeleteElement, autodeleteElement) ||
-                other.autodeleteElement == autodeleteElement) &&
-            (identical(other.resource, resource) ||
-                other.resource == resource));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      autocreate,
-      autocreateElement,
-      autodelete,
-      autodeleteElement,
-      resource);
-
-  /// Create a copy of TestScriptFixture
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptFixtureImplCopyWith<_$TestScriptFixtureImpl> get copyWith =>
-      __$$TestScriptFixtureImplCopyWithImpl<_$TestScriptFixtureImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptFixtureImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScriptFixture extends TestScriptFixture {
-  const factory _TestScriptFixture(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final FhirBoolean? autocreate,
-      @JsonKey(name: '_autocreate') final Element? autocreateElement,
-      final FhirBoolean? autodelete,
-      @JsonKey(name: '_autodelete') final Element? autodeleteElement,
-      final Reference? resource}) = _$TestScriptFixtureImpl;
-  const _TestScriptFixture._() : super._();
-
-  factory _TestScriptFixture.fromJson(Map<String, dynamic> json) =
-      _$TestScriptFixtureImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  FhirBoolean? get autocreate;
-  @override
-  @JsonKey(name: '_autocreate')
-  Element? get autocreateElement;
-  @override
-  FhirBoolean? get autodelete;
-  @override
-  @JsonKey(name: '_autodelete')
-  Element? get autodeleteElement;
-  @override
-  Reference? get resource;
-
-  /// Create a copy of TestScriptFixture
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptFixtureImplCopyWith<_$TestScriptFixtureImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TestScriptVariable _$TestScriptVariableFromJson(Map<String, dynamic> json) {
-  return _TestScriptVariable.fromJson(json);
+@override final  FhirBoolean? autocreate;
+@override@JsonKey(name: '_autocreate') final  Element? autocreateElement;
+@override final  FhirBoolean? autodelete;
+@override@JsonKey(name: '_autodelete') final  Element? autodeleteElement;
+@override final  Reference? resource;
+
+/// Create a copy of TestScriptFixture
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptFixtureCopyWith<_TestScriptFixture> get copyWith => __$TestScriptFixtureCopyWithImpl<_TestScriptFixture>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptFixtureToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScriptFixture&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.autocreate, autocreate) || other.autocreate == autocreate)&&(identical(other.autocreateElement, autocreateElement) || other.autocreateElement == autocreateElement)&&(identical(other.autodelete, autodelete) || other.autodelete == autodelete)&&(identical(other.autodeleteElement, autodeleteElement) || other.autodeleteElement == autodeleteElement)&&(identical(other.resource, resource) || other.resource == resource));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),autocreate,autocreateElement,autodelete,autodeleteElement,resource);
+
+@override
+String toString() {
+  return 'TestScriptFixture(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, autocreate: $autocreate, autocreateElement: $autocreateElement, autodelete: $autodelete, autodeleteElement: $autodeleteElement, resource: $resource)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptFixtureCopyWith<$Res> implements $TestScriptFixtureCopyWith<$Res> {
+  factory _$TestScriptFixtureCopyWith(_TestScriptFixture value, $Res Function(_TestScriptFixture) _then) = __$TestScriptFixtureCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, FhirBoolean? autocreate,@JsonKey(name: '_autocreate') Element? autocreateElement, FhirBoolean? autodelete,@JsonKey(name: '_autodelete') Element? autodeleteElement, Reference? resource
+});
+
+
+@override $ElementCopyWith<$Res>? get autocreateElement;@override $ElementCopyWith<$Res>? get autodeleteElement;@override $ReferenceCopyWith<$Res>? get resource;
+
+}
+/// @nodoc
+class __$TestScriptFixtureCopyWithImpl<$Res>
+    implements _$TestScriptFixtureCopyWith<$Res> {
+  __$TestScriptFixtureCopyWithImpl(this._self, this._then);
+
+  final _TestScriptFixture _self;
+  final $Res Function(_TestScriptFixture) _then;
+
+/// Create a copy of TestScriptFixture
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? autocreate = freezed,Object? autocreateElement = freezed,Object? autodelete = freezed,Object? autodeleteElement = freezed,Object? resource = freezed,}) {
+  return _then(_TestScriptFixture(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,autocreate: freezed == autocreate ? _self.autocreate : autocreate // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,autocreateElement: freezed == autocreateElement ? _self.autocreateElement : autocreateElement // ignore: cast_nullable_to_non_nullable
+as Element?,autodelete: freezed == autodelete ? _self.autodelete : autodelete // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,autodeleteElement: freezed == autodeleteElement ? _self.autodeleteElement : autodeleteElement // ignore: cast_nullable_to_non_nullable
+as Element?,resource: freezed == resource ? _self.resource : resource // ignore: cast_nullable_to_non_nullable
+as Reference?,
+  ));
+}
+
+/// Create a copy of TestScriptFixture
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get autocreateElement {
+    if (_self.autocreateElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.autocreateElement!, (value) {
+    return _then(_self.copyWith(autocreateElement: value));
+  });
+}/// Create a copy of TestScriptFixture
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get autodeleteElement {
+    if (_self.autodeleteElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.autodeleteElement!, (value) {
+    return _then(_self.copyWith(autodeleteElement: value));
+  });
+}/// Create a copy of TestScriptFixture
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get resource {
+    if (_self.resource == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.resource!, (value) {
+    return _then(_self.copyWith(resource: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$TestScriptVariable {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  String get name => throw _privateConstructorUsedError;
-  @JsonKey(name: '_name')
-  Element? get nameElement => throw _privateConstructorUsedError;
-  String? get headerField => throw _privateConstructorUsedError;
-  @JsonKey(name: '_headerField')
-  Element? get headerFieldElement => throw _privateConstructorUsedError;
-  String? get path => throw _privateConstructorUsedError;
-  @JsonKey(name: '_path')
-  Element? get pathElement => throw _privateConstructorUsedError;
-  FhirId? get sourceId => throw _privateConstructorUsedError;
-  @JsonKey(name: '_sourceId')
-  Element? get sourceIdElement => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; String get name;@JsonKey(name: '_name') Element? get nameElement; String? get headerField;@JsonKey(name: '_headerField') Element? get headerFieldElement; String? get path;@JsonKey(name: '_path') Element? get pathElement; FhirId? get sourceId;@JsonKey(name: '_sourceId') Element? get sourceIdElement;
+/// Create a copy of TestScriptVariable
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptVariableCopyWith<TestScriptVariable> get copyWith => _$TestScriptVariableCopyWithImpl<TestScriptVariable>(this as TestScriptVariable, _$identity);
 
   /// Serializes this TestScriptVariable to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScriptVariable
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptVariableCopyWith<TestScriptVariable> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScriptVariable&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.name, name) || other.name == name)&&(identical(other.nameElement, nameElement) || other.nameElement == nameElement)&&(identical(other.headerField, headerField) || other.headerField == headerField)&&(identical(other.headerFieldElement, headerFieldElement) || other.headerFieldElement == headerFieldElement)&&(identical(other.path, path) || other.path == path)&&(identical(other.pathElement, pathElement) || other.pathElement == pathElement)&&(identical(other.sourceId, sourceId) || other.sourceId == sourceId)&&(identical(other.sourceIdElement, sourceIdElement) || other.sourceIdElement == sourceIdElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),name,nameElement,headerField,headerFieldElement,path,pathElement,sourceId,sourceIdElement);
+
+@override
+String toString() {
+  return 'TestScriptVariable(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, nameElement: $nameElement, headerField: $headerField, headerFieldElement: $headerFieldElement, path: $path, pathElement: $pathElement, sourceId: $sourceId, sourceIdElement: $sourceIdElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptVariableCopyWith<$Res> {
-  factory $TestScriptVariableCopyWith(
-          TestScriptVariable value, $Res Function(TestScriptVariable) then) =
-      _$TestScriptVariableCopyWithImpl<$Res, TestScriptVariable>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      String name,
-      @JsonKey(name: '_name') Element? nameElement,
-      String? headerField,
-      @JsonKey(name: '_headerField') Element? headerFieldElement,
-      String? path,
-      @JsonKey(name: '_path') Element? pathElement,
-      FhirId? sourceId,
-      @JsonKey(name: '_sourceId') Element? sourceIdElement});
+abstract mixin class $TestScriptVariableCopyWith<$Res>  {
+  factory $TestScriptVariableCopyWith(TestScriptVariable value, $Res Function(TestScriptVariable) _then) = _$TestScriptVariableCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, String name,@JsonKey(name: '_name') Element? nameElement, String? headerField,@JsonKey(name: '_headerField') Element? headerFieldElement, String? path,@JsonKey(name: '_path') Element? pathElement, FhirId? sourceId,@JsonKey(name: '_sourceId') Element? sourceIdElement
+});
 
-  $ElementCopyWith<$Res>? get nameElement;
-  $ElementCopyWith<$Res>? get headerFieldElement;
-  $ElementCopyWith<$Res>? get pathElement;
-  $ElementCopyWith<$Res>? get sourceIdElement;
+
+$ElementCopyWith<$Res>? get nameElement;$ElementCopyWith<$Res>? get headerFieldElement;$ElementCopyWith<$Res>? get pathElement;$ElementCopyWith<$Res>? get sourceIdElement;
+
 }
-
 /// @nodoc
-class _$TestScriptVariableCopyWithImpl<$Res, $Val extends TestScriptVariable>
+class _$TestScriptVariableCopyWithImpl<$Res>
     implements $TestScriptVariableCopyWith<$Res> {
-  _$TestScriptVariableCopyWithImpl(this._value, this._then);
+  _$TestScriptVariableCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScriptVariable _self;
+  final $Res Function(TestScriptVariable) _then;
 
-  /// Create a copy of TestScriptVariable
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? name = null,
-    Object? nameElement = freezed,
-    Object? headerField = freezed,
-    Object? headerFieldElement = freezed,
-    Object? path = freezed,
-    Object? pathElement = freezed,
-    Object? sourceId = freezed,
-    Object? sourceIdElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      nameElement: freezed == nameElement
-          ? _value.nameElement
-          : nameElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      headerField: freezed == headerField
-          ? _value.headerField
-          : headerField // ignore: cast_nullable_to_non_nullable
-              as String?,
-      headerFieldElement: freezed == headerFieldElement
-          ? _value.headerFieldElement
-          : headerFieldElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      path: freezed == path
-          ? _value.path
-          : path // ignore: cast_nullable_to_non_nullable
-              as String?,
-      pathElement: freezed == pathElement
-          ? _value.pathElement
-          : pathElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      sourceId: freezed == sourceId
-          ? _value.sourceId
-          : sourceId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      sourceIdElement: freezed == sourceIdElement
-          ? _value.sourceIdElement
-          : sourceIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of TestScriptVariable
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? name = null,Object? nameElement = freezed,Object? headerField = freezed,Object? headerFieldElement = freezed,Object? path = freezed,Object? pathElement = freezed,Object? sourceId = freezed,Object? sourceIdElement = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,nameElement: freezed == nameElement ? _self.nameElement : nameElement // ignore: cast_nullable_to_non_nullable
+as Element?,headerField: freezed == headerField ? _self.headerField : headerField // ignore: cast_nullable_to_non_nullable
+as String?,headerFieldElement: freezed == headerFieldElement ? _self.headerFieldElement : headerFieldElement // ignore: cast_nullable_to_non_nullable
+as Element?,path: freezed == path ? _self.path : path // ignore: cast_nullable_to_non_nullable
+as String?,pathElement: freezed == pathElement ? _self.pathElement : pathElement // ignore: cast_nullable_to_non_nullable
+as Element?,sourceId: freezed == sourceId ? _self.sourceId : sourceId // ignore: cast_nullable_to_non_nullable
+as FhirId?,sourceIdElement: freezed == sourceIdElement ? _self.sourceIdElement : sourceIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of TestScriptVariable
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get nameElement {
+    if (_self.nameElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptVariable
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get nameElement {
-    if (_value.nameElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.nameElement!, (value) {
-      return _then(_value.copyWith(nameElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.nameElement!, (value) {
+    return _then(_self.copyWith(nameElement: value));
+  });
+}/// Create a copy of TestScriptVariable
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get headerFieldElement {
+    if (_self.headerFieldElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptVariable
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get headerFieldElement {
-    if (_value.headerFieldElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.headerFieldElement!, (value) {
-      return _then(_value.copyWith(headerFieldElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.headerFieldElement!, (value) {
+    return _then(_self.copyWith(headerFieldElement: value));
+  });
+}/// Create a copy of TestScriptVariable
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get pathElement {
+    if (_self.pathElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptVariable
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get pathElement {
-    if (_value.pathElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.pathElement!, (value) {
-      return _then(_value.copyWith(pathElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.pathElement!, (value) {
+    return _then(_self.copyWith(pathElement: value));
+  });
+}/// Create a copy of TestScriptVariable
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get sourceIdElement {
+    if (_self.sourceIdElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptVariable
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get sourceIdElement {
-    if (_value.sourceIdElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.sourceIdElement!, (value) {
-      return _then(_value.copyWith(sourceIdElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.sourceIdElement!, (value) {
+    return _then(_self.copyWith(sourceIdElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$TestScriptVariableImplCopyWith<$Res>
-    implements $TestScriptVariableCopyWith<$Res> {
-  factory _$$TestScriptVariableImplCopyWith(_$TestScriptVariableImpl value,
-          $Res Function(_$TestScriptVariableImpl) then) =
-      __$$TestScriptVariableImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      String name,
-      @JsonKey(name: '_name') Element? nameElement,
-      String? headerField,
-      @JsonKey(name: '_headerField') Element? headerFieldElement,
-      String? path,
-      @JsonKey(name: '_path') Element? pathElement,
-      FhirId? sourceId,
-      @JsonKey(name: '_sourceId') Element? sourceIdElement});
 
-  @override
-  $ElementCopyWith<$Res>? get nameElement;
-  @override
-  $ElementCopyWith<$Res>? get headerFieldElement;
-  @override
-  $ElementCopyWith<$Res>? get pathElement;
-  @override
-  $ElementCopyWith<$Res>? get sourceIdElement;
+/// Adds pattern-matching-related methods to [TestScriptVariable].
+extension TestScriptVariablePatterns on TestScriptVariable {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScriptVariable value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScriptVariable() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScriptVariable value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptVariable():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScriptVariable value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptVariable() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String name, @JsonKey(name: '_name')  Element? nameElement,  String? headerField, @JsonKey(name: '_headerField')  Element? headerFieldElement,  String? path, @JsonKey(name: '_path')  Element? pathElement,  FhirId? sourceId, @JsonKey(name: '_sourceId')  Element? sourceIdElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScriptVariable() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.nameElement,_that.headerField,_that.headerFieldElement,_that.path,_that.pathElement,_that.sourceId,_that.sourceIdElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String name, @JsonKey(name: '_name')  Element? nameElement,  String? headerField, @JsonKey(name: '_headerField')  Element? headerFieldElement,  String? path, @JsonKey(name: '_path')  Element? pathElement,  FhirId? sourceId, @JsonKey(name: '_sourceId')  Element? sourceIdElement)  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptVariable():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.nameElement,_that.headerField,_that.headerFieldElement,_that.path,_that.pathElement,_that.sourceId,_that.sourceIdElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String name, @JsonKey(name: '_name')  Element? nameElement,  String? headerField, @JsonKey(name: '_headerField')  Element? headerFieldElement,  String? path, @JsonKey(name: '_path')  Element? pathElement,  FhirId? sourceId, @JsonKey(name: '_sourceId')  Element? sourceIdElement)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptVariable() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.nameElement,_that.headerField,_that.headerFieldElement,_that.path,_that.pathElement,_that.sourceId,_that.sourceIdElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$TestScriptVariableImplCopyWithImpl<$Res>
-    extends _$TestScriptVariableCopyWithImpl<$Res, _$TestScriptVariableImpl>
-    implements _$$TestScriptVariableImplCopyWith<$Res> {
-  __$$TestScriptVariableImplCopyWithImpl(_$TestScriptVariableImpl _value,
-      $Res Function(_$TestScriptVariableImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of TestScriptVariable
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? name = null,
-    Object? nameElement = freezed,
-    Object? headerField = freezed,
-    Object? headerFieldElement = freezed,
-    Object? path = freezed,
-    Object? pathElement = freezed,
-    Object? sourceId = freezed,
-    Object? sourceIdElement = freezed,
-  }) {
-    return _then(_$TestScriptVariableImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      nameElement: freezed == nameElement
-          ? _value.nameElement
-          : nameElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      headerField: freezed == headerField
-          ? _value.headerField
-          : headerField // ignore: cast_nullable_to_non_nullable
-              as String?,
-      headerFieldElement: freezed == headerFieldElement
-          ? _value.headerFieldElement
-          : headerFieldElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      path: freezed == path
-          ? _value.path
-          : path // ignore: cast_nullable_to_non_nullable
-              as String?,
-      pathElement: freezed == pathElement
-          ? _value.pathElement
-          : pathElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      sourceId: freezed == sourceId
-          ? _value.sourceId
-          : sourceId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      sourceIdElement: freezed == sourceIdElement
-          ? _value.sourceIdElement
-          : sourceIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptVariableImpl extends _TestScriptVariable {
-  const _$TestScriptVariableImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required this.name,
-      @JsonKey(name: '_name') this.nameElement,
-      this.headerField,
-      @JsonKey(name: '_headerField') this.headerFieldElement,
-      this.path,
-      @JsonKey(name: '_path') this.pathElement,
-      this.sourceId,
-      @JsonKey(name: '_sourceId') this.sourceIdElement})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        super._();
 
-  factory _$TestScriptVariableImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TestScriptVariableImplFromJson(json);
+class _TestScriptVariable extends TestScriptVariable {
+  const _TestScriptVariable({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, required this.name, @JsonKey(name: '_name') this.nameElement, this.headerField, @JsonKey(name: '_headerField') this.headerFieldElement, this.path, @JsonKey(name: '_path') this.pathElement, this.sourceId, @JsonKey(name: '_sourceId') this.sourceIdElement}): _extension_ = extension_,_modifierExtension = modifierExtension,super._();
+  factory _TestScriptVariable.fromJson(Map<String, dynamic> json) => _$TestScriptVariableFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final String name;
-  @override
-  @JsonKey(name: '_name')
-  final Element? nameElement;
-  @override
-  final String? headerField;
-  @override
-  @JsonKey(name: '_headerField')
-  final Element? headerFieldElement;
-  @override
-  final String? path;
-  @override
-  @JsonKey(name: '_path')
-  final Element? pathElement;
-  @override
-  final FhirId? sourceId;
-  @override
-  @JsonKey(name: '_sourceId')
-  final Element? sourceIdElement;
-
-  @override
-  String toString() {
-    return 'TestScriptVariable(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, nameElement: $nameElement, headerField: $headerField, headerFieldElement: $headerFieldElement, path: $path, pathElement: $pathElement, sourceId: $sourceId, sourceIdElement: $sourceIdElement)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptVariableImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.name, name) || other.name == name) &&
-            (identical(other.nameElement, nameElement) ||
-                other.nameElement == nameElement) &&
-            (identical(other.headerField, headerField) ||
-                other.headerField == headerField) &&
-            (identical(other.headerFieldElement, headerFieldElement) ||
-                other.headerFieldElement == headerFieldElement) &&
-            (identical(other.path, path) || other.path == path) &&
-            (identical(other.pathElement, pathElement) ||
-                other.pathElement == pathElement) &&
-            (identical(other.sourceId, sourceId) ||
-                other.sourceId == sourceId) &&
-            (identical(other.sourceIdElement, sourceIdElement) ||
-                other.sourceIdElement == sourceIdElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      name,
-      nameElement,
-      headerField,
-      headerFieldElement,
-      path,
-      pathElement,
-      sourceId,
-      sourceIdElement);
-
-  /// Create a copy of TestScriptVariable
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptVariableImplCopyWith<_$TestScriptVariableImpl> get copyWith =>
-      __$$TestScriptVariableImplCopyWithImpl<_$TestScriptVariableImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptVariableImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScriptVariable extends TestScriptVariable {
-  const factory _TestScriptVariable(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          final List<FhirExtension>? modifierExtension,
-          required final String name,
-          @JsonKey(name: '_name') final Element? nameElement,
-          final String? headerField,
-          @JsonKey(name: '_headerField') final Element? headerFieldElement,
-          final String? path,
-          @JsonKey(name: '_path') final Element? pathElement,
-          final FhirId? sourceId,
-          @JsonKey(name: '_sourceId') final Element? sourceIdElement}) =
-      _$TestScriptVariableImpl;
-  const _TestScriptVariable._() : super._();
-
-  factory _TestScriptVariable.fromJson(Map<String, dynamic> json) =
-      _$TestScriptVariableImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  String get name;
-  @override
-  @JsonKey(name: '_name')
-  Element? get nameElement;
-  @override
-  String? get headerField;
-  @override
-  @JsonKey(name: '_headerField')
-  Element? get headerFieldElement;
-  @override
-  String? get path;
-  @override
-  @JsonKey(name: '_path')
-  Element? get pathElement;
-  @override
-  FhirId? get sourceId;
-  @override
-  @JsonKey(name: '_sourceId')
-  Element? get sourceIdElement;
-
-  /// Create a copy of TestScriptVariable
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptVariableImplCopyWith<_$TestScriptVariableImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TestScriptSetup _$TestScriptSetupFromJson(Map<String, dynamic> json) {
-  return _TestScriptSetup.fromJson(json);
+@override final  String name;
+@override@JsonKey(name: '_name') final  Element? nameElement;
+@override final  String? headerField;
+@override@JsonKey(name: '_headerField') final  Element? headerFieldElement;
+@override final  String? path;
+@override@JsonKey(name: '_path') final  Element? pathElement;
+@override final  FhirId? sourceId;
+@override@JsonKey(name: '_sourceId') final  Element? sourceIdElement;
+
+/// Create a copy of TestScriptVariable
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptVariableCopyWith<_TestScriptVariable> get copyWith => __$TestScriptVariableCopyWithImpl<_TestScriptVariable>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptVariableToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScriptVariable&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.name, name) || other.name == name)&&(identical(other.nameElement, nameElement) || other.nameElement == nameElement)&&(identical(other.headerField, headerField) || other.headerField == headerField)&&(identical(other.headerFieldElement, headerFieldElement) || other.headerFieldElement == headerFieldElement)&&(identical(other.path, path) || other.path == path)&&(identical(other.pathElement, pathElement) || other.pathElement == pathElement)&&(identical(other.sourceId, sourceId) || other.sourceId == sourceId)&&(identical(other.sourceIdElement, sourceIdElement) || other.sourceIdElement == sourceIdElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),name,nameElement,headerField,headerFieldElement,path,pathElement,sourceId,sourceIdElement);
+
+@override
+String toString() {
+  return 'TestScriptVariable(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, nameElement: $nameElement, headerField: $headerField, headerFieldElement: $headerFieldElement, path: $path, pathElement: $pathElement, sourceId: $sourceId, sourceIdElement: $sourceIdElement)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptVariableCopyWith<$Res> implements $TestScriptVariableCopyWith<$Res> {
+  factory _$TestScriptVariableCopyWith(_TestScriptVariable value, $Res Function(_TestScriptVariable) _then) = __$TestScriptVariableCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, String name,@JsonKey(name: '_name') Element? nameElement, String? headerField,@JsonKey(name: '_headerField') Element? headerFieldElement, String? path,@JsonKey(name: '_path') Element? pathElement, FhirId? sourceId,@JsonKey(name: '_sourceId') Element? sourceIdElement
+});
+
+
+@override $ElementCopyWith<$Res>? get nameElement;@override $ElementCopyWith<$Res>? get headerFieldElement;@override $ElementCopyWith<$Res>? get pathElement;@override $ElementCopyWith<$Res>? get sourceIdElement;
+
+}
+/// @nodoc
+class __$TestScriptVariableCopyWithImpl<$Res>
+    implements _$TestScriptVariableCopyWith<$Res> {
+  __$TestScriptVariableCopyWithImpl(this._self, this._then);
+
+  final _TestScriptVariable _self;
+  final $Res Function(_TestScriptVariable) _then;
+
+/// Create a copy of TestScriptVariable
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? name = null,Object? nameElement = freezed,Object? headerField = freezed,Object? headerFieldElement = freezed,Object? path = freezed,Object? pathElement = freezed,Object? sourceId = freezed,Object? sourceIdElement = freezed,}) {
+  return _then(_TestScriptVariable(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,nameElement: freezed == nameElement ? _self.nameElement : nameElement // ignore: cast_nullable_to_non_nullable
+as Element?,headerField: freezed == headerField ? _self.headerField : headerField // ignore: cast_nullable_to_non_nullable
+as String?,headerFieldElement: freezed == headerFieldElement ? _self.headerFieldElement : headerFieldElement // ignore: cast_nullable_to_non_nullable
+as Element?,path: freezed == path ? _self.path : path // ignore: cast_nullable_to_non_nullable
+as String?,pathElement: freezed == pathElement ? _self.pathElement : pathElement // ignore: cast_nullable_to_non_nullable
+as Element?,sourceId: freezed == sourceId ? _self.sourceId : sourceId // ignore: cast_nullable_to_non_nullable
+as FhirId?,sourceIdElement: freezed == sourceIdElement ? _self.sourceIdElement : sourceIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of TestScriptVariable
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get nameElement {
+    if (_self.nameElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.nameElement!, (value) {
+    return _then(_self.copyWith(nameElement: value));
+  });
+}/// Create a copy of TestScriptVariable
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get headerFieldElement {
+    if (_self.headerFieldElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.headerFieldElement!, (value) {
+    return _then(_self.copyWith(headerFieldElement: value));
+  });
+}/// Create a copy of TestScriptVariable
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get pathElement {
+    if (_self.pathElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.pathElement!, (value) {
+    return _then(_self.copyWith(pathElement: value));
+  });
+}/// Create a copy of TestScriptVariable
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get sourceIdElement {
+    if (_self.sourceIdElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.sourceIdElement!, (value) {
+    return _then(_self.copyWith(sourceIdElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$TestScriptSetup {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  TestScriptMetadata? get metadata => throw _privateConstructorUsedError;
-  List<TestScriptSetupAction> get action => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; TestScriptMetadata? get metadata; List<TestScriptSetupAction> get action;
+/// Create a copy of TestScriptSetup
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptSetupCopyWith<TestScriptSetup> get copyWith => _$TestScriptSetupCopyWithImpl<TestScriptSetup>(this as TestScriptSetup, _$identity);
 
   /// Serializes this TestScriptSetup to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScriptSetup
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptSetupCopyWith<TestScriptSetup> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScriptSetup&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.metadata, metadata) || other.metadata == metadata)&&const DeepCollectionEquality().equals(other.action, action));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),metadata,const DeepCollectionEquality().hash(action));
+
+@override
+String toString() {
+  return 'TestScriptSetup(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, metadata: $metadata, action: $action)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptSetupCopyWith<$Res> {
-  factory $TestScriptSetupCopyWith(
-          TestScriptSetup value, $Res Function(TestScriptSetup) then) =
-      _$TestScriptSetupCopyWithImpl<$Res, TestScriptSetup>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      TestScriptMetadata? metadata,
-      List<TestScriptSetupAction> action});
+abstract mixin class $TestScriptSetupCopyWith<$Res>  {
+  factory $TestScriptSetupCopyWith(TestScriptSetup value, $Res Function(TestScriptSetup) _then) = _$TestScriptSetupCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, TestScriptMetadata? metadata, List<TestScriptSetupAction> action
+});
 
-  $TestScriptMetadataCopyWith<$Res>? get metadata;
+
+$TestScriptMetadataCopyWith<$Res>? get metadata;
+
 }
-
 /// @nodoc
-class _$TestScriptSetupCopyWithImpl<$Res, $Val extends TestScriptSetup>
+class _$TestScriptSetupCopyWithImpl<$Res>
     implements $TestScriptSetupCopyWith<$Res> {
-  _$TestScriptSetupCopyWithImpl(this._value, this._then);
+  _$TestScriptSetupCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScriptSetup _self;
+  final $Res Function(TestScriptSetup) _then;
 
-  /// Create a copy of TestScriptSetup
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? metadata = freezed,
-    Object? action = null,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      metadata: freezed == metadata
-          ? _value.metadata
-          : metadata // ignore: cast_nullable_to_non_nullable
-              as TestScriptMetadata?,
-      action: null == action
-          ? _value.action
-          : action // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptSetupAction>,
-    ) as $Val);
+/// Create a copy of TestScriptSetup
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? metadata = freezed,Object? action = null,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,metadata: freezed == metadata ? _self.metadata : metadata // ignore: cast_nullable_to_non_nullable
+as TestScriptMetadata?,action: null == action ? _self.action : action // ignore: cast_nullable_to_non_nullable
+as List<TestScriptSetupAction>,
+  ));
+}
+/// Create a copy of TestScriptSetup
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptMetadataCopyWith<$Res>? get metadata {
+    if (_self.metadata == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptSetup
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $TestScriptMetadataCopyWith<$Res>? get metadata {
-    if (_value.metadata == null) {
-      return null;
-    }
-
-    return $TestScriptMetadataCopyWith<$Res>(_value.metadata!, (value) {
-      return _then(_value.copyWith(metadata: value) as $Val);
-    });
-  }
+  return $TestScriptMetadataCopyWith<$Res>(_self.metadata!, (value) {
+    return _then(_self.copyWith(metadata: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$TestScriptSetupImplCopyWith<$Res>
-    implements $TestScriptSetupCopyWith<$Res> {
-  factory _$$TestScriptSetupImplCopyWith(_$TestScriptSetupImpl value,
-          $Res Function(_$TestScriptSetupImpl) then) =
-      __$$TestScriptSetupImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      TestScriptMetadata? metadata,
-      List<TestScriptSetupAction> action});
 
-  @override
-  $TestScriptMetadataCopyWith<$Res>? get metadata;
+/// Adds pattern-matching-related methods to [TestScriptSetup].
+extension TestScriptSetupPatterns on TestScriptSetup {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScriptSetup value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScriptSetup() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScriptSetup value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptSetup():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScriptSetup value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptSetup() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  TestScriptMetadata? metadata,  List<TestScriptSetupAction> action)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScriptSetup() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.metadata,_that.action);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  TestScriptMetadata? metadata,  List<TestScriptSetupAction> action)  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptSetup():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.metadata,_that.action);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  TestScriptMetadata? metadata,  List<TestScriptSetupAction> action)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptSetup() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.metadata,_that.action);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$TestScriptSetupImplCopyWithImpl<$Res>
-    extends _$TestScriptSetupCopyWithImpl<$Res, _$TestScriptSetupImpl>
-    implements _$$TestScriptSetupImplCopyWith<$Res> {
-  __$$TestScriptSetupImplCopyWithImpl(
-      _$TestScriptSetupImpl _value, $Res Function(_$TestScriptSetupImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of TestScriptSetup
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? metadata = freezed,
-    Object? action = null,
-  }) {
-    return _then(_$TestScriptSetupImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      metadata: freezed == metadata
-          ? _value.metadata
-          : metadata // ignore: cast_nullable_to_non_nullable
-              as TestScriptMetadata?,
-      action: null == action
-          ? _value._action
-          : action // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptSetupAction>,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptSetupImpl extends _TestScriptSetup {
-  const _$TestScriptSetupImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      this.metadata,
-      required final List<TestScriptSetupAction> action})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _action = action,
-        super._();
 
-  factory _$TestScriptSetupImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TestScriptSetupImplFromJson(json);
+class _TestScriptSetup extends TestScriptSetup {
+  const _TestScriptSetup({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, this.metadata, required final  List<TestScriptSetupAction> action}): _extension_ = extension_,_modifierExtension = modifierExtension,_action = action,super._();
+  factory _TestScriptSetup.fromJson(Map<String, dynamic> json) => _$TestScriptSetupFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final TestScriptMetadata? metadata;
-  final List<TestScriptSetupAction> _action;
-  @override
-  List<TestScriptSetupAction> get action {
-    if (_action is EqualUnmodifiableListView) return _action;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_action);
-  }
-
-  @override
-  String toString() {
-    return 'TestScriptSetup(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, metadata: $metadata, action: $action)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptSetupImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.metadata, metadata) ||
-                other.metadata == metadata) &&
-            const DeepCollectionEquality().equals(other._action, _action));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      metadata,
-      const DeepCollectionEquality().hash(_action));
-
-  /// Create a copy of TestScriptSetup
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptSetupImplCopyWith<_$TestScriptSetupImpl> get copyWith =>
-      __$$TestScriptSetupImplCopyWithImpl<_$TestScriptSetupImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptSetupImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScriptSetup extends TestScriptSetup {
-  const factory _TestScriptSetup(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          final List<FhirExtension>? modifierExtension,
-          final TestScriptMetadata? metadata,
-          required final List<TestScriptSetupAction> action}) =
-      _$TestScriptSetupImpl;
-  const _TestScriptSetup._() : super._();
-
-  factory _TestScriptSetup.fromJson(Map<String, dynamic> json) =
-      _$TestScriptSetupImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  TestScriptMetadata? get metadata;
-  @override
-  List<TestScriptSetupAction> get action;
-
-  /// Create a copy of TestScriptSetup
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptSetupImplCopyWith<_$TestScriptSetupImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TestScriptSetupAction _$TestScriptSetupActionFromJson(
-    Map<String, dynamic> json) {
-  return _TestScriptSetupAction.fromJson(json);
+@override final  TestScriptMetadata? metadata;
+ final  List<TestScriptSetupAction> _action;
+@override List<TestScriptSetupAction> get action {
+  if (_action is EqualUnmodifiableListView) return _action;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_action);
 }
+
+
+/// Create a copy of TestScriptSetup
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptSetupCopyWith<_TestScriptSetup> get copyWith => __$TestScriptSetupCopyWithImpl<_TestScriptSetup>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptSetupToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScriptSetup&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.metadata, metadata) || other.metadata == metadata)&&const DeepCollectionEquality().equals(other._action, _action));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),metadata,const DeepCollectionEquality().hash(_action));
+
+@override
+String toString() {
+  return 'TestScriptSetup(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, metadata: $metadata, action: $action)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptSetupCopyWith<$Res> implements $TestScriptSetupCopyWith<$Res> {
+  factory _$TestScriptSetupCopyWith(_TestScriptSetup value, $Res Function(_TestScriptSetup) _then) = __$TestScriptSetupCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, TestScriptMetadata? metadata, List<TestScriptSetupAction> action
+});
+
+
+@override $TestScriptMetadataCopyWith<$Res>? get metadata;
+
+}
+/// @nodoc
+class __$TestScriptSetupCopyWithImpl<$Res>
+    implements _$TestScriptSetupCopyWith<$Res> {
+  __$TestScriptSetupCopyWithImpl(this._self, this._then);
+
+  final _TestScriptSetup _self;
+  final $Res Function(_TestScriptSetup) _then;
+
+/// Create a copy of TestScriptSetup
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? metadata = freezed,Object? action = null,}) {
+  return _then(_TestScriptSetup(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,metadata: freezed == metadata ? _self.metadata : metadata // ignore: cast_nullable_to_non_nullable
+as TestScriptMetadata?,action: null == action ? _self._action : action // ignore: cast_nullable_to_non_nullable
+as List<TestScriptSetupAction>,
+  ));
+}
+
+/// Create a copy of TestScriptSetup
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptMetadataCopyWith<$Res>? get metadata {
+    if (_self.metadata == null) {
+    return null;
+  }
+
+  return $TestScriptMetadataCopyWith<$Res>(_self.metadata!, (value) {
+    return _then(_self.copyWith(metadata: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$TestScriptSetupAction {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments => throw _privateConstructorUsedError;
-  TestScriptActionOperation? get operation =>
-      throw _privateConstructorUsedError;
-  @JsonKey(name: 'assert')
-  TestScriptActionAssert? get assert_ => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension;@JsonKey(name: 'fhir_comments') List<String>? get fhirComments; TestScriptActionOperation? get operation;@JsonKey(name: 'assert') TestScriptActionAssert? get assert_;
+/// Create a copy of TestScriptSetupAction
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptSetupActionCopyWith<TestScriptSetupAction> get copyWith => _$TestScriptSetupActionCopyWithImpl<TestScriptSetupAction>(this as TestScriptSetupAction, _$identity);
 
   /// Serializes this TestScriptSetupAction to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScriptSetupAction
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptSetupActionCopyWith<TestScriptSetupAction> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScriptSetupAction&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&const DeepCollectionEquality().equals(other.fhirComments, fhirComments)&&(identical(other.operation, operation) || other.operation == operation)&&(identical(other.assert_, assert_) || other.assert_ == assert_));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),const DeepCollectionEquality().hash(fhirComments),operation,assert_);
+
+@override
+String toString() {
+  return 'TestScriptSetupAction(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, operation: $operation, assert_: $assert_)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptSetupActionCopyWith<$Res> {
-  factory $TestScriptSetupActionCopyWith(TestScriptSetupAction value,
-          $Res Function(TestScriptSetupAction) then) =
-      _$TestScriptSetupActionCopyWithImpl<$Res, TestScriptSetupAction>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') List<String>? fhirComments,
-      TestScriptActionOperation? operation,
-      @JsonKey(name: 'assert') TestScriptActionAssert? assert_});
+abstract mixin class $TestScriptSetupActionCopyWith<$Res>  {
+  factory $TestScriptSetupActionCopyWith(TestScriptSetupAction value, $Res Function(TestScriptSetupAction) _then) = _$TestScriptSetupActionCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(name: 'fhir_comments') List<String>? fhirComments, TestScriptActionOperation? operation,@JsonKey(name: 'assert') TestScriptActionAssert? assert_
+});
 
-  $TestScriptActionOperationCopyWith<$Res>? get operation;
-  $TestScriptActionAssertCopyWith<$Res>? get assert_;
+
+$TestScriptActionOperationCopyWith<$Res>? get operation;$TestScriptActionAssertCopyWith<$Res>? get assert_;
+
 }
-
 /// @nodoc
-class _$TestScriptSetupActionCopyWithImpl<$Res,
-        $Val extends TestScriptSetupAction>
+class _$TestScriptSetupActionCopyWithImpl<$Res>
     implements $TestScriptSetupActionCopyWith<$Res> {
-  _$TestScriptSetupActionCopyWithImpl(this._value, this._then);
+  _$TestScriptSetupActionCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScriptSetupAction _self;
+  final $Res Function(TestScriptSetupAction) _then;
 
-  /// Create a copy of TestScriptSetupAction
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? fhirComments = freezed,
-    Object? operation = freezed,
-    Object? assert_ = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      fhirComments: freezed == fhirComments
-          ? _value.fhirComments
-          : fhirComments // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      operation: freezed == operation
-          ? _value.operation
-          : operation // ignore: cast_nullable_to_non_nullable
-              as TestScriptActionOperation?,
-      assert_: freezed == assert_
-          ? _value.assert_
-          : assert_ // ignore: cast_nullable_to_non_nullable
-              as TestScriptActionAssert?,
-    ) as $Val);
+/// Create a copy of TestScriptSetupAction
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? fhirComments = freezed,Object? operation = freezed,Object? assert_ = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,fhirComments: freezed == fhirComments ? _self.fhirComments : fhirComments // ignore: cast_nullable_to_non_nullable
+as List<String>?,operation: freezed == operation ? _self.operation : operation // ignore: cast_nullable_to_non_nullable
+as TestScriptActionOperation?,assert_: freezed == assert_ ? _self.assert_ : assert_ // ignore: cast_nullable_to_non_nullable
+as TestScriptActionAssert?,
+  ));
+}
+/// Create a copy of TestScriptSetupAction
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptActionOperationCopyWith<$Res>? get operation {
+    if (_self.operation == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptSetupAction
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $TestScriptActionOperationCopyWith<$Res>? get operation {
-    if (_value.operation == null) {
-      return null;
-    }
-
-    return $TestScriptActionOperationCopyWith<$Res>(_value.operation!, (value) {
-      return _then(_value.copyWith(operation: value) as $Val);
-    });
+  return $TestScriptActionOperationCopyWith<$Res>(_self.operation!, (value) {
+    return _then(_self.copyWith(operation: value));
+  });
+}/// Create a copy of TestScriptSetupAction
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptActionAssertCopyWith<$Res>? get assert_ {
+    if (_self.assert_ == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptSetupAction
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $TestScriptActionAssertCopyWith<$Res>? get assert_ {
-    if (_value.assert_ == null) {
-      return null;
-    }
-
-    return $TestScriptActionAssertCopyWith<$Res>(_value.assert_!, (value) {
-      return _then(_value.copyWith(assert_: value) as $Val);
-    });
-  }
+  return $TestScriptActionAssertCopyWith<$Res>(_self.assert_!, (value) {
+    return _then(_self.copyWith(assert_: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$TestScriptSetupActionImplCopyWith<$Res>
-    implements $TestScriptSetupActionCopyWith<$Res> {
-  factory _$$TestScriptSetupActionImplCopyWith(
-          _$TestScriptSetupActionImpl value,
-          $Res Function(_$TestScriptSetupActionImpl) then) =
-      __$$TestScriptSetupActionImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') List<String>? fhirComments,
-      TestScriptActionOperation? operation,
-      @JsonKey(name: 'assert') TestScriptActionAssert? assert_});
 
-  @override
-  $TestScriptActionOperationCopyWith<$Res>? get operation;
-  @override
-  $TestScriptActionAssertCopyWith<$Res>? get assert_;
+/// Adds pattern-matching-related methods to [TestScriptSetupAction].
+extension TestScriptSetupActionPatterns on TestScriptSetupAction {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScriptSetupAction value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScriptSetupAction() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScriptSetupAction value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptSetupAction():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScriptSetupAction value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptSetupAction() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  TestScriptActionOperation? operation, @JsonKey(name: 'assert')  TestScriptActionAssert? assert_)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScriptSetupAction() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.operation,_that.assert_);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  TestScriptActionOperation? operation, @JsonKey(name: 'assert')  TestScriptActionAssert? assert_)  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptSetupAction():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.operation,_that.assert_);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  TestScriptActionOperation? operation, @JsonKey(name: 'assert')  TestScriptActionAssert? assert_)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptSetupAction() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.operation,_that.assert_);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$TestScriptSetupActionImplCopyWithImpl<$Res>
-    extends _$TestScriptSetupActionCopyWithImpl<$Res,
-        _$TestScriptSetupActionImpl>
-    implements _$$TestScriptSetupActionImplCopyWith<$Res> {
-  __$$TestScriptSetupActionImplCopyWithImpl(_$TestScriptSetupActionImpl _value,
-      $Res Function(_$TestScriptSetupActionImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of TestScriptSetupAction
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? fhirComments = freezed,
-    Object? operation = freezed,
-    Object? assert_ = freezed,
-  }) {
-    return _then(_$TestScriptSetupActionImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      fhirComments: freezed == fhirComments
-          ? _value._fhirComments
-          : fhirComments // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      operation: freezed == operation
-          ? _value.operation
-          : operation // ignore: cast_nullable_to_non_nullable
-              as TestScriptActionOperation?,
-      assert_: freezed == assert_
-          ? _value.assert_
-          : assert_ // ignore: cast_nullable_to_non_nullable
-              as TestScriptActionAssert?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptSetupActionImpl extends _TestScriptSetupAction {
-  const _$TestScriptSetupActionImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') final List<String>? fhirComments,
-      this.operation,
-      @JsonKey(name: 'assert') this.assert_})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _fhirComments = fhirComments,
-        super._();
 
-  factory _$TestScriptSetupActionImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TestScriptSetupActionImplFromJson(json);
+class _TestScriptSetupAction extends TestScriptSetupAction {
+  const _TestScriptSetupAction({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments') final  List<String>? fhirComments, this.operation, @JsonKey(name: 'assert') this.assert_}): _extension_ = extension_,_modifierExtension = modifierExtension,_fhirComments = fhirComments,super._();
+  factory _TestScriptSetupAction.fromJson(Map<String, dynamic> json) => _$TestScriptSetupActionFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<String>? _fhirComments;
-  @override
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments {
-    final value = _fhirComments;
-    if (value == null) return null;
-    if (_fhirComments is EqualUnmodifiableListView) return _fhirComments;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final TestScriptActionOperation? operation;
-  @override
-  @JsonKey(name: 'assert')
-  final TestScriptActionAssert? assert_;
-
-  @override
-  String toString() {
-    return 'TestScriptSetupAction(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, operation: $operation, assert_: $assert_)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptSetupActionImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            const DeepCollectionEquality()
-                .equals(other._fhirComments, _fhirComments) &&
-            (identical(other.operation, operation) ||
-                other.operation == operation) &&
-            (identical(other.assert_, assert_) || other.assert_ == assert_));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      const DeepCollectionEquality().hash(_fhirComments),
-      operation,
-      assert_);
-
-  /// Create a copy of TestScriptSetupAction
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptSetupActionImplCopyWith<_$TestScriptSetupActionImpl>
-      get copyWith => __$$TestScriptSetupActionImplCopyWithImpl<
-          _$TestScriptSetupActionImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptSetupActionImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScriptSetupAction extends TestScriptSetupAction {
-  const factory _TestScriptSetupAction(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          final List<FhirExtension>? modifierExtension,
-          @JsonKey(name: 'fhir_comments') final List<String>? fhirComments,
-          final TestScriptActionOperation? operation,
-          @JsonKey(name: 'assert') final TestScriptActionAssert? assert_}) =
-      _$TestScriptSetupActionImpl;
-  const _TestScriptSetupAction._() : super._();
-
-  factory _TestScriptSetupAction.fromJson(Map<String, dynamic> json) =
-      _$TestScriptSetupActionImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments;
-  @override
-  TestScriptActionOperation? get operation;
-  @override
-  @JsonKey(name: 'assert')
-  TestScriptActionAssert? get assert_;
-
-  /// Create a copy of TestScriptSetupAction
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptSetupActionImplCopyWith<_$TestScriptSetupActionImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TestScriptActionOperation _$TestScriptActionOperationFromJson(
-    Map<String, dynamic> json) {
-  return _TestScriptActionOperation.fromJson(json);
+ final  List<String>? _fhirComments;
+@override@JsonKey(name: 'fhir_comments') List<String>? get fhirComments {
+  final value = _fhirComments;
+  if (value == null) return null;
+  if (_fhirComments is EqualUnmodifiableListView) return _fhirComments;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+@override final  TestScriptActionOperation? operation;
+@override@JsonKey(name: 'assert') final  TestScriptActionAssert? assert_;
+
+/// Create a copy of TestScriptSetupAction
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptSetupActionCopyWith<_TestScriptSetupAction> get copyWith => __$TestScriptSetupActionCopyWithImpl<_TestScriptSetupAction>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptSetupActionToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScriptSetupAction&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&const DeepCollectionEquality().equals(other._fhirComments, _fhirComments)&&(identical(other.operation, operation) || other.operation == operation)&&(identical(other.assert_, assert_) || other.assert_ == assert_));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),const DeepCollectionEquality().hash(_fhirComments),operation,assert_);
+
+@override
+String toString() {
+  return 'TestScriptSetupAction(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, operation: $operation, assert_: $assert_)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptSetupActionCopyWith<$Res> implements $TestScriptSetupActionCopyWith<$Res> {
+  factory _$TestScriptSetupActionCopyWith(_TestScriptSetupAction value, $Res Function(_TestScriptSetupAction) _then) = __$TestScriptSetupActionCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(name: 'fhir_comments') List<String>? fhirComments, TestScriptActionOperation? operation,@JsonKey(name: 'assert') TestScriptActionAssert? assert_
+});
+
+
+@override $TestScriptActionOperationCopyWith<$Res>? get operation;@override $TestScriptActionAssertCopyWith<$Res>? get assert_;
+
+}
+/// @nodoc
+class __$TestScriptSetupActionCopyWithImpl<$Res>
+    implements _$TestScriptSetupActionCopyWith<$Res> {
+  __$TestScriptSetupActionCopyWithImpl(this._self, this._then);
+
+  final _TestScriptSetupAction _self;
+  final $Res Function(_TestScriptSetupAction) _then;
+
+/// Create a copy of TestScriptSetupAction
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? fhirComments = freezed,Object? operation = freezed,Object? assert_ = freezed,}) {
+  return _then(_TestScriptSetupAction(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,fhirComments: freezed == fhirComments ? _self._fhirComments : fhirComments // ignore: cast_nullable_to_non_nullable
+as List<String>?,operation: freezed == operation ? _self.operation : operation // ignore: cast_nullable_to_non_nullable
+as TestScriptActionOperation?,assert_: freezed == assert_ ? _self.assert_ : assert_ // ignore: cast_nullable_to_non_nullable
+as TestScriptActionAssert?,
+  ));
+}
+
+/// Create a copy of TestScriptSetupAction
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptActionOperationCopyWith<$Res>? get operation {
+    if (_self.operation == null) {
+    return null;
+  }
+
+  return $TestScriptActionOperationCopyWith<$Res>(_self.operation!, (value) {
+    return _then(_self.copyWith(operation: value));
+  });
+}/// Create a copy of TestScriptSetupAction
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptActionAssertCopyWith<$Res>? get assert_ {
+    if (_self.assert_ == null) {
+    return null;
+  }
+
+  return $TestScriptActionAssertCopyWith<$Res>(_self.assert_!, (value) {
+    return _then(_self.copyWith(assert_: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$TestScriptActionOperation {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments => throw _privateConstructorUsedError;
-  Coding? get type => throw _privateConstructorUsedError;
-  FhirCode? get resource => throw _privateConstructorUsedError;
-  @JsonKey(name: '_resource')
-  Element? get resourceElement => throw _privateConstructorUsedError;
-  String? get label => throw _privateConstructorUsedError;
-  @JsonKey(name: '_label')
-  Element? get labelElement => throw _privateConstructorUsedError;
-  String? get description => throw _privateConstructorUsedError;
-  @JsonKey(name: '_description')
-  Element? get descriptionElement => throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: OperationAccept.unknown)
-  OperationAccept? get accept => throw _privateConstructorUsedError;
-  @JsonKey(name: '_accept')
-  Element? get acceptElement => throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: OperationContentType.unknown)
-  OperationContentType? get contentType => throw _privateConstructorUsedError;
-  @JsonKey(name: '_contentType')
-  Element? get contentTypeElement => throw _privateConstructorUsedError;
-  FhirInteger? get destination => throw _privateConstructorUsedError;
-  @JsonKey(name: '_destination')
-  Element? get destinationElement => throw _privateConstructorUsedError;
-  FhirBoolean? get encodeRequestUrl => throw _privateConstructorUsedError;
-  @JsonKey(name: '_encodeRequestUrl')
-  Element? get encodeRequestUrlElement => throw _privateConstructorUsedError;
-  String? get params => throw _privateConstructorUsedError;
-  @JsonKey(name: '_params')
-  Element? get paramsElement => throw _privateConstructorUsedError;
-  List<TestScriptOperationRequestHeader>? get requestHeader =>
-      throw _privateConstructorUsedError;
-  FhirId? get responseId => throw _privateConstructorUsedError;
-  @JsonKey(name: '_responseId')
-  Element? get responseIdElement => throw _privateConstructorUsedError;
-  FhirId? get sourceId => throw _privateConstructorUsedError;
-  @JsonKey(name: '_sourceId')
-  Element? get sourceIdElement => throw _privateConstructorUsedError;
-  FhirId? get targetId => throw _privateConstructorUsedError;
-  @JsonKey(name: '_targetId')
-  Element? get targetIdElement => throw _privateConstructorUsedError;
-  String? get url => throw _privateConstructorUsedError;
-  @JsonKey(name: '_url')
-  Element? get urlElement => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension;@JsonKey(name: 'fhir_comments') List<String>? get fhirComments; Coding? get type; FhirCode? get resource;@JsonKey(name: '_resource') Element? get resourceElement; String? get label;@JsonKey(name: '_label') Element? get labelElement; String? get description;@JsonKey(name: '_description') Element? get descriptionElement;@JsonKey(unknownEnumValue: OperationAccept.unknown) OperationAccept? get accept;@JsonKey(name: '_accept') Element? get acceptElement;@JsonKey(unknownEnumValue: OperationContentType.unknown) OperationContentType? get contentType;@JsonKey(name: '_contentType') Element? get contentTypeElement; FhirInteger? get destination;@JsonKey(name: '_destination') Element? get destinationElement; FhirBoolean? get encodeRequestUrl;@JsonKey(name: '_encodeRequestUrl') Element? get encodeRequestUrlElement; String? get params;@JsonKey(name: '_params') Element? get paramsElement; List<TestScriptOperationRequestHeader>? get requestHeader; FhirId? get responseId;@JsonKey(name: '_responseId') Element? get responseIdElement; FhirId? get sourceId;@JsonKey(name: '_sourceId') Element? get sourceIdElement; FhirId? get targetId;@JsonKey(name: '_targetId') Element? get targetIdElement; String? get url;@JsonKey(name: '_url') Element? get urlElement;
+/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptActionOperationCopyWith<TestScriptActionOperation> get copyWith => _$TestScriptActionOperationCopyWithImpl<TestScriptActionOperation>(this as TestScriptActionOperation, _$identity);
 
   /// Serializes this TestScriptActionOperation to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptActionOperationCopyWith<TestScriptActionOperation> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScriptActionOperation&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&const DeepCollectionEquality().equals(other.fhirComments, fhirComments)&&(identical(other.type, type) || other.type == type)&&(identical(other.resource, resource) || other.resource == resource)&&(identical(other.resourceElement, resourceElement) || other.resourceElement == resourceElement)&&(identical(other.label, label) || other.label == label)&&(identical(other.labelElement, labelElement) || other.labelElement == labelElement)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&(identical(other.accept, accept) || other.accept == accept)&&(identical(other.acceptElement, acceptElement) || other.acceptElement == acceptElement)&&(identical(other.contentType, contentType) || other.contentType == contentType)&&(identical(other.contentTypeElement, contentTypeElement) || other.contentTypeElement == contentTypeElement)&&(identical(other.destination, destination) || other.destination == destination)&&(identical(other.destinationElement, destinationElement) || other.destinationElement == destinationElement)&&(identical(other.encodeRequestUrl, encodeRequestUrl) || other.encodeRequestUrl == encodeRequestUrl)&&(identical(other.encodeRequestUrlElement, encodeRequestUrlElement) || other.encodeRequestUrlElement == encodeRequestUrlElement)&&(identical(other.params, params) || other.params == params)&&(identical(other.paramsElement, paramsElement) || other.paramsElement == paramsElement)&&const DeepCollectionEquality().equals(other.requestHeader, requestHeader)&&(identical(other.responseId, responseId) || other.responseId == responseId)&&(identical(other.responseIdElement, responseIdElement) || other.responseIdElement == responseIdElement)&&(identical(other.sourceId, sourceId) || other.sourceId == sourceId)&&(identical(other.sourceIdElement, sourceIdElement) || other.sourceIdElement == sourceIdElement)&&(identical(other.targetId, targetId) || other.targetId == targetId)&&(identical(other.targetIdElement, targetIdElement) || other.targetIdElement == targetIdElement)&&(identical(other.url, url) || other.url == url)&&(identical(other.urlElement, urlElement) || other.urlElement == urlElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),const DeepCollectionEquality().hash(fhirComments),type,resource,resourceElement,label,labelElement,description,descriptionElement,accept,acceptElement,contentType,contentTypeElement,destination,destinationElement,encodeRequestUrl,encodeRequestUrlElement,params,paramsElement,const DeepCollectionEquality().hash(requestHeader),responseId,responseIdElement,sourceId,sourceIdElement,targetId,targetIdElement,url,urlElement]);
+
+@override
+String toString() {
+  return 'TestScriptActionOperation(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, type: $type, resource: $resource, resourceElement: $resourceElement, label: $label, labelElement: $labelElement, description: $description, descriptionElement: $descriptionElement, accept: $accept, acceptElement: $acceptElement, contentType: $contentType, contentTypeElement: $contentTypeElement, destination: $destination, destinationElement: $destinationElement, encodeRequestUrl: $encodeRequestUrl, encodeRequestUrlElement: $encodeRequestUrlElement, params: $params, paramsElement: $paramsElement, requestHeader: $requestHeader, responseId: $responseId, responseIdElement: $responseIdElement, sourceId: $sourceId, sourceIdElement: $sourceIdElement, targetId: $targetId, targetIdElement: $targetIdElement, url: $url, urlElement: $urlElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptActionOperationCopyWith<$Res> {
-  factory $TestScriptActionOperationCopyWith(TestScriptActionOperation value,
-          $Res Function(TestScriptActionOperation) then) =
-      _$TestScriptActionOperationCopyWithImpl<$Res, TestScriptActionOperation>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') List<String>? fhirComments,
-      Coding? type,
-      FhirCode? resource,
-      @JsonKey(name: '_resource') Element? resourceElement,
-      String? label,
-      @JsonKey(name: '_label') Element? labelElement,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      @JsonKey(unknownEnumValue: OperationAccept.unknown)
-      OperationAccept? accept,
-      @JsonKey(name: '_accept') Element? acceptElement,
-      @JsonKey(unknownEnumValue: OperationContentType.unknown)
-      OperationContentType? contentType,
-      @JsonKey(name: '_contentType') Element? contentTypeElement,
-      FhirInteger? destination,
-      @JsonKey(name: '_destination') Element? destinationElement,
-      FhirBoolean? encodeRequestUrl,
-      @JsonKey(name: '_encodeRequestUrl') Element? encodeRequestUrlElement,
-      String? params,
-      @JsonKey(name: '_params') Element? paramsElement,
-      List<TestScriptOperationRequestHeader>? requestHeader,
-      FhirId? responseId,
-      @JsonKey(name: '_responseId') Element? responseIdElement,
-      FhirId? sourceId,
-      @JsonKey(name: '_sourceId') Element? sourceIdElement,
-      FhirId? targetId,
-      @JsonKey(name: '_targetId') Element? targetIdElement,
-      String? url,
-      @JsonKey(name: '_url') Element? urlElement});
+abstract mixin class $TestScriptActionOperationCopyWith<$Res>  {
+  factory $TestScriptActionOperationCopyWith(TestScriptActionOperation value, $Res Function(TestScriptActionOperation) _then) = _$TestScriptActionOperationCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(name: 'fhir_comments') List<String>? fhirComments, Coding? type, FhirCode? resource,@JsonKey(name: '_resource') Element? resourceElement, String? label,@JsonKey(name: '_label') Element? labelElement, String? description,@JsonKey(name: '_description') Element? descriptionElement,@JsonKey(unknownEnumValue: OperationAccept.unknown) OperationAccept? accept,@JsonKey(name: '_accept') Element? acceptElement,@JsonKey(unknownEnumValue: OperationContentType.unknown) OperationContentType? contentType,@JsonKey(name: '_contentType') Element? contentTypeElement, FhirInteger? destination,@JsonKey(name: '_destination') Element? destinationElement, FhirBoolean? encodeRequestUrl,@JsonKey(name: '_encodeRequestUrl') Element? encodeRequestUrlElement, String? params,@JsonKey(name: '_params') Element? paramsElement, List<TestScriptOperationRequestHeader>? requestHeader, FhirId? responseId,@JsonKey(name: '_responseId') Element? responseIdElement, FhirId? sourceId,@JsonKey(name: '_sourceId') Element? sourceIdElement, FhirId? targetId,@JsonKey(name: '_targetId') Element? targetIdElement, String? url,@JsonKey(name: '_url') Element? urlElement
+});
 
-  $CodingCopyWith<$Res>? get type;
-  $ElementCopyWith<$Res>? get resourceElement;
-  $ElementCopyWith<$Res>? get labelElement;
-  $ElementCopyWith<$Res>? get descriptionElement;
-  $ElementCopyWith<$Res>? get acceptElement;
-  $ElementCopyWith<$Res>? get contentTypeElement;
-  $ElementCopyWith<$Res>? get destinationElement;
-  $ElementCopyWith<$Res>? get encodeRequestUrlElement;
-  $ElementCopyWith<$Res>? get paramsElement;
-  $ElementCopyWith<$Res>? get responseIdElement;
-  $ElementCopyWith<$Res>? get sourceIdElement;
-  $ElementCopyWith<$Res>? get targetIdElement;
-  $ElementCopyWith<$Res>? get urlElement;
+
+$CodingCopyWith<$Res>? get type;$ElementCopyWith<$Res>? get resourceElement;$ElementCopyWith<$Res>? get labelElement;$ElementCopyWith<$Res>? get descriptionElement;$ElementCopyWith<$Res>? get acceptElement;$ElementCopyWith<$Res>? get contentTypeElement;$ElementCopyWith<$Res>? get destinationElement;$ElementCopyWith<$Res>? get encodeRequestUrlElement;$ElementCopyWith<$Res>? get paramsElement;$ElementCopyWith<$Res>? get responseIdElement;$ElementCopyWith<$Res>? get sourceIdElement;$ElementCopyWith<$Res>? get targetIdElement;$ElementCopyWith<$Res>? get urlElement;
+
 }
-
 /// @nodoc
-class _$TestScriptActionOperationCopyWithImpl<$Res,
-        $Val extends TestScriptActionOperation>
+class _$TestScriptActionOperationCopyWithImpl<$Res>
     implements $TestScriptActionOperationCopyWith<$Res> {
-  _$TestScriptActionOperationCopyWithImpl(this._value, this._then);
+  _$TestScriptActionOperationCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScriptActionOperation _self;
+  final $Res Function(TestScriptActionOperation) _then;
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? fhirComments = freezed,
-    Object? type = freezed,
-    Object? resource = freezed,
-    Object? resourceElement = freezed,
-    Object? label = freezed,
-    Object? labelElement = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? accept = freezed,
-    Object? acceptElement = freezed,
-    Object? contentType = freezed,
-    Object? contentTypeElement = freezed,
-    Object? destination = freezed,
-    Object? destinationElement = freezed,
-    Object? encodeRequestUrl = freezed,
-    Object? encodeRequestUrlElement = freezed,
-    Object? params = freezed,
-    Object? paramsElement = freezed,
-    Object? requestHeader = freezed,
-    Object? responseId = freezed,
-    Object? responseIdElement = freezed,
-    Object? sourceId = freezed,
-    Object? sourceIdElement = freezed,
-    Object? targetId = freezed,
-    Object? targetIdElement = freezed,
-    Object? url = freezed,
-    Object? urlElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      fhirComments: freezed == fhirComments
-          ? _value.fhirComments
-          : fhirComments // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      type: freezed == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as Coding?,
-      resource: freezed == resource
-          ? _value.resource
-          : resource // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      resourceElement: freezed == resourceElement
-          ? _value.resourceElement
-          : resourceElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      label: freezed == label
-          ? _value.label
-          : label // ignore: cast_nullable_to_non_nullable
-              as String?,
-      labelElement: freezed == labelElement
-          ? _value.labelElement
-          : labelElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      accept: freezed == accept
-          ? _value.accept
-          : accept // ignore: cast_nullable_to_non_nullable
-              as OperationAccept?,
-      acceptElement: freezed == acceptElement
-          ? _value.acceptElement
-          : acceptElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      contentType: freezed == contentType
-          ? _value.contentType
-          : contentType // ignore: cast_nullable_to_non_nullable
-              as OperationContentType?,
-      contentTypeElement: freezed == contentTypeElement
-          ? _value.contentTypeElement
-          : contentTypeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      destination: freezed == destination
-          ? _value.destination
-          : destination // ignore: cast_nullable_to_non_nullable
-              as FhirInteger?,
-      destinationElement: freezed == destinationElement
-          ? _value.destinationElement
-          : destinationElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      encodeRequestUrl: freezed == encodeRequestUrl
-          ? _value.encodeRequestUrl
-          : encodeRequestUrl // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      encodeRequestUrlElement: freezed == encodeRequestUrlElement
-          ? _value.encodeRequestUrlElement
-          : encodeRequestUrlElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      params: freezed == params
-          ? _value.params
-          : params // ignore: cast_nullable_to_non_nullable
-              as String?,
-      paramsElement: freezed == paramsElement
-          ? _value.paramsElement
-          : paramsElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      requestHeader: freezed == requestHeader
-          ? _value.requestHeader
-          : requestHeader // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptOperationRequestHeader>?,
-      responseId: freezed == responseId
-          ? _value.responseId
-          : responseId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      responseIdElement: freezed == responseIdElement
-          ? _value.responseIdElement
-          : responseIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      sourceId: freezed == sourceId
-          ? _value.sourceId
-          : sourceId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      sourceIdElement: freezed == sourceIdElement
-          ? _value.sourceIdElement
-          : sourceIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      targetId: freezed == targetId
-          ? _value.targetId
-          : targetId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      targetIdElement: freezed == targetIdElement
-          ? _value.targetIdElement
-          : targetIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      url: freezed == url
-          ? _value.url
-          : url // ignore: cast_nullable_to_non_nullable
-              as String?,
-      urlElement: freezed == urlElement
-          ? _value.urlElement
-          : urlElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? fhirComments = freezed,Object? type = freezed,Object? resource = freezed,Object? resourceElement = freezed,Object? label = freezed,Object? labelElement = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? accept = freezed,Object? acceptElement = freezed,Object? contentType = freezed,Object? contentTypeElement = freezed,Object? destination = freezed,Object? destinationElement = freezed,Object? encodeRequestUrl = freezed,Object? encodeRequestUrlElement = freezed,Object? params = freezed,Object? paramsElement = freezed,Object? requestHeader = freezed,Object? responseId = freezed,Object? responseIdElement = freezed,Object? sourceId = freezed,Object? sourceIdElement = freezed,Object? targetId = freezed,Object? targetIdElement = freezed,Object? url = freezed,Object? urlElement = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,fhirComments: freezed == fhirComments ? _self.fhirComments : fhirComments // ignore: cast_nullable_to_non_nullable
+as List<String>?,type: freezed == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as Coding?,resource: freezed == resource ? _self.resource : resource // ignore: cast_nullable_to_non_nullable
+as FhirCode?,resourceElement: freezed == resourceElement ? _self.resourceElement : resourceElement // ignore: cast_nullable_to_non_nullable
+as Element?,label: freezed == label ? _self.label : label // ignore: cast_nullable_to_non_nullable
+as String?,labelElement: freezed == labelElement ? _self.labelElement : labelElement // ignore: cast_nullable_to_non_nullable
+as Element?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,accept: freezed == accept ? _self.accept : accept // ignore: cast_nullable_to_non_nullable
+as OperationAccept?,acceptElement: freezed == acceptElement ? _self.acceptElement : acceptElement // ignore: cast_nullable_to_non_nullable
+as Element?,contentType: freezed == contentType ? _self.contentType : contentType // ignore: cast_nullable_to_non_nullable
+as OperationContentType?,contentTypeElement: freezed == contentTypeElement ? _self.contentTypeElement : contentTypeElement // ignore: cast_nullable_to_non_nullable
+as Element?,destination: freezed == destination ? _self.destination : destination // ignore: cast_nullable_to_non_nullable
+as FhirInteger?,destinationElement: freezed == destinationElement ? _self.destinationElement : destinationElement // ignore: cast_nullable_to_non_nullable
+as Element?,encodeRequestUrl: freezed == encodeRequestUrl ? _self.encodeRequestUrl : encodeRequestUrl // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,encodeRequestUrlElement: freezed == encodeRequestUrlElement ? _self.encodeRequestUrlElement : encodeRequestUrlElement // ignore: cast_nullable_to_non_nullable
+as Element?,params: freezed == params ? _self.params : params // ignore: cast_nullable_to_non_nullable
+as String?,paramsElement: freezed == paramsElement ? _self.paramsElement : paramsElement // ignore: cast_nullable_to_non_nullable
+as Element?,requestHeader: freezed == requestHeader ? _self.requestHeader : requestHeader // ignore: cast_nullable_to_non_nullable
+as List<TestScriptOperationRequestHeader>?,responseId: freezed == responseId ? _self.responseId : responseId // ignore: cast_nullable_to_non_nullable
+as FhirId?,responseIdElement: freezed == responseIdElement ? _self.responseIdElement : responseIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,sourceId: freezed == sourceId ? _self.sourceId : sourceId // ignore: cast_nullable_to_non_nullable
+as FhirId?,sourceIdElement: freezed == sourceIdElement ? _self.sourceIdElement : sourceIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,targetId: freezed == targetId ? _self.targetId : targetId // ignore: cast_nullable_to_non_nullable
+as FhirId?,targetIdElement: freezed == targetIdElement ? _self.targetIdElement : targetIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,url: freezed == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as String?,urlElement: freezed == urlElement ? _self.urlElement : urlElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodingCopyWith<$Res>? get type {
+    if (_self.type == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodingCopyWith<$Res>? get type {
-    if (_value.type == null) {
-      return null;
-    }
-
-    return $CodingCopyWith<$Res>(_value.type!, (value) {
-      return _then(_value.copyWith(type: value) as $Val);
-    });
+  return $CodingCopyWith<$Res>(_self.type!, (value) {
+    return _then(_self.copyWith(type: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get resourceElement {
+    if (_self.resourceElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get resourceElement {
-    if (_value.resourceElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.resourceElement!, (value) {
-      return _then(_value.copyWith(resourceElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.resourceElement!, (value) {
+    return _then(_self.copyWith(resourceElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get labelElement {
+    if (_self.labelElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get labelElement {
-    if (_value.labelElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.labelElement!, (value) {
-      return _then(_value.copyWith(labelElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.labelElement!, (value) {
+    return _then(_self.copyWith(labelElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get descriptionElement {
-    if (_value.descriptionElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.descriptionElement!, (value) {
-      return _then(_value.copyWith(descriptionElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get acceptElement {
+    if (_self.acceptElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get acceptElement {
-    if (_value.acceptElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.acceptElement!, (value) {
-      return _then(_value.copyWith(acceptElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.acceptElement!, (value) {
+    return _then(_self.copyWith(acceptElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get contentTypeElement {
+    if (_self.contentTypeElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get contentTypeElement {
-    if (_value.contentTypeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.contentTypeElement!, (value) {
-      return _then(_value.copyWith(contentTypeElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.contentTypeElement!, (value) {
+    return _then(_self.copyWith(contentTypeElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get destinationElement {
+    if (_self.destinationElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get destinationElement {
-    if (_value.destinationElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.destinationElement!, (value) {
-      return _then(_value.copyWith(destinationElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.destinationElement!, (value) {
+    return _then(_self.copyWith(destinationElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get encodeRequestUrlElement {
+    if (_self.encodeRequestUrlElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get encodeRequestUrlElement {
-    if (_value.encodeRequestUrlElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.encodeRequestUrlElement!, (value) {
-      return _then(_value.copyWith(encodeRequestUrlElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.encodeRequestUrlElement!, (value) {
+    return _then(_self.copyWith(encodeRequestUrlElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get paramsElement {
+    if (_self.paramsElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get paramsElement {
-    if (_value.paramsElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.paramsElement!, (value) {
-      return _then(_value.copyWith(paramsElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.paramsElement!, (value) {
+    return _then(_self.copyWith(paramsElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get responseIdElement {
+    if (_self.responseIdElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get responseIdElement {
-    if (_value.responseIdElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.responseIdElement!, (value) {
-      return _then(_value.copyWith(responseIdElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.responseIdElement!, (value) {
+    return _then(_self.copyWith(responseIdElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get sourceIdElement {
+    if (_self.sourceIdElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get sourceIdElement {
-    if (_value.sourceIdElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.sourceIdElement!, (value) {
-      return _then(_value.copyWith(sourceIdElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.sourceIdElement!, (value) {
+    return _then(_self.copyWith(sourceIdElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get targetIdElement {
+    if (_self.targetIdElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get targetIdElement {
-    if (_value.targetIdElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.targetIdElement!, (value) {
-      return _then(_value.copyWith(targetIdElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.targetIdElement!, (value) {
+    return _then(_self.copyWith(targetIdElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get urlElement {
+    if (_self.urlElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get urlElement {
-    if (_value.urlElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.urlElement!, (value) {
-      return _then(_value.copyWith(urlElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.urlElement!, (value) {
+    return _then(_self.copyWith(urlElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$TestScriptActionOperationImplCopyWith<$Res>
-    implements $TestScriptActionOperationCopyWith<$Res> {
-  factory _$$TestScriptActionOperationImplCopyWith(
-          _$TestScriptActionOperationImpl value,
-          $Res Function(_$TestScriptActionOperationImpl) then) =
-      __$$TestScriptActionOperationImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') List<String>? fhirComments,
-      Coding? type,
-      FhirCode? resource,
-      @JsonKey(name: '_resource') Element? resourceElement,
-      String? label,
-      @JsonKey(name: '_label') Element? labelElement,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      @JsonKey(unknownEnumValue: OperationAccept.unknown)
-      OperationAccept? accept,
-      @JsonKey(name: '_accept') Element? acceptElement,
-      @JsonKey(unknownEnumValue: OperationContentType.unknown)
-      OperationContentType? contentType,
-      @JsonKey(name: '_contentType') Element? contentTypeElement,
-      FhirInteger? destination,
-      @JsonKey(name: '_destination') Element? destinationElement,
-      FhirBoolean? encodeRequestUrl,
-      @JsonKey(name: '_encodeRequestUrl') Element? encodeRequestUrlElement,
-      String? params,
-      @JsonKey(name: '_params') Element? paramsElement,
-      List<TestScriptOperationRequestHeader>? requestHeader,
-      FhirId? responseId,
-      @JsonKey(name: '_responseId') Element? responseIdElement,
-      FhirId? sourceId,
-      @JsonKey(name: '_sourceId') Element? sourceIdElement,
-      FhirId? targetId,
-      @JsonKey(name: '_targetId') Element? targetIdElement,
-      String? url,
-      @JsonKey(name: '_url') Element? urlElement});
 
-  @override
-  $CodingCopyWith<$Res>? get type;
-  @override
-  $ElementCopyWith<$Res>? get resourceElement;
-  @override
-  $ElementCopyWith<$Res>? get labelElement;
-  @override
-  $ElementCopyWith<$Res>? get descriptionElement;
-  @override
-  $ElementCopyWith<$Res>? get acceptElement;
-  @override
-  $ElementCopyWith<$Res>? get contentTypeElement;
-  @override
-  $ElementCopyWith<$Res>? get destinationElement;
-  @override
-  $ElementCopyWith<$Res>? get encodeRequestUrlElement;
-  @override
-  $ElementCopyWith<$Res>? get paramsElement;
-  @override
-  $ElementCopyWith<$Res>? get responseIdElement;
-  @override
-  $ElementCopyWith<$Res>? get sourceIdElement;
-  @override
-  $ElementCopyWith<$Res>? get targetIdElement;
-  @override
-  $ElementCopyWith<$Res>? get urlElement;
+/// Adds pattern-matching-related methods to [TestScriptActionOperation].
+extension TestScriptActionOperationPatterns on TestScriptActionOperation {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScriptActionOperation value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScriptActionOperation() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScriptActionOperation value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptActionOperation():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScriptActionOperation value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptActionOperation() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  Coding? type,  FhirCode? resource, @JsonKey(name: '_resource')  Element? resourceElement,  String? label, @JsonKey(name: '_label')  Element? labelElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement, @JsonKey(unknownEnumValue: OperationAccept.unknown)  OperationAccept? accept, @JsonKey(name: '_accept')  Element? acceptElement, @JsonKey(unknownEnumValue: OperationContentType.unknown)  OperationContentType? contentType, @JsonKey(name: '_contentType')  Element? contentTypeElement,  FhirInteger? destination, @JsonKey(name: '_destination')  Element? destinationElement,  FhirBoolean? encodeRequestUrl, @JsonKey(name: '_encodeRequestUrl')  Element? encodeRequestUrlElement,  String? params, @JsonKey(name: '_params')  Element? paramsElement,  List<TestScriptOperationRequestHeader>? requestHeader,  FhirId? responseId, @JsonKey(name: '_responseId')  Element? responseIdElement,  FhirId? sourceId, @JsonKey(name: '_sourceId')  Element? sourceIdElement,  FhirId? targetId, @JsonKey(name: '_targetId')  Element? targetIdElement,  String? url, @JsonKey(name: '_url')  Element? urlElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScriptActionOperation() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.type,_that.resource,_that.resourceElement,_that.label,_that.labelElement,_that.description,_that.descriptionElement,_that.accept,_that.acceptElement,_that.contentType,_that.contentTypeElement,_that.destination,_that.destinationElement,_that.encodeRequestUrl,_that.encodeRequestUrlElement,_that.params,_that.paramsElement,_that.requestHeader,_that.responseId,_that.responseIdElement,_that.sourceId,_that.sourceIdElement,_that.targetId,_that.targetIdElement,_that.url,_that.urlElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  Coding? type,  FhirCode? resource, @JsonKey(name: '_resource')  Element? resourceElement,  String? label, @JsonKey(name: '_label')  Element? labelElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement, @JsonKey(unknownEnumValue: OperationAccept.unknown)  OperationAccept? accept, @JsonKey(name: '_accept')  Element? acceptElement, @JsonKey(unknownEnumValue: OperationContentType.unknown)  OperationContentType? contentType, @JsonKey(name: '_contentType')  Element? contentTypeElement,  FhirInteger? destination, @JsonKey(name: '_destination')  Element? destinationElement,  FhirBoolean? encodeRequestUrl, @JsonKey(name: '_encodeRequestUrl')  Element? encodeRequestUrlElement,  String? params, @JsonKey(name: '_params')  Element? paramsElement,  List<TestScriptOperationRequestHeader>? requestHeader,  FhirId? responseId, @JsonKey(name: '_responseId')  Element? responseIdElement,  FhirId? sourceId, @JsonKey(name: '_sourceId')  Element? sourceIdElement,  FhirId? targetId, @JsonKey(name: '_targetId')  Element? targetIdElement,  String? url, @JsonKey(name: '_url')  Element? urlElement)  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptActionOperation():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.type,_that.resource,_that.resourceElement,_that.label,_that.labelElement,_that.description,_that.descriptionElement,_that.accept,_that.acceptElement,_that.contentType,_that.contentTypeElement,_that.destination,_that.destinationElement,_that.encodeRequestUrl,_that.encodeRequestUrlElement,_that.params,_that.paramsElement,_that.requestHeader,_that.responseId,_that.responseIdElement,_that.sourceId,_that.sourceIdElement,_that.targetId,_that.targetIdElement,_that.url,_that.urlElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  Coding? type,  FhirCode? resource, @JsonKey(name: '_resource')  Element? resourceElement,  String? label, @JsonKey(name: '_label')  Element? labelElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement, @JsonKey(unknownEnumValue: OperationAccept.unknown)  OperationAccept? accept, @JsonKey(name: '_accept')  Element? acceptElement, @JsonKey(unknownEnumValue: OperationContentType.unknown)  OperationContentType? contentType, @JsonKey(name: '_contentType')  Element? contentTypeElement,  FhirInteger? destination, @JsonKey(name: '_destination')  Element? destinationElement,  FhirBoolean? encodeRequestUrl, @JsonKey(name: '_encodeRequestUrl')  Element? encodeRequestUrlElement,  String? params, @JsonKey(name: '_params')  Element? paramsElement,  List<TestScriptOperationRequestHeader>? requestHeader,  FhirId? responseId, @JsonKey(name: '_responseId')  Element? responseIdElement,  FhirId? sourceId, @JsonKey(name: '_sourceId')  Element? sourceIdElement,  FhirId? targetId, @JsonKey(name: '_targetId')  Element? targetIdElement,  String? url, @JsonKey(name: '_url')  Element? urlElement)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptActionOperation() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.type,_that.resource,_that.resourceElement,_that.label,_that.labelElement,_that.description,_that.descriptionElement,_that.accept,_that.acceptElement,_that.contentType,_that.contentTypeElement,_that.destination,_that.destinationElement,_that.encodeRequestUrl,_that.encodeRequestUrlElement,_that.params,_that.paramsElement,_that.requestHeader,_that.responseId,_that.responseIdElement,_that.sourceId,_that.sourceIdElement,_that.targetId,_that.targetIdElement,_that.url,_that.urlElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$TestScriptActionOperationImplCopyWithImpl<$Res>
-    extends _$TestScriptActionOperationCopyWithImpl<$Res,
-        _$TestScriptActionOperationImpl>
-    implements _$$TestScriptActionOperationImplCopyWith<$Res> {
-  __$$TestScriptActionOperationImplCopyWithImpl(
-      _$TestScriptActionOperationImpl _value,
-      $Res Function(_$TestScriptActionOperationImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? fhirComments = freezed,
-    Object? type = freezed,
-    Object? resource = freezed,
-    Object? resourceElement = freezed,
-    Object? label = freezed,
-    Object? labelElement = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? accept = freezed,
-    Object? acceptElement = freezed,
-    Object? contentType = freezed,
-    Object? contentTypeElement = freezed,
-    Object? destination = freezed,
-    Object? destinationElement = freezed,
-    Object? encodeRequestUrl = freezed,
-    Object? encodeRequestUrlElement = freezed,
-    Object? params = freezed,
-    Object? paramsElement = freezed,
-    Object? requestHeader = freezed,
-    Object? responseId = freezed,
-    Object? responseIdElement = freezed,
-    Object? sourceId = freezed,
-    Object? sourceIdElement = freezed,
-    Object? targetId = freezed,
-    Object? targetIdElement = freezed,
-    Object? url = freezed,
-    Object? urlElement = freezed,
-  }) {
-    return _then(_$TestScriptActionOperationImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      fhirComments: freezed == fhirComments
-          ? _value._fhirComments
-          : fhirComments // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      type: freezed == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as Coding?,
-      resource: freezed == resource
-          ? _value.resource
-          : resource // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      resourceElement: freezed == resourceElement
-          ? _value.resourceElement
-          : resourceElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      label: freezed == label
-          ? _value.label
-          : label // ignore: cast_nullable_to_non_nullable
-              as String?,
-      labelElement: freezed == labelElement
-          ? _value.labelElement
-          : labelElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      accept: freezed == accept
-          ? _value.accept
-          : accept // ignore: cast_nullable_to_non_nullable
-              as OperationAccept?,
-      acceptElement: freezed == acceptElement
-          ? _value.acceptElement
-          : acceptElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      contentType: freezed == contentType
-          ? _value.contentType
-          : contentType // ignore: cast_nullable_to_non_nullable
-              as OperationContentType?,
-      contentTypeElement: freezed == contentTypeElement
-          ? _value.contentTypeElement
-          : contentTypeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      destination: freezed == destination
-          ? _value.destination
-          : destination // ignore: cast_nullable_to_non_nullable
-              as FhirInteger?,
-      destinationElement: freezed == destinationElement
-          ? _value.destinationElement
-          : destinationElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      encodeRequestUrl: freezed == encodeRequestUrl
-          ? _value.encodeRequestUrl
-          : encodeRequestUrl // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      encodeRequestUrlElement: freezed == encodeRequestUrlElement
-          ? _value.encodeRequestUrlElement
-          : encodeRequestUrlElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      params: freezed == params
-          ? _value.params
-          : params // ignore: cast_nullable_to_non_nullable
-              as String?,
-      paramsElement: freezed == paramsElement
-          ? _value.paramsElement
-          : paramsElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      requestHeader: freezed == requestHeader
-          ? _value._requestHeader
-          : requestHeader // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptOperationRequestHeader>?,
-      responseId: freezed == responseId
-          ? _value.responseId
-          : responseId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      responseIdElement: freezed == responseIdElement
-          ? _value.responseIdElement
-          : responseIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      sourceId: freezed == sourceId
-          ? _value.sourceId
-          : sourceId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      sourceIdElement: freezed == sourceIdElement
-          ? _value.sourceIdElement
-          : sourceIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      targetId: freezed == targetId
-          ? _value.targetId
-          : targetId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      targetIdElement: freezed == targetIdElement
-          ? _value.targetIdElement
-          : targetIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      url: freezed == url
-          ? _value.url
-          : url // ignore: cast_nullable_to_non_nullable
-              as String?,
-      urlElement: freezed == urlElement
-          ? _value.urlElement
-          : urlElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptActionOperationImpl extends _TestScriptActionOperation {
-  const _$TestScriptActionOperationImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') final List<String>? fhirComments,
-      this.type,
-      this.resource,
-      @JsonKey(name: '_resource') this.resourceElement,
-      this.label,
-      @JsonKey(name: '_label') this.labelElement,
-      this.description,
-      @JsonKey(name: '_description') this.descriptionElement,
-      @JsonKey(unknownEnumValue: OperationAccept.unknown) this.accept,
-      @JsonKey(name: '_accept') this.acceptElement,
-      @JsonKey(unknownEnumValue: OperationContentType.unknown) this.contentType,
-      @JsonKey(name: '_contentType') this.contentTypeElement,
-      this.destination,
-      @JsonKey(name: '_destination') this.destinationElement,
-      this.encodeRequestUrl,
-      @JsonKey(name: '_encodeRequestUrl') this.encodeRequestUrlElement,
-      this.params,
-      @JsonKey(name: '_params') this.paramsElement,
-      final List<TestScriptOperationRequestHeader>? requestHeader,
-      this.responseId,
-      @JsonKey(name: '_responseId') this.responseIdElement,
-      this.sourceId,
-      @JsonKey(name: '_sourceId') this.sourceIdElement,
-      this.targetId,
-      @JsonKey(name: '_targetId') this.targetIdElement,
-      this.url,
-      @JsonKey(name: '_url') this.urlElement})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _fhirComments = fhirComments,
-        _requestHeader = requestHeader,
-        super._();
 
-  factory _$TestScriptActionOperationImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TestScriptActionOperationImplFromJson(json);
+class _TestScriptActionOperation extends TestScriptActionOperation {
+  const _TestScriptActionOperation({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments') final  List<String>? fhirComments, this.type, this.resource, @JsonKey(name: '_resource') this.resourceElement, this.label, @JsonKey(name: '_label') this.labelElement, this.description, @JsonKey(name: '_description') this.descriptionElement, @JsonKey(unknownEnumValue: OperationAccept.unknown) this.accept, @JsonKey(name: '_accept') this.acceptElement, @JsonKey(unknownEnumValue: OperationContentType.unknown) this.contentType, @JsonKey(name: '_contentType') this.contentTypeElement, this.destination, @JsonKey(name: '_destination') this.destinationElement, this.encodeRequestUrl, @JsonKey(name: '_encodeRequestUrl') this.encodeRequestUrlElement, this.params, @JsonKey(name: '_params') this.paramsElement, final  List<TestScriptOperationRequestHeader>? requestHeader, this.responseId, @JsonKey(name: '_responseId') this.responseIdElement, this.sourceId, @JsonKey(name: '_sourceId') this.sourceIdElement, this.targetId, @JsonKey(name: '_targetId') this.targetIdElement, this.url, @JsonKey(name: '_url') this.urlElement}): _extension_ = extension_,_modifierExtension = modifierExtension,_fhirComments = fhirComments,_requestHeader = requestHeader,super._();
+  factory _TestScriptActionOperation.fromJson(Map<String, dynamic> json) => _$TestScriptActionOperationFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<String>? _fhirComments;
-  @override
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments {
-    final value = _fhirComments;
-    if (value == null) return null;
-    if (_fhirComments is EqualUnmodifiableListView) return _fhirComments;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Coding? type;
-  @override
-  final FhirCode? resource;
-  @override
-  @JsonKey(name: '_resource')
-  final Element? resourceElement;
-  @override
-  final String? label;
-  @override
-  @JsonKey(name: '_label')
-  final Element? labelElement;
-  @override
-  final String? description;
-  @override
-  @JsonKey(name: '_description')
-  final Element? descriptionElement;
-  @override
-  @JsonKey(unknownEnumValue: OperationAccept.unknown)
-  final OperationAccept? accept;
-  @override
-  @JsonKey(name: '_accept')
-  final Element? acceptElement;
-  @override
-  @JsonKey(unknownEnumValue: OperationContentType.unknown)
-  final OperationContentType? contentType;
-  @override
-  @JsonKey(name: '_contentType')
-  final Element? contentTypeElement;
-  @override
-  final FhirInteger? destination;
-  @override
-  @JsonKey(name: '_destination')
-  final Element? destinationElement;
-  @override
-  final FhirBoolean? encodeRequestUrl;
-  @override
-  @JsonKey(name: '_encodeRequestUrl')
-  final Element? encodeRequestUrlElement;
-  @override
-  final String? params;
-  @override
-  @JsonKey(name: '_params')
-  final Element? paramsElement;
-  final List<TestScriptOperationRequestHeader>? _requestHeader;
-  @override
-  List<TestScriptOperationRequestHeader>? get requestHeader {
-    final value = _requestHeader;
-    if (value == null) return null;
-    if (_requestHeader is EqualUnmodifiableListView) return _requestHeader;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final FhirId? responseId;
-  @override
-  @JsonKey(name: '_responseId')
-  final Element? responseIdElement;
-  @override
-  final FhirId? sourceId;
-  @override
-  @JsonKey(name: '_sourceId')
-  final Element? sourceIdElement;
-  @override
-  final FhirId? targetId;
-  @override
-  @JsonKey(name: '_targetId')
-  final Element? targetIdElement;
-  @override
-  final String? url;
-  @override
-  @JsonKey(name: '_url')
-  final Element? urlElement;
-
-  @override
-  String toString() {
-    return 'TestScriptActionOperation(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, type: $type, resource: $resource, resourceElement: $resourceElement, label: $label, labelElement: $labelElement, description: $description, descriptionElement: $descriptionElement, accept: $accept, acceptElement: $acceptElement, contentType: $contentType, contentTypeElement: $contentTypeElement, destination: $destination, destinationElement: $destinationElement, encodeRequestUrl: $encodeRequestUrl, encodeRequestUrlElement: $encodeRequestUrlElement, params: $params, paramsElement: $paramsElement, requestHeader: $requestHeader, responseId: $responseId, responseIdElement: $responseIdElement, sourceId: $sourceId, sourceIdElement: $sourceIdElement, targetId: $targetId, targetIdElement: $targetIdElement, url: $url, urlElement: $urlElement)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptActionOperationImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            const DeepCollectionEquality()
-                .equals(other._fhirComments, _fhirComments) &&
-            (identical(other.type, type) || other.type == type) &&
-            (identical(other.resource, resource) ||
-                other.resource == resource) &&
-            (identical(other.resourceElement, resourceElement) ||
-                other.resourceElement == resourceElement) &&
-            (identical(other.label, label) || other.label == label) &&
-            (identical(other.labelElement, labelElement) ||
-                other.labelElement == labelElement) &&
-            (identical(other.description, description) ||
-                other.description == description) &&
-            (identical(other.descriptionElement, descriptionElement) ||
-                other.descriptionElement == descriptionElement) &&
-            (identical(other.accept, accept) || other.accept == accept) &&
-            (identical(other.acceptElement, acceptElement) ||
-                other.acceptElement == acceptElement) &&
-            (identical(other.contentType, contentType) ||
-                other.contentType == contentType) &&
-            (identical(other.contentTypeElement, contentTypeElement) ||
-                other.contentTypeElement == contentTypeElement) &&
-            (identical(other.destination, destination) ||
-                other.destination == destination) &&
-            (identical(other.destinationElement, destinationElement) ||
-                other.destinationElement == destinationElement) &&
-            (identical(other.encodeRequestUrl, encodeRequestUrl) ||
-                other.encodeRequestUrl == encodeRequestUrl) &&
-            (identical(
-                    other.encodeRequestUrlElement, encodeRequestUrlElement) ||
-                other.encodeRequestUrlElement == encodeRequestUrlElement) &&
-            (identical(other.params, params) || other.params == params) &&
-            (identical(other.paramsElement, paramsElement) ||
-                other.paramsElement == paramsElement) &&
-            const DeepCollectionEquality()
-                .equals(other._requestHeader, _requestHeader) &&
-            (identical(other.responseId, responseId) ||
-                other.responseId == responseId) &&
-            (identical(other.responseIdElement, responseIdElement) ||
-                other.responseIdElement == responseIdElement) &&
-            (identical(other.sourceId, sourceId) ||
-                other.sourceId == sourceId) &&
-            (identical(other.sourceIdElement, sourceIdElement) ||
-                other.sourceIdElement == sourceIdElement) &&
-            (identical(other.targetId, targetId) ||
-                other.targetId == targetId) &&
-            (identical(other.targetIdElement, targetIdElement) ||
-                other.targetIdElement == targetIdElement) &&
-            (identical(other.url, url) || other.url == url) &&
-            (identical(other.urlElement, urlElement) ||
-                other.urlElement == urlElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hashAll([
-        runtimeType,
-        fhirId,
-        const DeepCollectionEquality().hash(_extension_),
-        const DeepCollectionEquality().hash(_modifierExtension),
-        const DeepCollectionEquality().hash(_fhirComments),
-        type,
-        resource,
-        resourceElement,
-        label,
-        labelElement,
-        description,
-        descriptionElement,
-        accept,
-        acceptElement,
-        contentType,
-        contentTypeElement,
-        destination,
-        destinationElement,
-        encodeRequestUrl,
-        encodeRequestUrlElement,
-        params,
-        paramsElement,
-        const DeepCollectionEquality().hash(_requestHeader),
-        responseId,
-        responseIdElement,
-        sourceId,
-        sourceIdElement,
-        targetId,
-        targetIdElement,
-        url,
-        urlElement
-      ]);
-
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptActionOperationImplCopyWith<_$TestScriptActionOperationImpl>
-      get copyWith => __$$TestScriptActionOperationImplCopyWithImpl<
-          _$TestScriptActionOperationImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptActionOperationImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScriptActionOperation extends TestScriptActionOperation {
-  const factory _TestScriptActionOperation(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          final List<FhirExtension>? modifierExtension,
-          @JsonKey(name: 'fhir_comments') final List<String>? fhirComments,
-          final Coding? type,
-          final FhirCode? resource,
-          @JsonKey(name: '_resource') final Element? resourceElement,
-          final String? label,
-          @JsonKey(name: '_label') final Element? labelElement,
-          final String? description,
-          @JsonKey(name: '_description') final Element? descriptionElement,
-          @JsonKey(unknownEnumValue: OperationAccept.unknown)
-          final OperationAccept? accept,
-          @JsonKey(name: '_accept') final Element? acceptElement,
-          @JsonKey(unknownEnumValue: OperationContentType.unknown)
-          final OperationContentType? contentType,
-          @JsonKey(name: '_contentType') final Element? contentTypeElement,
-          final FhirInteger? destination,
-          @JsonKey(name: '_destination') final Element? destinationElement,
-          final FhirBoolean? encodeRequestUrl,
-          @JsonKey(name: '_encodeRequestUrl')
-          final Element? encodeRequestUrlElement,
-          final String? params,
-          @JsonKey(name: '_params') final Element? paramsElement,
-          final List<TestScriptOperationRequestHeader>? requestHeader,
-          final FhirId? responseId,
-          @JsonKey(name: '_responseId') final Element? responseIdElement,
-          final FhirId? sourceId,
-          @JsonKey(name: '_sourceId') final Element? sourceIdElement,
-          final FhirId? targetId,
-          @JsonKey(name: '_targetId') final Element? targetIdElement,
-          final String? url,
-          @JsonKey(name: '_url') final Element? urlElement}) =
-      _$TestScriptActionOperationImpl;
-  const _TestScriptActionOperation._() : super._();
-
-  factory _TestScriptActionOperation.fromJson(Map<String, dynamic> json) =
-      _$TestScriptActionOperationImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments;
-  @override
-  Coding? get type;
-  @override
-  FhirCode? get resource;
-  @override
-  @JsonKey(name: '_resource')
-  Element? get resourceElement;
-  @override
-  String? get label;
-  @override
-  @JsonKey(name: '_label')
-  Element? get labelElement;
-  @override
-  String? get description;
-  @override
-  @JsonKey(name: '_description')
-  Element? get descriptionElement;
-  @override
-  @JsonKey(unknownEnumValue: OperationAccept.unknown)
-  OperationAccept? get accept;
-  @override
-  @JsonKey(name: '_accept')
-  Element? get acceptElement;
-  @override
-  @JsonKey(unknownEnumValue: OperationContentType.unknown)
-  OperationContentType? get contentType;
-  @override
-  @JsonKey(name: '_contentType')
-  Element? get contentTypeElement;
-  @override
-  FhirInteger? get destination;
-  @override
-  @JsonKey(name: '_destination')
-  Element? get destinationElement;
-  @override
-  FhirBoolean? get encodeRequestUrl;
-  @override
-  @JsonKey(name: '_encodeRequestUrl')
-  Element? get encodeRequestUrlElement;
-  @override
-  String? get params;
-  @override
-  @JsonKey(name: '_params')
-  Element? get paramsElement;
-  @override
-  List<TestScriptOperationRequestHeader>? get requestHeader;
-  @override
-  FhirId? get responseId;
-  @override
-  @JsonKey(name: '_responseId')
-  Element? get responseIdElement;
-  @override
-  FhirId? get sourceId;
-  @override
-  @JsonKey(name: '_sourceId')
-  Element? get sourceIdElement;
-  @override
-  FhirId? get targetId;
-  @override
-  @JsonKey(name: '_targetId')
-  Element? get targetIdElement;
-  @override
-  String? get url;
-  @override
-  @JsonKey(name: '_url')
-  Element? get urlElement;
-
-  /// Create a copy of TestScriptActionOperation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptActionOperationImplCopyWith<_$TestScriptActionOperationImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TestScriptOperationRequestHeader _$TestScriptOperationRequestHeaderFromJson(
-    Map<String, dynamic> json) {
-  return _TestScriptOperationRequestHeader.fromJson(json);
+ final  List<String>? _fhirComments;
+@override@JsonKey(name: 'fhir_comments') List<String>? get fhirComments {
+  final value = _fhirComments;
+  if (value == null) return null;
+  if (_fhirComments is EqualUnmodifiableListView) return _fhirComments;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+@override final  Coding? type;
+@override final  FhirCode? resource;
+@override@JsonKey(name: '_resource') final  Element? resourceElement;
+@override final  String? label;
+@override@JsonKey(name: '_label') final  Element? labelElement;
+@override final  String? description;
+@override@JsonKey(name: '_description') final  Element? descriptionElement;
+@override@JsonKey(unknownEnumValue: OperationAccept.unknown) final  OperationAccept? accept;
+@override@JsonKey(name: '_accept') final  Element? acceptElement;
+@override@JsonKey(unknownEnumValue: OperationContentType.unknown) final  OperationContentType? contentType;
+@override@JsonKey(name: '_contentType') final  Element? contentTypeElement;
+@override final  FhirInteger? destination;
+@override@JsonKey(name: '_destination') final  Element? destinationElement;
+@override final  FhirBoolean? encodeRequestUrl;
+@override@JsonKey(name: '_encodeRequestUrl') final  Element? encodeRequestUrlElement;
+@override final  String? params;
+@override@JsonKey(name: '_params') final  Element? paramsElement;
+ final  List<TestScriptOperationRequestHeader>? _requestHeader;
+@override List<TestScriptOperationRequestHeader>? get requestHeader {
+  final value = _requestHeader;
+  if (value == null) return null;
+  if (_requestHeader is EqualUnmodifiableListView) return _requestHeader;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  FhirId? responseId;
+@override@JsonKey(name: '_responseId') final  Element? responseIdElement;
+@override final  FhirId? sourceId;
+@override@JsonKey(name: '_sourceId') final  Element? sourceIdElement;
+@override final  FhirId? targetId;
+@override@JsonKey(name: '_targetId') final  Element? targetIdElement;
+@override final  String? url;
+@override@JsonKey(name: '_url') final  Element? urlElement;
+
+/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptActionOperationCopyWith<_TestScriptActionOperation> get copyWith => __$TestScriptActionOperationCopyWithImpl<_TestScriptActionOperation>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptActionOperationToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScriptActionOperation&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&const DeepCollectionEquality().equals(other._fhirComments, _fhirComments)&&(identical(other.type, type) || other.type == type)&&(identical(other.resource, resource) || other.resource == resource)&&(identical(other.resourceElement, resourceElement) || other.resourceElement == resourceElement)&&(identical(other.label, label) || other.label == label)&&(identical(other.labelElement, labelElement) || other.labelElement == labelElement)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&(identical(other.accept, accept) || other.accept == accept)&&(identical(other.acceptElement, acceptElement) || other.acceptElement == acceptElement)&&(identical(other.contentType, contentType) || other.contentType == contentType)&&(identical(other.contentTypeElement, contentTypeElement) || other.contentTypeElement == contentTypeElement)&&(identical(other.destination, destination) || other.destination == destination)&&(identical(other.destinationElement, destinationElement) || other.destinationElement == destinationElement)&&(identical(other.encodeRequestUrl, encodeRequestUrl) || other.encodeRequestUrl == encodeRequestUrl)&&(identical(other.encodeRequestUrlElement, encodeRequestUrlElement) || other.encodeRequestUrlElement == encodeRequestUrlElement)&&(identical(other.params, params) || other.params == params)&&(identical(other.paramsElement, paramsElement) || other.paramsElement == paramsElement)&&const DeepCollectionEquality().equals(other._requestHeader, _requestHeader)&&(identical(other.responseId, responseId) || other.responseId == responseId)&&(identical(other.responseIdElement, responseIdElement) || other.responseIdElement == responseIdElement)&&(identical(other.sourceId, sourceId) || other.sourceId == sourceId)&&(identical(other.sourceIdElement, sourceIdElement) || other.sourceIdElement == sourceIdElement)&&(identical(other.targetId, targetId) || other.targetId == targetId)&&(identical(other.targetIdElement, targetIdElement) || other.targetIdElement == targetIdElement)&&(identical(other.url, url) || other.url == url)&&(identical(other.urlElement, urlElement) || other.urlElement == urlElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),const DeepCollectionEquality().hash(_fhirComments),type,resource,resourceElement,label,labelElement,description,descriptionElement,accept,acceptElement,contentType,contentTypeElement,destination,destinationElement,encodeRequestUrl,encodeRequestUrlElement,params,paramsElement,const DeepCollectionEquality().hash(_requestHeader),responseId,responseIdElement,sourceId,sourceIdElement,targetId,targetIdElement,url,urlElement]);
+
+@override
+String toString() {
+  return 'TestScriptActionOperation(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, type: $type, resource: $resource, resourceElement: $resourceElement, label: $label, labelElement: $labelElement, description: $description, descriptionElement: $descriptionElement, accept: $accept, acceptElement: $acceptElement, contentType: $contentType, contentTypeElement: $contentTypeElement, destination: $destination, destinationElement: $destinationElement, encodeRequestUrl: $encodeRequestUrl, encodeRequestUrlElement: $encodeRequestUrlElement, params: $params, paramsElement: $paramsElement, requestHeader: $requestHeader, responseId: $responseId, responseIdElement: $responseIdElement, sourceId: $sourceId, sourceIdElement: $sourceIdElement, targetId: $targetId, targetIdElement: $targetIdElement, url: $url, urlElement: $urlElement)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptActionOperationCopyWith<$Res> implements $TestScriptActionOperationCopyWith<$Res> {
+  factory _$TestScriptActionOperationCopyWith(_TestScriptActionOperation value, $Res Function(_TestScriptActionOperation) _then) = __$TestScriptActionOperationCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(name: 'fhir_comments') List<String>? fhirComments, Coding? type, FhirCode? resource,@JsonKey(name: '_resource') Element? resourceElement, String? label,@JsonKey(name: '_label') Element? labelElement, String? description,@JsonKey(name: '_description') Element? descriptionElement,@JsonKey(unknownEnumValue: OperationAccept.unknown) OperationAccept? accept,@JsonKey(name: '_accept') Element? acceptElement,@JsonKey(unknownEnumValue: OperationContentType.unknown) OperationContentType? contentType,@JsonKey(name: '_contentType') Element? contentTypeElement, FhirInteger? destination,@JsonKey(name: '_destination') Element? destinationElement, FhirBoolean? encodeRequestUrl,@JsonKey(name: '_encodeRequestUrl') Element? encodeRequestUrlElement, String? params,@JsonKey(name: '_params') Element? paramsElement, List<TestScriptOperationRequestHeader>? requestHeader, FhirId? responseId,@JsonKey(name: '_responseId') Element? responseIdElement, FhirId? sourceId,@JsonKey(name: '_sourceId') Element? sourceIdElement, FhirId? targetId,@JsonKey(name: '_targetId') Element? targetIdElement, String? url,@JsonKey(name: '_url') Element? urlElement
+});
+
+
+@override $CodingCopyWith<$Res>? get type;@override $ElementCopyWith<$Res>? get resourceElement;@override $ElementCopyWith<$Res>? get labelElement;@override $ElementCopyWith<$Res>? get descriptionElement;@override $ElementCopyWith<$Res>? get acceptElement;@override $ElementCopyWith<$Res>? get contentTypeElement;@override $ElementCopyWith<$Res>? get destinationElement;@override $ElementCopyWith<$Res>? get encodeRequestUrlElement;@override $ElementCopyWith<$Res>? get paramsElement;@override $ElementCopyWith<$Res>? get responseIdElement;@override $ElementCopyWith<$Res>? get sourceIdElement;@override $ElementCopyWith<$Res>? get targetIdElement;@override $ElementCopyWith<$Res>? get urlElement;
+
+}
+/// @nodoc
+class __$TestScriptActionOperationCopyWithImpl<$Res>
+    implements _$TestScriptActionOperationCopyWith<$Res> {
+  __$TestScriptActionOperationCopyWithImpl(this._self, this._then);
+
+  final _TestScriptActionOperation _self;
+  final $Res Function(_TestScriptActionOperation) _then;
+
+/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? fhirComments = freezed,Object? type = freezed,Object? resource = freezed,Object? resourceElement = freezed,Object? label = freezed,Object? labelElement = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? accept = freezed,Object? acceptElement = freezed,Object? contentType = freezed,Object? contentTypeElement = freezed,Object? destination = freezed,Object? destinationElement = freezed,Object? encodeRequestUrl = freezed,Object? encodeRequestUrlElement = freezed,Object? params = freezed,Object? paramsElement = freezed,Object? requestHeader = freezed,Object? responseId = freezed,Object? responseIdElement = freezed,Object? sourceId = freezed,Object? sourceIdElement = freezed,Object? targetId = freezed,Object? targetIdElement = freezed,Object? url = freezed,Object? urlElement = freezed,}) {
+  return _then(_TestScriptActionOperation(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,fhirComments: freezed == fhirComments ? _self._fhirComments : fhirComments // ignore: cast_nullable_to_non_nullable
+as List<String>?,type: freezed == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as Coding?,resource: freezed == resource ? _self.resource : resource // ignore: cast_nullable_to_non_nullable
+as FhirCode?,resourceElement: freezed == resourceElement ? _self.resourceElement : resourceElement // ignore: cast_nullable_to_non_nullable
+as Element?,label: freezed == label ? _self.label : label // ignore: cast_nullable_to_non_nullable
+as String?,labelElement: freezed == labelElement ? _self.labelElement : labelElement // ignore: cast_nullable_to_non_nullable
+as Element?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,accept: freezed == accept ? _self.accept : accept // ignore: cast_nullable_to_non_nullable
+as OperationAccept?,acceptElement: freezed == acceptElement ? _self.acceptElement : acceptElement // ignore: cast_nullable_to_non_nullable
+as Element?,contentType: freezed == contentType ? _self.contentType : contentType // ignore: cast_nullable_to_non_nullable
+as OperationContentType?,contentTypeElement: freezed == contentTypeElement ? _self.contentTypeElement : contentTypeElement // ignore: cast_nullable_to_non_nullable
+as Element?,destination: freezed == destination ? _self.destination : destination // ignore: cast_nullable_to_non_nullable
+as FhirInteger?,destinationElement: freezed == destinationElement ? _self.destinationElement : destinationElement // ignore: cast_nullable_to_non_nullable
+as Element?,encodeRequestUrl: freezed == encodeRequestUrl ? _self.encodeRequestUrl : encodeRequestUrl // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,encodeRequestUrlElement: freezed == encodeRequestUrlElement ? _self.encodeRequestUrlElement : encodeRequestUrlElement // ignore: cast_nullable_to_non_nullable
+as Element?,params: freezed == params ? _self.params : params // ignore: cast_nullable_to_non_nullable
+as String?,paramsElement: freezed == paramsElement ? _self.paramsElement : paramsElement // ignore: cast_nullable_to_non_nullable
+as Element?,requestHeader: freezed == requestHeader ? _self._requestHeader : requestHeader // ignore: cast_nullable_to_non_nullable
+as List<TestScriptOperationRequestHeader>?,responseId: freezed == responseId ? _self.responseId : responseId // ignore: cast_nullable_to_non_nullable
+as FhirId?,responseIdElement: freezed == responseIdElement ? _self.responseIdElement : responseIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,sourceId: freezed == sourceId ? _self.sourceId : sourceId // ignore: cast_nullable_to_non_nullable
+as FhirId?,sourceIdElement: freezed == sourceIdElement ? _self.sourceIdElement : sourceIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,targetId: freezed == targetId ? _self.targetId : targetId // ignore: cast_nullable_to_non_nullable
+as FhirId?,targetIdElement: freezed == targetIdElement ? _self.targetIdElement : targetIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,url: freezed == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as String?,urlElement: freezed == urlElement ? _self.urlElement : urlElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodingCopyWith<$Res>? get type {
+    if (_self.type == null) {
+    return null;
+  }
+
+  return $CodingCopyWith<$Res>(_self.type!, (value) {
+    return _then(_self.copyWith(type: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get resourceElement {
+    if (_self.resourceElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.resourceElement!, (value) {
+    return _then(_self.copyWith(resourceElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get labelElement {
+    if (_self.labelElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.labelElement!, (value) {
+    return _then(_self.copyWith(labelElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get acceptElement {
+    if (_self.acceptElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.acceptElement!, (value) {
+    return _then(_self.copyWith(acceptElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get contentTypeElement {
+    if (_self.contentTypeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.contentTypeElement!, (value) {
+    return _then(_self.copyWith(contentTypeElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get destinationElement {
+    if (_self.destinationElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.destinationElement!, (value) {
+    return _then(_self.copyWith(destinationElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get encodeRequestUrlElement {
+    if (_self.encodeRequestUrlElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.encodeRequestUrlElement!, (value) {
+    return _then(_self.copyWith(encodeRequestUrlElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get paramsElement {
+    if (_self.paramsElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.paramsElement!, (value) {
+    return _then(_self.copyWith(paramsElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get responseIdElement {
+    if (_self.responseIdElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.responseIdElement!, (value) {
+    return _then(_self.copyWith(responseIdElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get sourceIdElement {
+    if (_self.sourceIdElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.sourceIdElement!, (value) {
+    return _then(_self.copyWith(sourceIdElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get targetIdElement {
+    if (_self.targetIdElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.targetIdElement!, (value) {
+    return _then(_self.copyWith(targetIdElement: value));
+  });
+}/// Create a copy of TestScriptActionOperation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get urlElement {
+    if (_self.urlElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.urlElement!, (value) {
+    return _then(_self.copyWith(urlElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$TestScriptOperationRequestHeader {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  FhirExtension? get modifierExtension => throw _privateConstructorUsedError;
-  String get field => throw _privateConstructorUsedError;
-  @JsonKey(name: '_field')
-  Element? get fieldElement => throw _privateConstructorUsedError;
-  String get value => throw _privateConstructorUsedError;
-  @JsonKey(name: '_value')
-  Element? get valueElement => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; FhirExtension? get modifierExtension; String get field;@JsonKey(name: '_field') Element? get fieldElement; String get value;@JsonKey(name: '_value') Element? get valueElement;
+/// Create a copy of TestScriptOperationRequestHeader
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptOperationRequestHeaderCopyWith<TestScriptOperationRequestHeader> get copyWith => _$TestScriptOperationRequestHeaderCopyWithImpl<TestScriptOperationRequestHeader>(this as TestScriptOperationRequestHeader, _$identity);
 
   /// Serializes this TestScriptOperationRequestHeader to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScriptOperationRequestHeader
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptOperationRequestHeaderCopyWith<TestScriptOperationRequestHeader>
-      get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScriptOperationRequestHeader&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&(identical(other.modifierExtension, modifierExtension) || other.modifierExtension == modifierExtension)&&(identical(other.field, field) || other.field == field)&&(identical(other.fieldElement, fieldElement) || other.fieldElement == fieldElement)&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),modifierExtension,field,fieldElement,value,valueElement);
+
+@override
+String toString() {
+  return 'TestScriptOperationRequestHeader(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, field: $field, fieldElement: $fieldElement, value: $value, valueElement: $valueElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptOperationRequestHeaderCopyWith<$Res> {
-  factory $TestScriptOperationRequestHeaderCopyWith(
-          TestScriptOperationRequestHeader value,
-          $Res Function(TestScriptOperationRequestHeader) then) =
-      _$TestScriptOperationRequestHeaderCopyWithImpl<$Res,
-          TestScriptOperationRequestHeader>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      FhirExtension? modifierExtension,
-      String field,
-      @JsonKey(name: '_field') Element? fieldElement,
-      String value,
-      @JsonKey(name: '_value') Element? valueElement});
+abstract mixin class $TestScriptOperationRequestHeaderCopyWith<$Res>  {
+  factory $TestScriptOperationRequestHeaderCopyWith(TestScriptOperationRequestHeader value, $Res Function(TestScriptOperationRequestHeader) _then) = _$TestScriptOperationRequestHeaderCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, FhirExtension? modifierExtension, String field,@JsonKey(name: '_field') Element? fieldElement, String value,@JsonKey(name: '_value') Element? valueElement
+});
 
-  $FhirExtensionCopyWith<$Res>? get modifierExtension;
-  $ElementCopyWith<$Res>? get fieldElement;
-  $ElementCopyWith<$Res>? get valueElement;
+
+$FhirExtensionCopyWith<$Res>? get modifierExtension;$ElementCopyWith<$Res>? get fieldElement;$ElementCopyWith<$Res>? get valueElement;
+
 }
-
 /// @nodoc
-class _$TestScriptOperationRequestHeaderCopyWithImpl<$Res,
-        $Val extends TestScriptOperationRequestHeader>
+class _$TestScriptOperationRequestHeaderCopyWithImpl<$Res>
     implements $TestScriptOperationRequestHeaderCopyWith<$Res> {
-  _$TestScriptOperationRequestHeaderCopyWithImpl(this._value, this._then);
+  _$TestScriptOperationRequestHeaderCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScriptOperationRequestHeader _self;
+  final $Res Function(TestScriptOperationRequestHeader) _then;
 
-  /// Create a copy of TestScriptOperationRequestHeader
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? field = null,
-    Object? fieldElement = freezed,
-    Object? value = null,
-    Object? valueElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as FhirExtension?,
-      field: null == field
-          ? _value.field
-          : field // ignore: cast_nullable_to_non_nullable
-              as String,
-      fieldElement: freezed == fieldElement
-          ? _value.fieldElement
-          : fieldElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      value: null == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as String,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of TestScriptOperationRequestHeader
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? field = null,Object? fieldElement = freezed,Object? value = null,Object? valueElement = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as FhirExtension?,field: null == field ? _self.field : field // ignore: cast_nullable_to_non_nullable
+as String,fieldElement: freezed == fieldElement ? _self.fieldElement : fieldElement // ignore: cast_nullable_to_non_nullable
+as Element?,value: null == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as String,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of TestScriptOperationRequestHeader
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirExtensionCopyWith<$Res>? get modifierExtension {
+    if (_self.modifierExtension == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptOperationRequestHeader
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $FhirExtensionCopyWith<$Res>? get modifierExtension {
-    if (_value.modifierExtension == null) {
-      return null;
-    }
-
-    return $FhirExtensionCopyWith<$Res>(_value.modifierExtension!, (value) {
-      return _then(_value.copyWith(modifierExtension: value) as $Val);
-    });
+  return $FhirExtensionCopyWith<$Res>(_self.modifierExtension!, (value) {
+    return _then(_self.copyWith(modifierExtension: value));
+  });
+}/// Create a copy of TestScriptOperationRequestHeader
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get fieldElement {
+    if (_self.fieldElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptOperationRequestHeader
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get fieldElement {
-    if (_value.fieldElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.fieldElement!, (value) {
-      return _then(_value.copyWith(fieldElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.fieldElement!, (value) {
+    return _then(_self.copyWith(fieldElement: value));
+  });
+}/// Create a copy of TestScriptOperationRequestHeader
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptOperationRequestHeader
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get valueElement {
-    if (_value.valueElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.valueElement!, (value) {
-      return _then(_value.copyWith(valueElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$TestScriptOperationRequestHeaderImplCopyWith<$Res>
-    implements $TestScriptOperationRequestHeaderCopyWith<$Res> {
-  factory _$$TestScriptOperationRequestHeaderImplCopyWith(
-          _$TestScriptOperationRequestHeaderImpl value,
-          $Res Function(_$TestScriptOperationRequestHeaderImpl) then) =
-      __$$TestScriptOperationRequestHeaderImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      FhirExtension? modifierExtension,
-      String field,
-      @JsonKey(name: '_field') Element? fieldElement,
-      String value,
-      @JsonKey(name: '_value') Element? valueElement});
 
-  @override
-  $FhirExtensionCopyWith<$Res>? get modifierExtension;
-  @override
-  $ElementCopyWith<$Res>? get fieldElement;
-  @override
-  $ElementCopyWith<$Res>? get valueElement;
+/// Adds pattern-matching-related methods to [TestScriptOperationRequestHeader].
+extension TestScriptOperationRequestHeaderPatterns on TestScriptOperationRequestHeader {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScriptOperationRequestHeader value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScriptOperationRequestHeader() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScriptOperationRequestHeader value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptOperationRequestHeader():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScriptOperationRequestHeader value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptOperationRequestHeader() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  FhirExtension? modifierExtension,  String field, @JsonKey(name: '_field')  Element? fieldElement,  String value, @JsonKey(name: '_value')  Element? valueElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScriptOperationRequestHeader() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.field,_that.fieldElement,_that.value,_that.valueElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  FhirExtension? modifierExtension,  String field, @JsonKey(name: '_field')  Element? fieldElement,  String value, @JsonKey(name: '_value')  Element? valueElement)  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptOperationRequestHeader():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.field,_that.fieldElement,_that.value,_that.valueElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  FhirExtension? modifierExtension,  String field, @JsonKey(name: '_field')  Element? fieldElement,  String value, @JsonKey(name: '_value')  Element? valueElement)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptOperationRequestHeader() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.field,_that.fieldElement,_that.value,_that.valueElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$TestScriptOperationRequestHeaderImplCopyWithImpl<$Res>
-    extends _$TestScriptOperationRequestHeaderCopyWithImpl<$Res,
-        _$TestScriptOperationRequestHeaderImpl>
-    implements _$$TestScriptOperationRequestHeaderImplCopyWith<$Res> {
-  __$$TestScriptOperationRequestHeaderImplCopyWithImpl(
-      _$TestScriptOperationRequestHeaderImpl _value,
-      $Res Function(_$TestScriptOperationRequestHeaderImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of TestScriptOperationRequestHeader
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? field = null,
-    Object? fieldElement = freezed,
-    Object? value = null,
-    Object? valueElement = freezed,
-  }) {
-    return _then(_$TestScriptOperationRequestHeaderImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as FhirExtension?,
-      field: null == field
-          ? _value.field
-          : field // ignore: cast_nullable_to_non_nullable
-              as String,
-      fieldElement: freezed == fieldElement
-          ? _value.fieldElement
-          : fieldElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      value: null == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as String,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptOperationRequestHeaderImpl
-    extends _TestScriptOperationRequestHeader {
-  const _$TestScriptOperationRequestHeaderImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      this.modifierExtension,
-      required this.field,
-      @JsonKey(name: '_field') this.fieldElement,
-      required this.value,
-      @JsonKey(name: '_value') this.valueElement})
-      : _extension_ = extension_,
-        super._();
 
-  factory _$TestScriptOperationRequestHeaderImpl.fromJson(
-          Map<String, dynamic> json) =>
-      _$$TestScriptOperationRequestHeaderImplFromJson(json);
+class _TestScriptOperationRequestHeader extends TestScriptOperationRequestHeader {
+  const _TestScriptOperationRequestHeader({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, this.modifierExtension, required this.field, @JsonKey(name: '_field') this.fieldElement, required this.value, @JsonKey(name: '_value') this.valueElement}): _extension_ = extension_,super._();
+  factory _TestScriptOperationRequestHeader.fromJson(Map<String, dynamic> json) => _$TestScriptOperationRequestHeaderFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final FhirExtension? modifierExtension;
-  @override
-  final String field;
-  @override
-  @JsonKey(name: '_field')
-  final Element? fieldElement;
-  @override
-  final String value;
-  @override
-  @JsonKey(name: '_value')
-  final Element? valueElement;
-
-  @override
-  String toString() {
-    return 'TestScriptOperationRequestHeader(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, field: $field, fieldElement: $fieldElement, value: $value, valueElement: $valueElement)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptOperationRequestHeaderImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            (identical(other.modifierExtension, modifierExtension) ||
-                other.modifierExtension == modifierExtension) &&
-            (identical(other.field, field) || other.field == field) &&
-            (identical(other.fieldElement, fieldElement) ||
-                other.fieldElement == fieldElement) &&
-            (identical(other.value, value) || other.value == value) &&
-            (identical(other.valueElement, valueElement) ||
-                other.valueElement == valueElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      modifierExtension,
-      field,
-      fieldElement,
-      value,
-      valueElement);
-
-  /// Create a copy of TestScriptOperationRequestHeader
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptOperationRequestHeaderImplCopyWith<
-          _$TestScriptOperationRequestHeaderImpl>
-      get copyWith => __$$TestScriptOperationRequestHeaderImplCopyWithImpl<
-          _$TestScriptOperationRequestHeaderImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptOperationRequestHeaderImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScriptOperationRequestHeader
-    extends TestScriptOperationRequestHeader {
-  const factory _TestScriptOperationRequestHeader(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          final FhirExtension? modifierExtension,
-          required final String field,
-          @JsonKey(name: '_field') final Element? fieldElement,
-          required final String value,
-          @JsonKey(name: '_value') final Element? valueElement}) =
-      _$TestScriptOperationRequestHeaderImpl;
-  const _TestScriptOperationRequestHeader._() : super._();
+@override final  FhirExtension? modifierExtension;
+@override final  String field;
+@override@JsonKey(name: '_field') final  Element? fieldElement;
+@override final  String value;
+@override@JsonKey(name: '_value') final  Element? valueElement;
 
-  factory _TestScriptOperationRequestHeader.fromJson(
-          Map<String, dynamic> json) =
-      _$TestScriptOperationRequestHeaderImpl.fromJson;
+/// Create a copy of TestScriptOperationRequestHeader
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptOperationRequestHeaderCopyWith<_TestScriptOperationRequestHeader> get copyWith => __$TestScriptOperationRequestHeaderCopyWithImpl<_TestScriptOperationRequestHeader>(this, _$identity);
 
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  FhirExtension? get modifierExtension;
-  @override
-  String get field;
-  @override
-  @JsonKey(name: '_field')
-  Element? get fieldElement;
-  @override
-  String get value;
-  @override
-  @JsonKey(name: '_value')
-  Element? get valueElement;
-
-  /// Create a copy of TestScriptOperationRequestHeader
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptOperationRequestHeaderImplCopyWith<
-          _$TestScriptOperationRequestHeaderImpl>
-      get copyWith => throw _privateConstructorUsedError;
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptOperationRequestHeaderToJson(this, );
 }
 
-TestScriptActionAssert _$TestScriptActionAssertFromJson(
-    Map<String, dynamic> json) {
-  return _TestScriptActionAssert.fromJson(json);
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScriptOperationRequestHeader&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&(identical(other.modifierExtension, modifierExtension) || other.modifierExtension == modifierExtension)&&(identical(other.field, field) || other.field == field)&&(identical(other.fieldElement, fieldElement) || other.fieldElement == fieldElement)&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement));
 }
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),modifierExtension,field,fieldElement,value,valueElement);
+
+@override
+String toString() {
+  return 'TestScriptOperationRequestHeader(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, field: $field, fieldElement: $fieldElement, value: $value, valueElement: $valueElement)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptOperationRequestHeaderCopyWith<$Res> implements $TestScriptOperationRequestHeaderCopyWith<$Res> {
+  factory _$TestScriptOperationRequestHeaderCopyWith(_TestScriptOperationRequestHeader value, $Res Function(_TestScriptOperationRequestHeader) _then) = __$TestScriptOperationRequestHeaderCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, FhirExtension? modifierExtension, String field,@JsonKey(name: '_field') Element? fieldElement, String value,@JsonKey(name: '_value') Element? valueElement
+});
+
+
+@override $FhirExtensionCopyWith<$Res>? get modifierExtension;@override $ElementCopyWith<$Res>? get fieldElement;@override $ElementCopyWith<$Res>? get valueElement;
+
+}
+/// @nodoc
+class __$TestScriptOperationRequestHeaderCopyWithImpl<$Res>
+    implements _$TestScriptOperationRequestHeaderCopyWith<$Res> {
+  __$TestScriptOperationRequestHeaderCopyWithImpl(this._self, this._then);
+
+  final _TestScriptOperationRequestHeader _self;
+  final $Res Function(_TestScriptOperationRequestHeader) _then;
+
+/// Create a copy of TestScriptOperationRequestHeader
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? field = null,Object? fieldElement = freezed,Object? value = null,Object? valueElement = freezed,}) {
+  return _then(_TestScriptOperationRequestHeader(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as FhirExtension?,field: null == field ? _self.field : field // ignore: cast_nullable_to_non_nullable
+as String,fieldElement: freezed == fieldElement ? _self.fieldElement : fieldElement // ignore: cast_nullable_to_non_nullable
+as Element?,value: null == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as String,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of TestScriptOperationRequestHeader
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirExtensionCopyWith<$Res>? get modifierExtension {
+    if (_self.modifierExtension == null) {
+    return null;
+  }
+
+  return $FhirExtensionCopyWith<$Res>(_self.modifierExtension!, (value) {
+    return _then(_self.copyWith(modifierExtension: value));
+  });
+}/// Create a copy of TestScriptOperationRequestHeader
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get fieldElement {
+    if (_self.fieldElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.fieldElement!, (value) {
+    return _then(_self.copyWith(fieldElement: value));
+  });
+}/// Create a copy of TestScriptOperationRequestHeader
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$TestScriptActionAssert {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  String? get label => throw _privateConstructorUsedError;
-  String? get description => throw _privateConstructorUsedError;
-  @JsonKey(name: '_description')
-  Element? get descriptionElement => throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: AssertDirection.unknown)
-  AssertDirection? get direction => throw _privateConstructorUsedError;
-  @JsonKey(name: '_direction')
-  Element? get directionElement => throw _privateConstructorUsedError;
-  String? get compareToSourceId => throw _privateConstructorUsedError;
-  @JsonKey(name: '_compareToSourceId')
-  Element? get compareToSourceIdElement => throw _privateConstructorUsedError;
-  String? get compareToSourcePath => throw _privateConstructorUsedError;
-  @JsonKey(name: '_compareToSourcePath')
-  Element? get compareToSourcePathElement => throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: AssertContentType.unknown)
-  AssertContentType? get contentType => throw _privateConstructorUsedError;
-  @JsonKey(name: '_contentType')
-  Element? get contentTypeElement => throw _privateConstructorUsedError;
-  String? get headerField => throw _privateConstructorUsedError;
-  @JsonKey(name: '_headerField')
-  Element? get headerFieldElement => throw _privateConstructorUsedError;
-  String? get minimumId => throw _privateConstructorUsedError;
-  @JsonKey(name: '_minimumId')
-  Element? get minimumIdElement => throw _privateConstructorUsedError;
-  FhirBoolean? get navigationLinks => throw _privateConstructorUsedError;
-  @JsonKey(name: '_navigationLinks')
-  Element? get navigationLinksElement => throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator')
-  AssertOperator? get operator_ => throw _privateConstructorUsedError;
-  @JsonKey(name: '_operator')
-  Element? get operatorElement => throw _privateConstructorUsedError;
-  String? get path => throw _privateConstructorUsedError;
-  @JsonKey(name: '_path')
-  Element? get pathElement => throw _privateConstructorUsedError;
-  FhirCode? get resource => throw _privateConstructorUsedError;
-  @JsonKey(name: '_resource')
-  Element? get resourceElement => throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: AssertResponse.unknown)
-  AssertResponse? get response => throw _privateConstructorUsedError;
-  @JsonKey(name: '_response')
-  Element? get responseElement => throw _privateConstructorUsedError;
-  String? get responseCode => throw _privateConstructorUsedError;
-  @JsonKey(name: '_responseCode')
-  Element? get responseCodeElement => throw _privateConstructorUsedError;
-  FhirId? get sourceId => throw _privateConstructorUsedError;
-  @JsonKey(name: '_sourceId')
-  Element? get sourceIdElement => throw _privateConstructorUsedError;
-  FhirId? get validateProfileId => throw _privateConstructorUsedError;
-  @JsonKey(name: '_validateProfileId')
-  Element? get validateProfileIdElement => throw _privateConstructorUsedError;
-  String? get value => throw _privateConstructorUsedError;
-  @JsonKey(name: '_value')
-  Element? get valueElement => throw _privateConstructorUsedError;
-  FhirBoolean? get warningOnly => throw _privateConstructorUsedError;
-  @JsonKey(name: '_warningOnly')
-  Element? get warningOnlyElement => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; String? get label; String? get description;@JsonKey(name: '_description') Element? get descriptionElement;@JsonKey(unknownEnumValue: AssertDirection.unknown) AssertDirection? get direction;@JsonKey(name: '_direction') Element? get directionElement; String? get compareToSourceId;@JsonKey(name: '_compareToSourceId') Element? get compareToSourceIdElement; String? get compareToSourcePath;@JsonKey(name: '_compareToSourcePath') Element? get compareToSourcePathElement;@JsonKey(unknownEnumValue: AssertContentType.unknown) AssertContentType? get contentType;@JsonKey(name: '_contentType') Element? get contentTypeElement; String? get headerField;@JsonKey(name: '_headerField') Element? get headerFieldElement; String? get minimumId;@JsonKey(name: '_minimumId') Element? get minimumIdElement; FhirBoolean? get navigationLinks;@JsonKey(name: '_navigationLinks') Element? get navigationLinksElement;@JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator') AssertOperator? get operator_;@JsonKey(name: '_operator') Element? get operatorElement; String? get path;@JsonKey(name: '_path') Element? get pathElement; FhirCode? get resource;@JsonKey(name: '_resource') Element? get resourceElement;@JsonKey(unknownEnumValue: AssertResponse.unknown) AssertResponse? get response;@JsonKey(name: '_response') Element? get responseElement; String? get responseCode;@JsonKey(name: '_responseCode') Element? get responseCodeElement; FhirId? get sourceId;@JsonKey(name: '_sourceId') Element? get sourceIdElement; FhirId? get validateProfileId;@JsonKey(name: '_validateProfileId') Element? get validateProfileIdElement; String? get value;@JsonKey(name: '_value') Element? get valueElement; FhirBoolean? get warningOnly;@JsonKey(name: '_warningOnly') Element? get warningOnlyElement;
+/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptActionAssertCopyWith<TestScriptActionAssert> get copyWith => _$TestScriptActionAssertCopyWithImpl<TestScriptActionAssert>(this as TestScriptActionAssert, _$identity);
 
   /// Serializes this TestScriptActionAssert to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptActionAssertCopyWith<TestScriptActionAssert> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScriptActionAssert&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.label, label) || other.label == label)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&(identical(other.direction, direction) || other.direction == direction)&&(identical(other.directionElement, directionElement) || other.directionElement == directionElement)&&(identical(other.compareToSourceId, compareToSourceId) || other.compareToSourceId == compareToSourceId)&&(identical(other.compareToSourceIdElement, compareToSourceIdElement) || other.compareToSourceIdElement == compareToSourceIdElement)&&(identical(other.compareToSourcePath, compareToSourcePath) || other.compareToSourcePath == compareToSourcePath)&&(identical(other.compareToSourcePathElement, compareToSourcePathElement) || other.compareToSourcePathElement == compareToSourcePathElement)&&(identical(other.contentType, contentType) || other.contentType == contentType)&&(identical(other.contentTypeElement, contentTypeElement) || other.contentTypeElement == contentTypeElement)&&(identical(other.headerField, headerField) || other.headerField == headerField)&&(identical(other.headerFieldElement, headerFieldElement) || other.headerFieldElement == headerFieldElement)&&(identical(other.minimumId, minimumId) || other.minimumId == minimumId)&&(identical(other.minimumIdElement, minimumIdElement) || other.minimumIdElement == minimumIdElement)&&(identical(other.navigationLinks, navigationLinks) || other.navigationLinks == navigationLinks)&&(identical(other.navigationLinksElement, navigationLinksElement) || other.navigationLinksElement == navigationLinksElement)&&(identical(other.operator_, operator_) || other.operator_ == operator_)&&(identical(other.operatorElement, operatorElement) || other.operatorElement == operatorElement)&&(identical(other.path, path) || other.path == path)&&(identical(other.pathElement, pathElement) || other.pathElement == pathElement)&&(identical(other.resource, resource) || other.resource == resource)&&(identical(other.resourceElement, resourceElement) || other.resourceElement == resourceElement)&&(identical(other.response, response) || other.response == response)&&(identical(other.responseElement, responseElement) || other.responseElement == responseElement)&&(identical(other.responseCode, responseCode) || other.responseCode == responseCode)&&(identical(other.responseCodeElement, responseCodeElement) || other.responseCodeElement == responseCodeElement)&&(identical(other.sourceId, sourceId) || other.sourceId == sourceId)&&(identical(other.sourceIdElement, sourceIdElement) || other.sourceIdElement == sourceIdElement)&&(identical(other.validateProfileId, validateProfileId) || other.validateProfileId == validateProfileId)&&(identical(other.validateProfileIdElement, validateProfileIdElement) || other.validateProfileIdElement == validateProfileIdElement)&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.warningOnly, warningOnly) || other.warningOnly == warningOnly)&&(identical(other.warningOnlyElement, warningOnlyElement) || other.warningOnlyElement == warningOnlyElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),label,description,descriptionElement,direction,directionElement,compareToSourceId,compareToSourceIdElement,compareToSourcePath,compareToSourcePathElement,contentType,contentTypeElement,headerField,headerFieldElement,minimumId,minimumIdElement,navigationLinks,navigationLinksElement,operator_,operatorElement,path,pathElement,resource,resourceElement,response,responseElement,responseCode,responseCodeElement,sourceId,sourceIdElement,validateProfileId,validateProfileIdElement,value,valueElement,warningOnly,warningOnlyElement]);
+
+@override
+String toString() {
+  return 'TestScriptActionAssert(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, label: $label, description: $description, descriptionElement: $descriptionElement, direction: $direction, directionElement: $directionElement, compareToSourceId: $compareToSourceId, compareToSourceIdElement: $compareToSourceIdElement, compareToSourcePath: $compareToSourcePath, compareToSourcePathElement: $compareToSourcePathElement, contentType: $contentType, contentTypeElement: $contentTypeElement, headerField: $headerField, headerFieldElement: $headerFieldElement, minimumId: $minimumId, minimumIdElement: $minimumIdElement, navigationLinks: $navigationLinks, navigationLinksElement: $navigationLinksElement, operator_: $operator_, operatorElement: $operatorElement, path: $path, pathElement: $pathElement, resource: $resource, resourceElement: $resourceElement, response: $response, responseElement: $responseElement, responseCode: $responseCode, responseCodeElement: $responseCodeElement, sourceId: $sourceId, sourceIdElement: $sourceIdElement, validateProfileId: $validateProfileId, validateProfileIdElement: $validateProfileIdElement, value: $value, valueElement: $valueElement, warningOnly: $warningOnly, warningOnlyElement: $warningOnlyElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptActionAssertCopyWith<$Res> {
-  factory $TestScriptActionAssertCopyWith(TestScriptActionAssert value,
-          $Res Function(TestScriptActionAssert) then) =
-      _$TestScriptActionAssertCopyWithImpl<$Res, TestScriptActionAssert>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      String? label,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      @JsonKey(unknownEnumValue: AssertDirection.unknown)
-      AssertDirection? direction,
-      @JsonKey(name: '_direction') Element? directionElement,
-      String? compareToSourceId,
-      @JsonKey(name: '_compareToSourceId') Element? compareToSourceIdElement,
-      String? compareToSourcePath,
-      @JsonKey(name: '_compareToSourcePath')
-      Element? compareToSourcePathElement,
-      @JsonKey(unknownEnumValue: AssertContentType.unknown)
-      AssertContentType? contentType,
-      @JsonKey(name: '_contentType') Element? contentTypeElement,
-      String? headerField,
-      @JsonKey(name: '_headerField') Element? headerFieldElement,
-      String? minimumId,
-      @JsonKey(name: '_minimumId') Element? minimumIdElement,
-      FhirBoolean? navigationLinks,
-      @JsonKey(name: '_navigationLinks') Element? navigationLinksElement,
-      @JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator')
-      AssertOperator? operator_,
-      @JsonKey(name: '_operator') Element? operatorElement,
-      String? path,
-      @JsonKey(name: '_path') Element? pathElement,
-      FhirCode? resource,
-      @JsonKey(name: '_resource') Element? resourceElement,
-      @JsonKey(unknownEnumValue: AssertResponse.unknown)
-      AssertResponse? response,
-      @JsonKey(name: '_response') Element? responseElement,
-      String? responseCode,
-      @JsonKey(name: '_responseCode') Element? responseCodeElement,
-      FhirId? sourceId,
-      @JsonKey(name: '_sourceId') Element? sourceIdElement,
-      FhirId? validateProfileId,
-      @JsonKey(name: '_validateProfileId') Element? validateProfileIdElement,
-      String? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      FhirBoolean? warningOnly,
-      @JsonKey(name: '_warningOnly') Element? warningOnlyElement});
+abstract mixin class $TestScriptActionAssertCopyWith<$Res>  {
+  factory $TestScriptActionAssertCopyWith(TestScriptActionAssert value, $Res Function(TestScriptActionAssert) _then) = _$TestScriptActionAssertCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, String? label, String? description,@JsonKey(name: '_description') Element? descriptionElement,@JsonKey(unknownEnumValue: AssertDirection.unknown) AssertDirection? direction,@JsonKey(name: '_direction') Element? directionElement, String? compareToSourceId,@JsonKey(name: '_compareToSourceId') Element? compareToSourceIdElement, String? compareToSourcePath,@JsonKey(name: '_compareToSourcePath') Element? compareToSourcePathElement,@JsonKey(unknownEnumValue: AssertContentType.unknown) AssertContentType? contentType,@JsonKey(name: '_contentType') Element? contentTypeElement, String? headerField,@JsonKey(name: '_headerField') Element? headerFieldElement, String? minimumId,@JsonKey(name: '_minimumId') Element? minimumIdElement, FhirBoolean? navigationLinks,@JsonKey(name: '_navigationLinks') Element? navigationLinksElement,@JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator') AssertOperator? operator_,@JsonKey(name: '_operator') Element? operatorElement, String? path,@JsonKey(name: '_path') Element? pathElement, FhirCode? resource,@JsonKey(name: '_resource') Element? resourceElement,@JsonKey(unknownEnumValue: AssertResponse.unknown) AssertResponse? response,@JsonKey(name: '_response') Element? responseElement, String? responseCode,@JsonKey(name: '_responseCode') Element? responseCodeElement, FhirId? sourceId,@JsonKey(name: '_sourceId') Element? sourceIdElement, FhirId? validateProfileId,@JsonKey(name: '_validateProfileId') Element? validateProfileIdElement, String? value,@JsonKey(name: '_value') Element? valueElement, FhirBoolean? warningOnly,@JsonKey(name: '_warningOnly') Element? warningOnlyElement
+});
 
-  $ElementCopyWith<$Res>? get descriptionElement;
-  $ElementCopyWith<$Res>? get directionElement;
-  $ElementCopyWith<$Res>? get compareToSourceIdElement;
-  $ElementCopyWith<$Res>? get compareToSourcePathElement;
-  $ElementCopyWith<$Res>? get contentTypeElement;
-  $ElementCopyWith<$Res>? get headerFieldElement;
-  $ElementCopyWith<$Res>? get minimumIdElement;
-  $ElementCopyWith<$Res>? get navigationLinksElement;
-  $ElementCopyWith<$Res>? get operatorElement;
-  $ElementCopyWith<$Res>? get pathElement;
-  $ElementCopyWith<$Res>? get resourceElement;
-  $ElementCopyWith<$Res>? get responseElement;
-  $ElementCopyWith<$Res>? get responseCodeElement;
-  $ElementCopyWith<$Res>? get sourceIdElement;
-  $ElementCopyWith<$Res>? get validateProfileIdElement;
-  $ElementCopyWith<$Res>? get valueElement;
-  $ElementCopyWith<$Res>? get warningOnlyElement;
+
+$ElementCopyWith<$Res>? get descriptionElement;$ElementCopyWith<$Res>? get directionElement;$ElementCopyWith<$Res>? get compareToSourceIdElement;$ElementCopyWith<$Res>? get compareToSourcePathElement;$ElementCopyWith<$Res>? get contentTypeElement;$ElementCopyWith<$Res>? get headerFieldElement;$ElementCopyWith<$Res>? get minimumIdElement;$ElementCopyWith<$Res>? get navigationLinksElement;$ElementCopyWith<$Res>? get operatorElement;$ElementCopyWith<$Res>? get pathElement;$ElementCopyWith<$Res>? get resourceElement;$ElementCopyWith<$Res>? get responseElement;$ElementCopyWith<$Res>? get responseCodeElement;$ElementCopyWith<$Res>? get sourceIdElement;$ElementCopyWith<$Res>? get validateProfileIdElement;$ElementCopyWith<$Res>? get valueElement;$ElementCopyWith<$Res>? get warningOnlyElement;
+
 }
-
 /// @nodoc
-class _$TestScriptActionAssertCopyWithImpl<$Res,
-        $Val extends TestScriptActionAssert>
+class _$TestScriptActionAssertCopyWithImpl<$Res>
     implements $TestScriptActionAssertCopyWith<$Res> {
-  _$TestScriptActionAssertCopyWithImpl(this._value, this._then);
+  _$TestScriptActionAssertCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScriptActionAssert _self;
+  final $Res Function(TestScriptActionAssert) _then;
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? label = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? direction = freezed,
-    Object? directionElement = freezed,
-    Object? compareToSourceId = freezed,
-    Object? compareToSourceIdElement = freezed,
-    Object? compareToSourcePath = freezed,
-    Object? compareToSourcePathElement = freezed,
-    Object? contentType = freezed,
-    Object? contentTypeElement = freezed,
-    Object? headerField = freezed,
-    Object? headerFieldElement = freezed,
-    Object? minimumId = freezed,
-    Object? minimumIdElement = freezed,
-    Object? navigationLinks = freezed,
-    Object? navigationLinksElement = freezed,
-    Object? operator_ = freezed,
-    Object? operatorElement = freezed,
-    Object? path = freezed,
-    Object? pathElement = freezed,
-    Object? resource = freezed,
-    Object? resourceElement = freezed,
-    Object? response = freezed,
-    Object? responseElement = freezed,
-    Object? responseCode = freezed,
-    Object? responseCodeElement = freezed,
-    Object? sourceId = freezed,
-    Object? sourceIdElement = freezed,
-    Object? validateProfileId = freezed,
-    Object? validateProfileIdElement = freezed,
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? warningOnly = freezed,
-    Object? warningOnlyElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      label: freezed == label
-          ? _value.label
-          : label // ignore: cast_nullable_to_non_nullable
-              as String?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      direction: freezed == direction
-          ? _value.direction
-          : direction // ignore: cast_nullable_to_non_nullable
-              as AssertDirection?,
-      directionElement: freezed == directionElement
-          ? _value.directionElement
-          : directionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      compareToSourceId: freezed == compareToSourceId
-          ? _value.compareToSourceId
-          : compareToSourceId // ignore: cast_nullable_to_non_nullable
-              as String?,
-      compareToSourceIdElement: freezed == compareToSourceIdElement
-          ? _value.compareToSourceIdElement
-          : compareToSourceIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      compareToSourcePath: freezed == compareToSourcePath
-          ? _value.compareToSourcePath
-          : compareToSourcePath // ignore: cast_nullable_to_non_nullable
-              as String?,
-      compareToSourcePathElement: freezed == compareToSourcePathElement
-          ? _value.compareToSourcePathElement
-          : compareToSourcePathElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      contentType: freezed == contentType
-          ? _value.contentType
-          : contentType // ignore: cast_nullable_to_non_nullable
-              as AssertContentType?,
-      contentTypeElement: freezed == contentTypeElement
-          ? _value.contentTypeElement
-          : contentTypeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      headerField: freezed == headerField
-          ? _value.headerField
-          : headerField // ignore: cast_nullable_to_non_nullable
-              as String?,
-      headerFieldElement: freezed == headerFieldElement
-          ? _value.headerFieldElement
-          : headerFieldElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      minimumId: freezed == minimumId
-          ? _value.minimumId
-          : minimumId // ignore: cast_nullable_to_non_nullable
-              as String?,
-      minimumIdElement: freezed == minimumIdElement
-          ? _value.minimumIdElement
-          : minimumIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      navigationLinks: freezed == navigationLinks
-          ? _value.navigationLinks
-          : navigationLinks // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      navigationLinksElement: freezed == navigationLinksElement
-          ? _value.navigationLinksElement
-          : navigationLinksElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      operator_: freezed == operator_
-          ? _value.operator_
-          : operator_ // ignore: cast_nullable_to_non_nullable
-              as AssertOperator?,
-      operatorElement: freezed == operatorElement
-          ? _value.operatorElement
-          : operatorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      path: freezed == path
-          ? _value.path
-          : path // ignore: cast_nullable_to_non_nullable
-              as String?,
-      pathElement: freezed == pathElement
-          ? _value.pathElement
-          : pathElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      resource: freezed == resource
-          ? _value.resource
-          : resource // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      resourceElement: freezed == resourceElement
-          ? _value.resourceElement
-          : resourceElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      response: freezed == response
-          ? _value.response
-          : response // ignore: cast_nullable_to_non_nullable
-              as AssertResponse?,
-      responseElement: freezed == responseElement
-          ? _value.responseElement
-          : responseElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      responseCode: freezed == responseCode
-          ? _value.responseCode
-          : responseCode // ignore: cast_nullable_to_non_nullable
-              as String?,
-      responseCodeElement: freezed == responseCodeElement
-          ? _value.responseCodeElement
-          : responseCodeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      sourceId: freezed == sourceId
-          ? _value.sourceId
-          : sourceId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      sourceIdElement: freezed == sourceIdElement
-          ? _value.sourceIdElement
-          : sourceIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      validateProfileId: freezed == validateProfileId
-          ? _value.validateProfileId
-          : validateProfileId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      validateProfileIdElement: freezed == validateProfileIdElement
-          ? _value.validateProfileIdElement
-          : validateProfileIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as String?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      warningOnly: freezed == warningOnly
-          ? _value.warningOnly
-          : warningOnly // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      warningOnlyElement: freezed == warningOnlyElement
-          ? _value.warningOnlyElement
-          : warningOnlyElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? label = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? direction = freezed,Object? directionElement = freezed,Object? compareToSourceId = freezed,Object? compareToSourceIdElement = freezed,Object? compareToSourcePath = freezed,Object? compareToSourcePathElement = freezed,Object? contentType = freezed,Object? contentTypeElement = freezed,Object? headerField = freezed,Object? headerFieldElement = freezed,Object? minimumId = freezed,Object? minimumIdElement = freezed,Object? navigationLinks = freezed,Object? navigationLinksElement = freezed,Object? operator_ = freezed,Object? operatorElement = freezed,Object? path = freezed,Object? pathElement = freezed,Object? resource = freezed,Object? resourceElement = freezed,Object? response = freezed,Object? responseElement = freezed,Object? responseCode = freezed,Object? responseCodeElement = freezed,Object? sourceId = freezed,Object? sourceIdElement = freezed,Object? validateProfileId = freezed,Object? validateProfileIdElement = freezed,Object? value = freezed,Object? valueElement = freezed,Object? warningOnly = freezed,Object? warningOnlyElement = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,label: freezed == label ? _self.label : label // ignore: cast_nullable_to_non_nullable
+as String?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,direction: freezed == direction ? _self.direction : direction // ignore: cast_nullable_to_non_nullable
+as AssertDirection?,directionElement: freezed == directionElement ? _self.directionElement : directionElement // ignore: cast_nullable_to_non_nullable
+as Element?,compareToSourceId: freezed == compareToSourceId ? _self.compareToSourceId : compareToSourceId // ignore: cast_nullable_to_non_nullable
+as String?,compareToSourceIdElement: freezed == compareToSourceIdElement ? _self.compareToSourceIdElement : compareToSourceIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,compareToSourcePath: freezed == compareToSourcePath ? _self.compareToSourcePath : compareToSourcePath // ignore: cast_nullable_to_non_nullable
+as String?,compareToSourcePathElement: freezed == compareToSourcePathElement ? _self.compareToSourcePathElement : compareToSourcePathElement // ignore: cast_nullable_to_non_nullable
+as Element?,contentType: freezed == contentType ? _self.contentType : contentType // ignore: cast_nullable_to_non_nullable
+as AssertContentType?,contentTypeElement: freezed == contentTypeElement ? _self.contentTypeElement : contentTypeElement // ignore: cast_nullable_to_non_nullable
+as Element?,headerField: freezed == headerField ? _self.headerField : headerField // ignore: cast_nullable_to_non_nullable
+as String?,headerFieldElement: freezed == headerFieldElement ? _self.headerFieldElement : headerFieldElement // ignore: cast_nullable_to_non_nullable
+as Element?,minimumId: freezed == minimumId ? _self.minimumId : minimumId // ignore: cast_nullable_to_non_nullable
+as String?,minimumIdElement: freezed == minimumIdElement ? _self.minimumIdElement : minimumIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,navigationLinks: freezed == navigationLinks ? _self.navigationLinks : navigationLinks // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,navigationLinksElement: freezed == navigationLinksElement ? _self.navigationLinksElement : navigationLinksElement // ignore: cast_nullable_to_non_nullable
+as Element?,operator_: freezed == operator_ ? _self.operator_ : operator_ // ignore: cast_nullable_to_non_nullable
+as AssertOperator?,operatorElement: freezed == operatorElement ? _self.operatorElement : operatorElement // ignore: cast_nullable_to_non_nullable
+as Element?,path: freezed == path ? _self.path : path // ignore: cast_nullable_to_non_nullable
+as String?,pathElement: freezed == pathElement ? _self.pathElement : pathElement // ignore: cast_nullable_to_non_nullable
+as Element?,resource: freezed == resource ? _self.resource : resource // ignore: cast_nullable_to_non_nullable
+as FhirCode?,resourceElement: freezed == resourceElement ? _self.resourceElement : resourceElement // ignore: cast_nullable_to_non_nullable
+as Element?,response: freezed == response ? _self.response : response // ignore: cast_nullable_to_non_nullable
+as AssertResponse?,responseElement: freezed == responseElement ? _self.responseElement : responseElement // ignore: cast_nullable_to_non_nullable
+as Element?,responseCode: freezed == responseCode ? _self.responseCode : responseCode // ignore: cast_nullable_to_non_nullable
+as String?,responseCodeElement: freezed == responseCodeElement ? _self.responseCodeElement : responseCodeElement // ignore: cast_nullable_to_non_nullable
+as Element?,sourceId: freezed == sourceId ? _self.sourceId : sourceId // ignore: cast_nullable_to_non_nullable
+as FhirId?,sourceIdElement: freezed == sourceIdElement ? _self.sourceIdElement : sourceIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,validateProfileId: freezed == validateProfileId ? _self.validateProfileId : validateProfileId // ignore: cast_nullable_to_non_nullable
+as FhirId?,validateProfileIdElement: freezed == validateProfileIdElement ? _self.validateProfileIdElement : validateProfileIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as String?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,warningOnly: freezed == warningOnly ? _self.warningOnly : warningOnly // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,warningOnlyElement: freezed == warningOnlyElement ? _self.warningOnlyElement : warningOnlyElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get descriptionElement {
-    if (_value.descriptionElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.descriptionElement!, (value) {
-      return _then(_value.copyWith(descriptionElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get directionElement {
+    if (_self.directionElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get directionElement {
-    if (_value.directionElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.directionElement!, (value) {
-      return _then(_value.copyWith(directionElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.directionElement!, (value) {
+    return _then(_self.copyWith(directionElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get compareToSourceIdElement {
+    if (_self.compareToSourceIdElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get compareToSourceIdElement {
-    if (_value.compareToSourceIdElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.compareToSourceIdElement!, (value) {
-      return _then(_value.copyWith(compareToSourceIdElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.compareToSourceIdElement!, (value) {
+    return _then(_self.copyWith(compareToSourceIdElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get compareToSourcePathElement {
+    if (_self.compareToSourcePathElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get compareToSourcePathElement {
-    if (_value.compareToSourcePathElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.compareToSourcePathElement!, (value) {
-      return _then(_value.copyWith(compareToSourcePathElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.compareToSourcePathElement!, (value) {
+    return _then(_self.copyWith(compareToSourcePathElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get contentTypeElement {
+    if (_self.contentTypeElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get contentTypeElement {
-    if (_value.contentTypeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.contentTypeElement!, (value) {
-      return _then(_value.copyWith(contentTypeElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.contentTypeElement!, (value) {
+    return _then(_self.copyWith(contentTypeElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get headerFieldElement {
+    if (_self.headerFieldElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get headerFieldElement {
-    if (_value.headerFieldElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.headerFieldElement!, (value) {
-      return _then(_value.copyWith(headerFieldElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.headerFieldElement!, (value) {
+    return _then(_self.copyWith(headerFieldElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get minimumIdElement {
+    if (_self.minimumIdElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get minimumIdElement {
-    if (_value.minimumIdElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.minimumIdElement!, (value) {
-      return _then(_value.copyWith(minimumIdElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.minimumIdElement!, (value) {
+    return _then(_self.copyWith(minimumIdElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get navigationLinksElement {
+    if (_self.navigationLinksElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get navigationLinksElement {
-    if (_value.navigationLinksElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.navigationLinksElement!, (value) {
-      return _then(_value.copyWith(navigationLinksElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.navigationLinksElement!, (value) {
+    return _then(_self.copyWith(navigationLinksElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get operatorElement {
+    if (_self.operatorElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get operatorElement {
-    if (_value.operatorElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.operatorElement!, (value) {
-      return _then(_value.copyWith(operatorElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.operatorElement!, (value) {
+    return _then(_self.copyWith(operatorElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get pathElement {
+    if (_self.pathElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get pathElement {
-    if (_value.pathElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.pathElement!, (value) {
-      return _then(_value.copyWith(pathElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.pathElement!, (value) {
+    return _then(_self.copyWith(pathElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get resourceElement {
+    if (_self.resourceElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get resourceElement {
-    if (_value.resourceElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.resourceElement!, (value) {
-      return _then(_value.copyWith(resourceElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.resourceElement!, (value) {
+    return _then(_self.copyWith(resourceElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get responseElement {
+    if (_self.responseElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get responseElement {
-    if (_value.responseElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.responseElement!, (value) {
-      return _then(_value.copyWith(responseElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.responseElement!, (value) {
+    return _then(_self.copyWith(responseElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get responseCodeElement {
+    if (_self.responseCodeElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get responseCodeElement {
-    if (_value.responseCodeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.responseCodeElement!, (value) {
-      return _then(_value.copyWith(responseCodeElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.responseCodeElement!, (value) {
+    return _then(_self.copyWith(responseCodeElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get sourceIdElement {
+    if (_self.sourceIdElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get sourceIdElement {
-    if (_value.sourceIdElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.sourceIdElement!, (value) {
-      return _then(_value.copyWith(sourceIdElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.sourceIdElement!, (value) {
+    return _then(_self.copyWith(sourceIdElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get validateProfileIdElement {
+    if (_self.validateProfileIdElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get validateProfileIdElement {
-    if (_value.validateProfileIdElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.validateProfileIdElement!, (value) {
-      return _then(_value.copyWith(validateProfileIdElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.validateProfileIdElement!, (value) {
+    return _then(_self.copyWith(validateProfileIdElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get valueElement {
-    if (_value.valueElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.valueElement!, (value) {
-      return _then(_value.copyWith(valueElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get warningOnlyElement {
+    if (_self.warningOnlyElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get warningOnlyElement {
-    if (_value.warningOnlyElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.warningOnlyElement!, (value) {
-      return _then(_value.copyWith(warningOnlyElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.warningOnlyElement!, (value) {
+    return _then(_self.copyWith(warningOnlyElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$TestScriptActionAssertImplCopyWith<$Res>
-    implements $TestScriptActionAssertCopyWith<$Res> {
-  factory _$$TestScriptActionAssertImplCopyWith(
-          _$TestScriptActionAssertImpl value,
-          $Res Function(_$TestScriptActionAssertImpl) then) =
-      __$$TestScriptActionAssertImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      String? label,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      @JsonKey(unknownEnumValue: AssertDirection.unknown)
-      AssertDirection? direction,
-      @JsonKey(name: '_direction') Element? directionElement,
-      String? compareToSourceId,
-      @JsonKey(name: '_compareToSourceId') Element? compareToSourceIdElement,
-      String? compareToSourcePath,
-      @JsonKey(name: '_compareToSourcePath')
-      Element? compareToSourcePathElement,
-      @JsonKey(unknownEnumValue: AssertContentType.unknown)
-      AssertContentType? contentType,
-      @JsonKey(name: '_contentType') Element? contentTypeElement,
-      String? headerField,
-      @JsonKey(name: '_headerField') Element? headerFieldElement,
-      String? minimumId,
-      @JsonKey(name: '_minimumId') Element? minimumIdElement,
-      FhirBoolean? navigationLinks,
-      @JsonKey(name: '_navigationLinks') Element? navigationLinksElement,
-      @JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator')
-      AssertOperator? operator_,
-      @JsonKey(name: '_operator') Element? operatorElement,
-      String? path,
-      @JsonKey(name: '_path') Element? pathElement,
-      FhirCode? resource,
-      @JsonKey(name: '_resource') Element? resourceElement,
-      @JsonKey(unknownEnumValue: AssertResponse.unknown)
-      AssertResponse? response,
-      @JsonKey(name: '_response') Element? responseElement,
-      String? responseCode,
-      @JsonKey(name: '_responseCode') Element? responseCodeElement,
-      FhirId? sourceId,
-      @JsonKey(name: '_sourceId') Element? sourceIdElement,
-      FhirId? validateProfileId,
-      @JsonKey(name: '_validateProfileId') Element? validateProfileIdElement,
-      String? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      FhirBoolean? warningOnly,
-      @JsonKey(name: '_warningOnly') Element? warningOnlyElement});
 
-  @override
-  $ElementCopyWith<$Res>? get descriptionElement;
-  @override
-  $ElementCopyWith<$Res>? get directionElement;
-  @override
-  $ElementCopyWith<$Res>? get compareToSourceIdElement;
-  @override
-  $ElementCopyWith<$Res>? get compareToSourcePathElement;
-  @override
-  $ElementCopyWith<$Res>? get contentTypeElement;
-  @override
-  $ElementCopyWith<$Res>? get headerFieldElement;
-  @override
-  $ElementCopyWith<$Res>? get minimumIdElement;
-  @override
-  $ElementCopyWith<$Res>? get navigationLinksElement;
-  @override
-  $ElementCopyWith<$Res>? get operatorElement;
-  @override
-  $ElementCopyWith<$Res>? get pathElement;
-  @override
-  $ElementCopyWith<$Res>? get resourceElement;
-  @override
-  $ElementCopyWith<$Res>? get responseElement;
-  @override
-  $ElementCopyWith<$Res>? get responseCodeElement;
-  @override
-  $ElementCopyWith<$Res>? get sourceIdElement;
-  @override
-  $ElementCopyWith<$Res>? get validateProfileIdElement;
-  @override
-  $ElementCopyWith<$Res>? get valueElement;
-  @override
-  $ElementCopyWith<$Res>? get warningOnlyElement;
+/// Adds pattern-matching-related methods to [TestScriptActionAssert].
+extension TestScriptActionAssertPatterns on TestScriptActionAssert {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScriptActionAssert value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScriptActionAssert() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScriptActionAssert value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptActionAssert():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScriptActionAssert value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptActionAssert() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String? label,  String? description, @JsonKey(name: '_description')  Element? descriptionElement, @JsonKey(unknownEnumValue: AssertDirection.unknown)  AssertDirection? direction, @JsonKey(name: '_direction')  Element? directionElement,  String? compareToSourceId, @JsonKey(name: '_compareToSourceId')  Element? compareToSourceIdElement,  String? compareToSourcePath, @JsonKey(name: '_compareToSourcePath')  Element? compareToSourcePathElement, @JsonKey(unknownEnumValue: AssertContentType.unknown)  AssertContentType? contentType, @JsonKey(name: '_contentType')  Element? contentTypeElement,  String? headerField, @JsonKey(name: '_headerField')  Element? headerFieldElement,  String? minimumId, @JsonKey(name: '_minimumId')  Element? minimumIdElement,  FhirBoolean? navigationLinks, @JsonKey(name: '_navigationLinks')  Element? navigationLinksElement, @JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator')  AssertOperator? operator_, @JsonKey(name: '_operator')  Element? operatorElement,  String? path, @JsonKey(name: '_path')  Element? pathElement,  FhirCode? resource, @JsonKey(name: '_resource')  Element? resourceElement, @JsonKey(unknownEnumValue: AssertResponse.unknown)  AssertResponse? response, @JsonKey(name: '_response')  Element? responseElement,  String? responseCode, @JsonKey(name: '_responseCode')  Element? responseCodeElement,  FhirId? sourceId, @JsonKey(name: '_sourceId')  Element? sourceIdElement,  FhirId? validateProfileId, @JsonKey(name: '_validateProfileId')  Element? validateProfileIdElement,  String? value, @JsonKey(name: '_value')  Element? valueElement,  FhirBoolean? warningOnly, @JsonKey(name: '_warningOnly')  Element? warningOnlyElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScriptActionAssert() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.label,_that.description,_that.descriptionElement,_that.direction,_that.directionElement,_that.compareToSourceId,_that.compareToSourceIdElement,_that.compareToSourcePath,_that.compareToSourcePathElement,_that.contentType,_that.contentTypeElement,_that.headerField,_that.headerFieldElement,_that.minimumId,_that.minimumIdElement,_that.navigationLinks,_that.navigationLinksElement,_that.operator_,_that.operatorElement,_that.path,_that.pathElement,_that.resource,_that.resourceElement,_that.response,_that.responseElement,_that.responseCode,_that.responseCodeElement,_that.sourceId,_that.sourceIdElement,_that.validateProfileId,_that.validateProfileIdElement,_that.value,_that.valueElement,_that.warningOnly,_that.warningOnlyElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String? label,  String? description, @JsonKey(name: '_description')  Element? descriptionElement, @JsonKey(unknownEnumValue: AssertDirection.unknown)  AssertDirection? direction, @JsonKey(name: '_direction')  Element? directionElement,  String? compareToSourceId, @JsonKey(name: '_compareToSourceId')  Element? compareToSourceIdElement,  String? compareToSourcePath, @JsonKey(name: '_compareToSourcePath')  Element? compareToSourcePathElement, @JsonKey(unknownEnumValue: AssertContentType.unknown)  AssertContentType? contentType, @JsonKey(name: '_contentType')  Element? contentTypeElement,  String? headerField, @JsonKey(name: '_headerField')  Element? headerFieldElement,  String? minimumId, @JsonKey(name: '_minimumId')  Element? minimumIdElement,  FhirBoolean? navigationLinks, @JsonKey(name: '_navigationLinks')  Element? navigationLinksElement, @JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator')  AssertOperator? operator_, @JsonKey(name: '_operator')  Element? operatorElement,  String? path, @JsonKey(name: '_path')  Element? pathElement,  FhirCode? resource, @JsonKey(name: '_resource')  Element? resourceElement, @JsonKey(unknownEnumValue: AssertResponse.unknown)  AssertResponse? response, @JsonKey(name: '_response')  Element? responseElement,  String? responseCode, @JsonKey(name: '_responseCode')  Element? responseCodeElement,  FhirId? sourceId, @JsonKey(name: '_sourceId')  Element? sourceIdElement,  FhirId? validateProfileId, @JsonKey(name: '_validateProfileId')  Element? validateProfileIdElement,  String? value, @JsonKey(name: '_value')  Element? valueElement,  FhirBoolean? warningOnly, @JsonKey(name: '_warningOnly')  Element? warningOnlyElement)  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptActionAssert():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.label,_that.description,_that.descriptionElement,_that.direction,_that.directionElement,_that.compareToSourceId,_that.compareToSourceIdElement,_that.compareToSourcePath,_that.compareToSourcePathElement,_that.contentType,_that.contentTypeElement,_that.headerField,_that.headerFieldElement,_that.minimumId,_that.minimumIdElement,_that.navigationLinks,_that.navigationLinksElement,_that.operator_,_that.operatorElement,_that.path,_that.pathElement,_that.resource,_that.resourceElement,_that.response,_that.responseElement,_that.responseCode,_that.responseCodeElement,_that.sourceId,_that.sourceIdElement,_that.validateProfileId,_that.validateProfileIdElement,_that.value,_that.valueElement,_that.warningOnly,_that.warningOnlyElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String? label,  String? description, @JsonKey(name: '_description')  Element? descriptionElement, @JsonKey(unknownEnumValue: AssertDirection.unknown)  AssertDirection? direction, @JsonKey(name: '_direction')  Element? directionElement,  String? compareToSourceId, @JsonKey(name: '_compareToSourceId')  Element? compareToSourceIdElement,  String? compareToSourcePath, @JsonKey(name: '_compareToSourcePath')  Element? compareToSourcePathElement, @JsonKey(unknownEnumValue: AssertContentType.unknown)  AssertContentType? contentType, @JsonKey(name: '_contentType')  Element? contentTypeElement,  String? headerField, @JsonKey(name: '_headerField')  Element? headerFieldElement,  String? minimumId, @JsonKey(name: '_minimumId')  Element? minimumIdElement,  FhirBoolean? navigationLinks, @JsonKey(name: '_navigationLinks')  Element? navigationLinksElement, @JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator')  AssertOperator? operator_, @JsonKey(name: '_operator')  Element? operatorElement,  String? path, @JsonKey(name: '_path')  Element? pathElement,  FhirCode? resource, @JsonKey(name: '_resource')  Element? resourceElement, @JsonKey(unknownEnumValue: AssertResponse.unknown)  AssertResponse? response, @JsonKey(name: '_response')  Element? responseElement,  String? responseCode, @JsonKey(name: '_responseCode')  Element? responseCodeElement,  FhirId? sourceId, @JsonKey(name: '_sourceId')  Element? sourceIdElement,  FhirId? validateProfileId, @JsonKey(name: '_validateProfileId')  Element? validateProfileIdElement,  String? value, @JsonKey(name: '_value')  Element? valueElement,  FhirBoolean? warningOnly, @JsonKey(name: '_warningOnly')  Element? warningOnlyElement)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptActionAssert() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.label,_that.description,_that.descriptionElement,_that.direction,_that.directionElement,_that.compareToSourceId,_that.compareToSourceIdElement,_that.compareToSourcePath,_that.compareToSourcePathElement,_that.contentType,_that.contentTypeElement,_that.headerField,_that.headerFieldElement,_that.minimumId,_that.minimumIdElement,_that.navigationLinks,_that.navigationLinksElement,_that.operator_,_that.operatorElement,_that.path,_that.pathElement,_that.resource,_that.resourceElement,_that.response,_that.responseElement,_that.responseCode,_that.responseCodeElement,_that.sourceId,_that.sourceIdElement,_that.validateProfileId,_that.validateProfileIdElement,_that.value,_that.valueElement,_that.warningOnly,_that.warningOnlyElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$TestScriptActionAssertImplCopyWithImpl<$Res>
-    extends _$TestScriptActionAssertCopyWithImpl<$Res,
-        _$TestScriptActionAssertImpl>
-    implements _$$TestScriptActionAssertImplCopyWith<$Res> {
-  __$$TestScriptActionAssertImplCopyWithImpl(
-      _$TestScriptActionAssertImpl _value,
-      $Res Function(_$TestScriptActionAssertImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? label = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? direction = freezed,
-    Object? directionElement = freezed,
-    Object? compareToSourceId = freezed,
-    Object? compareToSourceIdElement = freezed,
-    Object? compareToSourcePath = freezed,
-    Object? compareToSourcePathElement = freezed,
-    Object? contentType = freezed,
-    Object? contentTypeElement = freezed,
-    Object? headerField = freezed,
-    Object? headerFieldElement = freezed,
-    Object? minimumId = freezed,
-    Object? minimumIdElement = freezed,
-    Object? navigationLinks = freezed,
-    Object? navigationLinksElement = freezed,
-    Object? operator_ = freezed,
-    Object? operatorElement = freezed,
-    Object? path = freezed,
-    Object? pathElement = freezed,
-    Object? resource = freezed,
-    Object? resourceElement = freezed,
-    Object? response = freezed,
-    Object? responseElement = freezed,
-    Object? responseCode = freezed,
-    Object? responseCodeElement = freezed,
-    Object? sourceId = freezed,
-    Object? sourceIdElement = freezed,
-    Object? validateProfileId = freezed,
-    Object? validateProfileIdElement = freezed,
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? warningOnly = freezed,
-    Object? warningOnlyElement = freezed,
-  }) {
-    return _then(_$TestScriptActionAssertImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      label: freezed == label
-          ? _value.label
-          : label // ignore: cast_nullable_to_non_nullable
-              as String?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      direction: freezed == direction
-          ? _value.direction
-          : direction // ignore: cast_nullable_to_non_nullable
-              as AssertDirection?,
-      directionElement: freezed == directionElement
-          ? _value.directionElement
-          : directionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      compareToSourceId: freezed == compareToSourceId
-          ? _value.compareToSourceId
-          : compareToSourceId // ignore: cast_nullable_to_non_nullable
-              as String?,
-      compareToSourceIdElement: freezed == compareToSourceIdElement
-          ? _value.compareToSourceIdElement
-          : compareToSourceIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      compareToSourcePath: freezed == compareToSourcePath
-          ? _value.compareToSourcePath
-          : compareToSourcePath // ignore: cast_nullable_to_non_nullable
-              as String?,
-      compareToSourcePathElement: freezed == compareToSourcePathElement
-          ? _value.compareToSourcePathElement
-          : compareToSourcePathElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      contentType: freezed == contentType
-          ? _value.contentType
-          : contentType // ignore: cast_nullable_to_non_nullable
-              as AssertContentType?,
-      contentTypeElement: freezed == contentTypeElement
-          ? _value.contentTypeElement
-          : contentTypeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      headerField: freezed == headerField
-          ? _value.headerField
-          : headerField // ignore: cast_nullable_to_non_nullable
-              as String?,
-      headerFieldElement: freezed == headerFieldElement
-          ? _value.headerFieldElement
-          : headerFieldElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      minimumId: freezed == minimumId
-          ? _value.minimumId
-          : minimumId // ignore: cast_nullable_to_non_nullable
-              as String?,
-      minimumIdElement: freezed == minimumIdElement
-          ? _value.minimumIdElement
-          : minimumIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      navigationLinks: freezed == navigationLinks
-          ? _value.navigationLinks
-          : navigationLinks // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      navigationLinksElement: freezed == navigationLinksElement
-          ? _value.navigationLinksElement
-          : navigationLinksElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      operator_: freezed == operator_
-          ? _value.operator_
-          : operator_ // ignore: cast_nullable_to_non_nullable
-              as AssertOperator?,
-      operatorElement: freezed == operatorElement
-          ? _value.operatorElement
-          : operatorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      path: freezed == path
-          ? _value.path
-          : path // ignore: cast_nullable_to_non_nullable
-              as String?,
-      pathElement: freezed == pathElement
-          ? _value.pathElement
-          : pathElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      resource: freezed == resource
-          ? _value.resource
-          : resource // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      resourceElement: freezed == resourceElement
-          ? _value.resourceElement
-          : resourceElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      response: freezed == response
-          ? _value.response
-          : response // ignore: cast_nullable_to_non_nullable
-              as AssertResponse?,
-      responseElement: freezed == responseElement
-          ? _value.responseElement
-          : responseElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      responseCode: freezed == responseCode
-          ? _value.responseCode
-          : responseCode // ignore: cast_nullable_to_non_nullable
-              as String?,
-      responseCodeElement: freezed == responseCodeElement
-          ? _value.responseCodeElement
-          : responseCodeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      sourceId: freezed == sourceId
-          ? _value.sourceId
-          : sourceId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      sourceIdElement: freezed == sourceIdElement
-          ? _value.sourceIdElement
-          : sourceIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      validateProfileId: freezed == validateProfileId
-          ? _value.validateProfileId
-          : validateProfileId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      validateProfileIdElement: freezed == validateProfileIdElement
-          ? _value.validateProfileIdElement
-          : validateProfileIdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as String?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      warningOnly: freezed == warningOnly
-          ? _value.warningOnly
-          : warningOnly // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      warningOnlyElement: freezed == warningOnlyElement
-          ? _value.warningOnlyElement
-          : warningOnlyElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptActionAssertImpl extends _TestScriptActionAssert {
-  const _$TestScriptActionAssertImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      this.label,
-      this.description,
-      @JsonKey(name: '_description') this.descriptionElement,
-      @JsonKey(unknownEnumValue: AssertDirection.unknown) this.direction,
-      @JsonKey(name: '_direction') this.directionElement,
-      this.compareToSourceId,
-      @JsonKey(name: '_compareToSourceId') this.compareToSourceIdElement,
-      this.compareToSourcePath,
-      @JsonKey(name: '_compareToSourcePath') this.compareToSourcePathElement,
-      @JsonKey(unknownEnumValue: AssertContentType.unknown) this.contentType,
-      @JsonKey(name: '_contentType') this.contentTypeElement,
-      this.headerField,
-      @JsonKey(name: '_headerField') this.headerFieldElement,
-      this.minimumId,
-      @JsonKey(name: '_minimumId') this.minimumIdElement,
-      this.navigationLinks,
-      @JsonKey(name: '_navigationLinks') this.navigationLinksElement,
-      @JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator')
-      this.operator_,
-      @JsonKey(name: '_operator') this.operatorElement,
-      this.path,
-      @JsonKey(name: '_path') this.pathElement,
-      this.resource,
-      @JsonKey(name: '_resource') this.resourceElement,
-      @JsonKey(unknownEnumValue: AssertResponse.unknown) this.response,
-      @JsonKey(name: '_response') this.responseElement,
-      this.responseCode,
-      @JsonKey(name: '_responseCode') this.responseCodeElement,
-      this.sourceId,
-      @JsonKey(name: '_sourceId') this.sourceIdElement,
-      this.validateProfileId,
-      @JsonKey(name: '_validateProfileId') this.validateProfileIdElement,
-      this.value,
-      @JsonKey(name: '_value') this.valueElement,
-      this.warningOnly,
-      @JsonKey(name: '_warningOnly') this.warningOnlyElement})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        super._();
 
-  factory _$TestScriptActionAssertImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TestScriptActionAssertImplFromJson(json);
+class _TestScriptActionAssert extends TestScriptActionAssert {
+  const _TestScriptActionAssert({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, this.label, this.description, @JsonKey(name: '_description') this.descriptionElement, @JsonKey(unknownEnumValue: AssertDirection.unknown) this.direction, @JsonKey(name: '_direction') this.directionElement, this.compareToSourceId, @JsonKey(name: '_compareToSourceId') this.compareToSourceIdElement, this.compareToSourcePath, @JsonKey(name: '_compareToSourcePath') this.compareToSourcePathElement, @JsonKey(unknownEnumValue: AssertContentType.unknown) this.contentType, @JsonKey(name: '_contentType') this.contentTypeElement, this.headerField, @JsonKey(name: '_headerField') this.headerFieldElement, this.minimumId, @JsonKey(name: '_minimumId') this.minimumIdElement, this.navigationLinks, @JsonKey(name: '_navigationLinks') this.navigationLinksElement, @JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator') this.operator_, @JsonKey(name: '_operator') this.operatorElement, this.path, @JsonKey(name: '_path') this.pathElement, this.resource, @JsonKey(name: '_resource') this.resourceElement, @JsonKey(unknownEnumValue: AssertResponse.unknown) this.response, @JsonKey(name: '_response') this.responseElement, this.responseCode, @JsonKey(name: '_responseCode') this.responseCodeElement, this.sourceId, @JsonKey(name: '_sourceId') this.sourceIdElement, this.validateProfileId, @JsonKey(name: '_validateProfileId') this.validateProfileIdElement, this.value, @JsonKey(name: '_value') this.valueElement, this.warningOnly, @JsonKey(name: '_warningOnly') this.warningOnlyElement}): _extension_ = extension_,_modifierExtension = modifierExtension,super._();
+  factory _TestScriptActionAssert.fromJson(Map<String, dynamic> json) => _$TestScriptActionAssertFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final String? label;
-  @override
-  final String? description;
-  @override
-  @JsonKey(name: '_description')
-  final Element? descriptionElement;
-  @override
-  @JsonKey(unknownEnumValue: AssertDirection.unknown)
-  final AssertDirection? direction;
-  @override
-  @JsonKey(name: '_direction')
-  final Element? directionElement;
-  @override
-  final String? compareToSourceId;
-  @override
-  @JsonKey(name: '_compareToSourceId')
-  final Element? compareToSourceIdElement;
-  @override
-  final String? compareToSourcePath;
-  @override
-  @JsonKey(name: '_compareToSourcePath')
-  final Element? compareToSourcePathElement;
-  @override
-  @JsonKey(unknownEnumValue: AssertContentType.unknown)
-  final AssertContentType? contentType;
-  @override
-  @JsonKey(name: '_contentType')
-  final Element? contentTypeElement;
-  @override
-  final String? headerField;
-  @override
-  @JsonKey(name: '_headerField')
-  final Element? headerFieldElement;
-  @override
-  final String? minimumId;
-  @override
-  @JsonKey(name: '_minimumId')
-  final Element? minimumIdElement;
-  @override
-  final FhirBoolean? navigationLinks;
-  @override
-  @JsonKey(name: '_navigationLinks')
-  final Element? navigationLinksElement;
-  @override
-  @JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator')
-  final AssertOperator? operator_;
-  @override
-  @JsonKey(name: '_operator')
-  final Element? operatorElement;
-  @override
-  final String? path;
-  @override
-  @JsonKey(name: '_path')
-  final Element? pathElement;
-  @override
-  final FhirCode? resource;
-  @override
-  @JsonKey(name: '_resource')
-  final Element? resourceElement;
-  @override
-  @JsonKey(unknownEnumValue: AssertResponse.unknown)
-  final AssertResponse? response;
-  @override
-  @JsonKey(name: '_response')
-  final Element? responseElement;
-  @override
-  final String? responseCode;
-  @override
-  @JsonKey(name: '_responseCode')
-  final Element? responseCodeElement;
-  @override
-  final FhirId? sourceId;
-  @override
-  @JsonKey(name: '_sourceId')
-  final Element? sourceIdElement;
-  @override
-  final FhirId? validateProfileId;
-  @override
-  @JsonKey(name: '_validateProfileId')
-  final Element? validateProfileIdElement;
-  @override
-  final String? value;
-  @override
-  @JsonKey(name: '_value')
-  final Element? valueElement;
-  @override
-  final FhirBoolean? warningOnly;
-  @override
-  @JsonKey(name: '_warningOnly')
-  final Element? warningOnlyElement;
-
-  @override
-  String toString() {
-    return 'TestScriptActionAssert(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, label: $label, description: $description, descriptionElement: $descriptionElement, direction: $direction, directionElement: $directionElement, compareToSourceId: $compareToSourceId, compareToSourceIdElement: $compareToSourceIdElement, compareToSourcePath: $compareToSourcePath, compareToSourcePathElement: $compareToSourcePathElement, contentType: $contentType, contentTypeElement: $contentTypeElement, headerField: $headerField, headerFieldElement: $headerFieldElement, minimumId: $minimumId, minimumIdElement: $minimumIdElement, navigationLinks: $navigationLinks, navigationLinksElement: $navigationLinksElement, operator_: $operator_, operatorElement: $operatorElement, path: $path, pathElement: $pathElement, resource: $resource, resourceElement: $resourceElement, response: $response, responseElement: $responseElement, responseCode: $responseCode, responseCodeElement: $responseCodeElement, sourceId: $sourceId, sourceIdElement: $sourceIdElement, validateProfileId: $validateProfileId, validateProfileIdElement: $validateProfileIdElement, value: $value, valueElement: $valueElement, warningOnly: $warningOnly, warningOnlyElement: $warningOnlyElement)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptActionAssertImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.label, label) || other.label == label) &&
-            (identical(other.description, description) ||
-                other.description == description) &&
-            (identical(other.descriptionElement, descriptionElement) ||
-                other.descriptionElement == descriptionElement) &&
-            (identical(other.direction, direction) ||
-                other.direction == direction) &&
-            (identical(other.directionElement, directionElement) ||
-                other.directionElement == directionElement) &&
-            (identical(other.compareToSourceId, compareToSourceId) ||
-                other.compareToSourceId == compareToSourceId) &&
-            (identical(
-                    other.compareToSourceIdElement, compareToSourceIdElement) ||
-                other.compareToSourceIdElement == compareToSourceIdElement) &&
-            (identical(other.compareToSourcePath, compareToSourcePath) ||
-                other.compareToSourcePath == compareToSourcePath) &&
-            (identical(other.compareToSourcePathElement, compareToSourcePathElement) ||
-                other.compareToSourcePathElement ==
-                    compareToSourcePathElement) &&
-            (identical(other.contentType, contentType) ||
-                other.contentType == contentType) &&
-            (identical(other.contentTypeElement, contentTypeElement) ||
-                other.contentTypeElement == contentTypeElement) &&
-            (identical(other.headerField, headerField) ||
-                other.headerField == headerField) &&
-            (identical(other.headerFieldElement, headerFieldElement) ||
-                other.headerFieldElement == headerFieldElement) &&
-            (identical(other.minimumId, minimumId) ||
-                other.minimumId == minimumId) &&
-            (identical(other.minimumIdElement, minimumIdElement) ||
-                other.minimumIdElement == minimumIdElement) &&
-            (identical(other.navigationLinks, navigationLinks) ||
-                other.navigationLinks == navigationLinks) &&
-            (identical(other.navigationLinksElement, navigationLinksElement) ||
-                other.navigationLinksElement == navigationLinksElement) &&
-            (identical(other.operator_, operator_) ||
-                other.operator_ == operator_) &&
-            (identical(other.operatorElement, operatorElement) ||
-                other.operatorElement == operatorElement) &&
-            (identical(other.path, path) || other.path == path) &&
-            (identical(other.pathElement, pathElement) ||
-                other.pathElement == pathElement) &&
-            (identical(other.resource, resource) ||
-                other.resource == resource) &&
-            (identical(other.resourceElement, resourceElement) ||
-                other.resourceElement == resourceElement) &&
-            (identical(other.response, response) ||
-                other.response == response) &&
-            (identical(other.responseElement, responseElement) ||
-                other.responseElement == responseElement) &&
-            (identical(other.responseCode, responseCode) ||
-                other.responseCode == responseCode) &&
-            (identical(other.responseCodeElement, responseCodeElement) ||
-                other.responseCodeElement == responseCodeElement) &&
-            (identical(other.sourceId, sourceId) || other.sourceId == sourceId) &&
-            (identical(other.sourceIdElement, sourceIdElement) || other.sourceIdElement == sourceIdElement) &&
-            (identical(other.validateProfileId, validateProfileId) || other.validateProfileId == validateProfileId) &&
-            (identical(other.validateProfileIdElement, validateProfileIdElement) || other.validateProfileIdElement == validateProfileIdElement) &&
-            (identical(other.value, value) || other.value == value) &&
-            (identical(other.valueElement, valueElement) || other.valueElement == valueElement) &&
-            (identical(other.warningOnly, warningOnly) || other.warningOnly == warningOnly) &&
-            (identical(other.warningOnlyElement, warningOnlyElement) || other.warningOnlyElement == warningOnlyElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hashAll([
-        runtimeType,
-        fhirId,
-        const DeepCollectionEquality().hash(_extension_),
-        const DeepCollectionEquality().hash(_modifierExtension),
-        label,
-        description,
-        descriptionElement,
-        direction,
-        directionElement,
-        compareToSourceId,
-        compareToSourceIdElement,
-        compareToSourcePath,
-        compareToSourcePathElement,
-        contentType,
-        contentTypeElement,
-        headerField,
-        headerFieldElement,
-        minimumId,
-        minimumIdElement,
-        navigationLinks,
-        navigationLinksElement,
-        operator_,
-        operatorElement,
-        path,
-        pathElement,
-        resource,
-        resourceElement,
-        response,
-        responseElement,
-        responseCode,
-        responseCodeElement,
-        sourceId,
-        sourceIdElement,
-        validateProfileId,
-        validateProfileIdElement,
-        value,
-        valueElement,
-        warningOnly,
-        warningOnlyElement
-      ]);
-
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptActionAssertImplCopyWith<_$TestScriptActionAssertImpl>
-      get copyWith => __$$TestScriptActionAssertImplCopyWithImpl<
-          _$TestScriptActionAssertImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptActionAssertImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScriptActionAssert extends TestScriptActionAssert {
-  const factory _TestScriptActionAssert(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final String? label,
-      final String? description,
-      @JsonKey(name: '_description') final Element? descriptionElement,
-      @JsonKey(unknownEnumValue: AssertDirection.unknown)
-      final AssertDirection? direction,
-      @JsonKey(name: '_direction') final Element? directionElement,
-      final String? compareToSourceId,
-      @JsonKey(name: '_compareToSourceId')
-      final Element? compareToSourceIdElement,
-      final String? compareToSourcePath,
-      @JsonKey(name: '_compareToSourcePath')
-      final Element? compareToSourcePathElement,
-      @JsonKey(unknownEnumValue: AssertContentType.unknown)
-      final AssertContentType? contentType,
-      @JsonKey(name: '_contentType') final Element? contentTypeElement,
-      final String? headerField,
-      @JsonKey(name: '_headerField') final Element? headerFieldElement,
-      final String? minimumId,
-      @JsonKey(name: '_minimumId') final Element? minimumIdElement,
-      final FhirBoolean? navigationLinks,
-      @JsonKey(name: '_navigationLinks') final Element? navigationLinksElement,
-      @JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator')
-      final AssertOperator? operator_,
-      @JsonKey(name: '_operator') final Element? operatorElement,
-      final String? path,
-      @JsonKey(name: '_path') final Element? pathElement,
-      final FhirCode? resource,
-      @JsonKey(name: '_resource') final Element? resourceElement,
-      @JsonKey(unknownEnumValue: AssertResponse.unknown)
-      final AssertResponse? response,
-      @JsonKey(name: '_response') final Element? responseElement,
-      final String? responseCode,
-      @JsonKey(name: '_responseCode') final Element? responseCodeElement,
-      final FhirId? sourceId,
-      @JsonKey(name: '_sourceId') final Element? sourceIdElement,
-      final FhirId? validateProfileId,
-      @JsonKey(name: '_validateProfileId')
-      final Element? validateProfileIdElement,
-      final String? value,
-      @JsonKey(name: '_value') final Element? valueElement,
-      final FhirBoolean? warningOnly,
-      @JsonKey(name: '_warningOnly')
-      final Element? warningOnlyElement}) = _$TestScriptActionAssertImpl;
-  const _TestScriptActionAssert._() : super._();
-
-  factory _TestScriptActionAssert.fromJson(Map<String, dynamic> json) =
-      _$TestScriptActionAssertImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  String? get label;
-  @override
-  String? get description;
-  @override
-  @JsonKey(name: '_description')
-  Element? get descriptionElement;
-  @override
-  @JsonKey(unknownEnumValue: AssertDirection.unknown)
-  AssertDirection? get direction;
-  @override
-  @JsonKey(name: '_direction')
-  Element? get directionElement;
-  @override
-  String? get compareToSourceId;
-  @override
-  @JsonKey(name: '_compareToSourceId')
-  Element? get compareToSourceIdElement;
-  @override
-  String? get compareToSourcePath;
-  @override
-  @JsonKey(name: '_compareToSourcePath')
-  Element? get compareToSourcePathElement;
-  @override
-  @JsonKey(unknownEnumValue: AssertContentType.unknown)
-  AssertContentType? get contentType;
-  @override
-  @JsonKey(name: '_contentType')
-  Element? get contentTypeElement;
-  @override
-  String? get headerField;
-  @override
-  @JsonKey(name: '_headerField')
-  Element? get headerFieldElement;
-  @override
-  String? get minimumId;
-  @override
-  @JsonKey(name: '_minimumId')
-  Element? get minimumIdElement;
-  @override
-  FhirBoolean? get navigationLinks;
-  @override
-  @JsonKey(name: '_navigationLinks')
-  Element? get navigationLinksElement;
-  @override
-  @JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator')
-  AssertOperator? get operator_;
-  @override
-  @JsonKey(name: '_operator')
-  Element? get operatorElement;
-  @override
-  String? get path;
-  @override
-  @JsonKey(name: '_path')
-  Element? get pathElement;
-  @override
-  FhirCode? get resource;
-  @override
-  @JsonKey(name: '_resource')
-  Element? get resourceElement;
-  @override
-  @JsonKey(unknownEnumValue: AssertResponse.unknown)
-  AssertResponse? get response;
-  @override
-  @JsonKey(name: '_response')
-  Element? get responseElement;
-  @override
-  String? get responseCode;
-  @override
-  @JsonKey(name: '_responseCode')
-  Element? get responseCodeElement;
-  @override
-  FhirId? get sourceId;
-  @override
-  @JsonKey(name: '_sourceId')
-  Element? get sourceIdElement;
-  @override
-  FhirId? get validateProfileId;
-  @override
-  @JsonKey(name: '_validateProfileId')
-  Element? get validateProfileIdElement;
-  @override
-  String? get value;
-  @override
-  @JsonKey(name: '_value')
-  Element? get valueElement;
-  @override
-  FhirBoolean? get warningOnly;
-  @override
-  @JsonKey(name: '_warningOnly')
-  Element? get warningOnlyElement;
-
-  /// Create a copy of TestScriptActionAssert
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptActionAssertImplCopyWith<_$TestScriptActionAssertImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TestScriptTest _$TestScriptTestFromJson(Map<String, dynamic> json) {
-  return _TestScriptTest.fromJson(json);
+@override final  String? label;
+@override final  String? description;
+@override@JsonKey(name: '_description') final  Element? descriptionElement;
+@override@JsonKey(unknownEnumValue: AssertDirection.unknown) final  AssertDirection? direction;
+@override@JsonKey(name: '_direction') final  Element? directionElement;
+@override final  String? compareToSourceId;
+@override@JsonKey(name: '_compareToSourceId') final  Element? compareToSourceIdElement;
+@override final  String? compareToSourcePath;
+@override@JsonKey(name: '_compareToSourcePath') final  Element? compareToSourcePathElement;
+@override@JsonKey(unknownEnumValue: AssertContentType.unknown) final  AssertContentType? contentType;
+@override@JsonKey(name: '_contentType') final  Element? contentTypeElement;
+@override final  String? headerField;
+@override@JsonKey(name: '_headerField') final  Element? headerFieldElement;
+@override final  String? minimumId;
+@override@JsonKey(name: '_minimumId') final  Element? minimumIdElement;
+@override final  FhirBoolean? navigationLinks;
+@override@JsonKey(name: '_navigationLinks') final  Element? navigationLinksElement;
+@override@JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator') final  AssertOperator? operator_;
+@override@JsonKey(name: '_operator') final  Element? operatorElement;
+@override final  String? path;
+@override@JsonKey(name: '_path') final  Element? pathElement;
+@override final  FhirCode? resource;
+@override@JsonKey(name: '_resource') final  Element? resourceElement;
+@override@JsonKey(unknownEnumValue: AssertResponse.unknown) final  AssertResponse? response;
+@override@JsonKey(name: '_response') final  Element? responseElement;
+@override final  String? responseCode;
+@override@JsonKey(name: '_responseCode') final  Element? responseCodeElement;
+@override final  FhirId? sourceId;
+@override@JsonKey(name: '_sourceId') final  Element? sourceIdElement;
+@override final  FhirId? validateProfileId;
+@override@JsonKey(name: '_validateProfileId') final  Element? validateProfileIdElement;
+@override final  String? value;
+@override@JsonKey(name: '_value') final  Element? valueElement;
+@override final  FhirBoolean? warningOnly;
+@override@JsonKey(name: '_warningOnly') final  Element? warningOnlyElement;
+
+/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptActionAssertCopyWith<_TestScriptActionAssert> get copyWith => __$TestScriptActionAssertCopyWithImpl<_TestScriptActionAssert>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptActionAssertToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScriptActionAssert&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.label, label) || other.label == label)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&(identical(other.direction, direction) || other.direction == direction)&&(identical(other.directionElement, directionElement) || other.directionElement == directionElement)&&(identical(other.compareToSourceId, compareToSourceId) || other.compareToSourceId == compareToSourceId)&&(identical(other.compareToSourceIdElement, compareToSourceIdElement) || other.compareToSourceIdElement == compareToSourceIdElement)&&(identical(other.compareToSourcePath, compareToSourcePath) || other.compareToSourcePath == compareToSourcePath)&&(identical(other.compareToSourcePathElement, compareToSourcePathElement) || other.compareToSourcePathElement == compareToSourcePathElement)&&(identical(other.contentType, contentType) || other.contentType == contentType)&&(identical(other.contentTypeElement, contentTypeElement) || other.contentTypeElement == contentTypeElement)&&(identical(other.headerField, headerField) || other.headerField == headerField)&&(identical(other.headerFieldElement, headerFieldElement) || other.headerFieldElement == headerFieldElement)&&(identical(other.minimumId, minimumId) || other.minimumId == minimumId)&&(identical(other.minimumIdElement, minimumIdElement) || other.minimumIdElement == minimumIdElement)&&(identical(other.navigationLinks, navigationLinks) || other.navigationLinks == navigationLinks)&&(identical(other.navigationLinksElement, navigationLinksElement) || other.navigationLinksElement == navigationLinksElement)&&(identical(other.operator_, operator_) || other.operator_ == operator_)&&(identical(other.operatorElement, operatorElement) || other.operatorElement == operatorElement)&&(identical(other.path, path) || other.path == path)&&(identical(other.pathElement, pathElement) || other.pathElement == pathElement)&&(identical(other.resource, resource) || other.resource == resource)&&(identical(other.resourceElement, resourceElement) || other.resourceElement == resourceElement)&&(identical(other.response, response) || other.response == response)&&(identical(other.responseElement, responseElement) || other.responseElement == responseElement)&&(identical(other.responseCode, responseCode) || other.responseCode == responseCode)&&(identical(other.responseCodeElement, responseCodeElement) || other.responseCodeElement == responseCodeElement)&&(identical(other.sourceId, sourceId) || other.sourceId == sourceId)&&(identical(other.sourceIdElement, sourceIdElement) || other.sourceIdElement == sourceIdElement)&&(identical(other.validateProfileId, validateProfileId) || other.validateProfileId == validateProfileId)&&(identical(other.validateProfileIdElement, validateProfileIdElement) || other.validateProfileIdElement == validateProfileIdElement)&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.warningOnly, warningOnly) || other.warningOnly == warningOnly)&&(identical(other.warningOnlyElement, warningOnlyElement) || other.warningOnlyElement == warningOnlyElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),label,description,descriptionElement,direction,directionElement,compareToSourceId,compareToSourceIdElement,compareToSourcePath,compareToSourcePathElement,contentType,contentTypeElement,headerField,headerFieldElement,minimumId,minimumIdElement,navigationLinks,navigationLinksElement,operator_,operatorElement,path,pathElement,resource,resourceElement,response,responseElement,responseCode,responseCodeElement,sourceId,sourceIdElement,validateProfileId,validateProfileIdElement,value,valueElement,warningOnly,warningOnlyElement]);
+
+@override
+String toString() {
+  return 'TestScriptActionAssert(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, label: $label, description: $description, descriptionElement: $descriptionElement, direction: $direction, directionElement: $directionElement, compareToSourceId: $compareToSourceId, compareToSourceIdElement: $compareToSourceIdElement, compareToSourcePath: $compareToSourcePath, compareToSourcePathElement: $compareToSourcePathElement, contentType: $contentType, contentTypeElement: $contentTypeElement, headerField: $headerField, headerFieldElement: $headerFieldElement, minimumId: $minimumId, minimumIdElement: $minimumIdElement, navigationLinks: $navigationLinks, navigationLinksElement: $navigationLinksElement, operator_: $operator_, operatorElement: $operatorElement, path: $path, pathElement: $pathElement, resource: $resource, resourceElement: $resourceElement, response: $response, responseElement: $responseElement, responseCode: $responseCode, responseCodeElement: $responseCodeElement, sourceId: $sourceId, sourceIdElement: $sourceIdElement, validateProfileId: $validateProfileId, validateProfileIdElement: $validateProfileIdElement, value: $value, valueElement: $valueElement, warningOnly: $warningOnly, warningOnlyElement: $warningOnlyElement)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptActionAssertCopyWith<$Res> implements $TestScriptActionAssertCopyWith<$Res> {
+  factory _$TestScriptActionAssertCopyWith(_TestScriptActionAssert value, $Res Function(_TestScriptActionAssert) _then) = __$TestScriptActionAssertCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, String? label, String? description,@JsonKey(name: '_description') Element? descriptionElement,@JsonKey(unknownEnumValue: AssertDirection.unknown) AssertDirection? direction,@JsonKey(name: '_direction') Element? directionElement, String? compareToSourceId,@JsonKey(name: '_compareToSourceId') Element? compareToSourceIdElement, String? compareToSourcePath,@JsonKey(name: '_compareToSourcePath') Element? compareToSourcePathElement,@JsonKey(unknownEnumValue: AssertContentType.unknown) AssertContentType? contentType,@JsonKey(name: '_contentType') Element? contentTypeElement, String? headerField,@JsonKey(name: '_headerField') Element? headerFieldElement, String? minimumId,@JsonKey(name: '_minimumId') Element? minimumIdElement, FhirBoolean? navigationLinks,@JsonKey(name: '_navigationLinks') Element? navigationLinksElement,@JsonKey(unknownEnumValue: AssertOperator.unknown, name: 'operator') AssertOperator? operator_,@JsonKey(name: '_operator') Element? operatorElement, String? path,@JsonKey(name: '_path') Element? pathElement, FhirCode? resource,@JsonKey(name: '_resource') Element? resourceElement,@JsonKey(unknownEnumValue: AssertResponse.unknown) AssertResponse? response,@JsonKey(name: '_response') Element? responseElement, String? responseCode,@JsonKey(name: '_responseCode') Element? responseCodeElement, FhirId? sourceId,@JsonKey(name: '_sourceId') Element? sourceIdElement, FhirId? validateProfileId,@JsonKey(name: '_validateProfileId') Element? validateProfileIdElement, String? value,@JsonKey(name: '_value') Element? valueElement, FhirBoolean? warningOnly,@JsonKey(name: '_warningOnly') Element? warningOnlyElement
+});
+
+
+@override $ElementCopyWith<$Res>? get descriptionElement;@override $ElementCopyWith<$Res>? get directionElement;@override $ElementCopyWith<$Res>? get compareToSourceIdElement;@override $ElementCopyWith<$Res>? get compareToSourcePathElement;@override $ElementCopyWith<$Res>? get contentTypeElement;@override $ElementCopyWith<$Res>? get headerFieldElement;@override $ElementCopyWith<$Res>? get minimumIdElement;@override $ElementCopyWith<$Res>? get navigationLinksElement;@override $ElementCopyWith<$Res>? get operatorElement;@override $ElementCopyWith<$Res>? get pathElement;@override $ElementCopyWith<$Res>? get resourceElement;@override $ElementCopyWith<$Res>? get responseElement;@override $ElementCopyWith<$Res>? get responseCodeElement;@override $ElementCopyWith<$Res>? get sourceIdElement;@override $ElementCopyWith<$Res>? get validateProfileIdElement;@override $ElementCopyWith<$Res>? get valueElement;@override $ElementCopyWith<$Res>? get warningOnlyElement;
+
+}
+/// @nodoc
+class __$TestScriptActionAssertCopyWithImpl<$Res>
+    implements _$TestScriptActionAssertCopyWith<$Res> {
+  __$TestScriptActionAssertCopyWithImpl(this._self, this._then);
+
+  final _TestScriptActionAssert _self;
+  final $Res Function(_TestScriptActionAssert) _then;
+
+/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? label = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? direction = freezed,Object? directionElement = freezed,Object? compareToSourceId = freezed,Object? compareToSourceIdElement = freezed,Object? compareToSourcePath = freezed,Object? compareToSourcePathElement = freezed,Object? contentType = freezed,Object? contentTypeElement = freezed,Object? headerField = freezed,Object? headerFieldElement = freezed,Object? minimumId = freezed,Object? minimumIdElement = freezed,Object? navigationLinks = freezed,Object? navigationLinksElement = freezed,Object? operator_ = freezed,Object? operatorElement = freezed,Object? path = freezed,Object? pathElement = freezed,Object? resource = freezed,Object? resourceElement = freezed,Object? response = freezed,Object? responseElement = freezed,Object? responseCode = freezed,Object? responseCodeElement = freezed,Object? sourceId = freezed,Object? sourceIdElement = freezed,Object? validateProfileId = freezed,Object? validateProfileIdElement = freezed,Object? value = freezed,Object? valueElement = freezed,Object? warningOnly = freezed,Object? warningOnlyElement = freezed,}) {
+  return _then(_TestScriptActionAssert(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,label: freezed == label ? _self.label : label // ignore: cast_nullable_to_non_nullable
+as String?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,direction: freezed == direction ? _self.direction : direction // ignore: cast_nullable_to_non_nullable
+as AssertDirection?,directionElement: freezed == directionElement ? _self.directionElement : directionElement // ignore: cast_nullable_to_non_nullable
+as Element?,compareToSourceId: freezed == compareToSourceId ? _self.compareToSourceId : compareToSourceId // ignore: cast_nullable_to_non_nullable
+as String?,compareToSourceIdElement: freezed == compareToSourceIdElement ? _self.compareToSourceIdElement : compareToSourceIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,compareToSourcePath: freezed == compareToSourcePath ? _self.compareToSourcePath : compareToSourcePath // ignore: cast_nullable_to_non_nullable
+as String?,compareToSourcePathElement: freezed == compareToSourcePathElement ? _self.compareToSourcePathElement : compareToSourcePathElement // ignore: cast_nullable_to_non_nullable
+as Element?,contentType: freezed == contentType ? _self.contentType : contentType // ignore: cast_nullable_to_non_nullable
+as AssertContentType?,contentTypeElement: freezed == contentTypeElement ? _self.contentTypeElement : contentTypeElement // ignore: cast_nullable_to_non_nullable
+as Element?,headerField: freezed == headerField ? _self.headerField : headerField // ignore: cast_nullable_to_non_nullable
+as String?,headerFieldElement: freezed == headerFieldElement ? _self.headerFieldElement : headerFieldElement // ignore: cast_nullable_to_non_nullable
+as Element?,minimumId: freezed == minimumId ? _self.minimumId : minimumId // ignore: cast_nullable_to_non_nullable
+as String?,minimumIdElement: freezed == minimumIdElement ? _self.minimumIdElement : minimumIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,navigationLinks: freezed == navigationLinks ? _self.navigationLinks : navigationLinks // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,navigationLinksElement: freezed == navigationLinksElement ? _self.navigationLinksElement : navigationLinksElement // ignore: cast_nullable_to_non_nullable
+as Element?,operator_: freezed == operator_ ? _self.operator_ : operator_ // ignore: cast_nullable_to_non_nullable
+as AssertOperator?,operatorElement: freezed == operatorElement ? _self.operatorElement : operatorElement // ignore: cast_nullable_to_non_nullable
+as Element?,path: freezed == path ? _self.path : path // ignore: cast_nullable_to_non_nullable
+as String?,pathElement: freezed == pathElement ? _self.pathElement : pathElement // ignore: cast_nullable_to_non_nullable
+as Element?,resource: freezed == resource ? _self.resource : resource // ignore: cast_nullable_to_non_nullable
+as FhirCode?,resourceElement: freezed == resourceElement ? _self.resourceElement : resourceElement // ignore: cast_nullable_to_non_nullable
+as Element?,response: freezed == response ? _self.response : response // ignore: cast_nullable_to_non_nullable
+as AssertResponse?,responseElement: freezed == responseElement ? _self.responseElement : responseElement // ignore: cast_nullable_to_non_nullable
+as Element?,responseCode: freezed == responseCode ? _self.responseCode : responseCode // ignore: cast_nullable_to_non_nullable
+as String?,responseCodeElement: freezed == responseCodeElement ? _self.responseCodeElement : responseCodeElement // ignore: cast_nullable_to_non_nullable
+as Element?,sourceId: freezed == sourceId ? _self.sourceId : sourceId // ignore: cast_nullable_to_non_nullable
+as FhirId?,sourceIdElement: freezed == sourceIdElement ? _self.sourceIdElement : sourceIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,validateProfileId: freezed == validateProfileId ? _self.validateProfileId : validateProfileId // ignore: cast_nullable_to_non_nullable
+as FhirId?,validateProfileIdElement: freezed == validateProfileIdElement ? _self.validateProfileIdElement : validateProfileIdElement // ignore: cast_nullable_to_non_nullable
+as Element?,value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as String?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,warningOnly: freezed == warningOnly ? _self.warningOnly : warningOnly // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,warningOnlyElement: freezed == warningOnlyElement ? _self.warningOnlyElement : warningOnlyElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get directionElement {
+    if (_self.directionElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.directionElement!, (value) {
+    return _then(_self.copyWith(directionElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get compareToSourceIdElement {
+    if (_self.compareToSourceIdElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.compareToSourceIdElement!, (value) {
+    return _then(_self.copyWith(compareToSourceIdElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get compareToSourcePathElement {
+    if (_self.compareToSourcePathElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.compareToSourcePathElement!, (value) {
+    return _then(_self.copyWith(compareToSourcePathElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get contentTypeElement {
+    if (_self.contentTypeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.contentTypeElement!, (value) {
+    return _then(_self.copyWith(contentTypeElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get headerFieldElement {
+    if (_self.headerFieldElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.headerFieldElement!, (value) {
+    return _then(_self.copyWith(headerFieldElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get minimumIdElement {
+    if (_self.minimumIdElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.minimumIdElement!, (value) {
+    return _then(_self.copyWith(minimumIdElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get navigationLinksElement {
+    if (_self.navigationLinksElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.navigationLinksElement!, (value) {
+    return _then(_self.copyWith(navigationLinksElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get operatorElement {
+    if (_self.operatorElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.operatorElement!, (value) {
+    return _then(_self.copyWith(operatorElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get pathElement {
+    if (_self.pathElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.pathElement!, (value) {
+    return _then(_self.copyWith(pathElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get resourceElement {
+    if (_self.resourceElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.resourceElement!, (value) {
+    return _then(_self.copyWith(resourceElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get responseElement {
+    if (_self.responseElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.responseElement!, (value) {
+    return _then(_self.copyWith(responseElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get responseCodeElement {
+    if (_self.responseCodeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.responseCodeElement!, (value) {
+    return _then(_self.copyWith(responseCodeElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get sourceIdElement {
+    if (_self.sourceIdElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.sourceIdElement!, (value) {
+    return _then(_self.copyWith(sourceIdElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get validateProfileIdElement {
+    if (_self.validateProfileIdElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.validateProfileIdElement!, (value) {
+    return _then(_self.copyWith(validateProfileIdElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of TestScriptActionAssert
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get warningOnlyElement {
+    if (_self.warningOnlyElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.warningOnlyElement!, (value) {
+    return _then(_self.copyWith(warningOnlyElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$TestScriptTest {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  String? get name => throw _privateConstructorUsedError;
-  @JsonKey(name: '_name')
-  Element? get nameElement => throw _privateConstructorUsedError;
-  String? get description => throw _privateConstructorUsedError;
-  @JsonKey(name: '_description')
-  Element? get descriptionElement => throw _privateConstructorUsedError;
-  TestScriptMetadata? get metadata => throw _privateConstructorUsedError;
-  List<TestScriptSetupAction> get action => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; String? get name;@JsonKey(name: '_name') Element? get nameElement; String? get description;@JsonKey(name: '_description') Element? get descriptionElement; TestScriptMetadata? get metadata; List<TestScriptSetupAction> get action;
+/// Create a copy of TestScriptTest
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptTestCopyWith<TestScriptTest> get copyWith => _$TestScriptTestCopyWithImpl<TestScriptTest>(this as TestScriptTest, _$identity);
 
   /// Serializes this TestScriptTest to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScriptTest
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptTestCopyWith<TestScriptTest> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScriptTest&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.name, name) || other.name == name)&&(identical(other.nameElement, nameElement) || other.nameElement == nameElement)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&(identical(other.metadata, metadata) || other.metadata == metadata)&&const DeepCollectionEquality().equals(other.action, action));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),name,nameElement,description,descriptionElement,metadata,const DeepCollectionEquality().hash(action));
+
+@override
+String toString() {
+  return 'TestScriptTest(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, nameElement: $nameElement, description: $description, descriptionElement: $descriptionElement, metadata: $metadata, action: $action)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptTestCopyWith<$Res> {
-  factory $TestScriptTestCopyWith(
-          TestScriptTest value, $Res Function(TestScriptTest) then) =
-      _$TestScriptTestCopyWithImpl<$Res, TestScriptTest>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      String? name,
-      @JsonKey(name: '_name') Element? nameElement,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      TestScriptMetadata? metadata,
-      List<TestScriptSetupAction> action});
+abstract mixin class $TestScriptTestCopyWith<$Res>  {
+  factory $TestScriptTestCopyWith(TestScriptTest value, $Res Function(TestScriptTest) _then) = _$TestScriptTestCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, String? name,@JsonKey(name: '_name') Element? nameElement, String? description,@JsonKey(name: '_description') Element? descriptionElement, TestScriptMetadata? metadata, List<TestScriptSetupAction> action
+});
 
-  $ElementCopyWith<$Res>? get nameElement;
-  $ElementCopyWith<$Res>? get descriptionElement;
-  $TestScriptMetadataCopyWith<$Res>? get metadata;
+
+$ElementCopyWith<$Res>? get nameElement;$ElementCopyWith<$Res>? get descriptionElement;$TestScriptMetadataCopyWith<$Res>? get metadata;
+
 }
-
 /// @nodoc
-class _$TestScriptTestCopyWithImpl<$Res, $Val extends TestScriptTest>
+class _$TestScriptTestCopyWithImpl<$Res>
     implements $TestScriptTestCopyWith<$Res> {
-  _$TestScriptTestCopyWithImpl(this._value, this._then);
+  _$TestScriptTestCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScriptTest _self;
+  final $Res Function(TestScriptTest) _then;
 
-  /// Create a copy of TestScriptTest
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? name = freezed,
-    Object? nameElement = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? metadata = freezed,
-    Object? action = null,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      nameElement: freezed == nameElement
-          ? _value.nameElement
-          : nameElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      metadata: freezed == metadata
-          ? _value.metadata
-          : metadata // ignore: cast_nullable_to_non_nullable
-              as TestScriptMetadata?,
-      action: null == action
-          ? _value.action
-          : action // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptSetupAction>,
-    ) as $Val);
+/// Create a copy of TestScriptTest
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? name = freezed,Object? nameElement = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? metadata = freezed,Object? action = null,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String?,nameElement: freezed == nameElement ? _self.nameElement : nameElement // ignore: cast_nullable_to_non_nullable
+as Element?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,metadata: freezed == metadata ? _self.metadata : metadata // ignore: cast_nullable_to_non_nullable
+as TestScriptMetadata?,action: null == action ? _self.action : action // ignore: cast_nullable_to_non_nullable
+as List<TestScriptSetupAction>,
+  ));
+}
+/// Create a copy of TestScriptTest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get nameElement {
+    if (_self.nameElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptTest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get nameElement {
-    if (_value.nameElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.nameElement!, (value) {
-      return _then(_value.copyWith(nameElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.nameElement!, (value) {
+    return _then(_self.copyWith(nameElement: value));
+  });
+}/// Create a copy of TestScriptTest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptTest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get descriptionElement {
-    if (_value.descriptionElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.descriptionElement!, (value) {
-      return _then(_value.copyWith(descriptionElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}/// Create a copy of TestScriptTest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptMetadataCopyWith<$Res>? get metadata {
+    if (_self.metadata == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptTest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $TestScriptMetadataCopyWith<$Res>? get metadata {
-    if (_value.metadata == null) {
-      return null;
-    }
-
-    return $TestScriptMetadataCopyWith<$Res>(_value.metadata!, (value) {
-      return _then(_value.copyWith(metadata: value) as $Val);
-    });
-  }
+  return $TestScriptMetadataCopyWith<$Res>(_self.metadata!, (value) {
+    return _then(_self.copyWith(metadata: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$TestScriptTestImplCopyWith<$Res>
-    implements $TestScriptTestCopyWith<$Res> {
-  factory _$$TestScriptTestImplCopyWith(_$TestScriptTestImpl value,
-          $Res Function(_$TestScriptTestImpl) then) =
-      __$$TestScriptTestImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      String? name,
-      @JsonKey(name: '_name') Element? nameElement,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      TestScriptMetadata? metadata,
-      List<TestScriptSetupAction> action});
 
-  @override
-  $ElementCopyWith<$Res>? get nameElement;
-  @override
-  $ElementCopyWith<$Res>? get descriptionElement;
-  @override
-  $TestScriptMetadataCopyWith<$Res>? get metadata;
+/// Adds pattern-matching-related methods to [TestScriptTest].
+extension TestScriptTestPatterns on TestScriptTest {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScriptTest value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScriptTest() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScriptTest value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptTest():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScriptTest value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptTest() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String? name, @JsonKey(name: '_name')  Element? nameElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  TestScriptMetadata? metadata,  List<TestScriptSetupAction> action)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScriptTest() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.nameElement,_that.description,_that.descriptionElement,_that.metadata,_that.action);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String? name, @JsonKey(name: '_name')  Element? nameElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  TestScriptMetadata? metadata,  List<TestScriptSetupAction> action)  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptTest():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.nameElement,_that.description,_that.descriptionElement,_that.metadata,_that.action);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  String? name, @JsonKey(name: '_name')  Element? nameElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  TestScriptMetadata? metadata,  List<TestScriptSetupAction> action)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptTest() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.name,_that.nameElement,_that.description,_that.descriptionElement,_that.metadata,_that.action);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$TestScriptTestImplCopyWithImpl<$Res>
-    extends _$TestScriptTestCopyWithImpl<$Res, _$TestScriptTestImpl>
-    implements _$$TestScriptTestImplCopyWith<$Res> {
-  __$$TestScriptTestImplCopyWithImpl(
-      _$TestScriptTestImpl _value, $Res Function(_$TestScriptTestImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of TestScriptTest
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? name = freezed,
-    Object? nameElement = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? metadata = freezed,
-    Object? action = null,
-  }) {
-    return _then(_$TestScriptTestImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      name: freezed == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String?,
-      nameElement: freezed == nameElement
-          ? _value.nameElement
-          : nameElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      metadata: freezed == metadata
-          ? _value.metadata
-          : metadata // ignore: cast_nullable_to_non_nullable
-              as TestScriptMetadata?,
-      action: null == action
-          ? _value._action
-          : action // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptSetupAction>,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptTestImpl extends _TestScriptTest {
-  const _$TestScriptTestImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      this.name,
-      @JsonKey(name: '_name') this.nameElement,
-      this.description,
-      @JsonKey(name: '_description') this.descriptionElement,
-      this.metadata,
-      required final List<TestScriptSetupAction> action})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _action = action,
-        super._();
 
-  factory _$TestScriptTestImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TestScriptTestImplFromJson(json);
+class _TestScriptTest extends TestScriptTest {
+  const _TestScriptTest({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, this.name, @JsonKey(name: '_name') this.nameElement, this.description, @JsonKey(name: '_description') this.descriptionElement, this.metadata, required final  List<TestScriptSetupAction> action}): _extension_ = extension_,_modifierExtension = modifierExtension,_action = action,super._();
+  factory _TestScriptTest.fromJson(Map<String, dynamic> json) => _$TestScriptTestFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final String? name;
-  @override
-  @JsonKey(name: '_name')
-  final Element? nameElement;
-  @override
-  final String? description;
-  @override
-  @JsonKey(name: '_description')
-  final Element? descriptionElement;
-  @override
-  final TestScriptMetadata? metadata;
-  final List<TestScriptSetupAction> _action;
-  @override
-  List<TestScriptSetupAction> get action {
-    if (_action is EqualUnmodifiableListView) return _action;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_action);
-  }
-
-  @override
-  String toString() {
-    return 'TestScriptTest(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, nameElement: $nameElement, description: $description, descriptionElement: $descriptionElement, metadata: $metadata, action: $action)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptTestImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.name, name) || other.name == name) &&
-            (identical(other.nameElement, nameElement) ||
-                other.nameElement == nameElement) &&
-            (identical(other.description, description) ||
-                other.description == description) &&
-            (identical(other.descriptionElement, descriptionElement) ||
-                other.descriptionElement == descriptionElement) &&
-            (identical(other.metadata, metadata) ||
-                other.metadata == metadata) &&
-            const DeepCollectionEquality().equals(other._action, _action));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      name,
-      nameElement,
-      description,
-      descriptionElement,
-      metadata,
-      const DeepCollectionEquality().hash(_action));
-
-  /// Create a copy of TestScriptTest
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptTestImplCopyWith<_$TestScriptTestImpl> get copyWith =>
-      __$$TestScriptTestImplCopyWithImpl<_$TestScriptTestImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptTestImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScriptTest extends TestScriptTest {
-  const factory _TestScriptTest(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          final List<FhirExtension>? modifierExtension,
-          final String? name,
-          @JsonKey(name: '_name') final Element? nameElement,
-          final String? description,
-          @JsonKey(name: '_description') final Element? descriptionElement,
-          final TestScriptMetadata? metadata,
-          required final List<TestScriptSetupAction> action}) =
-      _$TestScriptTestImpl;
-  const _TestScriptTest._() : super._();
-
-  factory _TestScriptTest.fromJson(Map<String, dynamic> json) =
-      _$TestScriptTestImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  String? get name;
-  @override
-  @JsonKey(name: '_name')
-  Element? get nameElement;
-  @override
-  String? get description;
-  @override
-  @JsonKey(name: '_description')
-  Element? get descriptionElement;
-  @override
-  TestScriptMetadata? get metadata;
-  @override
-  List<TestScriptSetupAction> get action;
-
-  /// Create a copy of TestScriptTest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptTestImplCopyWith<_$TestScriptTestImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TestScriptTeardown _$TestScriptTeardownFromJson(Map<String, dynamic> json) {
-  return _TestScriptTeardown.fromJson(json);
+@override final  String? name;
+@override@JsonKey(name: '_name') final  Element? nameElement;
+@override final  String? description;
+@override@JsonKey(name: '_description') final  Element? descriptionElement;
+@override final  TestScriptMetadata? metadata;
+ final  List<TestScriptSetupAction> _action;
+@override List<TestScriptSetupAction> get action {
+  if (_action is EqualUnmodifiableListView) return _action;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_action);
 }
+
+
+/// Create a copy of TestScriptTest
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptTestCopyWith<_TestScriptTest> get copyWith => __$TestScriptTestCopyWithImpl<_TestScriptTest>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptTestToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScriptTest&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.name, name) || other.name == name)&&(identical(other.nameElement, nameElement) || other.nameElement == nameElement)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&(identical(other.metadata, metadata) || other.metadata == metadata)&&const DeepCollectionEquality().equals(other._action, _action));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),name,nameElement,description,descriptionElement,metadata,const DeepCollectionEquality().hash(_action));
+
+@override
+String toString() {
+  return 'TestScriptTest(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, name: $name, nameElement: $nameElement, description: $description, descriptionElement: $descriptionElement, metadata: $metadata, action: $action)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptTestCopyWith<$Res> implements $TestScriptTestCopyWith<$Res> {
+  factory _$TestScriptTestCopyWith(_TestScriptTest value, $Res Function(_TestScriptTest) _then) = __$TestScriptTestCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, String? name,@JsonKey(name: '_name') Element? nameElement, String? description,@JsonKey(name: '_description') Element? descriptionElement, TestScriptMetadata? metadata, List<TestScriptSetupAction> action
+});
+
+
+@override $ElementCopyWith<$Res>? get nameElement;@override $ElementCopyWith<$Res>? get descriptionElement;@override $TestScriptMetadataCopyWith<$Res>? get metadata;
+
+}
+/// @nodoc
+class __$TestScriptTestCopyWithImpl<$Res>
+    implements _$TestScriptTestCopyWith<$Res> {
+  __$TestScriptTestCopyWithImpl(this._self, this._then);
+
+  final _TestScriptTest _self;
+  final $Res Function(_TestScriptTest) _then;
+
+/// Create a copy of TestScriptTest
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? name = freezed,Object? nameElement = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? metadata = freezed,Object? action = null,}) {
+  return _then(_TestScriptTest(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String?,nameElement: freezed == nameElement ? _self.nameElement : nameElement // ignore: cast_nullable_to_non_nullable
+as Element?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,metadata: freezed == metadata ? _self.metadata : metadata // ignore: cast_nullable_to_non_nullable
+as TestScriptMetadata?,action: null == action ? _self._action : action // ignore: cast_nullable_to_non_nullable
+as List<TestScriptSetupAction>,
+  ));
+}
+
+/// Create a copy of TestScriptTest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get nameElement {
+    if (_self.nameElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.nameElement!, (value) {
+    return _then(_self.copyWith(nameElement: value));
+  });
+}/// Create a copy of TestScriptTest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}/// Create a copy of TestScriptTest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptMetadataCopyWith<$Res>? get metadata {
+    if (_self.metadata == null) {
+    return null;
+  }
+
+  return $TestScriptMetadataCopyWith<$Res>(_self.metadata!, (value) {
+    return _then(_self.copyWith(metadata: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$TestScriptTeardown {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  List<TestScriptTeardownAction> get action =>
-      throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; List<TestScriptTeardownAction> get action;
+/// Create a copy of TestScriptTeardown
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptTeardownCopyWith<TestScriptTeardown> get copyWith => _$TestScriptTeardownCopyWithImpl<TestScriptTeardown>(this as TestScriptTeardown, _$identity);
 
   /// Serializes this TestScriptTeardown to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScriptTeardown
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptTeardownCopyWith<TestScriptTeardown> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScriptTeardown&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&const DeepCollectionEquality().equals(other.action, action));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),const DeepCollectionEquality().hash(action));
+
+@override
+String toString() {
+  return 'TestScriptTeardown(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, action: $action)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptTeardownCopyWith<$Res> {
-  factory $TestScriptTeardownCopyWith(
-          TestScriptTeardown value, $Res Function(TestScriptTeardown) then) =
-      _$TestScriptTeardownCopyWithImpl<$Res, TestScriptTeardown>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      List<TestScriptTeardownAction> action});
-}
+abstract mixin class $TestScriptTeardownCopyWith<$Res>  {
+  factory $TestScriptTeardownCopyWith(TestScriptTeardown value, $Res Function(TestScriptTeardown) _then) = _$TestScriptTeardownCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, List<TestScriptTeardownAction> action
+});
 
+
+
+
+}
 /// @nodoc
-class _$TestScriptTeardownCopyWithImpl<$Res, $Val extends TestScriptTeardown>
+class _$TestScriptTeardownCopyWithImpl<$Res>
     implements $TestScriptTeardownCopyWith<$Res> {
-  _$TestScriptTeardownCopyWithImpl(this._value, this._then);
+  _$TestScriptTeardownCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScriptTeardown _self;
+  final $Res Function(TestScriptTeardown) _then;
 
-  /// Create a copy of TestScriptTeardown
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? action = null,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      action: null == action
-          ? _value.action
-          : action // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptTeardownAction>,
-    ) as $Val);
-  }
+/// Create a copy of TestScriptTeardown
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? action = null,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,action: null == action ? _self.action : action // ignore: cast_nullable_to_non_nullable
+as List<TestScriptTeardownAction>,
+  ));
 }
 
-/// @nodoc
-abstract class _$$TestScriptTeardownImplCopyWith<$Res>
-    implements $TestScriptTeardownCopyWith<$Res> {
-  factory _$$TestScriptTeardownImplCopyWith(_$TestScriptTeardownImpl value,
-          $Res Function(_$TestScriptTeardownImpl) then) =
-      __$$TestScriptTeardownImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      List<TestScriptTeardownAction> action});
 }
 
-/// @nodoc
-class __$$TestScriptTeardownImplCopyWithImpl<$Res>
-    extends _$TestScriptTeardownCopyWithImpl<$Res, _$TestScriptTeardownImpl>
-    implements _$$TestScriptTeardownImplCopyWith<$Res> {
-  __$$TestScriptTeardownImplCopyWithImpl(_$TestScriptTeardownImpl _value,
-      $Res Function(_$TestScriptTeardownImpl) _then)
-      : super(_value, _then);
 
-  /// Create a copy of TestScriptTeardown
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? action = null,
-  }) {
-    return _then(_$TestScriptTeardownImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      action: null == action
-          ? _value._action
-          : action // ignore: cast_nullable_to_non_nullable
-              as List<TestScriptTeardownAction>,
-    ));
-  }
+/// Adds pattern-matching-related methods to [TestScriptTeardown].
+extension TestScriptTeardownPatterns on TestScriptTeardown {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScriptTeardown value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScriptTeardown() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScriptTeardown value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptTeardown():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScriptTeardown value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptTeardown() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<TestScriptTeardownAction> action)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScriptTeardown() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.action);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<TestScriptTeardownAction> action)  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptTeardown():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.action);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<TestScriptTeardownAction> action)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptTeardown() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.action);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptTeardownImpl extends _TestScriptTeardown {
-  const _$TestScriptTeardownImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required final List<TestScriptTeardownAction> action})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _action = action,
-        super._();
 
-  factory _$TestScriptTeardownImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TestScriptTeardownImplFromJson(json);
+class _TestScriptTeardown extends TestScriptTeardown {
+  const _TestScriptTeardown({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, required final  List<TestScriptTeardownAction> action}): _extension_ = extension_,_modifierExtension = modifierExtension,_action = action,super._();
+  factory _TestScriptTeardown.fromJson(Map<String, dynamic> json) => _$TestScriptTeardownFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<TestScriptTeardownAction> _action;
-  @override
-  List<TestScriptTeardownAction> get action {
-    if (_action is EqualUnmodifiableListView) return _action;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_action);
-  }
-
-  @override
-  String toString() {
-    return 'TestScriptTeardown(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, action: $action)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptTeardownImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            const DeepCollectionEquality().equals(other._action, _action));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      const DeepCollectionEquality().hash(_action));
-
-  /// Create a copy of TestScriptTeardown
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptTeardownImplCopyWith<_$TestScriptTeardownImpl> get copyWith =>
-      __$$TestScriptTeardownImplCopyWithImpl<_$TestScriptTeardownImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptTeardownImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScriptTeardown extends TestScriptTeardown {
-  const factory _TestScriptTeardown(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          final List<FhirExtension>? modifierExtension,
-          required final List<TestScriptTeardownAction> action}) =
-      _$TestScriptTeardownImpl;
-  const _TestScriptTeardown._() : super._();
-
-  factory _TestScriptTeardown.fromJson(Map<String, dynamic> json) =
-      _$TestScriptTeardownImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  List<TestScriptTeardownAction> get action;
-
-  /// Create a copy of TestScriptTeardown
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptTeardownImplCopyWith<_$TestScriptTeardownImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TestScriptTeardownAction _$TestScriptTeardownActionFromJson(
-    Map<String, dynamic> json) {
-  return _TestScriptTeardownAction.fromJson(json);
+ final  List<TestScriptTeardownAction> _action;
+@override List<TestScriptTeardownAction> get action {
+  if (_action is EqualUnmodifiableListView) return _action;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_action);
 }
+
+
+/// Create a copy of TestScriptTeardown
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptTeardownCopyWith<_TestScriptTeardown> get copyWith => __$TestScriptTeardownCopyWithImpl<_TestScriptTeardown>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptTeardownToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScriptTeardown&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&const DeepCollectionEquality().equals(other._action, _action));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),const DeepCollectionEquality().hash(_action));
+
+@override
+String toString() {
+  return 'TestScriptTeardown(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, action: $action)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptTeardownCopyWith<$Res> implements $TestScriptTeardownCopyWith<$Res> {
+  factory _$TestScriptTeardownCopyWith(_TestScriptTeardown value, $Res Function(_TestScriptTeardown) _then) = __$TestScriptTeardownCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, List<TestScriptTeardownAction> action
+});
+
+
+
+
+}
+/// @nodoc
+class __$TestScriptTeardownCopyWithImpl<$Res>
+    implements _$TestScriptTeardownCopyWith<$Res> {
+  __$TestScriptTeardownCopyWithImpl(this._self, this._then);
+
+  final _TestScriptTeardown _self;
+  final $Res Function(_TestScriptTeardown) _then;
+
+/// Create a copy of TestScriptTeardown
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? action = null,}) {
+  return _then(_TestScriptTeardown(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,action: null == action ? _self._action : action // ignore: cast_nullable_to_non_nullable
+as List<TestScriptTeardownAction>,
+  ));
+}
+
+
+}
+
 
 /// @nodoc
 mixin _$TestScriptTeardownAction {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments => throw _privateConstructorUsedError;
-  TestScriptActionOperation? get operation =>
-      throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension;@JsonKey(name: 'fhir_comments') List<String>? get fhirComments; TestScriptActionOperation? get operation;
+/// Create a copy of TestScriptTeardownAction
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TestScriptTeardownActionCopyWith<TestScriptTeardownAction> get copyWith => _$TestScriptTeardownActionCopyWithImpl<TestScriptTeardownAction>(this as TestScriptTeardownAction, _$identity);
 
   /// Serializes this TestScriptTeardownAction to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TestScriptTeardownAction
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TestScriptTeardownActionCopyWith<TestScriptTeardownAction> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TestScriptTeardownAction&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&const DeepCollectionEquality().equals(other.fhirComments, fhirComments)&&(identical(other.operation, operation) || other.operation == operation));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),const DeepCollectionEquality().hash(fhirComments),operation);
+
+@override
+String toString() {
+  return 'TestScriptTeardownAction(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, operation: $operation)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TestScriptTeardownActionCopyWith<$Res> {
-  factory $TestScriptTeardownActionCopyWith(TestScriptTeardownAction value,
-          $Res Function(TestScriptTeardownAction) then) =
-      _$TestScriptTeardownActionCopyWithImpl<$Res, TestScriptTeardownAction>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') List<String>? fhirComments,
-      TestScriptActionOperation? operation});
+abstract mixin class $TestScriptTeardownActionCopyWith<$Res>  {
+  factory $TestScriptTeardownActionCopyWith(TestScriptTeardownAction value, $Res Function(TestScriptTeardownAction) _then) = _$TestScriptTeardownActionCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(name: 'fhir_comments') List<String>? fhirComments, TestScriptActionOperation? operation
+});
 
-  $TestScriptActionOperationCopyWith<$Res>? get operation;
+
+$TestScriptActionOperationCopyWith<$Res>? get operation;
+
 }
-
 /// @nodoc
-class _$TestScriptTeardownActionCopyWithImpl<$Res,
-        $Val extends TestScriptTeardownAction>
+class _$TestScriptTeardownActionCopyWithImpl<$Res>
     implements $TestScriptTeardownActionCopyWith<$Res> {
-  _$TestScriptTeardownActionCopyWithImpl(this._value, this._then);
+  _$TestScriptTeardownActionCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TestScriptTeardownAction _self;
+  final $Res Function(TestScriptTeardownAction) _then;
 
-  /// Create a copy of TestScriptTeardownAction
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? fhirComments = freezed,
-    Object? operation = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      fhirComments: freezed == fhirComments
-          ? _value.fhirComments
-          : fhirComments // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      operation: freezed == operation
-          ? _value.operation
-          : operation // ignore: cast_nullable_to_non_nullable
-              as TestScriptActionOperation?,
-    ) as $Val);
+/// Create a copy of TestScriptTeardownAction
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? fhirComments = freezed,Object? operation = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,fhirComments: freezed == fhirComments ? _self.fhirComments : fhirComments // ignore: cast_nullable_to_non_nullable
+as List<String>?,operation: freezed == operation ? _self.operation : operation // ignore: cast_nullable_to_non_nullable
+as TestScriptActionOperation?,
+  ));
+}
+/// Create a copy of TestScriptTeardownAction
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptActionOperationCopyWith<$Res>? get operation {
+    if (_self.operation == null) {
+    return null;
   }
 
-  /// Create a copy of TestScriptTeardownAction
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $TestScriptActionOperationCopyWith<$Res>? get operation {
-    if (_value.operation == null) {
-      return null;
-    }
-
-    return $TestScriptActionOperationCopyWith<$Res>(_value.operation!, (value) {
-      return _then(_value.copyWith(operation: value) as $Val);
-    });
-  }
+  return $TestScriptActionOperationCopyWith<$Res>(_self.operation!, (value) {
+    return _then(_self.copyWith(operation: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$TestScriptTeardownActionImplCopyWith<$Res>
-    implements $TestScriptTeardownActionCopyWith<$Res> {
-  factory _$$TestScriptTeardownActionImplCopyWith(
-          _$TestScriptTeardownActionImpl value,
-          $Res Function(_$TestScriptTeardownActionImpl) then) =
-      __$$TestScriptTeardownActionImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') List<String>? fhirComments,
-      TestScriptActionOperation? operation});
 
-  @override
-  $TestScriptActionOperationCopyWith<$Res>? get operation;
+/// Adds pattern-matching-related methods to [TestScriptTeardownAction].
+extension TestScriptTeardownActionPatterns on TestScriptTeardownAction {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TestScriptTeardownAction value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TestScriptTeardownAction() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TestScriptTeardownAction value)  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptTeardownAction():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TestScriptTeardownAction value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TestScriptTeardownAction() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  TestScriptActionOperation? operation)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TestScriptTeardownAction() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.operation);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  TestScriptActionOperation? operation)  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptTeardownAction():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.operation);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  TestScriptActionOperation? operation)?  $default,) {final _that = this;
+switch (_that) {
+case _TestScriptTeardownAction() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.operation);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$TestScriptTeardownActionImplCopyWithImpl<$Res>
-    extends _$TestScriptTeardownActionCopyWithImpl<$Res,
-        _$TestScriptTeardownActionImpl>
-    implements _$$TestScriptTeardownActionImplCopyWith<$Res> {
-  __$$TestScriptTeardownActionImplCopyWithImpl(
-      _$TestScriptTeardownActionImpl _value,
-      $Res Function(_$TestScriptTeardownActionImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of TestScriptTeardownAction
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? fhirComments = freezed,
-    Object? operation = freezed,
-  }) {
-    return _then(_$TestScriptTeardownActionImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      fhirComments: freezed == fhirComments
-          ? _value._fhirComments
-          : fhirComments // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      operation: freezed == operation
-          ? _value.operation
-          : operation // ignore: cast_nullable_to_non_nullable
-              as TestScriptActionOperation?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TestScriptTeardownActionImpl extends _TestScriptTeardownAction {
-  const _$TestScriptTeardownActionImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') final List<String>? fhirComments,
-      this.operation})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _fhirComments = fhirComments,
-        super._();
 
-  factory _$TestScriptTeardownActionImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TestScriptTeardownActionImplFromJson(json);
+class _TestScriptTeardownAction extends TestScriptTeardownAction {
+  const _TestScriptTeardownAction({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments') final  List<String>? fhirComments, this.operation}): _extension_ = extension_,_modifierExtension = modifierExtension,_fhirComments = fhirComments,super._();
+  factory _TestScriptTeardownAction.fromJson(Map<String, dynamic> json) => _$TestScriptTeardownActionFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<String>? _fhirComments;
-  @override
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments {
-    final value = _fhirComments;
-    if (value == null) return null;
-    if (_fhirComments is EqualUnmodifiableListView) return _fhirComments;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final TestScriptActionOperation? operation;
-
-  @override
-  String toString() {
-    return 'TestScriptTeardownAction(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, operation: $operation)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TestScriptTeardownActionImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            const DeepCollectionEquality()
-                .equals(other._fhirComments, _fhirComments) &&
-            (identical(other.operation, operation) ||
-                other.operation == operation));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      const DeepCollectionEquality().hash(_fhirComments),
-      operation);
-
-  /// Create a copy of TestScriptTeardownAction
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TestScriptTeardownActionImplCopyWith<_$TestScriptTeardownActionImpl>
-      get copyWith => __$$TestScriptTeardownActionImplCopyWithImpl<
-          _$TestScriptTeardownActionImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TestScriptTeardownActionImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TestScriptTeardownAction extends TestScriptTeardownAction {
-  const factory _TestScriptTeardownAction(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          final List<FhirExtension>? modifierExtension,
-          @JsonKey(name: 'fhir_comments') final List<String>? fhirComments,
-          final TestScriptActionOperation? operation}) =
-      _$TestScriptTeardownActionImpl;
-  const _TestScriptTeardownAction._() : super._();
-
-  factory _TestScriptTeardownAction.fromJson(Map<String, dynamic> json) =
-      _$TestScriptTeardownActionImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments;
-  @override
-  TestScriptActionOperation? get operation;
-
-  /// Create a copy of TestScriptTeardownAction
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TestScriptTeardownActionImplCopyWith<_$TestScriptTeardownActionImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+ final  List<String>? _fhirComments;
+@override@JsonKey(name: 'fhir_comments') List<String>? get fhirComments {
+  final value = _fhirComments;
+  if (value == null) return null;
+  if (_fhirComments is EqualUnmodifiableListView) return _fhirComments;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  TestScriptActionOperation? operation;
+
+/// Create a copy of TestScriptTeardownAction
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TestScriptTeardownActionCopyWith<_TestScriptTeardownAction> get copyWith => __$TestScriptTeardownActionCopyWithImpl<_TestScriptTeardownAction>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TestScriptTeardownActionToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TestScriptTeardownAction&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&const DeepCollectionEquality().equals(other._fhirComments, _fhirComments)&&(identical(other.operation, operation) || other.operation == operation));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),const DeepCollectionEquality().hash(_fhirComments),operation);
+
+@override
+String toString() {
+  return 'TestScriptTeardownAction(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, operation: $operation)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TestScriptTeardownActionCopyWith<$Res> implements $TestScriptTeardownActionCopyWith<$Res> {
+  factory _$TestScriptTeardownActionCopyWith(_TestScriptTeardownAction value, $Res Function(_TestScriptTeardownAction) _then) = __$TestScriptTeardownActionCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(name: 'fhir_comments') List<String>? fhirComments, TestScriptActionOperation? operation
+});
+
+
+@override $TestScriptActionOperationCopyWith<$Res>? get operation;
+
+}
+/// @nodoc
+class __$TestScriptTeardownActionCopyWithImpl<$Res>
+    implements _$TestScriptTeardownActionCopyWith<$Res> {
+  __$TestScriptTeardownActionCopyWithImpl(this._self, this._then);
+
+  final _TestScriptTeardownAction _self;
+  final $Res Function(_TestScriptTeardownAction) _then;
+
+/// Create a copy of TestScriptTeardownAction
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? fhirComments = freezed,Object? operation = freezed,}) {
+  return _then(_TestScriptTeardownAction(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,fhirComments: freezed == fhirComments ? _self._fhirComments : fhirComments // ignore: cast_nullable_to_non_nullable
+as List<String>?,operation: freezed == operation ? _self.operation : operation // ignore: cast_nullable_to_non_nullable
+as TestScriptActionOperation?,
+  ));
+}
+
+/// Create a copy of TestScriptTeardownAction
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TestScriptActionOperationCopyWith<$Res>? get operation {
+    if (_self.operation == null) {
+    return null;
+  }
+
+  return $TestScriptActionOperationCopyWith<$Res>(_self.operation!, (value) {
+    return _then(_self.copyWith(operation: value));
+  });
+}
+}
+
+// dart format on

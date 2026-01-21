@@ -164,7 +164,7 @@ class Claim with Resource, _$Claim {
 }
 
 @freezed
-class ClaimPayee with _$ClaimPayee {
+sealed class ClaimPayee with _$ClaimPayee {
   const ClaimPayee._();
   const factory ClaimPayee({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -212,7 +212,7 @@ class ClaimPayee with _$ClaimPayee {
 }
 
 @freezed
-class ClaimDiagnosis with _$ClaimDiagnosis {
+sealed class ClaimDiagnosis with _$ClaimDiagnosis {
   const ClaimDiagnosis._();
   const factory ClaimDiagnosis({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -259,7 +259,7 @@ class ClaimDiagnosis with _$ClaimDiagnosis {
 }
 
 @freezed
-class ClaimCoverage with _$ClaimCoverage {
+sealed class ClaimCoverage with _$ClaimCoverage {
   const ClaimCoverage._();
   const factory ClaimCoverage({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -311,7 +311,7 @@ class ClaimCoverage with _$ClaimCoverage {
 }
 
 @freezed
-class ClaimItem with _$ClaimItem {
+sealed class ClaimItem with _$ClaimItem {
   const ClaimItem._();
   const factory ClaimItem({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -375,7 +375,7 @@ class ClaimItem with _$ClaimItem {
 }
 
 @freezed
-class ClaimItemDetail with _$ClaimItemDetail {
+sealed class ClaimItemDetail with _$ClaimItemDetail {
   const ClaimItemDetail._();
   const factory ClaimItemDetail({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -431,7 +431,7 @@ class ClaimItemDetail with _$ClaimItemDetail {
 }
 
 @freezed
-class ClaimDetailSubDetail with _$ClaimDetailSubDetail {
+sealed class ClaimDetailSubDetail with _$ClaimDetailSubDetail {
   const ClaimDetailSubDetail._();
   const factory ClaimDetailSubDetail({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -486,7 +486,7 @@ class ClaimDetailSubDetail with _$ClaimDetailSubDetail {
 }
 
 @freezed
-class ClaimItemProsthesis with _$ClaimItemProsthesis {
+sealed class ClaimItemProsthesis with _$ClaimItemProsthesis {
   const ClaimItemProsthesis._();
   const factory ClaimItemProsthesis({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -533,7 +533,7 @@ class ClaimItemProsthesis with _$ClaimItemProsthesis {
 }
 
 @freezed
-class ClaimMissingTeeth with _$ClaimMissingTeeth {
+sealed class ClaimMissingTeeth with _$ClaimMissingTeeth {
   const ClaimMissingTeeth._();
   const factory ClaimMissingTeeth({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -664,7 +664,7 @@ class ClaimResponse with Resource, _$ClaimResponse {
 }
 
 @freezed
-class ClaimResponseItem with _$ClaimResponseItem {
+sealed class ClaimResponseItem with _$ClaimResponseItem {
   const ClaimResponseItem._();
   const factory ClaimResponseItem({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -714,7 +714,7 @@ class ClaimResponseItem with _$ClaimResponseItem {
 }
 
 @freezed
-class ClaimResponseItemAdjudication with _$ClaimResponseItemAdjudication {
+sealed class ClaimResponseItemAdjudication with _$ClaimResponseItemAdjudication {
   const ClaimResponseItemAdjudication._();
   const factory ClaimResponseItemAdjudication({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -762,7 +762,7 @@ class ClaimResponseItemAdjudication with _$ClaimResponseItemAdjudication {
 }
 
 @freezed
-class ClaimResponseItemDetail with _$ClaimResponseItemDetail {
+sealed class ClaimResponseItemDetail with _$ClaimResponseItemDetail {
   const ClaimResponseItemDetail._();
   const factory ClaimResponseItemDetail({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -809,7 +809,7 @@ class ClaimResponseItemDetail with _$ClaimResponseItemDetail {
 }
 
 @freezed
-class ClaimResponseDetailSubDetail with _$ClaimResponseDetailSubDetail {
+sealed class ClaimResponseDetailSubDetail with _$ClaimResponseDetailSubDetail {
   const ClaimResponseDetailSubDetail._();
   const factory ClaimResponseDetailSubDetail({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -855,7 +855,7 @@ class ClaimResponseDetailSubDetail with _$ClaimResponseDetailSubDetail {
 }
 
 @freezed
-class ClaimResponseAddItem with _$ClaimResponseAddItem {
+sealed class ClaimResponseAddItem with _$ClaimResponseAddItem {
   const ClaimResponseAddItem._();
   const factory ClaimResponseAddItem({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -905,7 +905,7 @@ class ClaimResponseAddItem with _$ClaimResponseAddItem {
 }
 
 @freezed
-class ClaimResponseAddItemDetail with _$ClaimResponseAddItemDetail {
+sealed class ClaimResponseAddItemDetail with _$ClaimResponseAddItemDetail {
   const ClaimResponseAddItemDetail._();
   const factory ClaimResponseAddItemDetail({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -952,7 +952,7 @@ class ClaimResponseAddItemDetail with _$ClaimResponseAddItemDetail {
 }
 
 @freezed
-class ClaimResponseError with _$ClaimResponseError {
+sealed class ClaimResponseError with _$ClaimResponseError {
   const ClaimResponseError._();
   const factory ClaimResponseError({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1000,7 +1000,7 @@ class ClaimResponseError with _$ClaimResponseError {
 }
 
 @freezed
-class ClaimResponseNote with _$ClaimResponseNote {
+sealed class ClaimResponseNote with _$ClaimResponseNote {
   const ClaimResponseNote._();
   const factory ClaimResponseNote({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1050,7 +1050,7 @@ class ClaimResponseNote with _$ClaimResponseNote {
 }
 
 @freezed
-class ClaimResponseCoverage with _$ClaimResponseCoverage {
+sealed class ClaimResponseCoverage with _$ClaimResponseCoverage {
   const ClaimResponseCoverage._();
   const factory ClaimResponseCoverage({
     @JsonKey(name: 'id') FhirId? fhirId,

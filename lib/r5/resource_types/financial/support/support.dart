@@ -377,7 +377,7 @@ class Coverage with Resource, _$Coverage {
 ///  pay for health care products and services. Includes both insurance and
 ///  self-payment.
 @freezed
-class CoveragePaymentBy with _$CoveragePaymentBy {
+sealed class CoveragePaymentBy with _$CoveragePaymentBy {
   /// [CoveragePaymentBy] Financial instrument which may be used to reimburse
   ///  or pay for health care products and services. Includes both insurance
   ///  and self-payment.
@@ -498,7 +498,7 @@ class CoveragePaymentBy with _$CoveragePaymentBy {
 ///  for health care products and services. Includes both insurance and
 ///  self-payment.
 @freezed
-class CoverageClass with _$CoverageClass {
+sealed class CoverageClass with _$CoverageClass {
   /// [CoverageClass] Financial instrument which may be used to reimburse or
   ///  pay for health care products and services. Includes both insurance and
   ///  self-payment.
@@ -628,7 +628,7 @@ class CoverageClass with _$CoverageClass {
 ///  reimburse or pay for health care products and services. Includes both
 ///  insurance and self-payment.
 @freezed
-class CoverageCostToBeneficiary with _$CoverageCostToBeneficiary {
+sealed class CoverageCostToBeneficiary with _$CoverageCostToBeneficiary {
   /// [CoverageCostToBeneficiary] Financial instrument which may be used to
   ///  reimburse or pay for health care products and services. Includes both
   ///  insurance and self-payment.
@@ -780,7 +780,7 @@ class CoverageCostToBeneficiary with _$CoverageCostToBeneficiary {
 ///  pay for health care products and services. Includes both insurance and
 ///  self-payment.
 @freezed
-class CoverageException with _$CoverageException {
+sealed class CoverageException with _$CoverageException {
   /// [CoverageException] Financial instrument which may be used to reimburse
   ///  or pay for health care products and services. Includes both insurance
   ///  and self-payment.
@@ -1211,7 +1211,7 @@ class CoverageEligibilityRequest with Resource, _$CoverageEligibilityRequest {
 ///  regarding whether the stated coverage is valid and in-force and optionally
 ///  to provide the insurance details of the policy.
 @freezed
-class CoverageEligibilityRequestEvent with _$CoverageEligibilityRequestEvent {
+sealed class CoverageEligibilityRequestEvent with _$CoverageEligibilityRequestEvent {
   /// [CoverageEligibilityRequestEvent] The CoverageEligibilityRequest provides
   ///  patient and insurance coverage information to an insurer for them to
   ///  respond, in the form of an CoverageEligibilityResponse, with information
@@ -1642,7 +1642,7 @@ class CoverageEligibilityRequestInsurance
 ///  regarding whether the stated coverage is valid and in-force and optionally
 ///  to provide the insurance details of the policy.
 @freezed
-class CoverageEligibilityRequestItem with _$CoverageEligibilityRequestItem {
+sealed class CoverageEligibilityRequestItem with _$CoverageEligibilityRequestItem {
   /// [CoverageEligibilityRequestItem] The CoverageEligibilityRequest provides
   ///  patient and insurance coverage information to an insurer for them to
   ///  respond, in the form of an CoverageEligibilityResponse, with information
@@ -2273,7 +2273,7 @@ class CoverageEligibilityResponse with Resource, _$CoverageEligibilityResponse {
 /// [CoverageEligibilityResponseEvent] This resource provides eligibility and
 ///  plan details from the processing of an CoverageEligibilityRequest resource.
 @freezed
-class CoverageEligibilityResponseEvent with _$CoverageEligibilityResponseEvent {
+sealed class CoverageEligibilityResponseEvent with _$CoverageEligibilityResponseEvent {
   /// [CoverageEligibilityResponseEvent] This resource provides eligibility and
   ///  plan details from the processing of an CoverageEligibilityRequest
   ///  resource.
@@ -2547,7 +2547,7 @@ class CoverageEligibilityResponseInsurance
 /// [CoverageEligibilityResponseItem] This resource provides eligibility and
 ///  plan details from the processing of an CoverageEligibilityRequest resource.
 @freezed
-class CoverageEligibilityResponseItem with _$CoverageEligibilityResponseItem {
+sealed class CoverageEligibilityResponseItem with _$CoverageEligibilityResponseItem {
   /// [CoverageEligibilityResponseItem] This resource provides eligibility and
   ///  plan details from the processing of an CoverageEligibilityRequest
   ///  resource.
@@ -2949,7 +2949,7 @@ class CoverageEligibilityResponseBenefit
 /// [CoverageEligibilityResponseError] This resource provides eligibility and
 ///  plan details from the processing of an CoverageEligibilityRequest resource.
 @freezed
-class CoverageEligibilityResponseError with _$CoverageEligibilityResponseError {
+sealed class CoverageEligibilityResponseError with _$CoverageEligibilityResponseError {
   /// [CoverageEligibilityResponseError] This resource provides eligibility and
   ///  plan details from the processing of an CoverageEligibilityRequest
   ///  resource.

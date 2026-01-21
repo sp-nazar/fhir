@@ -333,7 +333,7 @@ class Coverage with Resource, _$Coverage {
 
 /// [CoverageClass] Financial instrument which may be used to reimburse or
 @freezed
-class CoverageClass with _$CoverageClass {
+sealed class CoverageClass with _$CoverageClass {
   /// [CoverageClass] Financial instrument which may be used to reimburse or
   const CoverageClass._();
 
@@ -461,7 +461,7 @@ class CoverageClass with _$CoverageClass {
 
 /// [CoverageCostToBeneficiary] Financial instrument which may be used to
 @freezed
-class CoverageCostToBeneficiary with _$CoverageCostToBeneficiary {
+sealed class CoverageCostToBeneficiary with _$CoverageCostToBeneficiary {
   /// [CoverageCostToBeneficiary] Financial instrument which may be used to
   const CoverageCostToBeneficiary._();
 
@@ -580,7 +580,7 @@ class CoverageCostToBeneficiary with _$CoverageCostToBeneficiary {
 
 /// [CoverageException] Financial instrument which may be used to reimburse
 @freezed
-class CoverageException with _$CoverageException {
+sealed class CoverageException with _$CoverageException {
   /// [CoverageException] Financial instrument which may be used to reimburse
   const CoverageException._();
 
@@ -1212,7 +1212,7 @@ class CoverageEligibilityRequestInsurance
 
 /// [CoverageEligibilityRequestItem] The CoverageEligibilityRequest provides
 @freezed
-class CoverageEligibilityRequestItem with _$CoverageEligibilityRequestItem {
+sealed class CoverageEligibilityRequestItem with _$CoverageEligibilityRequestItem {
   /// [CoverageEligibilityRequestItem] The CoverageEligibilityRequest provides
   const CoverageEligibilityRequestItem._();
 
@@ -1902,7 +1902,7 @@ class CoverageEligibilityResponseInsurance
 
 /// [CoverageEligibilityResponseItem] This resource provides eligibility and
 @freezed
-class CoverageEligibilityResponseItem with _$CoverageEligibilityResponseItem {
+sealed class CoverageEligibilityResponseItem with _$CoverageEligibilityResponseItem {
   /// [CoverageEligibilityResponseItem] This resource provides eligibility and
   const CoverageEligibilityResponseItem._();
 
@@ -2264,7 +2264,7 @@ class CoverageEligibilityResponseBenefit
 
 /// [CoverageEligibilityResponseError] This resource provides eligibility
 @freezed
-class CoverageEligibilityResponseError with _$CoverageEligibilityResponseError {
+sealed class CoverageEligibilityResponseError with _$CoverageEligibilityResponseError {
   /// [CoverageEligibilityResponseError] This resource provides eligibility
   const CoverageEligibilityResponseError._();
 

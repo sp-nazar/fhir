@@ -197,7 +197,7 @@ class Bundle with Resource, _$Bundle {
 }
 
 @freezed
-class BundleLink with _$BundleLink {
+sealed class BundleLink with _$BundleLink {
   const BundleLink._();
   const factory BundleLink({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -246,7 +246,7 @@ class BundleLink with _$BundleLink {
 }
 
 @freezed
-class BundleEntry with _$BundleEntry {
+sealed class BundleEntry with _$BundleEntry {
   const BundleEntry._();
   const factory BundleEntry({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -341,7 +341,7 @@ class BundleEntry with _$BundleEntry {
 }
 
 @freezed
-class BundleEntrySearch with _$BundleEntrySearch {
+sealed class BundleEntrySearch with _$BundleEntrySearch {
   const BundleEntrySearch._();
   const factory BundleEntrySearch({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -390,7 +390,7 @@ class BundleEntrySearch with _$BundleEntrySearch {
 }
 
 @freezed
-class BundleEntryRequest with _$BundleEntryRequest {
+sealed class BundleEntryRequest with _$BundleEntryRequest {
   const BundleEntryRequest._();
   const factory BundleEntryRequest({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -448,7 +448,7 @@ class BundleEntryRequest with _$BundleEntryRequest {
 }
 
 @freezed
-class BundleEntryResponse with _$BundleEntryResponse {
+sealed class BundleEntryResponse with _$BundleEntryResponse {
   const BundleEntryResponse._();
   const factory BundleEntryResponse({
     @JsonKey(name: 'id') FhirId? fhirId,

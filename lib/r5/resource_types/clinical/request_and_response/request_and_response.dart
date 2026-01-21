@@ -377,7 +377,7 @@ class Communication with Resource, _$Communication {
 ///  provider, a public health agency communication to a provider/reporter in
 ///  response to a case report for a reportable condition.
 @freezed
-class CommunicationPayload with _$CommunicationPayload {
+sealed class CommunicationPayload with _$CommunicationPayload {
   /// [CommunicationPayload] A clinical or business level record of information
   ///  being transmitted or shared; e.g. an alert that was sent to a
   ///  responsible provider, a public health agency communication to a
@@ -892,7 +892,7 @@ class CommunicationRequest with Resource, _$CommunicationRequest {
 ///  system proposes that the public health agency be notified about a
 ///  reportable condition.
 @freezed
-class CommunicationRequestPayload with _$CommunicationRequestPayload {
+sealed class CommunicationRequestPayload with _$CommunicationRequestPayload {
   /// [CommunicationRequestPayload] A request to convey information; e.g. the
   ///  CDS system proposes that an alert be sent to a responsible provider, the
   ///  CDS system proposes that the public health agency be notified about a
@@ -1242,7 +1242,7 @@ class DeviceAssociation with Resource, _$DeviceAssociation {
 /// [DeviceAssociationOperation] A record of association or dissociation of a
 ///  device with a patient.
 @freezed
-class DeviceAssociationOperation with _$DeviceAssociationOperation {
+sealed class DeviceAssociationOperation with _$DeviceAssociationOperation {
   /// [DeviceAssociationOperation] A record of association or dissociation of a
   ///  device with a patient.
   const DeviceAssociationOperation._();
@@ -1691,7 +1691,7 @@ class DeviceDispense with Resource, _$DeviceDispense {
 /// [DeviceDispensePerformer] A record of dispensation of a device - i.e.,
 ///  assigning a device to a patient, or to a professional for their use.
 @freezed
-class DeviceDispensePerformer with _$DeviceDispensePerformer {
+sealed class DeviceDispensePerformer with _$DeviceDispensePerformer {
   /// [DeviceDispensePerformer] A record of dispensation of a device - i.e.,
   ///  assigning a device to a patient, or to a professional for their use.
   const DeviceDispensePerformer._();
@@ -2257,7 +2257,7 @@ class DeviceRequest with Resource, _$DeviceRequest {
 ///  medical device. The device may be an implantable device, or an external
 ///  assistive device, such as a walker.
 @freezed
-class DeviceRequestParameter with _$DeviceRequestParameter {
+sealed class DeviceRequestParameter with _$DeviceRequestParameter {
   /// [DeviceRequestParameter] Represents a request for a patient to employ a
   ///  medical device. The device may be an implantable device, or an external
   ///  assistive device, such as a walker.
@@ -2710,7 +2710,7 @@ class DeviceUsage with Resource, _$DeviceUsage {
 /// [DeviceUsageAdherence] A record of a device being used by a patient where
 ///  the record is the result of a report from the patient or a clinician.
 @freezed
-class DeviceUsageAdherence with _$DeviceUsageAdherence {
+sealed class DeviceUsageAdherence with _$DeviceUsageAdherence {
   /// [DeviceUsageAdherence] A record of a device being used by a patient where
   ///  the record is the result of a report from the patient or a clinician.
   const DeviceUsageAdherence._();
@@ -3436,7 +3436,7 @@ class InventoryItem with Resource, _$InventoryItem {
 /// [InventoryItemName] A functional description of an inventory item used in
 ///  inventory and supply-related workflows.
 @freezed
-class InventoryItemName with _$InventoryItemName {
+sealed class InventoryItemName with _$InventoryItemName {
   /// [InventoryItemName] A functional description of an inventory item used in
   ///  inventory and supply-related workflows.
   const InventoryItemName._();
@@ -3679,7 +3679,7 @@ class InventoryItemResponsibleOrganization
 /// [InventoryItemDescription] A functional description of an inventory item
 ///  used in inventory and supply-related workflows.
 @freezed
-class InventoryItemDescription with _$InventoryItemDescription {
+sealed class InventoryItemDescription with _$InventoryItemDescription {
   /// [InventoryItemDescription] A functional description of an inventory item
   ///  used in inventory and supply-related workflows.
   const InventoryItemDescription._();
@@ -3803,7 +3803,7 @@ class InventoryItemDescription with _$InventoryItemDescription {
 /// [InventoryItemAssociation] A functional description of an inventory item
 ///  used in inventory and supply-related workflows.
 @freezed
-class InventoryItemAssociation with _$InventoryItemAssociation {
+sealed class InventoryItemAssociation with _$InventoryItemAssociation {
   /// [InventoryItemAssociation] A functional description of an inventory item
   ///  used in inventory and supply-related workflows.
   const InventoryItemAssociation._();
@@ -3932,7 +3932,7 @@ class InventoryItemAssociation with _$InventoryItemAssociation {
 /// [InventoryItemCharacteristic] A functional description of an inventory item
 ///  used in inventory and supply-related workflows.
 @freezed
-class InventoryItemCharacteristic with _$InventoryItemCharacteristic {
+sealed class InventoryItemCharacteristic with _$InventoryItemCharacteristic {
   /// [InventoryItemCharacteristic] A functional description of an inventory
   ///  item used in inventory and supply-related workflows.
   const InventoryItemCharacteristic._();
@@ -4133,7 +4133,7 @@ class InventoryItemCharacteristic with _$InventoryItemCharacteristic {
 /// [InventoryItemInstance] A functional description of an inventory item used
 ///  in inventory and supply-related workflows.
 @freezed
-class InventoryItemInstance with _$InventoryItemInstance {
+sealed class InventoryItemInstance with _$InventoryItemInstance {
   /// [InventoryItemInstance] A functional description of an inventory item
   ///  used in inventory and supply-related workflows.
   const InventoryItemInstance._();
@@ -4519,7 +4519,7 @@ class InventoryReport with Resource, _$InventoryReport {
 
 /// [InventoryReportInventoryListing] A report of inventory or stock items.
 @freezed
-class InventoryReportInventoryListing with _$InventoryReportInventoryListing {
+sealed class InventoryReportInventoryListing with _$InventoryReportInventoryListing {
   /// [InventoryReportInventoryListing] A report of inventory or stock items.
   const InventoryReportInventoryListing._();
 
@@ -4645,7 +4645,7 @@ class InventoryReportInventoryListing with _$InventoryReportInventoryListing {
 
 /// [InventoryReportItem] A report of inventory or stock items.
 @freezed
-class InventoryReportItem with _$InventoryReportItem {
+sealed class InventoryReportItem with _$InventoryReportItem {
   /// [InventoryReportItem] A report of inventory or stock items.
   const InventoryReportItem._();
 
@@ -5026,7 +5026,7 @@ class SupplyDelivery with Resource, _$SupplyDelivery {
 
 /// [SupplyDeliverySuppliedItem] Record of delivery of what is supplied.
 @freezed
-class SupplyDeliverySuppliedItem with _$SupplyDeliverySuppliedItem {
+sealed class SupplyDeliverySuppliedItem with _$SupplyDeliverySuppliedItem {
   /// [SupplyDeliverySuppliedItem] Record of delivery of what is supplied.
   const SupplyDeliverySuppliedItem._();
 
@@ -5460,7 +5460,7 @@ class SupplyRequest with Resource, _$SupplyRequest {
 ///  substance or device used in the healthcare setting to a particular
 ///  destination for a particular person or organization.
 @freezed
-class SupplyRequestParameter with _$SupplyRequestParameter {
+sealed class SupplyRequestParameter with _$SupplyRequestParameter {
   /// [SupplyRequestParameter] A record of a request to deliver a medication,
   ///  substance or device used in the healthcare setting to a particular
   ///  destination for a particular person or organization.

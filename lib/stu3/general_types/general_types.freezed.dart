@@ -1,5 +1,5 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -9,9914 +9,8978 @@ part of 'general_types.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-BackboneElement _$BackboneElementFromJson(Map<String, dynamic> json) {
-  return _BackboneElement.fromJson(json);
-}
 
 /// @nodoc
 mixin _$BackboneElement {
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
+
+ List<FhirExtension>? get modifierExtension;
+/// Create a copy of BackboneElement
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$BackboneElementCopyWith<BackboneElement> get copyWith => _$BackboneElementCopyWithImpl<BackboneElement>(this as BackboneElement, _$identity);
 
   /// Serializes this BackboneElement to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of BackboneElement
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $BackboneElementCopyWith<BackboneElement> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is BackboneElement&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(modifierExtension));
+
+@override
+String toString() {
+  return 'BackboneElement(modifierExtension: $modifierExtension)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $BackboneElementCopyWith<$Res> {
-  factory $BackboneElementCopyWith(
-          BackboneElement value, $Res Function(BackboneElement) then) =
-      _$BackboneElementCopyWithImpl<$Res, BackboneElement>;
-  @useResult
-  $Res call({List<FhirExtension>? modifierExtension});
-}
+abstract mixin class $BackboneElementCopyWith<$Res>  {
+  factory $BackboneElementCopyWith(BackboneElement value, $Res Function(BackboneElement) _then) = _$BackboneElementCopyWithImpl;
+@useResult
+$Res call({
+ List<FhirExtension>? modifierExtension
+});
 
+
+
+
+}
 /// @nodoc
-class _$BackboneElementCopyWithImpl<$Res, $Val extends BackboneElement>
+class _$BackboneElementCopyWithImpl<$Res>
     implements $BackboneElementCopyWith<$Res> {
-  _$BackboneElementCopyWithImpl(this._value, this._then);
+  _$BackboneElementCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final BackboneElement _self;
+  final $Res Function(BackboneElement) _then;
 
-  /// Create a copy of BackboneElement
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? modifierExtension = freezed,
-  }) {
-    return _then(_value.copyWith(
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-    ) as $Val);
-  }
+/// Create a copy of BackboneElement
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? modifierExtension = freezed,}) {
+  return _then(_self.copyWith(
+modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,
+  ));
 }
 
-/// @nodoc
-abstract class _$$BackboneElementImplCopyWith<$Res>
-    implements $BackboneElementCopyWith<$Res> {
-  factory _$$BackboneElementImplCopyWith(_$BackboneElementImpl value,
-          $Res Function(_$BackboneElementImpl) then) =
-      __$$BackboneElementImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({List<FhirExtension>? modifierExtension});
 }
 
-/// @nodoc
-class __$$BackboneElementImplCopyWithImpl<$Res>
-    extends _$BackboneElementCopyWithImpl<$Res, _$BackboneElementImpl>
-    implements _$$BackboneElementImplCopyWith<$Res> {
-  __$$BackboneElementImplCopyWithImpl(
-      _$BackboneElementImpl _value, $Res Function(_$BackboneElementImpl) _then)
-      : super(_value, _then);
 
-  /// Create a copy of BackboneElement
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? modifierExtension = freezed,
-  }) {
-    return _then(_$BackboneElementImpl(
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-    ));
-  }
+/// Adds pattern-matching-related methods to [BackboneElement].
+extension BackboneElementPatterns on BackboneElement {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _BackboneElement value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _BackboneElement() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _BackboneElement value)  $default,){
+final _that = this;
+switch (_that) {
+case _BackboneElement():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _BackboneElement value)?  $default,){
+final _that = this;
+switch (_that) {
+case _BackboneElement() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( List<FhirExtension>? modifierExtension)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _BackboneElement() when $default != null:
+return $default(_that.modifierExtension);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( List<FhirExtension>? modifierExtension)  $default,) {final _that = this;
+switch (_that) {
+case _BackboneElement():
+return $default(_that.modifierExtension);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( List<FhirExtension>? modifierExtension)?  $default,) {final _that = this;
+switch (_that) {
+case _BackboneElement() when $default != null:
+return $default(_that.modifierExtension);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$BackboneElementImpl extends _BackboneElement {
-  const _$BackboneElementImpl({final List<FhirExtension>? modifierExtension})
-      : _modifierExtension = modifierExtension,
-        super._();
 
-  factory _$BackboneElementImpl.fromJson(Map<String, dynamic> json) =>
-      _$$BackboneElementImplFromJson(json);
+class _BackboneElement extends BackboneElement {
+  const _BackboneElement({final  List<FhirExtension>? modifierExtension}): _modifierExtension = modifierExtension,super._();
+  factory _BackboneElement.fromJson(Map<String, dynamic> json) => _$BackboneElementFromJson(json);
 
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  String toString() {
-    return 'BackboneElement(modifierExtension: $modifierExtension)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$BackboneElementImpl &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType, const DeepCollectionEquality().hash(_modifierExtension));
-
-  /// Create a copy of BackboneElement
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$BackboneElementImplCopyWith<_$BackboneElementImpl> get copyWith =>
-      __$$BackboneElementImplCopyWithImpl<_$BackboneElementImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$BackboneElementImplToJson(
-      this,
-    );
-  }
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _BackboneElement extends BackboneElement {
-  const factory _BackboneElement(
-      {final List<FhirExtension>? modifierExtension}) = _$BackboneElementImpl;
-  const _BackboneElement._() : super._();
 
-  factory _BackboneElement.fromJson(Map<String, dynamic> json) =
-      _$BackboneElementImpl.fromJson;
+/// Create a copy of BackboneElement
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$BackboneElementCopyWith<_BackboneElement> get copyWith => __$BackboneElementCopyWithImpl<_BackboneElement>(this, _$identity);
 
-  @override
-  List<FhirExtension>? get modifierExtension;
-
-  /// Create a copy of BackboneElement
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$BackboneElementImplCopyWith<_$BackboneElementImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+Map<String, dynamic> toJson() {
+  return _$BackboneElementToJson(this, );
 }
 
-Annotation _$AnnotationFromJson(Map<String, dynamic> json) {
-  return _Annotation.fromJson(json);
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _BackboneElement&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension));
 }
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_modifierExtension));
+
+@override
+String toString() {
+  return 'BackboneElement(modifierExtension: $modifierExtension)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$BackboneElementCopyWith<$Res> implements $BackboneElementCopyWith<$Res> {
+  factory _$BackboneElementCopyWith(_BackboneElement value, $Res Function(_BackboneElement) _then) = __$BackboneElementCopyWithImpl;
+@override @useResult
+$Res call({
+ List<FhirExtension>? modifierExtension
+});
+
+
+
+
+}
+/// @nodoc
+class __$BackboneElementCopyWithImpl<$Res>
+    implements _$BackboneElementCopyWith<$Res> {
+  __$BackboneElementCopyWithImpl(this._self, this._then);
+
+  final _BackboneElement _self;
+  final $Res Function(_BackboneElement) _then;
+
+/// Create a copy of BackboneElement
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? modifierExtension = freezed,}) {
+  return _then(_BackboneElement(
+modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,
+  ));
+}
+
+
+}
+
 
 /// @nodoc
 mixin _$Annotation {
-  Reference? get authorReference => throw _privateConstructorUsedError;
-  String? get authorString => throw _privateConstructorUsedError;
-  @JsonKey(name: '_authorString')
-  Element? get authorStringElement => throw _privateConstructorUsedError;
-  FhirTime? get time => throw _privateConstructorUsedError;
-  @JsonKey(name: '_time')
-  Element? get timeElement => throw _privateConstructorUsedError;
-  String? get text => throw _privateConstructorUsedError;
-  @JsonKey(name: '_text')
-  Element? get textElement => throw _privateConstructorUsedError;
+
+ Reference? get authorReference; String? get authorString;@JsonKey(name: '_authorString') Element? get authorStringElement; FhirTime? get time;@JsonKey(name: '_time') Element? get timeElement; String? get text;@JsonKey(name: '_text') Element? get textElement;
+/// Create a copy of Annotation
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$AnnotationCopyWith<Annotation> get copyWith => _$AnnotationCopyWithImpl<Annotation>(this as Annotation, _$identity);
 
   /// Serializes this Annotation to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Annotation
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $AnnotationCopyWith<Annotation> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Annotation&&(identical(other.authorReference, authorReference) || other.authorReference == authorReference)&&(identical(other.authorString, authorString) || other.authorString == authorString)&&(identical(other.authorStringElement, authorStringElement) || other.authorStringElement == authorStringElement)&&(identical(other.time, time) || other.time == time)&&(identical(other.timeElement, timeElement) || other.timeElement == timeElement)&&(identical(other.text, text) || other.text == text)&&(identical(other.textElement, textElement) || other.textElement == textElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,authorReference,authorString,authorStringElement,time,timeElement,text,textElement);
+
+@override
+String toString() {
+  return 'Annotation(authorReference: $authorReference, authorString: $authorString, authorStringElement: $authorStringElement, time: $time, timeElement: $timeElement, text: $text, textElement: $textElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $AnnotationCopyWith<$Res> {
-  factory $AnnotationCopyWith(
-          Annotation value, $Res Function(Annotation) then) =
-      _$AnnotationCopyWithImpl<$Res, Annotation>;
-  @useResult
-  $Res call(
-      {Reference? authorReference,
-      String? authorString,
-      @JsonKey(name: '_authorString') Element? authorStringElement,
-      FhirTime? time,
-      @JsonKey(name: '_time') Element? timeElement,
-      String? text,
-      @JsonKey(name: '_text') Element? textElement});
+abstract mixin class $AnnotationCopyWith<$Res>  {
+  factory $AnnotationCopyWith(Annotation value, $Res Function(Annotation) _then) = _$AnnotationCopyWithImpl;
+@useResult
+$Res call({
+ Reference? authorReference, String? authorString,@JsonKey(name: '_authorString') Element? authorStringElement, FhirTime? time,@JsonKey(name: '_time') Element? timeElement, String? text,@JsonKey(name: '_text') Element? textElement
+});
 
-  $ReferenceCopyWith<$Res>? get authorReference;
-  $ElementCopyWith<$Res>? get authorStringElement;
-  $ElementCopyWith<$Res>? get timeElement;
-  $ElementCopyWith<$Res>? get textElement;
+
+$ReferenceCopyWith<$Res>? get authorReference;$ElementCopyWith<$Res>? get authorStringElement;$ElementCopyWith<$Res>? get timeElement;$ElementCopyWith<$Res>? get textElement;
+
 }
-
 /// @nodoc
-class _$AnnotationCopyWithImpl<$Res, $Val extends Annotation>
+class _$AnnotationCopyWithImpl<$Res>
     implements $AnnotationCopyWith<$Res> {
-  _$AnnotationCopyWithImpl(this._value, this._then);
+  _$AnnotationCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Annotation _self;
+  final $Res Function(Annotation) _then;
 
-  /// Create a copy of Annotation
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? authorReference = freezed,
-    Object? authorString = freezed,
-    Object? authorStringElement = freezed,
-    Object? time = freezed,
-    Object? timeElement = freezed,
-    Object? text = freezed,
-    Object? textElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      authorReference: freezed == authorReference
-          ? _value.authorReference
-          : authorReference // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      authorString: freezed == authorString
-          ? _value.authorString
-          : authorString // ignore: cast_nullable_to_non_nullable
-              as String?,
-      authorStringElement: freezed == authorStringElement
-          ? _value.authorStringElement
-          : authorStringElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      time: freezed == time
-          ? _value.time
-          : time // ignore: cast_nullable_to_non_nullable
-              as FhirTime?,
-      timeElement: freezed == timeElement
-          ? _value.timeElement
-          : timeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as String?,
-      textElement: freezed == textElement
-          ? _value.textElement
-          : textElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of Annotation
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? authorReference = freezed,Object? authorString = freezed,Object? authorStringElement = freezed,Object? time = freezed,Object? timeElement = freezed,Object? text = freezed,Object? textElement = freezed,}) {
+  return _then(_self.copyWith(
+authorReference: freezed == authorReference ? _self.authorReference : authorReference // ignore: cast_nullable_to_non_nullable
+as Reference?,authorString: freezed == authorString ? _self.authorString : authorString // ignore: cast_nullable_to_non_nullable
+as String?,authorStringElement: freezed == authorStringElement ? _self.authorStringElement : authorStringElement // ignore: cast_nullable_to_non_nullable
+as Element?,time: freezed == time ? _self.time : time // ignore: cast_nullable_to_non_nullable
+as FhirTime?,timeElement: freezed == timeElement ? _self.timeElement : timeElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as String?,textElement: freezed == textElement ? _self.textElement : textElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of Annotation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get authorReference {
+    if (_self.authorReference == null) {
+    return null;
   }
 
-  /// Create a copy of Annotation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get authorReference {
-    if (_value.authorReference == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.authorReference!, (value) {
-      return _then(_value.copyWith(authorReference: value) as $Val);
-    });
+  return $ReferenceCopyWith<$Res>(_self.authorReference!, (value) {
+    return _then(_self.copyWith(authorReference: value));
+  });
+}/// Create a copy of Annotation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get authorStringElement {
+    if (_self.authorStringElement == null) {
+    return null;
   }
 
-  /// Create a copy of Annotation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get authorStringElement {
-    if (_value.authorStringElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.authorStringElement!, (value) {
-      return _then(_value.copyWith(authorStringElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.authorStringElement!, (value) {
+    return _then(_self.copyWith(authorStringElement: value));
+  });
+}/// Create a copy of Annotation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get timeElement {
+    if (_self.timeElement == null) {
+    return null;
   }
 
-  /// Create a copy of Annotation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get timeElement {
-    if (_value.timeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.timeElement!, (value) {
-      return _then(_value.copyWith(timeElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.timeElement!, (value) {
+    return _then(_self.copyWith(timeElement: value));
+  });
+}/// Create a copy of Annotation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get textElement {
+    if (_self.textElement == null) {
+    return null;
   }
 
-  /// Create a copy of Annotation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get textElement {
-    if (_value.textElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.textElement!, (value) {
-      return _then(_value.copyWith(textElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.textElement!, (value) {
+    return _then(_self.copyWith(textElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$AnnotationImplCopyWith<$Res>
-    implements $AnnotationCopyWith<$Res> {
-  factory _$$AnnotationImplCopyWith(
-          _$AnnotationImpl value, $Res Function(_$AnnotationImpl) then) =
-      __$$AnnotationImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {Reference? authorReference,
-      String? authorString,
-      @JsonKey(name: '_authorString') Element? authorStringElement,
-      FhirTime? time,
-      @JsonKey(name: '_time') Element? timeElement,
-      String? text,
-      @JsonKey(name: '_text') Element? textElement});
 
-  @override
-  $ReferenceCopyWith<$Res>? get authorReference;
-  @override
-  $ElementCopyWith<$Res>? get authorStringElement;
-  @override
-  $ElementCopyWith<$Res>? get timeElement;
-  @override
-  $ElementCopyWith<$Res>? get textElement;
+/// Adds pattern-matching-related methods to [Annotation].
+extension AnnotationPatterns on Annotation {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Annotation value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Annotation() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Annotation value)  $default,){
+final _that = this;
+switch (_that) {
+case _Annotation():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Annotation value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Annotation() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( Reference? authorReference,  String? authorString, @JsonKey(name: '_authorString')  Element? authorStringElement,  FhirTime? time, @JsonKey(name: '_time')  Element? timeElement,  String? text, @JsonKey(name: '_text')  Element? textElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Annotation() when $default != null:
+return $default(_that.authorReference,_that.authorString,_that.authorStringElement,_that.time,_that.timeElement,_that.text,_that.textElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( Reference? authorReference,  String? authorString, @JsonKey(name: '_authorString')  Element? authorStringElement,  FhirTime? time, @JsonKey(name: '_time')  Element? timeElement,  String? text, @JsonKey(name: '_text')  Element? textElement)  $default,) {final _that = this;
+switch (_that) {
+case _Annotation():
+return $default(_that.authorReference,_that.authorString,_that.authorStringElement,_that.time,_that.timeElement,_that.text,_that.textElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( Reference? authorReference,  String? authorString, @JsonKey(name: '_authorString')  Element? authorStringElement,  FhirTime? time, @JsonKey(name: '_time')  Element? timeElement,  String? text, @JsonKey(name: '_text')  Element? textElement)?  $default,) {final _that = this;
+switch (_that) {
+case _Annotation() when $default != null:
+return $default(_that.authorReference,_that.authorString,_that.authorStringElement,_that.time,_that.timeElement,_that.text,_that.textElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$AnnotationImplCopyWithImpl<$Res>
-    extends _$AnnotationCopyWithImpl<$Res, _$AnnotationImpl>
-    implements _$$AnnotationImplCopyWith<$Res> {
-  __$$AnnotationImplCopyWithImpl(
-      _$AnnotationImpl _value, $Res Function(_$AnnotationImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Annotation
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? authorReference = freezed,
-    Object? authorString = freezed,
-    Object? authorStringElement = freezed,
-    Object? time = freezed,
-    Object? timeElement = freezed,
-    Object? text = freezed,
-    Object? textElement = freezed,
-  }) {
-    return _then(_$AnnotationImpl(
-      authorReference: freezed == authorReference
-          ? _value.authorReference
-          : authorReference // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      authorString: freezed == authorString
-          ? _value.authorString
-          : authorString // ignore: cast_nullable_to_non_nullable
-              as String?,
-      authorStringElement: freezed == authorStringElement
-          ? _value.authorStringElement
-          : authorStringElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      time: freezed == time
-          ? _value.time
-          : time // ignore: cast_nullable_to_non_nullable
-              as FhirTime?,
-      timeElement: freezed == timeElement
-          ? _value.timeElement
-          : timeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as String?,
-      textElement: freezed == textElement
-          ? _value.textElement
-          : textElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$AnnotationImpl extends _Annotation {
-  const _$AnnotationImpl(
-      {this.authorReference,
-      this.authorString,
-      @JsonKey(name: '_authorString') this.authorStringElement,
-      this.time,
-      @JsonKey(name: '_time') this.timeElement,
-      this.text,
-      @JsonKey(name: '_text') this.textElement})
-      : super._();
 
-  factory _$AnnotationImpl.fromJson(Map<String, dynamic> json) =>
-      _$$AnnotationImplFromJson(json);
+class _Annotation extends Annotation {
+  const _Annotation({this.authorReference, this.authorString, @JsonKey(name: '_authorString') this.authorStringElement, this.time, @JsonKey(name: '_time') this.timeElement, this.text, @JsonKey(name: '_text') this.textElement}): super._();
+  factory _Annotation.fromJson(Map<String, dynamic> json) => _$AnnotationFromJson(json);
 
-  @override
-  final Reference? authorReference;
-  @override
-  final String? authorString;
-  @override
-  @JsonKey(name: '_authorString')
-  final Element? authorStringElement;
-  @override
-  final FhirTime? time;
-  @override
-  @JsonKey(name: '_time')
-  final Element? timeElement;
-  @override
-  final String? text;
-  @override
-  @JsonKey(name: '_text')
-  final Element? textElement;
+@override final  Reference? authorReference;
+@override final  String? authorString;
+@override@JsonKey(name: '_authorString') final  Element? authorStringElement;
+@override final  FhirTime? time;
+@override@JsonKey(name: '_time') final  Element? timeElement;
+@override final  String? text;
+@override@JsonKey(name: '_text') final  Element? textElement;
 
-  @override
-  String toString() {
-    return 'Annotation(authorReference: $authorReference, authorString: $authorString, authorStringElement: $authorStringElement, time: $time, timeElement: $timeElement, text: $text, textElement: $textElement)';
-  }
+/// Create a copy of Annotation
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$AnnotationCopyWith<_Annotation> get copyWith => __$AnnotationCopyWithImpl<_Annotation>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AnnotationImpl &&
-            (identical(other.authorReference, authorReference) ||
-                other.authorReference == authorReference) &&
-            (identical(other.authorString, authorString) ||
-                other.authorString == authorString) &&
-            (identical(other.authorStringElement, authorStringElement) ||
-                other.authorStringElement == authorStringElement) &&
-            (identical(other.time, time) || other.time == time) &&
-            (identical(other.timeElement, timeElement) ||
-                other.timeElement == timeElement) &&
-            (identical(other.text, text) || other.text == text) &&
-            (identical(other.textElement, textElement) ||
-                other.textElement == textElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(runtimeType, authorReference, authorString,
-      authorStringElement, time, timeElement, text, textElement);
-
-  /// Create a copy of Annotation
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$AnnotationImplCopyWith<_$AnnotationImpl> get copyWith =>
-      __$$AnnotationImplCopyWithImpl<_$AnnotationImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$AnnotationImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$AnnotationToJson(this, );
 }
 
-abstract class _Annotation extends Annotation {
-  const factory _Annotation(
-      {final Reference? authorReference,
-      final String? authorString,
-      @JsonKey(name: '_authorString') final Element? authorStringElement,
-      final FhirTime? time,
-      @JsonKey(name: '_time') final Element? timeElement,
-      final String? text,
-      @JsonKey(name: '_text') final Element? textElement}) = _$AnnotationImpl;
-  const _Annotation._() : super._();
-
-  factory _Annotation.fromJson(Map<String, dynamic> json) =
-      _$AnnotationImpl.fromJson;
-
-  @override
-  Reference? get authorReference;
-  @override
-  String? get authorString;
-  @override
-  @JsonKey(name: '_authorString')
-  Element? get authorStringElement;
-  @override
-  FhirTime? get time;
-  @override
-  @JsonKey(name: '_time')
-  Element? get timeElement;
-  @override
-  String? get text;
-  @override
-  @JsonKey(name: '_text')
-  Element? get textElement;
-
-  /// Create a copy of Annotation
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$AnnotationImplCopyWith<_$AnnotationImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Annotation&&(identical(other.authorReference, authorReference) || other.authorReference == authorReference)&&(identical(other.authorString, authorString) || other.authorString == authorString)&&(identical(other.authorStringElement, authorStringElement) || other.authorStringElement == authorStringElement)&&(identical(other.time, time) || other.time == time)&&(identical(other.timeElement, timeElement) || other.timeElement == timeElement)&&(identical(other.text, text) || other.text == text)&&(identical(other.textElement, textElement) || other.textElement == textElement));
 }
 
-Attachment _$AttachmentFromJson(Map<String, dynamic> json) {
-  return _Attachment.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,authorReference,authorString,authorStringElement,time,timeElement,text,textElement);
+
+@override
+String toString() {
+  return 'Annotation(authorReference: $authorReference, authorString: $authorString, authorStringElement: $authorStringElement, time: $time, timeElement: $timeElement, text: $text, textElement: $textElement)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$AnnotationCopyWith<$Res> implements $AnnotationCopyWith<$Res> {
+  factory _$AnnotationCopyWith(_Annotation value, $Res Function(_Annotation) _then) = __$AnnotationCopyWithImpl;
+@override @useResult
+$Res call({
+ Reference? authorReference, String? authorString,@JsonKey(name: '_authorString') Element? authorStringElement, FhirTime? time,@JsonKey(name: '_time') Element? timeElement, String? text,@JsonKey(name: '_text') Element? textElement
+});
+
+
+@override $ReferenceCopyWith<$Res>? get authorReference;@override $ElementCopyWith<$Res>? get authorStringElement;@override $ElementCopyWith<$Res>? get timeElement;@override $ElementCopyWith<$Res>? get textElement;
+
+}
+/// @nodoc
+class __$AnnotationCopyWithImpl<$Res>
+    implements _$AnnotationCopyWith<$Res> {
+  __$AnnotationCopyWithImpl(this._self, this._then);
+
+  final _Annotation _self;
+  final $Res Function(_Annotation) _then;
+
+/// Create a copy of Annotation
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? authorReference = freezed,Object? authorString = freezed,Object? authorStringElement = freezed,Object? time = freezed,Object? timeElement = freezed,Object? text = freezed,Object? textElement = freezed,}) {
+  return _then(_Annotation(
+authorReference: freezed == authorReference ? _self.authorReference : authorReference // ignore: cast_nullable_to_non_nullable
+as Reference?,authorString: freezed == authorString ? _self.authorString : authorString // ignore: cast_nullable_to_non_nullable
+as String?,authorStringElement: freezed == authorStringElement ? _self.authorStringElement : authorStringElement // ignore: cast_nullable_to_non_nullable
+as Element?,time: freezed == time ? _self.time : time // ignore: cast_nullable_to_non_nullable
+as FhirTime?,timeElement: freezed == timeElement ? _self.timeElement : timeElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as String?,textElement: freezed == textElement ? _self.textElement : textElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of Annotation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get authorReference {
+    if (_self.authorReference == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.authorReference!, (value) {
+    return _then(_self.copyWith(authorReference: value));
+  });
+}/// Create a copy of Annotation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get authorStringElement {
+    if (_self.authorStringElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.authorStringElement!, (value) {
+    return _then(_self.copyWith(authorStringElement: value));
+  });
+}/// Create a copy of Annotation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get timeElement {
+    if (_self.timeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.timeElement!, (value) {
+    return _then(_self.copyWith(timeElement: value));
+  });
+}/// Create a copy of Annotation
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get textElement {
+    if (_self.textElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.textElement!, (value) {
+    return _then(_self.copyWith(textElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$Attachment {
-  String? get contentType => throw _privateConstructorUsedError;
-  @JsonKey(name: '_contentType')
-  Element? get contentTypeElement => throw _privateConstructorUsedError;
-  String? get language => throw _privateConstructorUsedError;
-  @JsonKey(name: '_language')
-  Element? get languageElement => throw _privateConstructorUsedError;
-  String? get data => throw _privateConstructorUsedError;
-  @JsonKey(name: '_data')
-  Element? get dataElement => throw _privateConstructorUsedError;
-  String? get url => throw _privateConstructorUsedError;
-  @JsonKey(name: '_url')
-  Element? get urlElement => throw _privateConstructorUsedError;
-  FhirDecimal? get size => throw _privateConstructorUsedError;
-  @JsonKey(name: '_size')
-  Element? get sizeElement => throw _privateConstructorUsedError;
-  String? get hash => throw _privateConstructorUsedError;
-  @JsonKey(name: '_hash')
-  Element? get hashElement => throw _privateConstructorUsedError;
-  String? get title => throw _privateConstructorUsedError;
-  @JsonKey(name: '_title')
-  Element? get titleElement => throw _privateConstructorUsedError;
-  String? get creation => throw _privateConstructorUsedError;
-  @JsonKey(name: '_creation')
-  Element? get creationElement => throw _privateConstructorUsedError;
+
+ String? get contentType;@JsonKey(name: '_contentType') Element? get contentTypeElement; String? get language;@JsonKey(name: '_language') Element? get languageElement; String? get data;@JsonKey(name: '_data') Element? get dataElement; String? get url;@JsonKey(name: '_url') Element? get urlElement; FhirDecimal? get size;@JsonKey(name: '_size') Element? get sizeElement; String? get hash;@JsonKey(name: '_hash') Element? get hashElement; String? get title;@JsonKey(name: '_title') Element? get titleElement; String? get creation;@JsonKey(name: '_creation') Element? get creationElement;
+/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$AttachmentCopyWith<Attachment> get copyWith => _$AttachmentCopyWithImpl<Attachment>(this as Attachment, _$identity);
 
   /// Serializes this Attachment to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Attachment
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $AttachmentCopyWith<Attachment> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Attachment&&(identical(other.contentType, contentType) || other.contentType == contentType)&&(identical(other.contentTypeElement, contentTypeElement) || other.contentTypeElement == contentTypeElement)&&(identical(other.language, language) || other.language == language)&&(identical(other.languageElement, languageElement) || other.languageElement == languageElement)&&(identical(other.data, data) || other.data == data)&&(identical(other.dataElement, dataElement) || other.dataElement == dataElement)&&(identical(other.url, url) || other.url == url)&&(identical(other.urlElement, urlElement) || other.urlElement == urlElement)&&(identical(other.size, size) || other.size == size)&&(identical(other.sizeElement, sizeElement) || other.sizeElement == sizeElement)&&(identical(other.hash, hash) || other.hash == hash)&&(identical(other.hashElement, hashElement) || other.hashElement == hashElement)&&(identical(other.title, title) || other.title == title)&&(identical(other.titleElement, titleElement) || other.titleElement == titleElement)&&(identical(other.creation, creation) || other.creation == creation)&&(identical(other.creationElement, creationElement) || other.creationElement == creationElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,contentType,contentTypeElement,language,languageElement,data,dataElement,url,urlElement,size,sizeElement,hash,hashElement,title,titleElement,creation,creationElement);
+
+@override
+String toString() {
+  return 'Attachment(contentType: $contentType, contentTypeElement: $contentTypeElement, language: $language, languageElement: $languageElement, data: $data, dataElement: $dataElement, url: $url, urlElement: $urlElement, size: $size, sizeElement: $sizeElement, hash: $hash, hashElement: $hashElement, title: $title, titleElement: $titleElement, creation: $creation, creationElement: $creationElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $AttachmentCopyWith<$Res> {
-  factory $AttachmentCopyWith(
-          Attachment value, $Res Function(Attachment) then) =
-      _$AttachmentCopyWithImpl<$Res, Attachment>;
-  @useResult
-  $Res call(
-      {String? contentType,
-      @JsonKey(name: '_contentType') Element? contentTypeElement,
-      String? language,
-      @JsonKey(name: '_language') Element? languageElement,
-      String? data,
-      @JsonKey(name: '_data') Element? dataElement,
-      String? url,
-      @JsonKey(name: '_url') Element? urlElement,
-      FhirDecimal? size,
-      @JsonKey(name: '_size') Element? sizeElement,
-      String? hash,
-      @JsonKey(name: '_hash') Element? hashElement,
-      String? title,
-      @JsonKey(name: '_title') Element? titleElement,
-      String? creation,
-      @JsonKey(name: '_creation') Element? creationElement});
+abstract mixin class $AttachmentCopyWith<$Res>  {
+  factory $AttachmentCopyWith(Attachment value, $Res Function(Attachment) _then) = _$AttachmentCopyWithImpl;
+@useResult
+$Res call({
+ String? contentType,@JsonKey(name: '_contentType') Element? contentTypeElement, String? language,@JsonKey(name: '_language') Element? languageElement, String? data,@JsonKey(name: '_data') Element? dataElement, String? url,@JsonKey(name: '_url') Element? urlElement, FhirDecimal? size,@JsonKey(name: '_size') Element? sizeElement, String? hash,@JsonKey(name: '_hash') Element? hashElement, String? title,@JsonKey(name: '_title') Element? titleElement, String? creation,@JsonKey(name: '_creation') Element? creationElement
+});
 
-  $ElementCopyWith<$Res>? get contentTypeElement;
-  $ElementCopyWith<$Res>? get languageElement;
-  $ElementCopyWith<$Res>? get dataElement;
-  $ElementCopyWith<$Res>? get urlElement;
-  $ElementCopyWith<$Res>? get sizeElement;
-  $ElementCopyWith<$Res>? get hashElement;
-  $ElementCopyWith<$Res>? get titleElement;
-  $ElementCopyWith<$Res>? get creationElement;
+
+$ElementCopyWith<$Res>? get contentTypeElement;$ElementCopyWith<$Res>? get languageElement;$ElementCopyWith<$Res>? get dataElement;$ElementCopyWith<$Res>? get urlElement;$ElementCopyWith<$Res>? get sizeElement;$ElementCopyWith<$Res>? get hashElement;$ElementCopyWith<$Res>? get titleElement;$ElementCopyWith<$Res>? get creationElement;
+
 }
-
 /// @nodoc
-class _$AttachmentCopyWithImpl<$Res, $Val extends Attachment>
+class _$AttachmentCopyWithImpl<$Res>
     implements $AttachmentCopyWith<$Res> {
-  _$AttachmentCopyWithImpl(this._value, this._then);
+  _$AttachmentCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Attachment _self;
+  final $Res Function(Attachment) _then;
 
-  /// Create a copy of Attachment
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? contentType = freezed,
-    Object? contentTypeElement = freezed,
-    Object? language = freezed,
-    Object? languageElement = freezed,
-    Object? data = freezed,
-    Object? dataElement = freezed,
-    Object? url = freezed,
-    Object? urlElement = freezed,
-    Object? size = freezed,
-    Object? sizeElement = freezed,
-    Object? hash = freezed,
-    Object? hashElement = freezed,
-    Object? title = freezed,
-    Object? titleElement = freezed,
-    Object? creation = freezed,
-    Object? creationElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      contentType: freezed == contentType
-          ? _value.contentType
-          : contentType // ignore: cast_nullable_to_non_nullable
-              as String?,
-      contentTypeElement: freezed == contentTypeElement
-          ? _value.contentTypeElement
-          : contentTypeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as String?,
-      languageElement: freezed == languageElement
-          ? _value.languageElement
-          : languageElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      data: freezed == data
-          ? _value.data
-          : data // ignore: cast_nullable_to_non_nullable
-              as String?,
-      dataElement: freezed == dataElement
-          ? _value.dataElement
-          : dataElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      url: freezed == url
-          ? _value.url
-          : url // ignore: cast_nullable_to_non_nullable
-              as String?,
-      urlElement: freezed == urlElement
-          ? _value.urlElement
-          : urlElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      size: freezed == size
-          ? _value.size
-          : size // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      sizeElement: freezed == sizeElement
-          ? _value.sizeElement
-          : sizeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      hash: freezed == hash
-          ? _value.hash
-          : hash // ignore: cast_nullable_to_non_nullable
-              as String?,
-      hashElement: freezed == hashElement
-          ? _value.hashElement
-          : hashElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      title: freezed == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String?,
-      titleElement: freezed == titleElement
-          ? _value.titleElement
-          : titleElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      creation: freezed == creation
-          ? _value.creation
-          : creation // ignore: cast_nullable_to_non_nullable
-              as String?,
-      creationElement: freezed == creationElement
-          ? _value.creationElement
-          : creationElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? contentType = freezed,Object? contentTypeElement = freezed,Object? language = freezed,Object? languageElement = freezed,Object? data = freezed,Object? dataElement = freezed,Object? url = freezed,Object? urlElement = freezed,Object? size = freezed,Object? sizeElement = freezed,Object? hash = freezed,Object? hashElement = freezed,Object? title = freezed,Object? titleElement = freezed,Object? creation = freezed,Object? creationElement = freezed,}) {
+  return _then(_self.copyWith(
+contentType: freezed == contentType ? _self.contentType : contentType // ignore: cast_nullable_to_non_nullable
+as String?,contentTypeElement: freezed == contentTypeElement ? _self.contentTypeElement : contentTypeElement // ignore: cast_nullable_to_non_nullable
+as Element?,language: freezed == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
+as String?,languageElement: freezed == languageElement ? _self.languageElement : languageElement // ignore: cast_nullable_to_non_nullable
+as Element?,data: freezed == data ? _self.data : data // ignore: cast_nullable_to_non_nullable
+as String?,dataElement: freezed == dataElement ? _self.dataElement : dataElement // ignore: cast_nullable_to_non_nullable
+as Element?,url: freezed == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as String?,urlElement: freezed == urlElement ? _self.urlElement : urlElement // ignore: cast_nullable_to_non_nullable
+as Element?,size: freezed == size ? _self.size : size // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,sizeElement: freezed == sizeElement ? _self.sizeElement : sizeElement // ignore: cast_nullable_to_non_nullable
+as Element?,hash: freezed == hash ? _self.hash : hash // ignore: cast_nullable_to_non_nullable
+as String?,hashElement: freezed == hashElement ? _self.hashElement : hashElement // ignore: cast_nullable_to_non_nullable
+as Element?,title: freezed == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String?,titleElement: freezed == titleElement ? _self.titleElement : titleElement // ignore: cast_nullable_to_non_nullable
+as Element?,creation: freezed == creation ? _self.creation : creation // ignore: cast_nullable_to_non_nullable
+as String?,creationElement: freezed == creationElement ? _self.creationElement : creationElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get contentTypeElement {
+    if (_self.contentTypeElement == null) {
+    return null;
   }
 
-  /// Create a copy of Attachment
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get contentTypeElement {
-    if (_value.contentTypeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.contentTypeElement!, (value) {
-      return _then(_value.copyWith(contentTypeElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.contentTypeElement!, (value) {
+    return _then(_self.copyWith(contentTypeElement: value));
+  });
+}/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get languageElement {
+    if (_self.languageElement == null) {
+    return null;
   }
 
-  /// Create a copy of Attachment
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get languageElement {
-    if (_value.languageElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.languageElement!, (value) {
-      return _then(_value.copyWith(languageElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.languageElement!, (value) {
+    return _then(_self.copyWith(languageElement: value));
+  });
+}/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dataElement {
+    if (_self.dataElement == null) {
+    return null;
   }
 
-  /// Create a copy of Attachment
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get dataElement {
-    if (_value.dataElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.dataElement!, (value) {
-      return _then(_value.copyWith(dataElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.dataElement!, (value) {
+    return _then(_self.copyWith(dataElement: value));
+  });
+}/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get urlElement {
+    if (_self.urlElement == null) {
+    return null;
   }
 
-  /// Create a copy of Attachment
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get urlElement {
-    if (_value.urlElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.urlElement!, (value) {
-      return _then(_value.copyWith(urlElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.urlElement!, (value) {
+    return _then(_self.copyWith(urlElement: value));
+  });
+}/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get sizeElement {
+    if (_self.sizeElement == null) {
+    return null;
   }
 
-  /// Create a copy of Attachment
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get sizeElement {
-    if (_value.sizeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.sizeElement!, (value) {
-      return _then(_value.copyWith(sizeElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.sizeElement!, (value) {
+    return _then(_self.copyWith(sizeElement: value));
+  });
+}/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get hashElement {
+    if (_self.hashElement == null) {
+    return null;
   }
 
-  /// Create a copy of Attachment
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get hashElement {
-    if (_value.hashElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.hashElement!, (value) {
-      return _then(_value.copyWith(hashElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.hashElement!, (value) {
+    return _then(_self.copyWith(hashElement: value));
+  });
+}/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get titleElement {
+    if (_self.titleElement == null) {
+    return null;
   }
 
-  /// Create a copy of Attachment
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get titleElement {
-    if (_value.titleElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.titleElement!, (value) {
-      return _then(_value.copyWith(titleElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.titleElement!, (value) {
+    return _then(_self.copyWith(titleElement: value));
+  });
+}/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get creationElement {
+    if (_self.creationElement == null) {
+    return null;
   }
 
-  /// Create a copy of Attachment
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get creationElement {
-    if (_value.creationElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.creationElement!, (value) {
-      return _then(_value.copyWith(creationElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.creationElement!, (value) {
+    return _then(_self.copyWith(creationElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$AttachmentImplCopyWith<$Res>
-    implements $AttachmentCopyWith<$Res> {
-  factory _$$AttachmentImplCopyWith(
-          _$AttachmentImpl value, $Res Function(_$AttachmentImpl) then) =
-      __$$AttachmentImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {String? contentType,
-      @JsonKey(name: '_contentType') Element? contentTypeElement,
-      String? language,
-      @JsonKey(name: '_language') Element? languageElement,
-      String? data,
-      @JsonKey(name: '_data') Element? dataElement,
-      String? url,
-      @JsonKey(name: '_url') Element? urlElement,
-      FhirDecimal? size,
-      @JsonKey(name: '_size') Element? sizeElement,
-      String? hash,
-      @JsonKey(name: '_hash') Element? hashElement,
-      String? title,
-      @JsonKey(name: '_title') Element? titleElement,
-      String? creation,
-      @JsonKey(name: '_creation') Element? creationElement});
 
-  @override
-  $ElementCopyWith<$Res>? get contentTypeElement;
-  @override
-  $ElementCopyWith<$Res>? get languageElement;
-  @override
-  $ElementCopyWith<$Res>? get dataElement;
-  @override
-  $ElementCopyWith<$Res>? get urlElement;
-  @override
-  $ElementCopyWith<$Res>? get sizeElement;
-  @override
-  $ElementCopyWith<$Res>? get hashElement;
-  @override
-  $ElementCopyWith<$Res>? get titleElement;
-  @override
-  $ElementCopyWith<$Res>? get creationElement;
+/// Adds pattern-matching-related methods to [Attachment].
+extension AttachmentPatterns on Attachment {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Attachment value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Attachment() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Attachment value)  $default,){
+final _that = this;
+switch (_that) {
+case _Attachment():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Attachment value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Attachment() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String? contentType, @JsonKey(name: '_contentType')  Element? contentTypeElement,  String? language, @JsonKey(name: '_language')  Element? languageElement,  String? data, @JsonKey(name: '_data')  Element? dataElement,  String? url, @JsonKey(name: '_url')  Element? urlElement,  FhirDecimal? size, @JsonKey(name: '_size')  Element? sizeElement,  String? hash, @JsonKey(name: '_hash')  Element? hashElement,  String? title, @JsonKey(name: '_title')  Element? titleElement,  String? creation, @JsonKey(name: '_creation')  Element? creationElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Attachment() when $default != null:
+return $default(_that.contentType,_that.contentTypeElement,_that.language,_that.languageElement,_that.data,_that.dataElement,_that.url,_that.urlElement,_that.size,_that.sizeElement,_that.hash,_that.hashElement,_that.title,_that.titleElement,_that.creation,_that.creationElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String? contentType, @JsonKey(name: '_contentType')  Element? contentTypeElement,  String? language, @JsonKey(name: '_language')  Element? languageElement,  String? data, @JsonKey(name: '_data')  Element? dataElement,  String? url, @JsonKey(name: '_url')  Element? urlElement,  FhirDecimal? size, @JsonKey(name: '_size')  Element? sizeElement,  String? hash, @JsonKey(name: '_hash')  Element? hashElement,  String? title, @JsonKey(name: '_title')  Element? titleElement,  String? creation, @JsonKey(name: '_creation')  Element? creationElement)  $default,) {final _that = this;
+switch (_that) {
+case _Attachment():
+return $default(_that.contentType,_that.contentTypeElement,_that.language,_that.languageElement,_that.data,_that.dataElement,_that.url,_that.urlElement,_that.size,_that.sizeElement,_that.hash,_that.hashElement,_that.title,_that.titleElement,_that.creation,_that.creationElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String? contentType, @JsonKey(name: '_contentType')  Element? contentTypeElement,  String? language, @JsonKey(name: '_language')  Element? languageElement,  String? data, @JsonKey(name: '_data')  Element? dataElement,  String? url, @JsonKey(name: '_url')  Element? urlElement,  FhirDecimal? size, @JsonKey(name: '_size')  Element? sizeElement,  String? hash, @JsonKey(name: '_hash')  Element? hashElement,  String? title, @JsonKey(name: '_title')  Element? titleElement,  String? creation, @JsonKey(name: '_creation')  Element? creationElement)?  $default,) {final _that = this;
+switch (_that) {
+case _Attachment() when $default != null:
+return $default(_that.contentType,_that.contentTypeElement,_that.language,_that.languageElement,_that.data,_that.dataElement,_that.url,_that.urlElement,_that.size,_that.sizeElement,_that.hash,_that.hashElement,_that.title,_that.titleElement,_that.creation,_that.creationElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$AttachmentImplCopyWithImpl<$Res>
-    extends _$AttachmentCopyWithImpl<$Res, _$AttachmentImpl>
-    implements _$$AttachmentImplCopyWith<$Res> {
-  __$$AttachmentImplCopyWithImpl(
-      _$AttachmentImpl _value, $Res Function(_$AttachmentImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Attachment
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? contentType = freezed,
-    Object? contentTypeElement = freezed,
-    Object? language = freezed,
-    Object? languageElement = freezed,
-    Object? data = freezed,
-    Object? dataElement = freezed,
-    Object? url = freezed,
-    Object? urlElement = freezed,
-    Object? size = freezed,
-    Object? sizeElement = freezed,
-    Object? hash = freezed,
-    Object? hashElement = freezed,
-    Object? title = freezed,
-    Object? titleElement = freezed,
-    Object? creation = freezed,
-    Object? creationElement = freezed,
-  }) {
-    return _then(_$AttachmentImpl(
-      contentType: freezed == contentType
-          ? _value.contentType
-          : contentType // ignore: cast_nullable_to_non_nullable
-              as String?,
-      contentTypeElement: freezed == contentTypeElement
-          ? _value.contentTypeElement
-          : contentTypeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as String?,
-      languageElement: freezed == languageElement
-          ? _value.languageElement
-          : languageElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      data: freezed == data
-          ? _value.data
-          : data // ignore: cast_nullable_to_non_nullable
-              as String?,
-      dataElement: freezed == dataElement
-          ? _value.dataElement
-          : dataElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      url: freezed == url
-          ? _value.url
-          : url // ignore: cast_nullable_to_non_nullable
-              as String?,
-      urlElement: freezed == urlElement
-          ? _value.urlElement
-          : urlElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      size: freezed == size
-          ? _value.size
-          : size // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      sizeElement: freezed == sizeElement
-          ? _value.sizeElement
-          : sizeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      hash: freezed == hash
-          ? _value.hash
-          : hash // ignore: cast_nullable_to_non_nullable
-              as String?,
-      hashElement: freezed == hashElement
-          ? _value.hashElement
-          : hashElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      title: freezed == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String?,
-      titleElement: freezed == titleElement
-          ? _value.titleElement
-          : titleElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      creation: freezed == creation
-          ? _value.creation
-          : creation // ignore: cast_nullable_to_non_nullable
-              as String?,
-      creationElement: freezed == creationElement
-          ? _value.creationElement
-          : creationElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$AttachmentImpl extends _Attachment {
-  const _$AttachmentImpl(
-      {this.contentType,
-      @JsonKey(name: '_contentType') this.contentTypeElement,
-      this.language,
-      @JsonKey(name: '_language') this.languageElement,
-      this.data,
-      @JsonKey(name: '_data') this.dataElement,
-      this.url,
-      @JsonKey(name: '_url') this.urlElement,
-      this.size,
-      @JsonKey(name: '_size') this.sizeElement,
-      this.hash,
-      @JsonKey(name: '_hash') this.hashElement,
-      this.title,
-      @JsonKey(name: '_title') this.titleElement,
-      this.creation,
-      @JsonKey(name: '_creation') this.creationElement})
-      : super._();
 
-  factory _$AttachmentImpl.fromJson(Map<String, dynamic> json) =>
-      _$$AttachmentImplFromJson(json);
+class _Attachment extends Attachment {
+  const _Attachment({this.contentType, @JsonKey(name: '_contentType') this.contentTypeElement, this.language, @JsonKey(name: '_language') this.languageElement, this.data, @JsonKey(name: '_data') this.dataElement, this.url, @JsonKey(name: '_url') this.urlElement, this.size, @JsonKey(name: '_size') this.sizeElement, this.hash, @JsonKey(name: '_hash') this.hashElement, this.title, @JsonKey(name: '_title') this.titleElement, this.creation, @JsonKey(name: '_creation') this.creationElement}): super._();
+  factory _Attachment.fromJson(Map<String, dynamic> json) => _$AttachmentFromJson(json);
 
-  @override
-  final String? contentType;
-  @override
-  @JsonKey(name: '_contentType')
-  final Element? contentTypeElement;
-  @override
-  final String? language;
-  @override
-  @JsonKey(name: '_language')
-  final Element? languageElement;
-  @override
-  final String? data;
-  @override
-  @JsonKey(name: '_data')
-  final Element? dataElement;
-  @override
-  final String? url;
-  @override
-  @JsonKey(name: '_url')
-  final Element? urlElement;
-  @override
-  final FhirDecimal? size;
-  @override
-  @JsonKey(name: '_size')
-  final Element? sizeElement;
-  @override
-  final String? hash;
-  @override
-  @JsonKey(name: '_hash')
-  final Element? hashElement;
-  @override
-  final String? title;
-  @override
-  @JsonKey(name: '_title')
-  final Element? titleElement;
-  @override
-  final String? creation;
-  @override
-  @JsonKey(name: '_creation')
-  final Element? creationElement;
+@override final  String? contentType;
+@override@JsonKey(name: '_contentType') final  Element? contentTypeElement;
+@override final  String? language;
+@override@JsonKey(name: '_language') final  Element? languageElement;
+@override final  String? data;
+@override@JsonKey(name: '_data') final  Element? dataElement;
+@override final  String? url;
+@override@JsonKey(name: '_url') final  Element? urlElement;
+@override final  FhirDecimal? size;
+@override@JsonKey(name: '_size') final  Element? sizeElement;
+@override final  String? hash;
+@override@JsonKey(name: '_hash') final  Element? hashElement;
+@override final  String? title;
+@override@JsonKey(name: '_title') final  Element? titleElement;
+@override final  String? creation;
+@override@JsonKey(name: '_creation') final  Element? creationElement;
 
-  @override
-  String toString() {
-    return 'Attachment(contentType: $contentType, contentTypeElement: $contentTypeElement, language: $language, languageElement: $languageElement, data: $data, dataElement: $dataElement, url: $url, urlElement: $urlElement, size: $size, sizeElement: $sizeElement, hash: $hash, hashElement: $hashElement, title: $title, titleElement: $titleElement, creation: $creation, creationElement: $creationElement)';
-  }
+/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$AttachmentCopyWith<_Attachment> get copyWith => __$AttachmentCopyWithImpl<_Attachment>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AttachmentImpl &&
-            (identical(other.contentType, contentType) ||
-                other.contentType == contentType) &&
-            (identical(other.contentTypeElement, contentTypeElement) ||
-                other.contentTypeElement == contentTypeElement) &&
-            (identical(other.language, language) ||
-                other.language == language) &&
-            (identical(other.languageElement, languageElement) ||
-                other.languageElement == languageElement) &&
-            (identical(other.data, data) || other.data == data) &&
-            (identical(other.dataElement, dataElement) ||
-                other.dataElement == dataElement) &&
-            (identical(other.url, url) || other.url == url) &&
-            (identical(other.urlElement, urlElement) ||
-                other.urlElement == urlElement) &&
-            (identical(other.size, size) || other.size == size) &&
-            (identical(other.sizeElement, sizeElement) ||
-                other.sizeElement == sizeElement) &&
-            (identical(other.hash, hash) || other.hash == hash) &&
-            (identical(other.hashElement, hashElement) ||
-                other.hashElement == hashElement) &&
-            (identical(other.title, title) || other.title == title) &&
-            (identical(other.titleElement, titleElement) ||
-                other.titleElement == titleElement) &&
-            (identical(other.creation, creation) ||
-                other.creation == creation) &&
-            (identical(other.creationElement, creationElement) ||
-                other.creationElement == creationElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      contentType,
-      contentTypeElement,
-      language,
-      languageElement,
-      data,
-      dataElement,
-      url,
-      urlElement,
-      size,
-      sizeElement,
-      hash,
-      hashElement,
-      title,
-      titleElement,
-      creation,
-      creationElement);
-
-  /// Create a copy of Attachment
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$AttachmentImplCopyWith<_$AttachmentImpl> get copyWith =>
-      __$$AttachmentImplCopyWithImpl<_$AttachmentImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$AttachmentImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$AttachmentToJson(this, );
 }
 
-abstract class _Attachment extends Attachment {
-  const factory _Attachment(
-          {final String? contentType,
-          @JsonKey(name: '_contentType') final Element? contentTypeElement,
-          final String? language,
-          @JsonKey(name: '_language') final Element? languageElement,
-          final String? data,
-          @JsonKey(name: '_data') final Element? dataElement,
-          final String? url,
-          @JsonKey(name: '_url') final Element? urlElement,
-          final FhirDecimal? size,
-          @JsonKey(name: '_size') final Element? sizeElement,
-          final String? hash,
-          @JsonKey(name: '_hash') final Element? hashElement,
-          final String? title,
-          @JsonKey(name: '_title') final Element? titleElement,
-          final String? creation,
-          @JsonKey(name: '_creation') final Element? creationElement}) =
-      _$AttachmentImpl;
-  const _Attachment._() : super._();
-
-  factory _Attachment.fromJson(Map<String, dynamic> json) =
-      _$AttachmentImpl.fromJson;
-
-  @override
-  String? get contentType;
-  @override
-  @JsonKey(name: '_contentType')
-  Element? get contentTypeElement;
-  @override
-  String? get language;
-  @override
-  @JsonKey(name: '_language')
-  Element? get languageElement;
-  @override
-  String? get data;
-  @override
-  @JsonKey(name: '_data')
-  Element? get dataElement;
-  @override
-  String? get url;
-  @override
-  @JsonKey(name: '_url')
-  Element? get urlElement;
-  @override
-  FhirDecimal? get size;
-  @override
-  @JsonKey(name: '_size')
-  Element? get sizeElement;
-  @override
-  String? get hash;
-  @override
-  @JsonKey(name: '_hash')
-  Element? get hashElement;
-  @override
-  String? get title;
-  @override
-  @JsonKey(name: '_title')
-  Element? get titleElement;
-  @override
-  String? get creation;
-  @override
-  @JsonKey(name: '_creation')
-  Element? get creationElement;
-
-  /// Create a copy of Attachment
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$AttachmentImplCopyWith<_$AttachmentImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Attachment&&(identical(other.contentType, contentType) || other.contentType == contentType)&&(identical(other.contentTypeElement, contentTypeElement) || other.contentTypeElement == contentTypeElement)&&(identical(other.language, language) || other.language == language)&&(identical(other.languageElement, languageElement) || other.languageElement == languageElement)&&(identical(other.data, data) || other.data == data)&&(identical(other.dataElement, dataElement) || other.dataElement == dataElement)&&(identical(other.url, url) || other.url == url)&&(identical(other.urlElement, urlElement) || other.urlElement == urlElement)&&(identical(other.size, size) || other.size == size)&&(identical(other.sizeElement, sizeElement) || other.sizeElement == sizeElement)&&(identical(other.hash, hash) || other.hash == hash)&&(identical(other.hashElement, hashElement) || other.hashElement == hashElement)&&(identical(other.title, title) || other.title == title)&&(identical(other.titleElement, titleElement) || other.titleElement == titleElement)&&(identical(other.creation, creation) || other.creation == creation)&&(identical(other.creationElement, creationElement) || other.creationElement == creationElement));
 }
 
-Identifier _$IdentifierFromJson(Map<String, dynamic> json) {
-  return _Identifier.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,contentType,contentTypeElement,language,languageElement,data,dataElement,url,urlElement,size,sizeElement,hash,hashElement,title,titleElement,creation,creationElement);
+
+@override
+String toString() {
+  return 'Attachment(contentType: $contentType, contentTypeElement: $contentTypeElement, language: $language, languageElement: $languageElement, data: $data, dataElement: $dataElement, url: $url, urlElement: $urlElement, size: $size, sizeElement: $sizeElement, hash: $hash, hashElement: $hashElement, title: $title, titleElement: $titleElement, creation: $creation, creationElement: $creationElement)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$AttachmentCopyWith<$Res> implements $AttachmentCopyWith<$Res> {
+  factory _$AttachmentCopyWith(_Attachment value, $Res Function(_Attachment) _then) = __$AttachmentCopyWithImpl;
+@override @useResult
+$Res call({
+ String? contentType,@JsonKey(name: '_contentType') Element? contentTypeElement, String? language,@JsonKey(name: '_language') Element? languageElement, String? data,@JsonKey(name: '_data') Element? dataElement, String? url,@JsonKey(name: '_url') Element? urlElement, FhirDecimal? size,@JsonKey(name: '_size') Element? sizeElement, String? hash,@JsonKey(name: '_hash') Element? hashElement, String? title,@JsonKey(name: '_title') Element? titleElement, String? creation,@JsonKey(name: '_creation') Element? creationElement
+});
+
+
+@override $ElementCopyWith<$Res>? get contentTypeElement;@override $ElementCopyWith<$Res>? get languageElement;@override $ElementCopyWith<$Res>? get dataElement;@override $ElementCopyWith<$Res>? get urlElement;@override $ElementCopyWith<$Res>? get sizeElement;@override $ElementCopyWith<$Res>? get hashElement;@override $ElementCopyWith<$Res>? get titleElement;@override $ElementCopyWith<$Res>? get creationElement;
+
+}
+/// @nodoc
+class __$AttachmentCopyWithImpl<$Res>
+    implements _$AttachmentCopyWith<$Res> {
+  __$AttachmentCopyWithImpl(this._self, this._then);
+
+  final _Attachment _self;
+  final $Res Function(_Attachment) _then;
+
+/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? contentType = freezed,Object? contentTypeElement = freezed,Object? language = freezed,Object? languageElement = freezed,Object? data = freezed,Object? dataElement = freezed,Object? url = freezed,Object? urlElement = freezed,Object? size = freezed,Object? sizeElement = freezed,Object? hash = freezed,Object? hashElement = freezed,Object? title = freezed,Object? titleElement = freezed,Object? creation = freezed,Object? creationElement = freezed,}) {
+  return _then(_Attachment(
+contentType: freezed == contentType ? _self.contentType : contentType // ignore: cast_nullable_to_non_nullable
+as String?,contentTypeElement: freezed == contentTypeElement ? _self.contentTypeElement : contentTypeElement // ignore: cast_nullable_to_non_nullable
+as Element?,language: freezed == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
+as String?,languageElement: freezed == languageElement ? _self.languageElement : languageElement // ignore: cast_nullable_to_non_nullable
+as Element?,data: freezed == data ? _self.data : data // ignore: cast_nullable_to_non_nullable
+as String?,dataElement: freezed == dataElement ? _self.dataElement : dataElement // ignore: cast_nullable_to_non_nullable
+as Element?,url: freezed == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as String?,urlElement: freezed == urlElement ? _self.urlElement : urlElement // ignore: cast_nullable_to_non_nullable
+as Element?,size: freezed == size ? _self.size : size // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,sizeElement: freezed == sizeElement ? _self.sizeElement : sizeElement // ignore: cast_nullable_to_non_nullable
+as Element?,hash: freezed == hash ? _self.hash : hash // ignore: cast_nullable_to_non_nullable
+as String?,hashElement: freezed == hashElement ? _self.hashElement : hashElement // ignore: cast_nullable_to_non_nullable
+as Element?,title: freezed == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String?,titleElement: freezed == titleElement ? _self.titleElement : titleElement // ignore: cast_nullable_to_non_nullable
+as Element?,creation: freezed == creation ? _self.creation : creation // ignore: cast_nullable_to_non_nullable
+as String?,creationElement: freezed == creationElement ? _self.creationElement : creationElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get contentTypeElement {
+    if (_self.contentTypeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.contentTypeElement!, (value) {
+    return _then(_self.copyWith(contentTypeElement: value));
+  });
+}/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get languageElement {
+    if (_self.languageElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.languageElement!, (value) {
+    return _then(_self.copyWith(languageElement: value));
+  });
+}/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dataElement {
+    if (_self.dataElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.dataElement!, (value) {
+    return _then(_self.copyWith(dataElement: value));
+  });
+}/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get urlElement {
+    if (_self.urlElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.urlElement!, (value) {
+    return _then(_self.copyWith(urlElement: value));
+  });
+}/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get sizeElement {
+    if (_self.sizeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.sizeElement!, (value) {
+    return _then(_self.copyWith(sizeElement: value));
+  });
+}/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get hashElement {
+    if (_self.hashElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.hashElement!, (value) {
+    return _then(_self.copyWith(hashElement: value));
+  });
+}/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get titleElement {
+    if (_self.titleElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.titleElement!, (value) {
+    return _then(_self.copyWith(titleElement: value));
+  });
+}/// Create a copy of Attachment
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get creationElement {
+    if (_self.creationElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.creationElement!, (value) {
+    return _then(_self.copyWith(creationElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$Identifier {
-  IdentifierUse? get use => throw _privateConstructorUsedError;
-  @JsonKey(name: '_use')
-  Element? get useElement => throw _privateConstructorUsedError;
-  CodeableConcept? get type => throw _privateConstructorUsedError;
-  String? get system => throw _privateConstructorUsedError;
-  @JsonKey(name: '_system')
-  Element? get systemElement => throw _privateConstructorUsedError;
-  String? get value => throw _privateConstructorUsedError;
-  @JsonKey(name: '_value')
-  Element? get valueElement => throw _privateConstructorUsedError;
-  Period? get period => throw _privateConstructorUsedError;
-  Reference? get assigner => throw _privateConstructorUsedError;
+
+ IdentifierUse? get use;@JsonKey(name: '_use') Element? get useElement; CodeableConcept? get type; String? get system;@JsonKey(name: '_system') Element? get systemElement; String? get value;@JsonKey(name: '_value') Element? get valueElement; Period? get period; Reference? get assigner;
+/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$IdentifierCopyWith<Identifier> get copyWith => _$IdentifierCopyWithImpl<Identifier>(this as Identifier, _$identity);
 
   /// Serializes this Identifier to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Identifier
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $IdentifierCopyWith<Identifier> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Identifier&&(identical(other.use, use) || other.use == use)&&(identical(other.useElement, useElement) || other.useElement == useElement)&&(identical(other.type, type) || other.type == type)&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.period, period) || other.period == period)&&(identical(other.assigner, assigner) || other.assigner == assigner));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,use,useElement,type,system,systemElement,value,valueElement,period,assigner);
+
+@override
+String toString() {
+  return 'Identifier(use: $use, useElement: $useElement, type: $type, system: $system, systemElement: $systemElement, value: $value, valueElement: $valueElement, period: $period, assigner: $assigner)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $IdentifierCopyWith<$Res> {
-  factory $IdentifierCopyWith(
-          Identifier value, $Res Function(Identifier) then) =
-      _$IdentifierCopyWithImpl<$Res, Identifier>;
-  @useResult
-  $Res call(
-      {IdentifierUse? use,
-      @JsonKey(name: '_use') Element? useElement,
-      CodeableConcept? type,
-      String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      String? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      Period? period,
-      Reference? assigner});
+abstract mixin class $IdentifierCopyWith<$Res>  {
+  factory $IdentifierCopyWith(Identifier value, $Res Function(Identifier) _then) = _$IdentifierCopyWithImpl;
+@useResult
+$Res call({
+ IdentifierUse? use,@JsonKey(name: '_use') Element? useElement, CodeableConcept? type, String? system,@JsonKey(name: '_system') Element? systemElement, String? value,@JsonKey(name: '_value') Element? valueElement, Period? period, Reference? assigner
+});
 
-  $ElementCopyWith<$Res>? get useElement;
-  $CodeableConceptCopyWith<$Res>? get type;
-  $ElementCopyWith<$Res>? get systemElement;
-  $ElementCopyWith<$Res>? get valueElement;
-  $PeriodCopyWith<$Res>? get period;
-  $ReferenceCopyWith<$Res>? get assigner;
+
+$ElementCopyWith<$Res>? get useElement;$CodeableConceptCopyWith<$Res>? get type;$ElementCopyWith<$Res>? get systemElement;$ElementCopyWith<$Res>? get valueElement;$PeriodCopyWith<$Res>? get period;$ReferenceCopyWith<$Res>? get assigner;
+
 }
-
 /// @nodoc
-class _$IdentifierCopyWithImpl<$Res, $Val extends Identifier>
+class _$IdentifierCopyWithImpl<$Res>
     implements $IdentifierCopyWith<$Res> {
-  _$IdentifierCopyWithImpl(this._value, this._then);
+  _$IdentifierCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Identifier _self;
+  final $Res Function(Identifier) _then;
 
-  /// Create a copy of Identifier
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? use = freezed,
-    Object? useElement = freezed,
-    Object? type = freezed,
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? period = freezed,
-    Object? assigner = freezed,
-  }) {
-    return _then(_value.copyWith(
-      use: freezed == use
-          ? _value.use
-          : use // ignore: cast_nullable_to_non_nullable
-              as IdentifierUse?,
-      useElement: freezed == useElement
-          ? _value.useElement
-          : useElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      type: freezed == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as String?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as Period?,
-      assigner: freezed == assigner
-          ? _value.assigner
-          : assigner // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-    ) as $Val);
+/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? use = freezed,Object? useElement = freezed,Object? type = freezed,Object? system = freezed,Object? systemElement = freezed,Object? value = freezed,Object? valueElement = freezed,Object? period = freezed,Object? assigner = freezed,}) {
+  return _then(_self.copyWith(
+use: freezed == use ? _self.use : use // ignore: cast_nullable_to_non_nullable
+as IdentifierUse?,useElement: freezed == useElement ? _self.useElement : useElement // ignore: cast_nullable_to_non_nullable
+as Element?,type: freezed == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as String?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as Period?,assigner: freezed == assigner ? _self.assigner : assigner // ignore: cast_nullable_to_non_nullable
+as Reference?,
+  ));
+}
+/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get useElement {
+    if (_self.useElement == null) {
+    return null;
   }
 
-  /// Create a copy of Identifier
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get useElement {
-    if (_value.useElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.useElement!, (value) {
-      return _then(_value.copyWith(useElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.useElement!, (value) {
+    return _then(_self.copyWith(useElement: value));
+  });
+}/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get type {
+    if (_self.type == null) {
+    return null;
   }
 
-  /// Create a copy of Identifier
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get type {
-    if (_value.type == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.type!, (value) {
-      return _then(_value.copyWith(type: value) as $Val);
-    });
+  return $CodeableConceptCopyWith<$Res>(_self.type!, (value) {
+    return _then(_self.copyWith(type: value));
+  });
+}/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
   }
 
-  /// Create a copy of Identifier
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get systemElement {
-    if (_value.systemElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.systemElement!, (value) {
-      return _then(_value.copyWith(systemElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
   }
 
-  /// Create a copy of Identifier
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get valueElement {
-    if (_value.valueElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.valueElement!, (value) {
-      return _then(_value.copyWith(valueElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<$Res>? get period {
+    if (_self.period == null) {
+    return null;
   }
 
-  /// Create a copy of Identifier
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $PeriodCopyWith<$Res>? get period {
-    if (_value.period == null) {
-      return null;
-    }
-
-    return $PeriodCopyWith<$Res>(_value.period!, (value) {
-      return _then(_value.copyWith(period: value) as $Val);
-    });
+  return $PeriodCopyWith<$Res>(_self.period!, (value) {
+    return _then(_self.copyWith(period: value));
+  });
+}/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get assigner {
+    if (_self.assigner == null) {
+    return null;
   }
 
-  /// Create a copy of Identifier
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get assigner {
-    if (_value.assigner == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.assigner!, (value) {
-      return _then(_value.copyWith(assigner: value) as $Val);
-    });
-  }
+  return $ReferenceCopyWith<$Res>(_self.assigner!, (value) {
+    return _then(_self.copyWith(assigner: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$IdentifierImplCopyWith<$Res>
-    implements $IdentifierCopyWith<$Res> {
-  factory _$$IdentifierImplCopyWith(
-          _$IdentifierImpl value, $Res Function(_$IdentifierImpl) then) =
-      __$$IdentifierImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {IdentifierUse? use,
-      @JsonKey(name: '_use') Element? useElement,
-      CodeableConcept? type,
-      String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      String? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      Period? period,
-      Reference? assigner});
 
-  @override
-  $ElementCopyWith<$Res>? get useElement;
-  @override
-  $CodeableConceptCopyWith<$Res>? get type;
-  @override
-  $ElementCopyWith<$Res>? get systemElement;
-  @override
-  $ElementCopyWith<$Res>? get valueElement;
-  @override
-  $PeriodCopyWith<$Res>? get period;
-  @override
-  $ReferenceCopyWith<$Res>? get assigner;
+/// Adds pattern-matching-related methods to [Identifier].
+extension IdentifierPatterns on Identifier {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Identifier value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Identifier() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Identifier value)  $default,){
+final _that = this;
+switch (_that) {
+case _Identifier():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Identifier value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Identifier() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( IdentifierUse? use, @JsonKey(name: '_use')  Element? useElement,  CodeableConcept? type,  String? system, @JsonKey(name: '_system')  Element? systemElement,  String? value, @JsonKey(name: '_value')  Element? valueElement,  Period? period,  Reference? assigner)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Identifier() when $default != null:
+return $default(_that.use,_that.useElement,_that.type,_that.system,_that.systemElement,_that.value,_that.valueElement,_that.period,_that.assigner);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( IdentifierUse? use, @JsonKey(name: '_use')  Element? useElement,  CodeableConcept? type,  String? system, @JsonKey(name: '_system')  Element? systemElement,  String? value, @JsonKey(name: '_value')  Element? valueElement,  Period? period,  Reference? assigner)  $default,) {final _that = this;
+switch (_that) {
+case _Identifier():
+return $default(_that.use,_that.useElement,_that.type,_that.system,_that.systemElement,_that.value,_that.valueElement,_that.period,_that.assigner);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( IdentifierUse? use, @JsonKey(name: '_use')  Element? useElement,  CodeableConcept? type,  String? system, @JsonKey(name: '_system')  Element? systemElement,  String? value, @JsonKey(name: '_value')  Element? valueElement,  Period? period,  Reference? assigner)?  $default,) {final _that = this;
+switch (_that) {
+case _Identifier() when $default != null:
+return $default(_that.use,_that.useElement,_that.type,_that.system,_that.systemElement,_that.value,_that.valueElement,_that.period,_that.assigner);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$IdentifierImplCopyWithImpl<$Res>
-    extends _$IdentifierCopyWithImpl<$Res, _$IdentifierImpl>
-    implements _$$IdentifierImplCopyWith<$Res> {
-  __$$IdentifierImplCopyWithImpl(
-      _$IdentifierImpl _value, $Res Function(_$IdentifierImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Identifier
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? use = freezed,
-    Object? useElement = freezed,
-    Object? type = freezed,
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? period = freezed,
-    Object? assigner = freezed,
-  }) {
-    return _then(_$IdentifierImpl(
-      use: freezed == use
-          ? _value.use
-          : use // ignore: cast_nullable_to_non_nullable
-              as IdentifierUse?,
-      useElement: freezed == useElement
-          ? _value.useElement
-          : useElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      type: freezed == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as String?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as Period?,
-      assigner: freezed == assigner
-          ? _value.assigner
-          : assigner // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$IdentifierImpl extends _Identifier {
-  const _$IdentifierImpl(
-      {this.use,
-      @JsonKey(name: '_use') this.useElement,
-      this.type,
-      this.system,
-      @JsonKey(name: '_system') this.systemElement,
-      this.value,
-      @JsonKey(name: '_value') this.valueElement,
-      this.period,
-      this.assigner})
-      : super._();
 
-  factory _$IdentifierImpl.fromJson(Map<String, dynamic> json) =>
-      _$$IdentifierImplFromJson(json);
+class _Identifier extends Identifier {
+  const _Identifier({this.use, @JsonKey(name: '_use') this.useElement, this.type, this.system, @JsonKey(name: '_system') this.systemElement, this.value, @JsonKey(name: '_value') this.valueElement, this.period, this.assigner}): super._();
+  factory _Identifier.fromJson(Map<String, dynamic> json) => _$IdentifierFromJson(json);
 
-  @override
-  final IdentifierUse? use;
-  @override
-  @JsonKey(name: '_use')
-  final Element? useElement;
-  @override
-  final CodeableConcept? type;
-  @override
-  final String? system;
-  @override
-  @JsonKey(name: '_system')
-  final Element? systemElement;
-  @override
-  final String? value;
-  @override
-  @JsonKey(name: '_value')
-  final Element? valueElement;
-  @override
-  final Period? period;
-  @override
-  final Reference? assigner;
+@override final  IdentifierUse? use;
+@override@JsonKey(name: '_use') final  Element? useElement;
+@override final  CodeableConcept? type;
+@override final  String? system;
+@override@JsonKey(name: '_system') final  Element? systemElement;
+@override final  String? value;
+@override@JsonKey(name: '_value') final  Element? valueElement;
+@override final  Period? period;
+@override final  Reference? assigner;
 
-  @override
-  String toString() {
-    return 'Identifier(use: $use, useElement: $useElement, type: $type, system: $system, systemElement: $systemElement, value: $value, valueElement: $valueElement, period: $period, assigner: $assigner)';
-  }
+/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$IdentifierCopyWith<_Identifier> get copyWith => __$IdentifierCopyWithImpl<_Identifier>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$IdentifierImpl &&
-            (identical(other.use, use) || other.use == use) &&
-            (identical(other.useElement, useElement) ||
-                other.useElement == useElement) &&
-            (identical(other.type, type) || other.type == type) &&
-            (identical(other.system, system) || other.system == system) &&
-            (identical(other.systemElement, systemElement) ||
-                other.systemElement == systemElement) &&
-            (identical(other.value, value) || other.value == value) &&
-            (identical(other.valueElement, valueElement) ||
-                other.valueElement == valueElement) &&
-            (identical(other.period, period) || other.period == period) &&
-            (identical(other.assigner, assigner) ||
-                other.assigner == assigner));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(runtimeType, use, useElement, type, system,
-      systemElement, value, valueElement, period, assigner);
-
-  /// Create a copy of Identifier
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$IdentifierImplCopyWith<_$IdentifierImpl> get copyWith =>
-      __$$IdentifierImplCopyWithImpl<_$IdentifierImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$IdentifierImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$IdentifierToJson(this, );
 }
 
-abstract class _Identifier extends Identifier {
-  const factory _Identifier(
-      {final IdentifierUse? use,
-      @JsonKey(name: '_use') final Element? useElement,
-      final CodeableConcept? type,
-      final String? system,
-      @JsonKey(name: '_system') final Element? systemElement,
-      final String? value,
-      @JsonKey(name: '_value') final Element? valueElement,
-      final Period? period,
-      final Reference? assigner}) = _$IdentifierImpl;
-  const _Identifier._() : super._();
-
-  factory _Identifier.fromJson(Map<String, dynamic> json) =
-      _$IdentifierImpl.fromJson;
-
-  @override
-  IdentifierUse? get use;
-  @override
-  @JsonKey(name: '_use')
-  Element? get useElement;
-  @override
-  CodeableConcept? get type;
-  @override
-  String? get system;
-  @override
-  @JsonKey(name: '_system')
-  Element? get systemElement;
-  @override
-  String? get value;
-  @override
-  @JsonKey(name: '_value')
-  Element? get valueElement;
-  @override
-  Period? get period;
-  @override
-  Reference? get assigner;
-
-  /// Create a copy of Identifier
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$IdentifierImplCopyWith<_$IdentifierImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Identifier&&(identical(other.use, use) || other.use == use)&&(identical(other.useElement, useElement) || other.useElement == useElement)&&(identical(other.type, type) || other.type == type)&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.period, period) || other.period == period)&&(identical(other.assigner, assigner) || other.assigner == assigner));
 }
 
-CodeableConcept _$CodeableConceptFromJson(Map<String, dynamic> json) {
-  return _CodeableConcept.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,use,useElement,type,system,systemElement,value,valueElement,period,assigner);
+
+@override
+String toString() {
+  return 'Identifier(use: $use, useElement: $useElement, type: $type, system: $system, systemElement: $systemElement, value: $value, valueElement: $valueElement, period: $period, assigner: $assigner)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$IdentifierCopyWith<$Res> implements $IdentifierCopyWith<$Res> {
+  factory _$IdentifierCopyWith(_Identifier value, $Res Function(_Identifier) _then) = __$IdentifierCopyWithImpl;
+@override @useResult
+$Res call({
+ IdentifierUse? use,@JsonKey(name: '_use') Element? useElement, CodeableConcept? type, String? system,@JsonKey(name: '_system') Element? systemElement, String? value,@JsonKey(name: '_value') Element? valueElement, Period? period, Reference? assigner
+});
+
+
+@override $ElementCopyWith<$Res>? get useElement;@override $CodeableConceptCopyWith<$Res>? get type;@override $ElementCopyWith<$Res>? get systemElement;@override $ElementCopyWith<$Res>? get valueElement;@override $PeriodCopyWith<$Res>? get period;@override $ReferenceCopyWith<$Res>? get assigner;
+
+}
+/// @nodoc
+class __$IdentifierCopyWithImpl<$Res>
+    implements _$IdentifierCopyWith<$Res> {
+  __$IdentifierCopyWithImpl(this._self, this._then);
+
+  final _Identifier _self;
+  final $Res Function(_Identifier) _then;
+
+/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? use = freezed,Object? useElement = freezed,Object? type = freezed,Object? system = freezed,Object? systemElement = freezed,Object? value = freezed,Object? valueElement = freezed,Object? period = freezed,Object? assigner = freezed,}) {
+  return _then(_Identifier(
+use: freezed == use ? _self.use : use // ignore: cast_nullable_to_non_nullable
+as IdentifierUse?,useElement: freezed == useElement ? _self.useElement : useElement // ignore: cast_nullable_to_non_nullable
+as Element?,type: freezed == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as String?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as Period?,assigner: freezed == assigner ? _self.assigner : assigner // ignore: cast_nullable_to_non_nullable
+as Reference?,
+  ));
+}
+
+/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get useElement {
+    if (_self.useElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.useElement!, (value) {
+    return _then(_self.copyWith(useElement: value));
+  });
+}/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get type {
+    if (_self.type == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.type!, (value) {
+    return _then(_self.copyWith(type: value));
+  });
+}/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<$Res>? get period {
+    if (_self.period == null) {
+    return null;
+  }
+
+  return $PeriodCopyWith<$Res>(_self.period!, (value) {
+    return _then(_self.copyWith(period: value));
+  });
+}/// Create a copy of Identifier
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get assigner {
+    if (_self.assigner == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.assigner!, (value) {
+    return _then(_self.copyWith(assigner: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$CodeableConcept {
-  List<Coding>? get coding => throw _privateConstructorUsedError;
-  String? get text => throw _privateConstructorUsedError;
-  @JsonKey(name: '_text')
-  Element? get textElement => throw _privateConstructorUsedError;
+
+ List<Coding>? get coding; String? get text;@JsonKey(name: '_text') Element? get textElement;
+/// Create a copy of CodeableConcept
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<CodeableConcept> get copyWith => _$CodeableConceptCopyWithImpl<CodeableConcept>(this as CodeableConcept, _$identity);
 
   /// Serializes this CodeableConcept to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of CodeableConcept
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $CodeableConceptCopyWith<CodeableConcept> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CodeableConcept&&const DeepCollectionEquality().equals(other.coding, coding)&&(identical(other.text, text) || other.text == text)&&(identical(other.textElement, textElement) || other.textElement == textElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(coding),text,textElement);
+
+@override
+String toString() {
+  return 'CodeableConcept(coding: $coding, text: $text, textElement: $textElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $CodeableConceptCopyWith<$Res> {
-  factory $CodeableConceptCopyWith(
-          CodeableConcept value, $Res Function(CodeableConcept) then) =
-      _$CodeableConceptCopyWithImpl<$Res, CodeableConcept>;
-  @useResult
-  $Res call(
-      {List<Coding>? coding,
-      String? text,
-      @JsonKey(name: '_text') Element? textElement});
+abstract mixin class $CodeableConceptCopyWith<$Res>  {
+  factory $CodeableConceptCopyWith(CodeableConcept value, $Res Function(CodeableConcept) _then) = _$CodeableConceptCopyWithImpl;
+@useResult
+$Res call({
+ List<Coding>? coding, String? text,@JsonKey(name: '_text') Element? textElement
+});
 
-  $ElementCopyWith<$Res>? get textElement;
+
+$ElementCopyWith<$Res>? get textElement;
+
 }
-
 /// @nodoc
-class _$CodeableConceptCopyWithImpl<$Res, $Val extends CodeableConcept>
+class _$CodeableConceptCopyWithImpl<$Res>
     implements $CodeableConceptCopyWith<$Res> {
-  _$CodeableConceptCopyWithImpl(this._value, this._then);
+  _$CodeableConceptCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final CodeableConcept _self;
+  final $Res Function(CodeableConcept) _then;
 
-  /// Create a copy of CodeableConcept
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? coding = freezed,
-    Object? text = freezed,
-    Object? textElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      coding: freezed == coding
-          ? _value.coding
-          : coding // ignore: cast_nullable_to_non_nullable
-              as List<Coding>?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as String?,
-      textElement: freezed == textElement
-          ? _value.textElement
-          : textElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of CodeableConcept
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? coding = freezed,Object? text = freezed,Object? textElement = freezed,}) {
+  return _then(_self.copyWith(
+coding: freezed == coding ? _self.coding : coding // ignore: cast_nullable_to_non_nullable
+as List<Coding>?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as String?,textElement: freezed == textElement ? _self.textElement : textElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of CodeableConcept
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get textElement {
+    if (_self.textElement == null) {
+    return null;
   }
 
-  /// Create a copy of CodeableConcept
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get textElement {
-    if (_value.textElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.textElement!, (value) {
-      return _then(_value.copyWith(textElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.textElement!, (value) {
+    return _then(_self.copyWith(textElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$CodeableConceptImplCopyWith<$Res>
-    implements $CodeableConceptCopyWith<$Res> {
-  factory _$$CodeableConceptImplCopyWith(_$CodeableConceptImpl value,
-          $Res Function(_$CodeableConceptImpl) then) =
-      __$$CodeableConceptImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {List<Coding>? coding,
-      String? text,
-      @JsonKey(name: '_text') Element? textElement});
 
-  @override
-  $ElementCopyWith<$Res>? get textElement;
+/// Adds pattern-matching-related methods to [CodeableConcept].
+extension CodeableConceptPatterns on CodeableConcept {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _CodeableConcept value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _CodeableConcept() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _CodeableConcept value)  $default,){
+final _that = this;
+switch (_that) {
+case _CodeableConcept():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _CodeableConcept value)?  $default,){
+final _that = this;
+switch (_that) {
+case _CodeableConcept() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( List<Coding>? coding,  String? text, @JsonKey(name: '_text')  Element? textElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _CodeableConcept() when $default != null:
+return $default(_that.coding,_that.text,_that.textElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( List<Coding>? coding,  String? text, @JsonKey(name: '_text')  Element? textElement)  $default,) {final _that = this;
+switch (_that) {
+case _CodeableConcept():
+return $default(_that.coding,_that.text,_that.textElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( List<Coding>? coding,  String? text, @JsonKey(name: '_text')  Element? textElement)?  $default,) {final _that = this;
+switch (_that) {
+case _CodeableConcept() when $default != null:
+return $default(_that.coding,_that.text,_that.textElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$CodeableConceptImplCopyWithImpl<$Res>
-    extends _$CodeableConceptCopyWithImpl<$Res, _$CodeableConceptImpl>
-    implements _$$CodeableConceptImplCopyWith<$Res> {
-  __$$CodeableConceptImplCopyWithImpl(
-      _$CodeableConceptImpl _value, $Res Function(_$CodeableConceptImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of CodeableConcept
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? coding = freezed,
-    Object? text = freezed,
-    Object? textElement = freezed,
-  }) {
-    return _then(_$CodeableConceptImpl(
-      coding: freezed == coding
-          ? _value._coding
-          : coding // ignore: cast_nullable_to_non_nullable
-              as List<Coding>?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as String?,
-      textElement: freezed == textElement
-          ? _value.textElement
-          : textElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$CodeableConceptImpl extends _CodeableConcept {
-  const _$CodeableConceptImpl(
-      {final List<Coding>? coding,
-      this.text,
-      @JsonKey(name: '_text') this.textElement})
-      : _coding = coding,
-        super._();
 
-  factory _$CodeableConceptImpl.fromJson(Map<String, dynamic> json) =>
-      _$$CodeableConceptImplFromJson(json);
+class _CodeableConcept extends CodeableConcept {
+  const _CodeableConcept({final  List<Coding>? coding, this.text, @JsonKey(name: '_text') this.textElement}): _coding = coding,super._();
+  factory _CodeableConcept.fromJson(Map<String, dynamic> json) => _$CodeableConceptFromJson(json);
 
-  final List<Coding>? _coding;
-  @override
-  List<Coding>? get coding {
-    final value = _coding;
-    if (value == null) return null;
-    if (_coding is EqualUnmodifiableListView) return _coding;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final String? text;
-  @override
-  @JsonKey(name: '_text')
-  final Element? textElement;
-
-  @override
-  String toString() {
-    return 'CodeableConcept(coding: $coding, text: $text, textElement: $textElement)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$CodeableConceptImpl &&
-            const DeepCollectionEquality().equals(other._coding, _coding) &&
-            (identical(other.text, text) || other.text == text) &&
-            (identical(other.textElement, textElement) ||
-                other.textElement == textElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(runtimeType,
-      const DeepCollectionEquality().hash(_coding), text, textElement);
-
-  /// Create a copy of CodeableConcept
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CodeableConceptImplCopyWith<_$CodeableConceptImpl> get copyWith =>
-      __$$CodeableConceptImplCopyWithImpl<_$CodeableConceptImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$CodeableConceptImplToJson(
-      this,
-    );
-  }
+ final  List<Coding>? _coding;
+@override List<Coding>? get coding {
+  final value = _coding;
+  if (value == null) return null;
+  if (_coding is EqualUnmodifiableListView) return _coding;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _CodeableConcept extends CodeableConcept {
-  const factory _CodeableConcept(
-          {final List<Coding>? coding,
-          final String? text,
-          @JsonKey(name: '_text') final Element? textElement}) =
-      _$CodeableConceptImpl;
-  const _CodeableConcept._() : super._();
+@override final  String? text;
+@override@JsonKey(name: '_text') final  Element? textElement;
 
-  factory _CodeableConcept.fromJson(Map<String, dynamic> json) =
-      _$CodeableConceptImpl.fromJson;
+/// Create a copy of CodeableConcept
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CodeableConceptCopyWith<_CodeableConcept> get copyWith => __$CodeableConceptCopyWithImpl<_CodeableConcept>(this, _$identity);
 
-  @override
-  List<Coding>? get coding;
-  @override
-  String? get text;
-  @override
-  @JsonKey(name: '_text')
-  Element? get textElement;
-
-  /// Create a copy of CodeableConcept
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$CodeableConceptImplCopyWith<_$CodeableConceptImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+Map<String, dynamic> toJson() {
+  return _$CodeableConceptToJson(this, );
 }
 
-Coding _$CodingFromJson(Map<String, dynamic> json) {
-  return _Coding.fromJson(json);
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CodeableConcept&&const DeepCollectionEquality().equals(other._coding, _coding)&&(identical(other.text, text) || other.text == text)&&(identical(other.textElement, textElement) || other.textElement == textElement));
 }
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_coding),text,textElement);
+
+@override
+String toString() {
+  return 'CodeableConcept(coding: $coding, text: $text, textElement: $textElement)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$CodeableConceptCopyWith<$Res> implements $CodeableConceptCopyWith<$Res> {
+  factory _$CodeableConceptCopyWith(_CodeableConcept value, $Res Function(_CodeableConcept) _then) = __$CodeableConceptCopyWithImpl;
+@override @useResult
+$Res call({
+ List<Coding>? coding, String? text,@JsonKey(name: '_text') Element? textElement
+});
+
+
+@override $ElementCopyWith<$Res>? get textElement;
+
+}
+/// @nodoc
+class __$CodeableConceptCopyWithImpl<$Res>
+    implements _$CodeableConceptCopyWith<$Res> {
+  __$CodeableConceptCopyWithImpl(this._self, this._then);
+
+  final _CodeableConcept _self;
+  final $Res Function(_CodeableConcept) _then;
+
+/// Create a copy of CodeableConcept
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? coding = freezed,Object? text = freezed,Object? textElement = freezed,}) {
+  return _then(_CodeableConcept(
+coding: freezed == coding ? _self._coding : coding // ignore: cast_nullable_to_non_nullable
+as List<Coding>?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as String?,textElement: freezed == textElement ? _self.textElement : textElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of CodeableConcept
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get textElement {
+    if (_self.textElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.textElement!, (value) {
+    return _then(_self.copyWith(textElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$Coding {
-  String? get system => throw _privateConstructorUsedError;
-  @JsonKey(name: '_system')
-  Element? get systemElement => throw _privateConstructorUsedError;
-  String? get version => throw _privateConstructorUsedError;
-  @JsonKey(name: '_version')
-  Element? get versionElement => throw _privateConstructorUsedError;
-  FhirCode? get code => throw _privateConstructorUsedError;
-  @JsonKey(name: '_code')
-  Element? get codeElement => throw _privateConstructorUsedError;
-  String? get display => throw _privateConstructorUsedError;
-  @JsonKey(name: '_display')
-  Element? get displayElement => throw _privateConstructorUsedError;
-  FhirBoolean? get userSelected => throw _privateConstructorUsedError;
-  @JsonKey(name: '_userSelected')
-  Element? get userSelectedElement => throw _privateConstructorUsedError;
+
+ String? get system;@JsonKey(name: '_system') Element? get systemElement; String? get version;@JsonKey(name: '_version') Element? get versionElement; FhirCode? get code;@JsonKey(name: '_code') Element? get codeElement; String? get display;@JsonKey(name: '_display') Element? get displayElement; FhirBoolean? get userSelected;@JsonKey(name: '_userSelected') Element? get userSelectedElement;
+/// Create a copy of Coding
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CodingCopyWith<Coding> get copyWith => _$CodingCopyWithImpl<Coding>(this as Coding, _$identity);
 
   /// Serializes this Coding to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Coding
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $CodingCopyWith<Coding> get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Coding&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.version, version) || other.version == version)&&(identical(other.versionElement, versionElement) || other.versionElement == versionElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement)&&(identical(other.display, display) || other.display == display)&&(identical(other.displayElement, displayElement) || other.displayElement == displayElement)&&(identical(other.userSelected, userSelected) || other.userSelected == userSelected)&&(identical(other.userSelectedElement, userSelectedElement) || other.userSelectedElement == userSelectedElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,system,systemElement,version,versionElement,code,codeElement,display,displayElement,userSelected,userSelectedElement);
+
+@override
+String toString() {
+  return 'Coding(system: $system, systemElement: $systemElement, version: $version, versionElement: $versionElement, code: $code, codeElement: $codeElement, display: $display, displayElement: $displayElement, userSelected: $userSelected, userSelectedElement: $userSelectedElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $CodingCopyWith<$Res> {
-  factory $CodingCopyWith(Coding value, $Res Function(Coding) then) =
-      _$CodingCopyWithImpl<$Res, Coding>;
-  @useResult
-  $Res call(
-      {String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      String? version,
-      @JsonKey(name: '_version') Element? versionElement,
-      FhirCode? code,
-      @JsonKey(name: '_code') Element? codeElement,
-      String? display,
-      @JsonKey(name: '_display') Element? displayElement,
-      FhirBoolean? userSelected,
-      @JsonKey(name: '_userSelected') Element? userSelectedElement});
+abstract mixin class $CodingCopyWith<$Res>  {
+  factory $CodingCopyWith(Coding value, $Res Function(Coding) _then) = _$CodingCopyWithImpl;
+@useResult
+$Res call({
+ String? system,@JsonKey(name: '_system') Element? systemElement, String? version,@JsonKey(name: '_version') Element? versionElement, FhirCode? code,@JsonKey(name: '_code') Element? codeElement, String? display,@JsonKey(name: '_display') Element? displayElement, FhirBoolean? userSelected,@JsonKey(name: '_userSelected') Element? userSelectedElement
+});
 
-  $ElementCopyWith<$Res>? get systemElement;
-  $ElementCopyWith<$Res>? get versionElement;
-  $ElementCopyWith<$Res>? get codeElement;
-  $ElementCopyWith<$Res>? get displayElement;
-  $ElementCopyWith<$Res>? get userSelectedElement;
+
+$ElementCopyWith<$Res>? get systemElement;$ElementCopyWith<$Res>? get versionElement;$ElementCopyWith<$Res>? get codeElement;$ElementCopyWith<$Res>? get displayElement;$ElementCopyWith<$Res>? get userSelectedElement;
+
 }
-
 /// @nodoc
-class _$CodingCopyWithImpl<$Res, $Val extends Coding>
+class _$CodingCopyWithImpl<$Res>
     implements $CodingCopyWith<$Res> {
-  _$CodingCopyWithImpl(this._value, this._then);
+  _$CodingCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Coding _self;
+  final $Res Function(Coding) _then;
 
-  /// Create a copy of Coding
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? version = freezed,
-    Object? versionElement = freezed,
-    Object? code = freezed,
-    Object? codeElement = freezed,
-    Object? display = freezed,
-    Object? displayElement = freezed,
-    Object? userSelected = freezed,
-    Object? userSelectedElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      version: freezed == version
-          ? _value.version
-          : version // ignore: cast_nullable_to_non_nullable
-              as String?,
-      versionElement: freezed == versionElement
-          ? _value.versionElement
-          : versionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      display: freezed == display
-          ? _value.display
-          : display // ignore: cast_nullable_to_non_nullable
-              as String?,
-      displayElement: freezed == displayElement
-          ? _value.displayElement
-          : displayElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      userSelected: freezed == userSelected
-          ? _value.userSelected
-          : userSelected // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      userSelectedElement: freezed == userSelectedElement
-          ? _value.userSelectedElement
-          : userSelectedElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of Coding
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? system = freezed,Object? systemElement = freezed,Object? version = freezed,Object? versionElement = freezed,Object? code = freezed,Object? codeElement = freezed,Object? display = freezed,Object? displayElement = freezed,Object? userSelected = freezed,Object? userSelectedElement = freezed,}) {
+  return _then(_self.copyWith(
+system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,version: freezed == version ? _self.version : version // ignore: cast_nullable_to_non_nullable
+as String?,versionElement: freezed == versionElement ? _self.versionElement : versionElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as FhirCode?,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,display: freezed == display ? _self.display : display // ignore: cast_nullable_to_non_nullable
+as String?,displayElement: freezed == displayElement ? _self.displayElement : displayElement // ignore: cast_nullable_to_non_nullable
+as Element?,userSelected: freezed == userSelected ? _self.userSelected : userSelected // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,userSelectedElement: freezed == userSelectedElement ? _self.userSelectedElement : userSelectedElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of Coding
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
   }
 
-  /// Create a copy of Coding
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get systemElement {
-    if (_value.systemElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.systemElement!, (value) {
-      return _then(_value.copyWith(systemElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of Coding
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get versionElement {
+    if (_self.versionElement == null) {
+    return null;
   }
 
-  /// Create a copy of Coding
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get versionElement {
-    if (_value.versionElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.versionElement!, (value) {
-      return _then(_value.copyWith(versionElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.versionElement!, (value) {
+    return _then(_self.copyWith(versionElement: value));
+  });
+}/// Create a copy of Coding
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
   }
 
-  /// Create a copy of Coding
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get codeElement {
-    if (_value.codeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.codeElement!, (value) {
-      return _then(_value.copyWith(codeElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}/// Create a copy of Coding
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get displayElement {
+    if (_self.displayElement == null) {
+    return null;
   }
 
-  /// Create a copy of Coding
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get displayElement {
-    if (_value.displayElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.displayElement!, (value) {
-      return _then(_value.copyWith(displayElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.displayElement!, (value) {
+    return _then(_self.copyWith(displayElement: value));
+  });
+}/// Create a copy of Coding
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get userSelectedElement {
+    if (_self.userSelectedElement == null) {
+    return null;
   }
 
-  /// Create a copy of Coding
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get userSelectedElement {
-    if (_value.userSelectedElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.userSelectedElement!, (value) {
-      return _then(_value.copyWith(userSelectedElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.userSelectedElement!, (value) {
+    return _then(_self.copyWith(userSelectedElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$CodingImplCopyWith<$Res> implements $CodingCopyWith<$Res> {
-  factory _$$CodingImplCopyWith(
-          _$CodingImpl value, $Res Function(_$CodingImpl) then) =
-      __$$CodingImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      String? version,
-      @JsonKey(name: '_version') Element? versionElement,
-      FhirCode? code,
-      @JsonKey(name: '_code') Element? codeElement,
-      String? display,
-      @JsonKey(name: '_display') Element? displayElement,
-      FhirBoolean? userSelected,
-      @JsonKey(name: '_userSelected') Element? userSelectedElement});
 
-  @override
-  $ElementCopyWith<$Res>? get systemElement;
-  @override
-  $ElementCopyWith<$Res>? get versionElement;
-  @override
-  $ElementCopyWith<$Res>? get codeElement;
-  @override
-  $ElementCopyWith<$Res>? get displayElement;
-  @override
-  $ElementCopyWith<$Res>? get userSelectedElement;
+/// Adds pattern-matching-related methods to [Coding].
+extension CodingPatterns on Coding {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Coding value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Coding() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Coding value)  $default,){
+final _that = this;
+switch (_that) {
+case _Coding():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Coding value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Coding() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String? system, @JsonKey(name: '_system')  Element? systemElement,  String? version, @JsonKey(name: '_version')  Element? versionElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement,  String? display, @JsonKey(name: '_display')  Element? displayElement,  FhirBoolean? userSelected, @JsonKey(name: '_userSelected')  Element? userSelectedElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Coding() when $default != null:
+return $default(_that.system,_that.systemElement,_that.version,_that.versionElement,_that.code,_that.codeElement,_that.display,_that.displayElement,_that.userSelected,_that.userSelectedElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String? system, @JsonKey(name: '_system')  Element? systemElement,  String? version, @JsonKey(name: '_version')  Element? versionElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement,  String? display, @JsonKey(name: '_display')  Element? displayElement,  FhirBoolean? userSelected, @JsonKey(name: '_userSelected')  Element? userSelectedElement)  $default,) {final _that = this;
+switch (_that) {
+case _Coding():
+return $default(_that.system,_that.systemElement,_that.version,_that.versionElement,_that.code,_that.codeElement,_that.display,_that.displayElement,_that.userSelected,_that.userSelectedElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String? system, @JsonKey(name: '_system')  Element? systemElement,  String? version, @JsonKey(name: '_version')  Element? versionElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement,  String? display, @JsonKey(name: '_display')  Element? displayElement,  FhirBoolean? userSelected, @JsonKey(name: '_userSelected')  Element? userSelectedElement)?  $default,) {final _that = this;
+switch (_that) {
+case _Coding() when $default != null:
+return $default(_that.system,_that.systemElement,_that.version,_that.versionElement,_that.code,_that.codeElement,_that.display,_that.displayElement,_that.userSelected,_that.userSelectedElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$CodingImplCopyWithImpl<$Res>
-    extends _$CodingCopyWithImpl<$Res, _$CodingImpl>
-    implements _$$CodingImplCopyWith<$Res> {
-  __$$CodingImplCopyWithImpl(
-      _$CodingImpl _value, $Res Function(_$CodingImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Coding
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? version = freezed,
-    Object? versionElement = freezed,
-    Object? code = freezed,
-    Object? codeElement = freezed,
-    Object? display = freezed,
-    Object? displayElement = freezed,
-    Object? userSelected = freezed,
-    Object? userSelectedElement = freezed,
-  }) {
-    return _then(_$CodingImpl(
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      version: freezed == version
-          ? _value.version
-          : version // ignore: cast_nullable_to_non_nullable
-              as String?,
-      versionElement: freezed == versionElement
-          ? _value.versionElement
-          : versionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      display: freezed == display
-          ? _value.display
-          : display // ignore: cast_nullable_to_non_nullable
-              as String?,
-      displayElement: freezed == displayElement
-          ? _value.displayElement
-          : displayElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      userSelected: freezed == userSelected
-          ? _value.userSelected
-          : userSelected // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      userSelectedElement: freezed == userSelectedElement
-          ? _value.userSelectedElement
-          : userSelectedElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$CodingImpl extends _Coding {
-  const _$CodingImpl(
-      {this.system,
-      @JsonKey(name: '_system') this.systemElement,
-      this.version,
-      @JsonKey(name: '_version') this.versionElement,
-      this.code,
-      @JsonKey(name: '_code') this.codeElement,
-      this.display,
-      @JsonKey(name: '_display') this.displayElement,
-      this.userSelected,
-      @JsonKey(name: '_userSelected') this.userSelectedElement})
-      : super._();
 
-  factory _$CodingImpl.fromJson(Map<String, dynamic> json) =>
-      _$$CodingImplFromJson(json);
+class _Coding extends Coding {
+  const _Coding({this.system, @JsonKey(name: '_system') this.systemElement, this.version, @JsonKey(name: '_version') this.versionElement, this.code, @JsonKey(name: '_code') this.codeElement, this.display, @JsonKey(name: '_display') this.displayElement, this.userSelected, @JsonKey(name: '_userSelected') this.userSelectedElement}): super._();
+  factory _Coding.fromJson(Map<String, dynamic> json) => _$CodingFromJson(json);
 
-  @override
-  final String? system;
-  @override
-  @JsonKey(name: '_system')
-  final Element? systemElement;
-  @override
-  final String? version;
-  @override
-  @JsonKey(name: '_version')
-  final Element? versionElement;
-  @override
-  final FhirCode? code;
-  @override
-  @JsonKey(name: '_code')
-  final Element? codeElement;
-  @override
-  final String? display;
-  @override
-  @JsonKey(name: '_display')
-  final Element? displayElement;
-  @override
-  final FhirBoolean? userSelected;
-  @override
-  @JsonKey(name: '_userSelected')
-  final Element? userSelectedElement;
+@override final  String? system;
+@override@JsonKey(name: '_system') final  Element? systemElement;
+@override final  String? version;
+@override@JsonKey(name: '_version') final  Element? versionElement;
+@override final  FhirCode? code;
+@override@JsonKey(name: '_code') final  Element? codeElement;
+@override final  String? display;
+@override@JsonKey(name: '_display') final  Element? displayElement;
+@override final  FhirBoolean? userSelected;
+@override@JsonKey(name: '_userSelected') final  Element? userSelectedElement;
 
-  @override
-  String toString() {
-    return 'Coding(system: $system, systemElement: $systemElement, version: $version, versionElement: $versionElement, code: $code, codeElement: $codeElement, display: $display, displayElement: $displayElement, userSelected: $userSelected, userSelectedElement: $userSelectedElement)';
-  }
+/// Create a copy of Coding
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CodingCopyWith<_Coding> get copyWith => __$CodingCopyWithImpl<_Coding>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$CodingImpl &&
-            (identical(other.system, system) || other.system == system) &&
-            (identical(other.systemElement, systemElement) ||
-                other.systemElement == systemElement) &&
-            (identical(other.version, version) || other.version == version) &&
-            (identical(other.versionElement, versionElement) ||
-                other.versionElement == versionElement) &&
-            (identical(other.code, code) || other.code == code) &&
-            (identical(other.codeElement, codeElement) ||
-                other.codeElement == codeElement) &&
-            (identical(other.display, display) || other.display == display) &&
-            (identical(other.displayElement, displayElement) ||
-                other.displayElement == displayElement) &&
-            (identical(other.userSelected, userSelected) ||
-                other.userSelected == userSelected) &&
-            (identical(other.userSelectedElement, userSelectedElement) ||
-                other.userSelectedElement == userSelectedElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      system,
-      systemElement,
-      version,
-      versionElement,
-      code,
-      codeElement,
-      display,
-      displayElement,
-      userSelected,
-      userSelectedElement);
-
-  /// Create a copy of Coding
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CodingImplCopyWith<_$CodingImpl> get copyWith =>
-      __$$CodingImplCopyWithImpl<_$CodingImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$CodingImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$CodingToJson(this, );
 }
 
-abstract class _Coding extends Coding {
-  const factory _Coding(
-          {final String? system,
-          @JsonKey(name: '_system') final Element? systemElement,
-          final String? version,
-          @JsonKey(name: '_version') final Element? versionElement,
-          final FhirCode? code,
-          @JsonKey(name: '_code') final Element? codeElement,
-          final String? display,
-          @JsonKey(name: '_display') final Element? displayElement,
-          final FhirBoolean? userSelected,
-          @JsonKey(name: '_userSelected') final Element? userSelectedElement}) =
-      _$CodingImpl;
-  const _Coding._() : super._();
-
-  factory _Coding.fromJson(Map<String, dynamic> json) = _$CodingImpl.fromJson;
-
-  @override
-  String? get system;
-  @override
-  @JsonKey(name: '_system')
-  Element? get systemElement;
-  @override
-  String? get version;
-  @override
-  @JsonKey(name: '_version')
-  Element? get versionElement;
-  @override
-  FhirCode? get code;
-  @override
-  @JsonKey(name: '_code')
-  Element? get codeElement;
-  @override
-  String? get display;
-  @override
-  @JsonKey(name: '_display')
-  Element? get displayElement;
-  @override
-  FhirBoolean? get userSelected;
-  @override
-  @JsonKey(name: '_userSelected')
-  Element? get userSelectedElement;
-
-  /// Create a copy of Coding
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$CodingImplCopyWith<_$CodingImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Coding&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.version, version) || other.version == version)&&(identical(other.versionElement, versionElement) || other.versionElement == versionElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement)&&(identical(other.display, display) || other.display == display)&&(identical(other.displayElement, displayElement) || other.displayElement == displayElement)&&(identical(other.userSelected, userSelected) || other.userSelected == userSelected)&&(identical(other.userSelectedElement, userSelectedElement) || other.userSelectedElement == userSelectedElement));
 }
 
-Quantity _$QuantityFromJson(Map<String, dynamic> json) {
-  return _Quantity.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,system,systemElement,version,versionElement,code,codeElement,display,displayElement,userSelected,userSelectedElement);
+
+@override
+String toString() {
+  return 'Coding(system: $system, systemElement: $systemElement, version: $version, versionElement: $versionElement, code: $code, codeElement: $codeElement, display: $display, displayElement: $displayElement, userSelected: $userSelected, userSelectedElement: $userSelectedElement)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$CodingCopyWith<$Res> implements $CodingCopyWith<$Res> {
+  factory _$CodingCopyWith(_Coding value, $Res Function(_Coding) _then) = __$CodingCopyWithImpl;
+@override @useResult
+$Res call({
+ String? system,@JsonKey(name: '_system') Element? systemElement, String? version,@JsonKey(name: '_version') Element? versionElement, FhirCode? code,@JsonKey(name: '_code') Element? codeElement, String? display,@JsonKey(name: '_display') Element? displayElement, FhirBoolean? userSelected,@JsonKey(name: '_userSelected') Element? userSelectedElement
+});
+
+
+@override $ElementCopyWith<$Res>? get systemElement;@override $ElementCopyWith<$Res>? get versionElement;@override $ElementCopyWith<$Res>? get codeElement;@override $ElementCopyWith<$Res>? get displayElement;@override $ElementCopyWith<$Res>? get userSelectedElement;
+
+}
+/// @nodoc
+class __$CodingCopyWithImpl<$Res>
+    implements _$CodingCopyWith<$Res> {
+  __$CodingCopyWithImpl(this._self, this._then);
+
+  final _Coding _self;
+  final $Res Function(_Coding) _then;
+
+/// Create a copy of Coding
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? system = freezed,Object? systemElement = freezed,Object? version = freezed,Object? versionElement = freezed,Object? code = freezed,Object? codeElement = freezed,Object? display = freezed,Object? displayElement = freezed,Object? userSelected = freezed,Object? userSelectedElement = freezed,}) {
+  return _then(_Coding(
+system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,version: freezed == version ? _self.version : version // ignore: cast_nullable_to_non_nullable
+as String?,versionElement: freezed == versionElement ? _self.versionElement : versionElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as FhirCode?,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,display: freezed == display ? _self.display : display // ignore: cast_nullable_to_non_nullable
+as String?,displayElement: freezed == displayElement ? _self.displayElement : displayElement // ignore: cast_nullable_to_non_nullable
+as Element?,userSelected: freezed == userSelected ? _self.userSelected : userSelected // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,userSelectedElement: freezed == userSelectedElement ? _self.userSelectedElement : userSelectedElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of Coding
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of Coding
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get versionElement {
+    if (_self.versionElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.versionElement!, (value) {
+    return _then(_self.copyWith(versionElement: value));
+  });
+}/// Create a copy of Coding
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}/// Create a copy of Coding
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get displayElement {
+    if (_self.displayElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.displayElement!, (value) {
+    return _then(_self.copyWith(displayElement: value));
+  });
+}/// Create a copy of Coding
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get userSelectedElement {
+    if (_self.userSelectedElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.userSelectedElement!, (value) {
+    return _then(_self.copyWith(userSelectedElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$Quantity {
-  FhirDecimal? get value => throw _privateConstructorUsedError;
-  @JsonKey(name: '_value')
-  Element? get valueElement => throw _privateConstructorUsedError;
-  QuantityComparator? get comparator => throw _privateConstructorUsedError;
-  @JsonKey(name: '_comparator')
-  Element? get comparatorElement => throw _privateConstructorUsedError;
-  String? get unit => throw _privateConstructorUsedError;
-  @JsonKey(name: '_unit')
-  Element? get unitElement => throw _privateConstructorUsedError;
-  String? get system => throw _privateConstructorUsedError;
-  @JsonKey(name: '_system')
-  Element? get systemElement => throw _privateConstructorUsedError;
-  FhirCode? get code => throw _privateConstructorUsedError;
-  @JsonKey(name: '_code')
-  Element? get codeElement => throw _privateConstructorUsedError;
+
+ FhirDecimal? get value;@JsonKey(name: '_value') Element? get valueElement; QuantityComparator? get comparator;@JsonKey(name: '_comparator') Element? get comparatorElement; String? get unit;@JsonKey(name: '_unit') Element? get unitElement; String? get system;@JsonKey(name: '_system') Element? get systemElement; FhirCode? get code;@JsonKey(name: '_code') Element? get codeElement;
+/// Create a copy of Quantity
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$QuantityCopyWith<Quantity> get copyWith => _$QuantityCopyWithImpl<Quantity>(this as Quantity, _$identity);
 
   /// Serializes this Quantity to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Quantity
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $QuantityCopyWith<Quantity> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Quantity&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.comparator, comparator) || other.comparator == comparator)&&(identical(other.comparatorElement, comparatorElement) || other.comparatorElement == comparatorElement)&&(identical(other.unit, unit) || other.unit == unit)&&(identical(other.unitElement, unitElement) || other.unitElement == unitElement)&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,value,valueElement,comparator,comparatorElement,unit,unitElement,system,systemElement,code,codeElement);
+
+@override
+String toString() {
+  return 'Quantity(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $QuantityCopyWith<$Res> {
-  factory $QuantityCopyWith(Quantity value, $Res Function(Quantity) then) =
-      _$QuantityCopyWithImpl<$Res, Quantity>;
-  @useResult
-  $Res call(
-      {FhirDecimal? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') Element? comparatorElement,
-      String? unit,
-      @JsonKey(name: '_unit') Element? unitElement,
-      String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      FhirCode? code,
-      @JsonKey(name: '_code') Element? codeElement});
+abstract mixin class $QuantityCopyWith<$Res>  {
+  factory $QuantityCopyWith(Quantity value, $Res Function(Quantity) _then) = _$QuantityCopyWithImpl;
+@useResult
+$Res call({
+ FhirDecimal? value,@JsonKey(name: '_value') Element? valueElement, QuantityComparator? comparator,@JsonKey(name: '_comparator') Element? comparatorElement, String? unit,@JsonKey(name: '_unit') Element? unitElement, String? system,@JsonKey(name: '_system') Element? systemElement, FhirCode? code,@JsonKey(name: '_code') Element? codeElement
+});
 
-  $ElementCopyWith<$Res>? get valueElement;
-  $ElementCopyWith<$Res>? get comparatorElement;
-  $ElementCopyWith<$Res>? get unitElement;
-  $ElementCopyWith<$Res>? get systemElement;
-  $ElementCopyWith<$Res>? get codeElement;
+
+$ElementCopyWith<$Res>? get valueElement;$ElementCopyWith<$Res>? get comparatorElement;$ElementCopyWith<$Res>? get unitElement;$ElementCopyWith<$Res>? get systemElement;$ElementCopyWith<$Res>? get codeElement;
+
 }
-
 /// @nodoc
-class _$QuantityCopyWithImpl<$Res, $Val extends Quantity>
+class _$QuantityCopyWithImpl<$Res>
     implements $QuantityCopyWith<$Res> {
-  _$QuantityCopyWithImpl(this._value, this._then);
+  _$QuantityCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Quantity _self;
+  final $Res Function(Quantity) _then;
 
-  /// Create a copy of Quantity
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? comparator = freezed,
-    Object? comparatorElement = freezed,
-    Object? unit = freezed,
-    Object? unitElement = freezed,
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? code = freezed,
-    Object? codeElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      comparator: freezed == comparator
-          ? _value.comparator
-          : comparator // ignore: cast_nullable_to_non_nullable
-              as QuantityComparator?,
-      comparatorElement: freezed == comparatorElement
-          ? _value.comparatorElement
-          : comparatorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      unit: freezed == unit
-          ? _value.unit
-          : unit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      unitElement: freezed == unitElement
-          ? _value.unitElement
-          : unitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of Quantity
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? value = freezed,Object? valueElement = freezed,Object? comparator = freezed,Object? comparatorElement = freezed,Object? unit = freezed,Object? unitElement = freezed,Object? system = freezed,Object? systemElement = freezed,Object? code = freezed,Object? codeElement = freezed,}) {
+  return _then(_self.copyWith(
+value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,comparator: freezed == comparator ? _self.comparator : comparator // ignore: cast_nullable_to_non_nullable
+as QuantityComparator?,comparatorElement: freezed == comparatorElement ? _self.comparatorElement : comparatorElement // ignore: cast_nullable_to_non_nullable
+as Element?,unit: freezed == unit ? _self.unit : unit // ignore: cast_nullable_to_non_nullable
+as String?,unitElement: freezed == unitElement ? _self.unitElement : unitElement // ignore: cast_nullable_to_non_nullable
+as Element?,system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as FhirCode?,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of Quantity
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
   }
 
-  /// Create a copy of Quantity
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get valueElement {
-    if (_value.valueElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.valueElement!, (value) {
-      return _then(_value.copyWith(valueElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of Quantity
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get comparatorElement {
+    if (_self.comparatorElement == null) {
+    return null;
   }
 
-  /// Create a copy of Quantity
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get comparatorElement {
-    if (_value.comparatorElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.comparatorElement!, (value) {
-      return _then(_value.copyWith(comparatorElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.comparatorElement!, (value) {
+    return _then(_self.copyWith(comparatorElement: value));
+  });
+}/// Create a copy of Quantity
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get unitElement {
+    if (_self.unitElement == null) {
+    return null;
   }
 
-  /// Create a copy of Quantity
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get unitElement {
-    if (_value.unitElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.unitElement!, (value) {
-      return _then(_value.copyWith(unitElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.unitElement!, (value) {
+    return _then(_self.copyWith(unitElement: value));
+  });
+}/// Create a copy of Quantity
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
   }
 
-  /// Create a copy of Quantity
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get systemElement {
-    if (_value.systemElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.systemElement!, (value) {
-      return _then(_value.copyWith(systemElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of Quantity
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
   }
 
-  /// Create a copy of Quantity
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get codeElement {
-    if (_value.codeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.codeElement!, (value) {
-      return _then(_value.copyWith(codeElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$QuantityImplCopyWith<$Res>
-    implements $QuantityCopyWith<$Res> {
-  factory _$$QuantityImplCopyWith(
-          _$QuantityImpl value, $Res Function(_$QuantityImpl) then) =
-      __$$QuantityImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {FhirDecimal? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') Element? comparatorElement,
-      String? unit,
-      @JsonKey(name: '_unit') Element? unitElement,
-      String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      FhirCode? code,
-      @JsonKey(name: '_code') Element? codeElement});
 
-  @override
-  $ElementCopyWith<$Res>? get valueElement;
-  @override
-  $ElementCopyWith<$Res>? get comparatorElement;
-  @override
-  $ElementCopyWith<$Res>? get unitElement;
-  @override
-  $ElementCopyWith<$Res>? get systemElement;
-  @override
-  $ElementCopyWith<$Res>? get codeElement;
+/// Adds pattern-matching-related methods to [Quantity].
+extension QuantityPatterns on Quantity {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Quantity value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Quantity() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Quantity value)  $default,){
+final _that = this;
+switch (_that) {
+case _Quantity():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Quantity value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Quantity() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Quantity() when $default != null:
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)  $default,) {final _that = this;
+switch (_that) {
+case _Quantity():
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)?  $default,) {final _that = this;
+switch (_that) {
+case _Quantity() when $default != null:
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$QuantityImplCopyWithImpl<$Res>
-    extends _$QuantityCopyWithImpl<$Res, _$QuantityImpl>
-    implements _$$QuantityImplCopyWith<$Res> {
-  __$$QuantityImplCopyWithImpl(
-      _$QuantityImpl _value, $Res Function(_$QuantityImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Quantity
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? comparator = freezed,
-    Object? comparatorElement = freezed,
-    Object? unit = freezed,
-    Object? unitElement = freezed,
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? code = freezed,
-    Object? codeElement = freezed,
-  }) {
-    return _then(_$QuantityImpl(
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      comparator: freezed == comparator
-          ? _value.comparator
-          : comparator // ignore: cast_nullable_to_non_nullable
-              as QuantityComparator?,
-      comparatorElement: freezed == comparatorElement
-          ? _value.comparatorElement
-          : comparatorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      unit: freezed == unit
-          ? _value.unit
-          : unit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      unitElement: freezed == unitElement
-          ? _value.unitElement
-          : unitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$QuantityImpl extends _Quantity {
-  const _$QuantityImpl(
-      {this.value,
-      @JsonKey(name: '_value') this.valueElement,
-      this.comparator,
-      @JsonKey(name: '_comparator') this.comparatorElement,
-      this.unit,
-      @JsonKey(name: '_unit') this.unitElement,
-      this.system,
-      @JsonKey(name: '_system') this.systemElement,
-      this.code,
-      @JsonKey(name: '_code') this.codeElement})
-      : super._();
 
-  factory _$QuantityImpl.fromJson(Map<String, dynamic> json) =>
-      _$$QuantityImplFromJson(json);
+class _Quantity extends Quantity {
+  const _Quantity({this.value, @JsonKey(name: '_value') this.valueElement, this.comparator, @JsonKey(name: '_comparator') this.comparatorElement, this.unit, @JsonKey(name: '_unit') this.unitElement, this.system, @JsonKey(name: '_system') this.systemElement, this.code, @JsonKey(name: '_code') this.codeElement}): super._();
+  factory _Quantity.fromJson(Map<String, dynamic> json) => _$QuantityFromJson(json);
 
-  @override
-  final FhirDecimal? value;
-  @override
-  @JsonKey(name: '_value')
-  final Element? valueElement;
-  @override
-  final QuantityComparator? comparator;
-  @override
-  @JsonKey(name: '_comparator')
-  final Element? comparatorElement;
-  @override
-  final String? unit;
-  @override
-  @JsonKey(name: '_unit')
-  final Element? unitElement;
-  @override
-  final String? system;
-  @override
-  @JsonKey(name: '_system')
-  final Element? systemElement;
-  @override
-  final FhirCode? code;
-  @override
-  @JsonKey(name: '_code')
-  final Element? codeElement;
+@override final  FhirDecimal? value;
+@override@JsonKey(name: '_value') final  Element? valueElement;
+@override final  QuantityComparator? comparator;
+@override@JsonKey(name: '_comparator') final  Element? comparatorElement;
+@override final  String? unit;
+@override@JsonKey(name: '_unit') final  Element? unitElement;
+@override final  String? system;
+@override@JsonKey(name: '_system') final  Element? systemElement;
+@override final  FhirCode? code;
+@override@JsonKey(name: '_code') final  Element? codeElement;
 
-  @override
-  String toString() {
-    return 'Quantity(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
-  }
+/// Create a copy of Quantity
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$QuantityCopyWith<_Quantity> get copyWith => __$QuantityCopyWithImpl<_Quantity>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$QuantityImpl &&
-            (identical(other.value, value) || other.value == value) &&
-            (identical(other.valueElement, valueElement) ||
-                other.valueElement == valueElement) &&
-            (identical(other.comparator, comparator) ||
-                other.comparator == comparator) &&
-            (identical(other.comparatorElement, comparatorElement) ||
-                other.comparatorElement == comparatorElement) &&
-            (identical(other.unit, unit) || other.unit == unit) &&
-            (identical(other.unitElement, unitElement) ||
-                other.unitElement == unitElement) &&
-            (identical(other.system, system) || other.system == system) &&
-            (identical(other.systemElement, systemElement) ||
-                other.systemElement == systemElement) &&
-            (identical(other.code, code) || other.code == code) &&
-            (identical(other.codeElement, codeElement) ||
-                other.codeElement == codeElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      value,
-      valueElement,
-      comparator,
-      comparatorElement,
-      unit,
-      unitElement,
-      system,
-      systemElement,
-      code,
-      codeElement);
-
-  /// Create a copy of Quantity
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$QuantityImplCopyWith<_$QuantityImpl> get copyWith =>
-      __$$QuantityImplCopyWithImpl<_$QuantityImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$QuantityImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$QuantityToJson(this, );
 }
 
-abstract class _Quantity extends Quantity {
-  const factory _Quantity(
-      {final FhirDecimal? value,
-      @JsonKey(name: '_value') final Element? valueElement,
-      final QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') final Element? comparatorElement,
-      final String? unit,
-      @JsonKey(name: '_unit') final Element? unitElement,
-      final String? system,
-      @JsonKey(name: '_system') final Element? systemElement,
-      final FhirCode? code,
-      @JsonKey(name: '_code') final Element? codeElement}) = _$QuantityImpl;
-  const _Quantity._() : super._();
-
-  factory _Quantity.fromJson(Map<String, dynamic> json) =
-      _$QuantityImpl.fromJson;
-
-  @override
-  FhirDecimal? get value;
-  @override
-  @JsonKey(name: '_value')
-  Element? get valueElement;
-  @override
-  QuantityComparator? get comparator;
-  @override
-  @JsonKey(name: '_comparator')
-  Element? get comparatorElement;
-  @override
-  String? get unit;
-  @override
-  @JsonKey(name: '_unit')
-  Element? get unitElement;
-  @override
-  String? get system;
-  @override
-  @JsonKey(name: '_system')
-  Element? get systemElement;
-  @override
-  FhirCode? get code;
-  @override
-  @JsonKey(name: '_code')
-  Element? get codeElement;
-
-  /// Create a copy of Quantity
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$QuantityImplCopyWith<_$QuantityImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Quantity&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.comparator, comparator) || other.comparator == comparator)&&(identical(other.comparatorElement, comparatorElement) || other.comparatorElement == comparatorElement)&&(identical(other.unit, unit) || other.unit == unit)&&(identical(other.unitElement, unitElement) || other.unitElement == unitElement)&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement));
 }
 
-FhirDuration _$FhirDurationFromJson(Map<String, dynamic> json) {
-  return _FhirDuration.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,value,valueElement,comparator,comparatorElement,unit,unitElement,system,systemElement,code,codeElement);
+
+@override
+String toString() {
+  return 'Quantity(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$QuantityCopyWith<$Res> implements $QuantityCopyWith<$Res> {
+  factory _$QuantityCopyWith(_Quantity value, $Res Function(_Quantity) _then) = __$QuantityCopyWithImpl;
+@override @useResult
+$Res call({
+ FhirDecimal? value,@JsonKey(name: '_value') Element? valueElement, QuantityComparator? comparator,@JsonKey(name: '_comparator') Element? comparatorElement, String? unit,@JsonKey(name: '_unit') Element? unitElement, String? system,@JsonKey(name: '_system') Element? systemElement, FhirCode? code,@JsonKey(name: '_code') Element? codeElement
+});
+
+
+@override $ElementCopyWith<$Res>? get valueElement;@override $ElementCopyWith<$Res>? get comparatorElement;@override $ElementCopyWith<$Res>? get unitElement;@override $ElementCopyWith<$Res>? get systemElement;@override $ElementCopyWith<$Res>? get codeElement;
+
+}
+/// @nodoc
+class __$QuantityCopyWithImpl<$Res>
+    implements _$QuantityCopyWith<$Res> {
+  __$QuantityCopyWithImpl(this._self, this._then);
+
+  final _Quantity _self;
+  final $Res Function(_Quantity) _then;
+
+/// Create a copy of Quantity
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? value = freezed,Object? valueElement = freezed,Object? comparator = freezed,Object? comparatorElement = freezed,Object? unit = freezed,Object? unitElement = freezed,Object? system = freezed,Object? systemElement = freezed,Object? code = freezed,Object? codeElement = freezed,}) {
+  return _then(_Quantity(
+value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,comparator: freezed == comparator ? _self.comparator : comparator // ignore: cast_nullable_to_non_nullable
+as QuantityComparator?,comparatorElement: freezed == comparatorElement ? _self.comparatorElement : comparatorElement // ignore: cast_nullable_to_non_nullable
+as Element?,unit: freezed == unit ? _self.unit : unit // ignore: cast_nullable_to_non_nullable
+as String?,unitElement: freezed == unitElement ? _self.unitElement : unitElement // ignore: cast_nullable_to_non_nullable
+as Element?,system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as FhirCode?,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of Quantity
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of Quantity
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get comparatorElement {
+    if (_self.comparatorElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.comparatorElement!, (value) {
+    return _then(_self.copyWith(comparatorElement: value));
+  });
+}/// Create a copy of Quantity
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get unitElement {
+    if (_self.unitElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.unitElement!, (value) {
+    return _then(_self.copyWith(unitElement: value));
+  });
+}/// Create a copy of Quantity
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of Quantity
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$FhirDuration {
-  FhirDecimal? get value => throw _privateConstructorUsedError;
-  @JsonKey(name: '_value')
-  Element? get valueElement => throw _privateConstructorUsedError;
-  QuantityComparator? get comparator => throw _privateConstructorUsedError;
-  @JsonKey(name: '_comparator')
-  Element? get comparatorElement => throw _privateConstructorUsedError;
-  String? get unit => throw _privateConstructorUsedError;
-  @JsonKey(name: '_unit')
-  Element? get unitElement => throw _privateConstructorUsedError;
-  String? get system => throw _privateConstructorUsedError;
-  @JsonKey(name: '_system')
-  Element? get systemElement => throw _privateConstructorUsedError;
-  FhirCode? get code => throw _privateConstructorUsedError;
-  @JsonKey(name: '_code')
-  Element? get codeElement => throw _privateConstructorUsedError;
+
+ FhirDecimal? get value;@JsonKey(name: '_value') Element? get valueElement; QuantityComparator? get comparator;@JsonKey(name: '_comparator') Element? get comparatorElement; String? get unit;@JsonKey(name: '_unit') Element? get unitElement; String? get system;@JsonKey(name: '_system') Element? get systemElement; FhirCode? get code;@JsonKey(name: '_code') Element? get codeElement;
+/// Create a copy of FhirDuration
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$FhirDurationCopyWith<FhirDuration> get copyWith => _$FhirDurationCopyWithImpl<FhirDuration>(this as FhirDuration, _$identity);
 
   /// Serializes this FhirDuration to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of FhirDuration
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $FhirDurationCopyWith<FhirDuration> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FhirDuration&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.comparator, comparator) || other.comparator == comparator)&&(identical(other.comparatorElement, comparatorElement) || other.comparatorElement == comparatorElement)&&(identical(other.unit, unit) || other.unit == unit)&&(identical(other.unitElement, unitElement) || other.unitElement == unitElement)&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,value,valueElement,comparator,comparatorElement,unit,unitElement,system,systemElement,code,codeElement);
+
+@override
+String toString() {
+  return 'FhirDuration(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $FhirDurationCopyWith<$Res> {
-  factory $FhirDurationCopyWith(
-          FhirDuration value, $Res Function(FhirDuration) then) =
-      _$FhirDurationCopyWithImpl<$Res, FhirDuration>;
-  @useResult
-  $Res call(
-      {FhirDecimal? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') Element? comparatorElement,
-      String? unit,
-      @JsonKey(name: '_unit') Element? unitElement,
-      String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      FhirCode? code,
-      @JsonKey(name: '_code') Element? codeElement});
+abstract mixin class $FhirDurationCopyWith<$Res>  {
+  factory $FhirDurationCopyWith(FhirDuration value, $Res Function(FhirDuration) _then) = _$FhirDurationCopyWithImpl;
+@useResult
+$Res call({
+ FhirDecimal? value,@JsonKey(name: '_value') Element? valueElement, QuantityComparator? comparator,@JsonKey(name: '_comparator') Element? comparatorElement, String? unit,@JsonKey(name: '_unit') Element? unitElement, String? system,@JsonKey(name: '_system') Element? systemElement, FhirCode? code,@JsonKey(name: '_code') Element? codeElement
+});
 
-  $ElementCopyWith<$Res>? get valueElement;
-  $ElementCopyWith<$Res>? get comparatorElement;
-  $ElementCopyWith<$Res>? get unitElement;
-  $ElementCopyWith<$Res>? get systemElement;
-  $ElementCopyWith<$Res>? get codeElement;
+
+$ElementCopyWith<$Res>? get valueElement;$ElementCopyWith<$Res>? get comparatorElement;$ElementCopyWith<$Res>? get unitElement;$ElementCopyWith<$Res>? get systemElement;$ElementCopyWith<$Res>? get codeElement;
+
 }
-
 /// @nodoc
-class _$FhirDurationCopyWithImpl<$Res, $Val extends FhirDuration>
+class _$FhirDurationCopyWithImpl<$Res>
     implements $FhirDurationCopyWith<$Res> {
-  _$FhirDurationCopyWithImpl(this._value, this._then);
+  _$FhirDurationCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final FhirDuration _self;
+  final $Res Function(FhirDuration) _then;
 
-  /// Create a copy of FhirDuration
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? comparator = freezed,
-    Object? comparatorElement = freezed,
-    Object? unit = freezed,
-    Object? unitElement = freezed,
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? code = freezed,
-    Object? codeElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      comparator: freezed == comparator
-          ? _value.comparator
-          : comparator // ignore: cast_nullable_to_non_nullable
-              as QuantityComparator?,
-      comparatorElement: freezed == comparatorElement
-          ? _value.comparatorElement
-          : comparatorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      unit: freezed == unit
-          ? _value.unit
-          : unit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      unitElement: freezed == unitElement
-          ? _value.unitElement
-          : unitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of FhirDuration
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? value = freezed,Object? valueElement = freezed,Object? comparator = freezed,Object? comparatorElement = freezed,Object? unit = freezed,Object? unitElement = freezed,Object? system = freezed,Object? systemElement = freezed,Object? code = freezed,Object? codeElement = freezed,}) {
+  return _then(_self.copyWith(
+value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,comparator: freezed == comparator ? _self.comparator : comparator // ignore: cast_nullable_to_non_nullable
+as QuantityComparator?,comparatorElement: freezed == comparatorElement ? _self.comparatorElement : comparatorElement // ignore: cast_nullable_to_non_nullable
+as Element?,unit: freezed == unit ? _self.unit : unit // ignore: cast_nullable_to_non_nullable
+as String?,unitElement: freezed == unitElement ? _self.unitElement : unitElement // ignore: cast_nullable_to_non_nullable
+as Element?,system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as FhirCode?,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of FhirDuration
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
   }
 
-  /// Create a copy of FhirDuration
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get valueElement {
-    if (_value.valueElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.valueElement!, (value) {
-      return _then(_value.copyWith(valueElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of FhirDuration
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get comparatorElement {
+    if (_self.comparatorElement == null) {
+    return null;
   }
 
-  /// Create a copy of FhirDuration
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get comparatorElement {
-    if (_value.comparatorElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.comparatorElement!, (value) {
-      return _then(_value.copyWith(comparatorElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.comparatorElement!, (value) {
+    return _then(_self.copyWith(comparatorElement: value));
+  });
+}/// Create a copy of FhirDuration
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get unitElement {
+    if (_self.unitElement == null) {
+    return null;
   }
 
-  /// Create a copy of FhirDuration
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get unitElement {
-    if (_value.unitElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.unitElement!, (value) {
-      return _then(_value.copyWith(unitElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.unitElement!, (value) {
+    return _then(_self.copyWith(unitElement: value));
+  });
+}/// Create a copy of FhirDuration
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
   }
 
-  /// Create a copy of FhirDuration
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get systemElement {
-    if (_value.systemElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.systemElement!, (value) {
-      return _then(_value.copyWith(systemElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of FhirDuration
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
   }
 
-  /// Create a copy of FhirDuration
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get codeElement {
-    if (_value.codeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.codeElement!, (value) {
-      return _then(_value.copyWith(codeElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$FhirDurationImplCopyWith<$Res>
-    implements $FhirDurationCopyWith<$Res> {
-  factory _$$FhirDurationImplCopyWith(
-          _$FhirDurationImpl value, $Res Function(_$FhirDurationImpl) then) =
-      __$$FhirDurationImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {FhirDecimal? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') Element? comparatorElement,
-      String? unit,
-      @JsonKey(name: '_unit') Element? unitElement,
-      String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      FhirCode? code,
-      @JsonKey(name: '_code') Element? codeElement});
 
-  @override
-  $ElementCopyWith<$Res>? get valueElement;
-  @override
-  $ElementCopyWith<$Res>? get comparatorElement;
-  @override
-  $ElementCopyWith<$Res>? get unitElement;
-  @override
-  $ElementCopyWith<$Res>? get systemElement;
-  @override
-  $ElementCopyWith<$Res>? get codeElement;
+/// Adds pattern-matching-related methods to [FhirDuration].
+extension FhirDurationPatterns on FhirDuration {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _FhirDuration value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _FhirDuration() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _FhirDuration value)  $default,){
+final _that = this;
+switch (_that) {
+case _FhirDuration():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _FhirDuration value)?  $default,){
+final _that = this;
+switch (_that) {
+case _FhirDuration() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _FhirDuration() when $default != null:
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)  $default,) {final _that = this;
+switch (_that) {
+case _FhirDuration():
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)?  $default,) {final _that = this;
+switch (_that) {
+case _FhirDuration() when $default != null:
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$FhirDurationImplCopyWithImpl<$Res>
-    extends _$FhirDurationCopyWithImpl<$Res, _$FhirDurationImpl>
-    implements _$$FhirDurationImplCopyWith<$Res> {
-  __$$FhirDurationImplCopyWithImpl(
-      _$FhirDurationImpl _value, $Res Function(_$FhirDurationImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of FhirDuration
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? comparator = freezed,
-    Object? comparatorElement = freezed,
-    Object? unit = freezed,
-    Object? unitElement = freezed,
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? code = freezed,
-    Object? codeElement = freezed,
-  }) {
-    return _then(_$FhirDurationImpl(
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      comparator: freezed == comparator
-          ? _value.comparator
-          : comparator // ignore: cast_nullable_to_non_nullable
-              as QuantityComparator?,
-      comparatorElement: freezed == comparatorElement
-          ? _value.comparatorElement
-          : comparatorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      unit: freezed == unit
-          ? _value.unit
-          : unit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      unitElement: freezed == unitElement
-          ? _value.unitElement
-          : unitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$FhirDurationImpl extends _FhirDuration {
-  const _$FhirDurationImpl(
-      {this.value,
-      @JsonKey(name: '_value') this.valueElement,
-      this.comparator,
-      @JsonKey(name: '_comparator') this.comparatorElement,
-      this.unit,
-      @JsonKey(name: '_unit') this.unitElement,
-      this.system,
-      @JsonKey(name: '_system') this.systemElement,
-      this.code,
-      @JsonKey(name: '_code') this.codeElement})
-      : super._();
 
-  factory _$FhirDurationImpl.fromJson(Map<String, dynamic> json) =>
-      _$$FhirDurationImplFromJson(json);
+class _FhirDuration extends FhirDuration {
+  const _FhirDuration({this.value, @JsonKey(name: '_value') this.valueElement, this.comparator, @JsonKey(name: '_comparator') this.comparatorElement, this.unit, @JsonKey(name: '_unit') this.unitElement, this.system, @JsonKey(name: '_system') this.systemElement, this.code, @JsonKey(name: '_code') this.codeElement}): super._();
+  factory _FhirDuration.fromJson(Map<String, dynamic> json) => _$FhirDurationFromJson(json);
 
-  @override
-  final FhirDecimal? value;
-  @override
-  @JsonKey(name: '_value')
-  final Element? valueElement;
-  @override
-  final QuantityComparator? comparator;
-  @override
-  @JsonKey(name: '_comparator')
-  final Element? comparatorElement;
-  @override
-  final String? unit;
-  @override
-  @JsonKey(name: '_unit')
-  final Element? unitElement;
-  @override
-  final String? system;
-  @override
-  @JsonKey(name: '_system')
-  final Element? systemElement;
-  @override
-  final FhirCode? code;
-  @override
-  @JsonKey(name: '_code')
-  final Element? codeElement;
+@override final  FhirDecimal? value;
+@override@JsonKey(name: '_value') final  Element? valueElement;
+@override final  QuantityComparator? comparator;
+@override@JsonKey(name: '_comparator') final  Element? comparatorElement;
+@override final  String? unit;
+@override@JsonKey(name: '_unit') final  Element? unitElement;
+@override final  String? system;
+@override@JsonKey(name: '_system') final  Element? systemElement;
+@override final  FhirCode? code;
+@override@JsonKey(name: '_code') final  Element? codeElement;
 
-  @override
-  String toString() {
-    return 'FhirDuration(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
-  }
+/// Create a copy of FhirDuration
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$FhirDurationCopyWith<_FhirDuration> get copyWith => __$FhirDurationCopyWithImpl<_FhirDuration>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$FhirDurationImpl &&
-            (identical(other.value, value) || other.value == value) &&
-            (identical(other.valueElement, valueElement) ||
-                other.valueElement == valueElement) &&
-            (identical(other.comparator, comparator) ||
-                other.comparator == comparator) &&
-            (identical(other.comparatorElement, comparatorElement) ||
-                other.comparatorElement == comparatorElement) &&
-            (identical(other.unit, unit) || other.unit == unit) &&
-            (identical(other.unitElement, unitElement) ||
-                other.unitElement == unitElement) &&
-            (identical(other.system, system) || other.system == system) &&
-            (identical(other.systemElement, systemElement) ||
-                other.systemElement == systemElement) &&
-            (identical(other.code, code) || other.code == code) &&
-            (identical(other.codeElement, codeElement) ||
-                other.codeElement == codeElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      value,
-      valueElement,
-      comparator,
-      comparatorElement,
-      unit,
-      unitElement,
-      system,
-      systemElement,
-      code,
-      codeElement);
-
-  /// Create a copy of FhirDuration
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$FhirDurationImplCopyWith<_$FhirDurationImpl> get copyWith =>
-      __$$FhirDurationImplCopyWithImpl<_$FhirDurationImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$FhirDurationImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$FhirDurationToJson(this, );
 }
 
-abstract class _FhirDuration extends FhirDuration {
-  const factory _FhirDuration(
-      {final FhirDecimal? value,
-      @JsonKey(name: '_value') final Element? valueElement,
-      final QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') final Element? comparatorElement,
-      final String? unit,
-      @JsonKey(name: '_unit') final Element? unitElement,
-      final String? system,
-      @JsonKey(name: '_system') final Element? systemElement,
-      final FhirCode? code,
-      @JsonKey(name: '_code') final Element? codeElement}) = _$FhirDurationImpl;
-  const _FhirDuration._() : super._();
-
-  factory _FhirDuration.fromJson(Map<String, dynamic> json) =
-      _$FhirDurationImpl.fromJson;
-
-  @override
-  FhirDecimal? get value;
-  @override
-  @JsonKey(name: '_value')
-  Element? get valueElement;
-  @override
-  QuantityComparator? get comparator;
-  @override
-  @JsonKey(name: '_comparator')
-  Element? get comparatorElement;
-  @override
-  String? get unit;
-  @override
-  @JsonKey(name: '_unit')
-  Element? get unitElement;
-  @override
-  String? get system;
-  @override
-  @JsonKey(name: '_system')
-  Element? get systemElement;
-  @override
-  FhirCode? get code;
-  @override
-  @JsonKey(name: '_code')
-  Element? get codeElement;
-
-  /// Create a copy of FhirDuration
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$FhirDurationImplCopyWith<_$FhirDurationImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FhirDuration&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.comparator, comparator) || other.comparator == comparator)&&(identical(other.comparatorElement, comparatorElement) || other.comparatorElement == comparatorElement)&&(identical(other.unit, unit) || other.unit == unit)&&(identical(other.unitElement, unitElement) || other.unitElement == unitElement)&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement));
 }
 
-Distance _$DistanceFromJson(Map<String, dynamic> json) {
-  return _Distance.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,value,valueElement,comparator,comparatorElement,unit,unitElement,system,systemElement,code,codeElement);
+
+@override
+String toString() {
+  return 'FhirDuration(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$FhirDurationCopyWith<$Res> implements $FhirDurationCopyWith<$Res> {
+  factory _$FhirDurationCopyWith(_FhirDuration value, $Res Function(_FhirDuration) _then) = __$FhirDurationCopyWithImpl;
+@override @useResult
+$Res call({
+ FhirDecimal? value,@JsonKey(name: '_value') Element? valueElement, QuantityComparator? comparator,@JsonKey(name: '_comparator') Element? comparatorElement, String? unit,@JsonKey(name: '_unit') Element? unitElement, String? system,@JsonKey(name: '_system') Element? systemElement, FhirCode? code,@JsonKey(name: '_code') Element? codeElement
+});
+
+
+@override $ElementCopyWith<$Res>? get valueElement;@override $ElementCopyWith<$Res>? get comparatorElement;@override $ElementCopyWith<$Res>? get unitElement;@override $ElementCopyWith<$Res>? get systemElement;@override $ElementCopyWith<$Res>? get codeElement;
+
+}
+/// @nodoc
+class __$FhirDurationCopyWithImpl<$Res>
+    implements _$FhirDurationCopyWith<$Res> {
+  __$FhirDurationCopyWithImpl(this._self, this._then);
+
+  final _FhirDuration _self;
+  final $Res Function(_FhirDuration) _then;
+
+/// Create a copy of FhirDuration
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? value = freezed,Object? valueElement = freezed,Object? comparator = freezed,Object? comparatorElement = freezed,Object? unit = freezed,Object? unitElement = freezed,Object? system = freezed,Object? systemElement = freezed,Object? code = freezed,Object? codeElement = freezed,}) {
+  return _then(_FhirDuration(
+value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,comparator: freezed == comparator ? _self.comparator : comparator // ignore: cast_nullable_to_non_nullable
+as QuantityComparator?,comparatorElement: freezed == comparatorElement ? _self.comparatorElement : comparatorElement // ignore: cast_nullable_to_non_nullable
+as Element?,unit: freezed == unit ? _self.unit : unit // ignore: cast_nullable_to_non_nullable
+as String?,unitElement: freezed == unitElement ? _self.unitElement : unitElement // ignore: cast_nullable_to_non_nullable
+as Element?,system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as FhirCode?,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of FhirDuration
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of FhirDuration
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get comparatorElement {
+    if (_self.comparatorElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.comparatorElement!, (value) {
+    return _then(_self.copyWith(comparatorElement: value));
+  });
+}/// Create a copy of FhirDuration
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get unitElement {
+    if (_self.unitElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.unitElement!, (value) {
+    return _then(_self.copyWith(unitElement: value));
+  });
+}/// Create a copy of FhirDuration
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of FhirDuration
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$Distance {
-  FhirDecimal? get value => throw _privateConstructorUsedError;
-  @JsonKey(name: '_value')
-  Element? get valueElement => throw _privateConstructorUsedError;
-  QuantityComparator? get comparator => throw _privateConstructorUsedError;
-  @JsonKey(name: '_comparator')
-  Element? get comparatorElement => throw _privateConstructorUsedError;
-  String? get unit => throw _privateConstructorUsedError;
-  @JsonKey(name: '_unit')
-  Element? get unitElement => throw _privateConstructorUsedError;
-  String? get system => throw _privateConstructorUsedError;
-  @JsonKey(name: '_system')
-  Element? get systemElement => throw _privateConstructorUsedError;
-  FhirCode? get code => throw _privateConstructorUsedError;
-  @JsonKey(name: '_code')
-  Element? get codeElement => throw _privateConstructorUsedError;
+
+ FhirDecimal? get value;@JsonKey(name: '_value') Element? get valueElement; QuantityComparator? get comparator;@JsonKey(name: '_comparator') Element? get comparatorElement; String? get unit;@JsonKey(name: '_unit') Element? get unitElement; String? get system;@JsonKey(name: '_system') Element? get systemElement; FhirCode? get code;@JsonKey(name: '_code') Element? get codeElement;
+/// Create a copy of Distance
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$DistanceCopyWith<Distance> get copyWith => _$DistanceCopyWithImpl<Distance>(this as Distance, _$identity);
 
   /// Serializes this Distance to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Distance
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $DistanceCopyWith<Distance> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Distance&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.comparator, comparator) || other.comparator == comparator)&&(identical(other.comparatorElement, comparatorElement) || other.comparatorElement == comparatorElement)&&(identical(other.unit, unit) || other.unit == unit)&&(identical(other.unitElement, unitElement) || other.unitElement == unitElement)&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,value,valueElement,comparator,comparatorElement,unit,unitElement,system,systemElement,code,codeElement);
+
+@override
+String toString() {
+  return 'Distance(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $DistanceCopyWith<$Res> {
-  factory $DistanceCopyWith(Distance value, $Res Function(Distance) then) =
-      _$DistanceCopyWithImpl<$Res, Distance>;
-  @useResult
-  $Res call(
-      {FhirDecimal? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') Element? comparatorElement,
-      String? unit,
-      @JsonKey(name: '_unit') Element? unitElement,
-      String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      FhirCode? code,
-      @JsonKey(name: '_code') Element? codeElement});
+abstract mixin class $DistanceCopyWith<$Res>  {
+  factory $DistanceCopyWith(Distance value, $Res Function(Distance) _then) = _$DistanceCopyWithImpl;
+@useResult
+$Res call({
+ FhirDecimal? value,@JsonKey(name: '_value') Element? valueElement, QuantityComparator? comparator,@JsonKey(name: '_comparator') Element? comparatorElement, String? unit,@JsonKey(name: '_unit') Element? unitElement, String? system,@JsonKey(name: '_system') Element? systemElement, FhirCode? code,@JsonKey(name: '_code') Element? codeElement
+});
 
-  $ElementCopyWith<$Res>? get valueElement;
-  $ElementCopyWith<$Res>? get comparatorElement;
-  $ElementCopyWith<$Res>? get unitElement;
-  $ElementCopyWith<$Res>? get systemElement;
-  $ElementCopyWith<$Res>? get codeElement;
+
+$ElementCopyWith<$Res>? get valueElement;$ElementCopyWith<$Res>? get comparatorElement;$ElementCopyWith<$Res>? get unitElement;$ElementCopyWith<$Res>? get systemElement;$ElementCopyWith<$Res>? get codeElement;
+
 }
-
 /// @nodoc
-class _$DistanceCopyWithImpl<$Res, $Val extends Distance>
+class _$DistanceCopyWithImpl<$Res>
     implements $DistanceCopyWith<$Res> {
-  _$DistanceCopyWithImpl(this._value, this._then);
+  _$DistanceCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Distance _self;
+  final $Res Function(Distance) _then;
 
-  /// Create a copy of Distance
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? comparator = freezed,
-    Object? comparatorElement = freezed,
-    Object? unit = freezed,
-    Object? unitElement = freezed,
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? code = freezed,
-    Object? codeElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      comparator: freezed == comparator
-          ? _value.comparator
-          : comparator // ignore: cast_nullable_to_non_nullable
-              as QuantityComparator?,
-      comparatorElement: freezed == comparatorElement
-          ? _value.comparatorElement
-          : comparatorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      unit: freezed == unit
-          ? _value.unit
-          : unit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      unitElement: freezed == unitElement
-          ? _value.unitElement
-          : unitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of Distance
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? value = freezed,Object? valueElement = freezed,Object? comparator = freezed,Object? comparatorElement = freezed,Object? unit = freezed,Object? unitElement = freezed,Object? system = freezed,Object? systemElement = freezed,Object? code = freezed,Object? codeElement = freezed,}) {
+  return _then(_self.copyWith(
+value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,comparator: freezed == comparator ? _self.comparator : comparator // ignore: cast_nullable_to_non_nullable
+as QuantityComparator?,comparatorElement: freezed == comparatorElement ? _self.comparatorElement : comparatorElement // ignore: cast_nullable_to_non_nullable
+as Element?,unit: freezed == unit ? _self.unit : unit // ignore: cast_nullable_to_non_nullable
+as String?,unitElement: freezed == unitElement ? _self.unitElement : unitElement // ignore: cast_nullable_to_non_nullable
+as Element?,system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as FhirCode?,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of Distance
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
   }
 
-  /// Create a copy of Distance
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get valueElement {
-    if (_value.valueElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.valueElement!, (value) {
-      return _then(_value.copyWith(valueElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of Distance
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get comparatorElement {
+    if (_self.comparatorElement == null) {
+    return null;
   }
 
-  /// Create a copy of Distance
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get comparatorElement {
-    if (_value.comparatorElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.comparatorElement!, (value) {
-      return _then(_value.copyWith(comparatorElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.comparatorElement!, (value) {
+    return _then(_self.copyWith(comparatorElement: value));
+  });
+}/// Create a copy of Distance
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get unitElement {
+    if (_self.unitElement == null) {
+    return null;
   }
 
-  /// Create a copy of Distance
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get unitElement {
-    if (_value.unitElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.unitElement!, (value) {
-      return _then(_value.copyWith(unitElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.unitElement!, (value) {
+    return _then(_self.copyWith(unitElement: value));
+  });
+}/// Create a copy of Distance
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
   }
 
-  /// Create a copy of Distance
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get systemElement {
-    if (_value.systemElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.systemElement!, (value) {
-      return _then(_value.copyWith(systemElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of Distance
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
   }
 
-  /// Create a copy of Distance
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get codeElement {
-    if (_value.codeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.codeElement!, (value) {
-      return _then(_value.copyWith(codeElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$DistanceImplCopyWith<$Res>
-    implements $DistanceCopyWith<$Res> {
-  factory _$$DistanceImplCopyWith(
-          _$DistanceImpl value, $Res Function(_$DistanceImpl) then) =
-      __$$DistanceImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {FhirDecimal? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') Element? comparatorElement,
-      String? unit,
-      @JsonKey(name: '_unit') Element? unitElement,
-      String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      FhirCode? code,
-      @JsonKey(name: '_code') Element? codeElement});
 
-  @override
-  $ElementCopyWith<$Res>? get valueElement;
-  @override
-  $ElementCopyWith<$Res>? get comparatorElement;
-  @override
-  $ElementCopyWith<$Res>? get unitElement;
-  @override
-  $ElementCopyWith<$Res>? get systemElement;
-  @override
-  $ElementCopyWith<$Res>? get codeElement;
+/// Adds pattern-matching-related methods to [Distance].
+extension DistancePatterns on Distance {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Distance value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Distance() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Distance value)  $default,){
+final _that = this;
+switch (_that) {
+case _Distance():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Distance value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Distance() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Distance() when $default != null:
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)  $default,) {final _that = this;
+switch (_that) {
+case _Distance():
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)?  $default,) {final _that = this;
+switch (_that) {
+case _Distance() when $default != null:
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$DistanceImplCopyWithImpl<$Res>
-    extends _$DistanceCopyWithImpl<$Res, _$DistanceImpl>
-    implements _$$DistanceImplCopyWith<$Res> {
-  __$$DistanceImplCopyWithImpl(
-      _$DistanceImpl _value, $Res Function(_$DistanceImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Distance
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? comparator = freezed,
-    Object? comparatorElement = freezed,
-    Object? unit = freezed,
-    Object? unitElement = freezed,
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? code = freezed,
-    Object? codeElement = freezed,
-  }) {
-    return _then(_$DistanceImpl(
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      comparator: freezed == comparator
-          ? _value.comparator
-          : comparator // ignore: cast_nullable_to_non_nullable
-              as QuantityComparator?,
-      comparatorElement: freezed == comparatorElement
-          ? _value.comparatorElement
-          : comparatorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      unit: freezed == unit
-          ? _value.unit
-          : unit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      unitElement: freezed == unitElement
-          ? _value.unitElement
-          : unitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$DistanceImpl extends _Distance {
-  const _$DistanceImpl(
-      {this.value,
-      @JsonKey(name: '_value') this.valueElement,
-      this.comparator,
-      @JsonKey(name: '_comparator') this.comparatorElement,
-      this.unit,
-      @JsonKey(name: '_unit') this.unitElement,
-      this.system,
-      @JsonKey(name: '_system') this.systemElement,
-      this.code,
-      @JsonKey(name: '_code') this.codeElement})
-      : super._();
 
-  factory _$DistanceImpl.fromJson(Map<String, dynamic> json) =>
-      _$$DistanceImplFromJson(json);
+class _Distance extends Distance {
+  const _Distance({this.value, @JsonKey(name: '_value') this.valueElement, this.comparator, @JsonKey(name: '_comparator') this.comparatorElement, this.unit, @JsonKey(name: '_unit') this.unitElement, this.system, @JsonKey(name: '_system') this.systemElement, this.code, @JsonKey(name: '_code') this.codeElement}): super._();
+  factory _Distance.fromJson(Map<String, dynamic> json) => _$DistanceFromJson(json);
 
-  @override
-  final FhirDecimal? value;
-  @override
-  @JsonKey(name: '_value')
-  final Element? valueElement;
-  @override
-  final QuantityComparator? comparator;
-  @override
-  @JsonKey(name: '_comparator')
-  final Element? comparatorElement;
-  @override
-  final String? unit;
-  @override
-  @JsonKey(name: '_unit')
-  final Element? unitElement;
-  @override
-  final String? system;
-  @override
-  @JsonKey(name: '_system')
-  final Element? systemElement;
-  @override
-  final FhirCode? code;
-  @override
-  @JsonKey(name: '_code')
-  final Element? codeElement;
+@override final  FhirDecimal? value;
+@override@JsonKey(name: '_value') final  Element? valueElement;
+@override final  QuantityComparator? comparator;
+@override@JsonKey(name: '_comparator') final  Element? comparatorElement;
+@override final  String? unit;
+@override@JsonKey(name: '_unit') final  Element? unitElement;
+@override final  String? system;
+@override@JsonKey(name: '_system') final  Element? systemElement;
+@override final  FhirCode? code;
+@override@JsonKey(name: '_code') final  Element? codeElement;
 
-  @override
-  String toString() {
-    return 'Distance(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
-  }
+/// Create a copy of Distance
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$DistanceCopyWith<_Distance> get copyWith => __$DistanceCopyWithImpl<_Distance>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$DistanceImpl &&
-            (identical(other.value, value) || other.value == value) &&
-            (identical(other.valueElement, valueElement) ||
-                other.valueElement == valueElement) &&
-            (identical(other.comparator, comparator) ||
-                other.comparator == comparator) &&
-            (identical(other.comparatorElement, comparatorElement) ||
-                other.comparatorElement == comparatorElement) &&
-            (identical(other.unit, unit) || other.unit == unit) &&
-            (identical(other.unitElement, unitElement) ||
-                other.unitElement == unitElement) &&
-            (identical(other.system, system) || other.system == system) &&
-            (identical(other.systemElement, systemElement) ||
-                other.systemElement == systemElement) &&
-            (identical(other.code, code) || other.code == code) &&
-            (identical(other.codeElement, codeElement) ||
-                other.codeElement == codeElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      value,
-      valueElement,
-      comparator,
-      comparatorElement,
-      unit,
-      unitElement,
-      system,
-      systemElement,
-      code,
-      codeElement);
-
-  /// Create a copy of Distance
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$DistanceImplCopyWith<_$DistanceImpl> get copyWith =>
-      __$$DistanceImplCopyWithImpl<_$DistanceImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$DistanceImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$DistanceToJson(this, );
 }
 
-abstract class _Distance extends Distance {
-  const factory _Distance(
-      {final FhirDecimal? value,
-      @JsonKey(name: '_value') final Element? valueElement,
-      final QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') final Element? comparatorElement,
-      final String? unit,
-      @JsonKey(name: '_unit') final Element? unitElement,
-      final String? system,
-      @JsonKey(name: '_system') final Element? systemElement,
-      final FhirCode? code,
-      @JsonKey(name: '_code') final Element? codeElement}) = _$DistanceImpl;
-  const _Distance._() : super._();
-
-  factory _Distance.fromJson(Map<String, dynamic> json) =
-      _$DistanceImpl.fromJson;
-
-  @override
-  FhirDecimal? get value;
-  @override
-  @JsonKey(name: '_value')
-  Element? get valueElement;
-  @override
-  QuantityComparator? get comparator;
-  @override
-  @JsonKey(name: '_comparator')
-  Element? get comparatorElement;
-  @override
-  String? get unit;
-  @override
-  @JsonKey(name: '_unit')
-  Element? get unitElement;
-  @override
-  String? get system;
-  @override
-  @JsonKey(name: '_system')
-  Element? get systemElement;
-  @override
-  FhirCode? get code;
-  @override
-  @JsonKey(name: '_code')
-  Element? get codeElement;
-
-  /// Create a copy of Distance
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$DistanceImplCopyWith<_$DistanceImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Distance&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.comparator, comparator) || other.comparator == comparator)&&(identical(other.comparatorElement, comparatorElement) || other.comparatorElement == comparatorElement)&&(identical(other.unit, unit) || other.unit == unit)&&(identical(other.unitElement, unitElement) || other.unitElement == unitElement)&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement));
 }
 
-Count _$CountFromJson(Map<String, dynamic> json) {
-  return _Count.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,value,valueElement,comparator,comparatorElement,unit,unitElement,system,systemElement,code,codeElement);
+
+@override
+String toString() {
+  return 'Distance(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$DistanceCopyWith<$Res> implements $DistanceCopyWith<$Res> {
+  factory _$DistanceCopyWith(_Distance value, $Res Function(_Distance) _then) = __$DistanceCopyWithImpl;
+@override @useResult
+$Res call({
+ FhirDecimal? value,@JsonKey(name: '_value') Element? valueElement, QuantityComparator? comparator,@JsonKey(name: '_comparator') Element? comparatorElement, String? unit,@JsonKey(name: '_unit') Element? unitElement, String? system,@JsonKey(name: '_system') Element? systemElement, FhirCode? code,@JsonKey(name: '_code') Element? codeElement
+});
+
+
+@override $ElementCopyWith<$Res>? get valueElement;@override $ElementCopyWith<$Res>? get comparatorElement;@override $ElementCopyWith<$Res>? get unitElement;@override $ElementCopyWith<$Res>? get systemElement;@override $ElementCopyWith<$Res>? get codeElement;
+
+}
+/// @nodoc
+class __$DistanceCopyWithImpl<$Res>
+    implements _$DistanceCopyWith<$Res> {
+  __$DistanceCopyWithImpl(this._self, this._then);
+
+  final _Distance _self;
+  final $Res Function(_Distance) _then;
+
+/// Create a copy of Distance
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? value = freezed,Object? valueElement = freezed,Object? comparator = freezed,Object? comparatorElement = freezed,Object? unit = freezed,Object? unitElement = freezed,Object? system = freezed,Object? systemElement = freezed,Object? code = freezed,Object? codeElement = freezed,}) {
+  return _then(_Distance(
+value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,comparator: freezed == comparator ? _self.comparator : comparator // ignore: cast_nullable_to_non_nullable
+as QuantityComparator?,comparatorElement: freezed == comparatorElement ? _self.comparatorElement : comparatorElement // ignore: cast_nullable_to_non_nullable
+as Element?,unit: freezed == unit ? _self.unit : unit // ignore: cast_nullable_to_non_nullable
+as String?,unitElement: freezed == unitElement ? _self.unitElement : unitElement // ignore: cast_nullable_to_non_nullable
+as Element?,system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as FhirCode?,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of Distance
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of Distance
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get comparatorElement {
+    if (_self.comparatorElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.comparatorElement!, (value) {
+    return _then(_self.copyWith(comparatorElement: value));
+  });
+}/// Create a copy of Distance
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get unitElement {
+    if (_self.unitElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.unitElement!, (value) {
+    return _then(_self.copyWith(unitElement: value));
+  });
+}/// Create a copy of Distance
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of Distance
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$Count {
-  FhirDecimal? get value => throw _privateConstructorUsedError;
-  @JsonKey(name: '_value')
-  Element? get valueElement => throw _privateConstructorUsedError;
-  QuantityComparator? get comparator => throw _privateConstructorUsedError;
-  @JsonKey(name: '_comparator')
-  Element? get comparatorElement => throw _privateConstructorUsedError;
-  String? get unit => throw _privateConstructorUsedError;
-  @JsonKey(name: '_unit')
-  Element? get unitElement => throw _privateConstructorUsedError;
-  String? get system => throw _privateConstructorUsedError;
-  @JsonKey(name: '_system')
-  Element? get systemElement => throw _privateConstructorUsedError;
-  FhirCode? get code => throw _privateConstructorUsedError;
-  @JsonKey(name: '_code')
-  Element? get codeElement => throw _privateConstructorUsedError;
+
+ FhirDecimal? get value;@JsonKey(name: '_value') Element? get valueElement; QuantityComparator? get comparator;@JsonKey(name: '_comparator') Element? get comparatorElement; String? get unit;@JsonKey(name: '_unit') Element? get unitElement; String? get system;@JsonKey(name: '_system') Element? get systemElement; FhirCode? get code;@JsonKey(name: '_code') Element? get codeElement;
+/// Create a copy of Count
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CountCopyWith<Count> get copyWith => _$CountCopyWithImpl<Count>(this as Count, _$identity);
 
   /// Serializes this Count to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Count
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $CountCopyWith<Count> get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Count&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.comparator, comparator) || other.comparator == comparator)&&(identical(other.comparatorElement, comparatorElement) || other.comparatorElement == comparatorElement)&&(identical(other.unit, unit) || other.unit == unit)&&(identical(other.unitElement, unitElement) || other.unitElement == unitElement)&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,value,valueElement,comparator,comparatorElement,unit,unitElement,system,systemElement,code,codeElement);
+
+@override
+String toString() {
+  return 'Count(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $CountCopyWith<$Res> {
-  factory $CountCopyWith(Count value, $Res Function(Count) then) =
-      _$CountCopyWithImpl<$Res, Count>;
-  @useResult
-  $Res call(
-      {FhirDecimal? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') Element? comparatorElement,
-      String? unit,
-      @JsonKey(name: '_unit') Element? unitElement,
-      String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      FhirCode? code,
-      @JsonKey(name: '_code') Element? codeElement});
+abstract mixin class $CountCopyWith<$Res>  {
+  factory $CountCopyWith(Count value, $Res Function(Count) _then) = _$CountCopyWithImpl;
+@useResult
+$Res call({
+ FhirDecimal? value,@JsonKey(name: '_value') Element? valueElement, QuantityComparator? comparator,@JsonKey(name: '_comparator') Element? comparatorElement, String? unit,@JsonKey(name: '_unit') Element? unitElement, String? system,@JsonKey(name: '_system') Element? systemElement, FhirCode? code,@JsonKey(name: '_code') Element? codeElement
+});
 
-  $ElementCopyWith<$Res>? get valueElement;
-  $ElementCopyWith<$Res>? get comparatorElement;
-  $ElementCopyWith<$Res>? get unitElement;
-  $ElementCopyWith<$Res>? get systemElement;
-  $ElementCopyWith<$Res>? get codeElement;
+
+$ElementCopyWith<$Res>? get valueElement;$ElementCopyWith<$Res>? get comparatorElement;$ElementCopyWith<$Res>? get unitElement;$ElementCopyWith<$Res>? get systemElement;$ElementCopyWith<$Res>? get codeElement;
+
 }
-
 /// @nodoc
-class _$CountCopyWithImpl<$Res, $Val extends Count>
+class _$CountCopyWithImpl<$Res>
     implements $CountCopyWith<$Res> {
-  _$CountCopyWithImpl(this._value, this._then);
+  _$CountCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Count _self;
+  final $Res Function(Count) _then;
 
-  /// Create a copy of Count
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? comparator = freezed,
-    Object? comparatorElement = freezed,
-    Object? unit = freezed,
-    Object? unitElement = freezed,
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? code = freezed,
-    Object? codeElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      comparator: freezed == comparator
-          ? _value.comparator
-          : comparator // ignore: cast_nullable_to_non_nullable
-              as QuantityComparator?,
-      comparatorElement: freezed == comparatorElement
-          ? _value.comparatorElement
-          : comparatorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      unit: freezed == unit
-          ? _value.unit
-          : unit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      unitElement: freezed == unitElement
-          ? _value.unitElement
-          : unitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of Count
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? value = freezed,Object? valueElement = freezed,Object? comparator = freezed,Object? comparatorElement = freezed,Object? unit = freezed,Object? unitElement = freezed,Object? system = freezed,Object? systemElement = freezed,Object? code = freezed,Object? codeElement = freezed,}) {
+  return _then(_self.copyWith(
+value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,comparator: freezed == comparator ? _self.comparator : comparator // ignore: cast_nullable_to_non_nullable
+as QuantityComparator?,comparatorElement: freezed == comparatorElement ? _self.comparatorElement : comparatorElement // ignore: cast_nullable_to_non_nullable
+as Element?,unit: freezed == unit ? _self.unit : unit // ignore: cast_nullable_to_non_nullable
+as String?,unitElement: freezed == unitElement ? _self.unitElement : unitElement // ignore: cast_nullable_to_non_nullable
+as Element?,system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as FhirCode?,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of Count
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
   }
 
-  /// Create a copy of Count
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get valueElement {
-    if (_value.valueElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.valueElement!, (value) {
-      return _then(_value.copyWith(valueElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of Count
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get comparatorElement {
+    if (_self.comparatorElement == null) {
+    return null;
   }
 
-  /// Create a copy of Count
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get comparatorElement {
-    if (_value.comparatorElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.comparatorElement!, (value) {
-      return _then(_value.copyWith(comparatorElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.comparatorElement!, (value) {
+    return _then(_self.copyWith(comparatorElement: value));
+  });
+}/// Create a copy of Count
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get unitElement {
+    if (_self.unitElement == null) {
+    return null;
   }
 
-  /// Create a copy of Count
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get unitElement {
-    if (_value.unitElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.unitElement!, (value) {
-      return _then(_value.copyWith(unitElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.unitElement!, (value) {
+    return _then(_self.copyWith(unitElement: value));
+  });
+}/// Create a copy of Count
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
   }
 
-  /// Create a copy of Count
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get systemElement {
-    if (_value.systemElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.systemElement!, (value) {
-      return _then(_value.copyWith(systemElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of Count
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
   }
 
-  /// Create a copy of Count
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get codeElement {
-    if (_value.codeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.codeElement!, (value) {
-      return _then(_value.copyWith(codeElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$CountImplCopyWith<$Res> implements $CountCopyWith<$Res> {
-  factory _$$CountImplCopyWith(
-          _$CountImpl value, $Res Function(_$CountImpl) then) =
-      __$$CountImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {FhirDecimal? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') Element? comparatorElement,
-      String? unit,
-      @JsonKey(name: '_unit') Element? unitElement,
-      String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      FhirCode? code,
-      @JsonKey(name: '_code') Element? codeElement});
 
-  @override
-  $ElementCopyWith<$Res>? get valueElement;
-  @override
-  $ElementCopyWith<$Res>? get comparatorElement;
-  @override
-  $ElementCopyWith<$Res>? get unitElement;
-  @override
-  $ElementCopyWith<$Res>? get systemElement;
-  @override
-  $ElementCopyWith<$Res>? get codeElement;
+/// Adds pattern-matching-related methods to [Count].
+extension CountPatterns on Count {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Count value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Count() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Count value)  $default,){
+final _that = this;
+switch (_that) {
+case _Count():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Count value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Count() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Count() when $default != null:
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)  $default,) {final _that = this;
+switch (_that) {
+case _Count():
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)?  $default,) {final _that = this;
+switch (_that) {
+case _Count() when $default != null:
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$CountImplCopyWithImpl<$Res>
-    extends _$CountCopyWithImpl<$Res, _$CountImpl>
-    implements _$$CountImplCopyWith<$Res> {
-  __$$CountImplCopyWithImpl(
-      _$CountImpl _value, $Res Function(_$CountImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Count
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? comparator = freezed,
-    Object? comparatorElement = freezed,
-    Object? unit = freezed,
-    Object? unitElement = freezed,
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? code = freezed,
-    Object? codeElement = freezed,
-  }) {
-    return _then(_$CountImpl(
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      comparator: freezed == comparator
-          ? _value.comparator
-          : comparator // ignore: cast_nullable_to_non_nullable
-              as QuantityComparator?,
-      comparatorElement: freezed == comparatorElement
-          ? _value.comparatorElement
-          : comparatorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      unit: freezed == unit
-          ? _value.unit
-          : unit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      unitElement: freezed == unitElement
-          ? _value.unitElement
-          : unitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$CountImpl extends _Count {
-  const _$CountImpl(
-      {this.value,
-      @JsonKey(name: '_value') this.valueElement,
-      this.comparator,
-      @JsonKey(name: '_comparator') this.comparatorElement,
-      this.unit,
-      @JsonKey(name: '_unit') this.unitElement,
-      this.system,
-      @JsonKey(name: '_system') this.systemElement,
-      this.code,
-      @JsonKey(name: '_code') this.codeElement})
-      : super._();
 
-  factory _$CountImpl.fromJson(Map<String, dynamic> json) =>
-      _$$CountImplFromJson(json);
+class _Count extends Count {
+  const _Count({this.value, @JsonKey(name: '_value') this.valueElement, this.comparator, @JsonKey(name: '_comparator') this.comparatorElement, this.unit, @JsonKey(name: '_unit') this.unitElement, this.system, @JsonKey(name: '_system') this.systemElement, this.code, @JsonKey(name: '_code') this.codeElement}): super._();
+  factory _Count.fromJson(Map<String, dynamic> json) => _$CountFromJson(json);
 
-  @override
-  final FhirDecimal? value;
-  @override
-  @JsonKey(name: '_value')
-  final Element? valueElement;
-  @override
-  final QuantityComparator? comparator;
-  @override
-  @JsonKey(name: '_comparator')
-  final Element? comparatorElement;
-  @override
-  final String? unit;
-  @override
-  @JsonKey(name: '_unit')
-  final Element? unitElement;
-  @override
-  final String? system;
-  @override
-  @JsonKey(name: '_system')
-  final Element? systemElement;
-  @override
-  final FhirCode? code;
-  @override
-  @JsonKey(name: '_code')
-  final Element? codeElement;
+@override final  FhirDecimal? value;
+@override@JsonKey(name: '_value') final  Element? valueElement;
+@override final  QuantityComparator? comparator;
+@override@JsonKey(name: '_comparator') final  Element? comparatorElement;
+@override final  String? unit;
+@override@JsonKey(name: '_unit') final  Element? unitElement;
+@override final  String? system;
+@override@JsonKey(name: '_system') final  Element? systemElement;
+@override final  FhirCode? code;
+@override@JsonKey(name: '_code') final  Element? codeElement;
 
-  @override
-  String toString() {
-    return 'Count(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
-  }
+/// Create a copy of Count
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CountCopyWith<_Count> get copyWith => __$CountCopyWithImpl<_Count>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$CountImpl &&
-            (identical(other.value, value) || other.value == value) &&
-            (identical(other.valueElement, valueElement) ||
-                other.valueElement == valueElement) &&
-            (identical(other.comparator, comparator) ||
-                other.comparator == comparator) &&
-            (identical(other.comparatorElement, comparatorElement) ||
-                other.comparatorElement == comparatorElement) &&
-            (identical(other.unit, unit) || other.unit == unit) &&
-            (identical(other.unitElement, unitElement) ||
-                other.unitElement == unitElement) &&
-            (identical(other.system, system) || other.system == system) &&
-            (identical(other.systemElement, systemElement) ||
-                other.systemElement == systemElement) &&
-            (identical(other.code, code) || other.code == code) &&
-            (identical(other.codeElement, codeElement) ||
-                other.codeElement == codeElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      value,
-      valueElement,
-      comparator,
-      comparatorElement,
-      unit,
-      unitElement,
-      system,
-      systemElement,
-      code,
-      codeElement);
-
-  /// Create a copy of Count
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CountImplCopyWith<_$CountImpl> get copyWith =>
-      __$$CountImplCopyWithImpl<_$CountImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$CountImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$CountToJson(this, );
 }
 
-abstract class _Count extends Count {
-  const factory _Count(
-      {final FhirDecimal? value,
-      @JsonKey(name: '_value') final Element? valueElement,
-      final QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') final Element? comparatorElement,
-      final String? unit,
-      @JsonKey(name: '_unit') final Element? unitElement,
-      final String? system,
-      @JsonKey(name: '_system') final Element? systemElement,
-      final FhirCode? code,
-      @JsonKey(name: '_code') final Element? codeElement}) = _$CountImpl;
-  const _Count._() : super._();
-
-  factory _Count.fromJson(Map<String, dynamic> json) = _$CountImpl.fromJson;
-
-  @override
-  FhirDecimal? get value;
-  @override
-  @JsonKey(name: '_value')
-  Element? get valueElement;
-  @override
-  QuantityComparator? get comparator;
-  @override
-  @JsonKey(name: '_comparator')
-  Element? get comparatorElement;
-  @override
-  String? get unit;
-  @override
-  @JsonKey(name: '_unit')
-  Element? get unitElement;
-  @override
-  String? get system;
-  @override
-  @JsonKey(name: '_system')
-  Element? get systemElement;
-  @override
-  FhirCode? get code;
-  @override
-  @JsonKey(name: '_code')
-  Element? get codeElement;
-
-  /// Create a copy of Count
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$CountImplCopyWith<_$CountImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Count&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.comparator, comparator) || other.comparator == comparator)&&(identical(other.comparatorElement, comparatorElement) || other.comparatorElement == comparatorElement)&&(identical(other.unit, unit) || other.unit == unit)&&(identical(other.unitElement, unitElement) || other.unitElement == unitElement)&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement));
 }
 
-Money _$MoneyFromJson(Map<String, dynamic> json) {
-  return _Money.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,value,valueElement,comparator,comparatorElement,unit,unitElement,system,systemElement,code,codeElement);
+
+@override
+String toString() {
+  return 'Count(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$CountCopyWith<$Res> implements $CountCopyWith<$Res> {
+  factory _$CountCopyWith(_Count value, $Res Function(_Count) _then) = __$CountCopyWithImpl;
+@override @useResult
+$Res call({
+ FhirDecimal? value,@JsonKey(name: '_value') Element? valueElement, QuantityComparator? comparator,@JsonKey(name: '_comparator') Element? comparatorElement, String? unit,@JsonKey(name: '_unit') Element? unitElement, String? system,@JsonKey(name: '_system') Element? systemElement, FhirCode? code,@JsonKey(name: '_code') Element? codeElement
+});
+
+
+@override $ElementCopyWith<$Res>? get valueElement;@override $ElementCopyWith<$Res>? get comparatorElement;@override $ElementCopyWith<$Res>? get unitElement;@override $ElementCopyWith<$Res>? get systemElement;@override $ElementCopyWith<$Res>? get codeElement;
+
+}
+/// @nodoc
+class __$CountCopyWithImpl<$Res>
+    implements _$CountCopyWith<$Res> {
+  __$CountCopyWithImpl(this._self, this._then);
+
+  final _Count _self;
+  final $Res Function(_Count) _then;
+
+/// Create a copy of Count
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? value = freezed,Object? valueElement = freezed,Object? comparator = freezed,Object? comparatorElement = freezed,Object? unit = freezed,Object? unitElement = freezed,Object? system = freezed,Object? systemElement = freezed,Object? code = freezed,Object? codeElement = freezed,}) {
+  return _then(_Count(
+value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,comparator: freezed == comparator ? _self.comparator : comparator // ignore: cast_nullable_to_non_nullable
+as QuantityComparator?,comparatorElement: freezed == comparatorElement ? _self.comparatorElement : comparatorElement // ignore: cast_nullable_to_non_nullable
+as Element?,unit: freezed == unit ? _self.unit : unit // ignore: cast_nullable_to_non_nullable
+as String?,unitElement: freezed == unitElement ? _self.unitElement : unitElement // ignore: cast_nullable_to_non_nullable
+as Element?,system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as FhirCode?,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of Count
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of Count
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get comparatorElement {
+    if (_self.comparatorElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.comparatorElement!, (value) {
+    return _then(_self.copyWith(comparatorElement: value));
+  });
+}/// Create a copy of Count
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get unitElement {
+    if (_self.unitElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.unitElement!, (value) {
+    return _then(_self.copyWith(unitElement: value));
+  });
+}/// Create a copy of Count
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of Count
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$Money {
-  FhirDecimal? get value => throw _privateConstructorUsedError;
-  @JsonKey(name: '_value')
-  Element? get valueElement => throw _privateConstructorUsedError;
-  QuantityComparator? get comparator => throw _privateConstructorUsedError;
-  @JsonKey(name: '_comparator')
-  Element? get comparatorElement => throw _privateConstructorUsedError;
-  String? get unit => throw _privateConstructorUsedError;
-  @JsonKey(name: '_unit')
-  Element? get unitElement => throw _privateConstructorUsedError;
-  String? get system => throw _privateConstructorUsedError;
-  @JsonKey(name: '_system')
-  Element? get systemElement => throw _privateConstructorUsedError;
-  FhirCode? get code => throw _privateConstructorUsedError;
-  @JsonKey(name: '_code')
-  Element? get codeElement => throw _privateConstructorUsedError;
+
+ FhirDecimal? get value;@JsonKey(name: '_value') Element? get valueElement; QuantityComparator? get comparator;@JsonKey(name: '_comparator') Element? get comparatorElement; String? get unit;@JsonKey(name: '_unit') Element? get unitElement; String? get system;@JsonKey(name: '_system') Element? get systemElement; FhirCode? get code;@JsonKey(name: '_code') Element? get codeElement;
+/// Create a copy of Money
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$MoneyCopyWith<Money> get copyWith => _$MoneyCopyWithImpl<Money>(this as Money, _$identity);
 
   /// Serializes this Money to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Money
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $MoneyCopyWith<Money> get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Money&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.comparator, comparator) || other.comparator == comparator)&&(identical(other.comparatorElement, comparatorElement) || other.comparatorElement == comparatorElement)&&(identical(other.unit, unit) || other.unit == unit)&&(identical(other.unitElement, unitElement) || other.unitElement == unitElement)&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,value,valueElement,comparator,comparatorElement,unit,unitElement,system,systemElement,code,codeElement);
+
+@override
+String toString() {
+  return 'Money(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $MoneyCopyWith<$Res> {
-  factory $MoneyCopyWith(Money value, $Res Function(Money) then) =
-      _$MoneyCopyWithImpl<$Res, Money>;
-  @useResult
-  $Res call(
-      {FhirDecimal? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') Element? comparatorElement,
-      String? unit,
-      @JsonKey(name: '_unit') Element? unitElement,
-      String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      FhirCode? code,
-      @JsonKey(name: '_code') Element? codeElement});
+abstract mixin class $MoneyCopyWith<$Res>  {
+  factory $MoneyCopyWith(Money value, $Res Function(Money) _then) = _$MoneyCopyWithImpl;
+@useResult
+$Res call({
+ FhirDecimal? value,@JsonKey(name: '_value') Element? valueElement, QuantityComparator? comparator,@JsonKey(name: '_comparator') Element? comparatorElement, String? unit,@JsonKey(name: '_unit') Element? unitElement, String? system,@JsonKey(name: '_system') Element? systemElement, FhirCode? code,@JsonKey(name: '_code') Element? codeElement
+});
 
-  $ElementCopyWith<$Res>? get valueElement;
-  $ElementCopyWith<$Res>? get comparatorElement;
-  $ElementCopyWith<$Res>? get unitElement;
-  $ElementCopyWith<$Res>? get systemElement;
-  $ElementCopyWith<$Res>? get codeElement;
+
+$ElementCopyWith<$Res>? get valueElement;$ElementCopyWith<$Res>? get comparatorElement;$ElementCopyWith<$Res>? get unitElement;$ElementCopyWith<$Res>? get systemElement;$ElementCopyWith<$Res>? get codeElement;
+
 }
-
 /// @nodoc
-class _$MoneyCopyWithImpl<$Res, $Val extends Money>
+class _$MoneyCopyWithImpl<$Res>
     implements $MoneyCopyWith<$Res> {
-  _$MoneyCopyWithImpl(this._value, this._then);
+  _$MoneyCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Money _self;
+  final $Res Function(Money) _then;
 
-  /// Create a copy of Money
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? comparator = freezed,
-    Object? comparatorElement = freezed,
-    Object? unit = freezed,
-    Object? unitElement = freezed,
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? code = freezed,
-    Object? codeElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      comparator: freezed == comparator
-          ? _value.comparator
-          : comparator // ignore: cast_nullable_to_non_nullable
-              as QuantityComparator?,
-      comparatorElement: freezed == comparatorElement
-          ? _value.comparatorElement
-          : comparatorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      unit: freezed == unit
-          ? _value.unit
-          : unit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      unitElement: freezed == unitElement
-          ? _value.unitElement
-          : unitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of Money
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? value = freezed,Object? valueElement = freezed,Object? comparator = freezed,Object? comparatorElement = freezed,Object? unit = freezed,Object? unitElement = freezed,Object? system = freezed,Object? systemElement = freezed,Object? code = freezed,Object? codeElement = freezed,}) {
+  return _then(_self.copyWith(
+value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,comparator: freezed == comparator ? _self.comparator : comparator // ignore: cast_nullable_to_non_nullable
+as QuantityComparator?,comparatorElement: freezed == comparatorElement ? _self.comparatorElement : comparatorElement // ignore: cast_nullable_to_non_nullable
+as Element?,unit: freezed == unit ? _self.unit : unit // ignore: cast_nullable_to_non_nullable
+as String?,unitElement: freezed == unitElement ? _self.unitElement : unitElement // ignore: cast_nullable_to_non_nullable
+as Element?,system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as FhirCode?,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of Money
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
   }
 
-  /// Create a copy of Money
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get valueElement {
-    if (_value.valueElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.valueElement!, (value) {
-      return _then(_value.copyWith(valueElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of Money
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get comparatorElement {
+    if (_self.comparatorElement == null) {
+    return null;
   }
 
-  /// Create a copy of Money
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get comparatorElement {
-    if (_value.comparatorElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.comparatorElement!, (value) {
-      return _then(_value.copyWith(comparatorElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.comparatorElement!, (value) {
+    return _then(_self.copyWith(comparatorElement: value));
+  });
+}/// Create a copy of Money
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get unitElement {
+    if (_self.unitElement == null) {
+    return null;
   }
 
-  /// Create a copy of Money
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get unitElement {
-    if (_value.unitElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.unitElement!, (value) {
-      return _then(_value.copyWith(unitElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.unitElement!, (value) {
+    return _then(_self.copyWith(unitElement: value));
+  });
+}/// Create a copy of Money
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
   }
 
-  /// Create a copy of Money
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get systemElement {
-    if (_value.systemElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.systemElement!, (value) {
-      return _then(_value.copyWith(systemElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of Money
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
   }
 
-  /// Create a copy of Money
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get codeElement {
-    if (_value.codeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.codeElement!, (value) {
-      return _then(_value.copyWith(codeElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$MoneyImplCopyWith<$Res> implements $MoneyCopyWith<$Res> {
-  factory _$$MoneyImplCopyWith(
-          _$MoneyImpl value, $Res Function(_$MoneyImpl) then) =
-      __$$MoneyImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {FhirDecimal? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') Element? comparatorElement,
-      String? unit,
-      @JsonKey(name: '_unit') Element? unitElement,
-      String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      FhirCode? code,
-      @JsonKey(name: '_code') Element? codeElement});
 
-  @override
-  $ElementCopyWith<$Res>? get valueElement;
-  @override
-  $ElementCopyWith<$Res>? get comparatorElement;
-  @override
-  $ElementCopyWith<$Res>? get unitElement;
-  @override
-  $ElementCopyWith<$Res>? get systemElement;
-  @override
-  $ElementCopyWith<$Res>? get codeElement;
+/// Adds pattern-matching-related methods to [Money].
+extension MoneyPatterns on Money {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Money value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Money() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Money value)  $default,){
+final _that = this;
+switch (_that) {
+case _Money():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Money value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Money() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Money() when $default != null:
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)  $default,) {final _that = this;
+switch (_that) {
+case _Money():
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)?  $default,) {final _that = this;
+switch (_that) {
+case _Money() when $default != null:
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$MoneyImplCopyWithImpl<$Res>
-    extends _$MoneyCopyWithImpl<$Res, _$MoneyImpl>
-    implements _$$MoneyImplCopyWith<$Res> {
-  __$$MoneyImplCopyWithImpl(
-      _$MoneyImpl _value, $Res Function(_$MoneyImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Money
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? comparator = freezed,
-    Object? comparatorElement = freezed,
-    Object? unit = freezed,
-    Object? unitElement = freezed,
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? code = freezed,
-    Object? codeElement = freezed,
-  }) {
-    return _then(_$MoneyImpl(
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      comparator: freezed == comparator
-          ? _value.comparator
-          : comparator // ignore: cast_nullable_to_non_nullable
-              as QuantityComparator?,
-      comparatorElement: freezed == comparatorElement
-          ? _value.comparatorElement
-          : comparatorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      unit: freezed == unit
-          ? _value.unit
-          : unit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      unitElement: freezed == unitElement
-          ? _value.unitElement
-          : unitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$MoneyImpl extends _Money {
-  const _$MoneyImpl(
-      {this.value,
-      @JsonKey(name: '_value') this.valueElement,
-      this.comparator,
-      @JsonKey(name: '_comparator') this.comparatorElement,
-      this.unit,
-      @JsonKey(name: '_unit') this.unitElement,
-      this.system,
-      @JsonKey(name: '_system') this.systemElement,
-      this.code,
-      @JsonKey(name: '_code') this.codeElement})
-      : super._();
 
-  factory _$MoneyImpl.fromJson(Map<String, dynamic> json) =>
-      _$$MoneyImplFromJson(json);
+class _Money extends Money {
+  const _Money({this.value, @JsonKey(name: '_value') this.valueElement, this.comparator, @JsonKey(name: '_comparator') this.comparatorElement, this.unit, @JsonKey(name: '_unit') this.unitElement, this.system, @JsonKey(name: '_system') this.systemElement, this.code, @JsonKey(name: '_code') this.codeElement}): super._();
+  factory _Money.fromJson(Map<String, dynamic> json) => _$MoneyFromJson(json);
 
-  @override
-  final FhirDecimal? value;
-  @override
-  @JsonKey(name: '_value')
-  final Element? valueElement;
-  @override
-  final QuantityComparator? comparator;
-  @override
-  @JsonKey(name: '_comparator')
-  final Element? comparatorElement;
-  @override
-  final String? unit;
-  @override
-  @JsonKey(name: '_unit')
-  final Element? unitElement;
-  @override
-  final String? system;
-  @override
-  @JsonKey(name: '_system')
-  final Element? systemElement;
-  @override
-  final FhirCode? code;
-  @override
-  @JsonKey(name: '_code')
-  final Element? codeElement;
+@override final  FhirDecimal? value;
+@override@JsonKey(name: '_value') final  Element? valueElement;
+@override final  QuantityComparator? comparator;
+@override@JsonKey(name: '_comparator') final  Element? comparatorElement;
+@override final  String? unit;
+@override@JsonKey(name: '_unit') final  Element? unitElement;
+@override final  String? system;
+@override@JsonKey(name: '_system') final  Element? systemElement;
+@override final  FhirCode? code;
+@override@JsonKey(name: '_code') final  Element? codeElement;
 
-  @override
-  String toString() {
-    return 'Money(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
-  }
+/// Create a copy of Money
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$MoneyCopyWith<_Money> get copyWith => __$MoneyCopyWithImpl<_Money>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$MoneyImpl &&
-            (identical(other.value, value) || other.value == value) &&
-            (identical(other.valueElement, valueElement) ||
-                other.valueElement == valueElement) &&
-            (identical(other.comparator, comparator) ||
-                other.comparator == comparator) &&
-            (identical(other.comparatorElement, comparatorElement) ||
-                other.comparatorElement == comparatorElement) &&
-            (identical(other.unit, unit) || other.unit == unit) &&
-            (identical(other.unitElement, unitElement) ||
-                other.unitElement == unitElement) &&
-            (identical(other.system, system) || other.system == system) &&
-            (identical(other.systemElement, systemElement) ||
-                other.systemElement == systemElement) &&
-            (identical(other.code, code) || other.code == code) &&
-            (identical(other.codeElement, codeElement) ||
-                other.codeElement == codeElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      value,
-      valueElement,
-      comparator,
-      comparatorElement,
-      unit,
-      unitElement,
-      system,
-      systemElement,
-      code,
-      codeElement);
-
-  /// Create a copy of Money
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$MoneyImplCopyWith<_$MoneyImpl> get copyWith =>
-      __$$MoneyImplCopyWithImpl<_$MoneyImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$MoneyImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$MoneyToJson(this, );
 }
 
-abstract class _Money extends Money {
-  const factory _Money(
-      {final FhirDecimal? value,
-      @JsonKey(name: '_value') final Element? valueElement,
-      final QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') final Element? comparatorElement,
-      final String? unit,
-      @JsonKey(name: '_unit') final Element? unitElement,
-      final String? system,
-      @JsonKey(name: '_system') final Element? systemElement,
-      final FhirCode? code,
-      @JsonKey(name: '_code') final Element? codeElement}) = _$MoneyImpl;
-  const _Money._() : super._();
-
-  factory _Money.fromJson(Map<String, dynamic> json) = _$MoneyImpl.fromJson;
-
-  @override
-  FhirDecimal? get value;
-  @override
-  @JsonKey(name: '_value')
-  Element? get valueElement;
-  @override
-  QuantityComparator? get comparator;
-  @override
-  @JsonKey(name: '_comparator')
-  Element? get comparatorElement;
-  @override
-  String? get unit;
-  @override
-  @JsonKey(name: '_unit')
-  Element? get unitElement;
-  @override
-  String? get system;
-  @override
-  @JsonKey(name: '_system')
-  Element? get systemElement;
-  @override
-  FhirCode? get code;
-  @override
-  @JsonKey(name: '_code')
-  Element? get codeElement;
-
-  /// Create a copy of Money
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$MoneyImplCopyWith<_$MoneyImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Money&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.comparator, comparator) || other.comparator == comparator)&&(identical(other.comparatorElement, comparatorElement) || other.comparatorElement == comparatorElement)&&(identical(other.unit, unit) || other.unit == unit)&&(identical(other.unitElement, unitElement) || other.unitElement == unitElement)&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement));
 }
 
-Age _$AgeFromJson(Map<String, dynamic> json) {
-  return _Age.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,value,valueElement,comparator,comparatorElement,unit,unitElement,system,systemElement,code,codeElement);
+
+@override
+String toString() {
+  return 'Money(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$MoneyCopyWith<$Res> implements $MoneyCopyWith<$Res> {
+  factory _$MoneyCopyWith(_Money value, $Res Function(_Money) _then) = __$MoneyCopyWithImpl;
+@override @useResult
+$Res call({
+ FhirDecimal? value,@JsonKey(name: '_value') Element? valueElement, QuantityComparator? comparator,@JsonKey(name: '_comparator') Element? comparatorElement, String? unit,@JsonKey(name: '_unit') Element? unitElement, String? system,@JsonKey(name: '_system') Element? systemElement, FhirCode? code,@JsonKey(name: '_code') Element? codeElement
+});
+
+
+@override $ElementCopyWith<$Res>? get valueElement;@override $ElementCopyWith<$Res>? get comparatorElement;@override $ElementCopyWith<$Res>? get unitElement;@override $ElementCopyWith<$Res>? get systemElement;@override $ElementCopyWith<$Res>? get codeElement;
+
+}
+/// @nodoc
+class __$MoneyCopyWithImpl<$Res>
+    implements _$MoneyCopyWith<$Res> {
+  __$MoneyCopyWithImpl(this._self, this._then);
+
+  final _Money _self;
+  final $Res Function(_Money) _then;
+
+/// Create a copy of Money
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? value = freezed,Object? valueElement = freezed,Object? comparator = freezed,Object? comparatorElement = freezed,Object? unit = freezed,Object? unitElement = freezed,Object? system = freezed,Object? systemElement = freezed,Object? code = freezed,Object? codeElement = freezed,}) {
+  return _then(_Money(
+value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,comparator: freezed == comparator ? _self.comparator : comparator // ignore: cast_nullable_to_non_nullable
+as QuantityComparator?,comparatorElement: freezed == comparatorElement ? _self.comparatorElement : comparatorElement // ignore: cast_nullable_to_non_nullable
+as Element?,unit: freezed == unit ? _self.unit : unit // ignore: cast_nullable_to_non_nullable
+as String?,unitElement: freezed == unitElement ? _self.unitElement : unitElement // ignore: cast_nullable_to_non_nullable
+as Element?,system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as FhirCode?,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of Money
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of Money
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get comparatorElement {
+    if (_self.comparatorElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.comparatorElement!, (value) {
+    return _then(_self.copyWith(comparatorElement: value));
+  });
+}/// Create a copy of Money
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get unitElement {
+    if (_self.unitElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.unitElement!, (value) {
+    return _then(_self.copyWith(unitElement: value));
+  });
+}/// Create a copy of Money
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of Money
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$Age {
-  FhirDecimal? get value => throw _privateConstructorUsedError;
-  @JsonKey(name: '_value')
-  Element? get valueElement => throw _privateConstructorUsedError;
-  QuantityComparator? get comparator => throw _privateConstructorUsedError;
-  @JsonKey(name: '_comparator')
-  Element? get comparatorElement => throw _privateConstructorUsedError;
-  String? get unit => throw _privateConstructorUsedError;
-  @JsonKey(name: '_unit')
-  Element? get unitElement => throw _privateConstructorUsedError;
-  String? get system => throw _privateConstructorUsedError;
-  @JsonKey(name: '_system')
-  Element? get systemElement => throw _privateConstructorUsedError;
-  FhirCode? get code => throw _privateConstructorUsedError;
-  @JsonKey(name: '_code')
-  Element? get codeElement => throw _privateConstructorUsedError;
+
+ FhirDecimal? get value;@JsonKey(name: '_value') Element? get valueElement; QuantityComparator? get comparator;@JsonKey(name: '_comparator') Element? get comparatorElement; String? get unit;@JsonKey(name: '_unit') Element? get unitElement; String? get system;@JsonKey(name: '_system') Element? get systemElement; FhirCode? get code;@JsonKey(name: '_code') Element? get codeElement;
+/// Create a copy of Age
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$AgeCopyWith<Age> get copyWith => _$AgeCopyWithImpl<Age>(this as Age, _$identity);
 
   /// Serializes this Age to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Age
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $AgeCopyWith<Age> get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Age&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.comparator, comparator) || other.comparator == comparator)&&(identical(other.comparatorElement, comparatorElement) || other.comparatorElement == comparatorElement)&&(identical(other.unit, unit) || other.unit == unit)&&(identical(other.unitElement, unitElement) || other.unitElement == unitElement)&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,value,valueElement,comparator,comparatorElement,unit,unitElement,system,systemElement,code,codeElement);
+
+@override
+String toString() {
+  return 'Age(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $AgeCopyWith<$Res> {
-  factory $AgeCopyWith(Age value, $Res Function(Age) then) =
-      _$AgeCopyWithImpl<$Res, Age>;
-  @useResult
-  $Res call(
-      {FhirDecimal? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') Element? comparatorElement,
-      String? unit,
-      @JsonKey(name: '_unit') Element? unitElement,
-      String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      FhirCode? code,
-      @JsonKey(name: '_code') Element? codeElement});
+abstract mixin class $AgeCopyWith<$Res>  {
+  factory $AgeCopyWith(Age value, $Res Function(Age) _then) = _$AgeCopyWithImpl;
+@useResult
+$Res call({
+ FhirDecimal? value,@JsonKey(name: '_value') Element? valueElement, QuantityComparator? comparator,@JsonKey(name: '_comparator') Element? comparatorElement, String? unit,@JsonKey(name: '_unit') Element? unitElement, String? system,@JsonKey(name: '_system') Element? systemElement, FhirCode? code,@JsonKey(name: '_code') Element? codeElement
+});
 
-  $ElementCopyWith<$Res>? get valueElement;
-  $ElementCopyWith<$Res>? get comparatorElement;
-  $ElementCopyWith<$Res>? get unitElement;
-  $ElementCopyWith<$Res>? get systemElement;
-  $ElementCopyWith<$Res>? get codeElement;
+
+$ElementCopyWith<$Res>? get valueElement;$ElementCopyWith<$Res>? get comparatorElement;$ElementCopyWith<$Res>? get unitElement;$ElementCopyWith<$Res>? get systemElement;$ElementCopyWith<$Res>? get codeElement;
+
+}
+/// @nodoc
+class _$AgeCopyWithImpl<$Res>
+    implements $AgeCopyWith<$Res> {
+  _$AgeCopyWithImpl(this._self, this._then);
+
+  final Age _self;
+  final $Res Function(Age) _then;
+
+/// Create a copy of Age
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? value = freezed,Object? valueElement = freezed,Object? comparator = freezed,Object? comparatorElement = freezed,Object? unit = freezed,Object? unitElement = freezed,Object? system = freezed,Object? systemElement = freezed,Object? code = freezed,Object? codeElement = freezed,}) {
+  return _then(_self.copyWith(
+value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,comparator: freezed == comparator ? _self.comparator : comparator // ignore: cast_nullable_to_non_nullable
+as QuantityComparator?,comparatorElement: freezed == comparatorElement ? _self.comparatorElement : comparatorElement // ignore: cast_nullable_to_non_nullable
+as Element?,unit: freezed == unit ? _self.unit : unit // ignore: cast_nullable_to_non_nullable
+as String?,unitElement: freezed == unitElement ? _self.unitElement : unitElement // ignore: cast_nullable_to_non_nullable
+as Element?,system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as FhirCode?,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of Age
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of Age
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get comparatorElement {
+    if (_self.comparatorElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.comparatorElement!, (value) {
+    return _then(_self.copyWith(comparatorElement: value));
+  });
+}/// Create a copy of Age
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get unitElement {
+    if (_self.unitElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.unitElement!, (value) {
+    return _then(_self.copyWith(unitElement: value));
+  });
+}/// Create a copy of Age
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of Age
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}
 }
 
-/// @nodoc
-class _$AgeCopyWithImpl<$Res, $Val extends Age> implements $AgeCopyWith<$Res> {
-  _$AgeCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+/// Adds pattern-matching-related methods to [Age].
+extension AgePatterns on Age {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
 
-  /// Create a copy of Age
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? comparator = freezed,
-    Object? comparatorElement = freezed,
-    Object? unit = freezed,
-    Object? unitElement = freezed,
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? code = freezed,
-    Object? codeElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      comparator: freezed == comparator
-          ? _value.comparator
-          : comparator // ignore: cast_nullable_to_non_nullable
-              as QuantityComparator?,
-      comparatorElement: freezed == comparatorElement
-          ? _value.comparatorElement
-          : comparatorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      unit: freezed == unit
-          ? _value.unit
-          : unit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      unitElement: freezed == unitElement
-          ? _value.unitElement
-          : unitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
-  }
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Age value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Age() when $default != null:
+return $default(_that);case _:
+  return orElse();
 
-  /// Create a copy of Age
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get valueElement {
-    if (_value.valueElement == null) {
-      return null;
-    }
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
 
-    return $ElementCopyWith<$Res>(_value.valueElement!, (value) {
-      return _then(_value.copyWith(valueElement: value) as $Val);
-    });
-  }
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Age value)  $default,){
+final _that = this;
+switch (_that) {
+case _Age():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
 
-  /// Create a copy of Age
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get comparatorElement {
-    if (_value.comparatorElement == null) {
-      return null;
-    }
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Age value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Age() when $default != null:
+return $default(_that);case _:
+  return null;
 
-    return $ElementCopyWith<$Res>(_value.comparatorElement!, (value) {
-      return _then(_value.copyWith(comparatorElement: value) as $Val);
-    });
-  }
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
 
-  /// Create a copy of Age
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get unitElement {
-    if (_value.unitElement == null) {
-      return null;
-    }
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Age() when $default != null:
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);case _:
+  return orElse();
 
-    return $ElementCopyWith<$Res>(_value.unitElement!, (value) {
-      return _then(_value.copyWith(unitElement: value) as $Val);
-    });
-  }
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
 
-  /// Create a copy of Age
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get systemElement {
-    if (_value.systemElement == null) {
-      return null;
-    }
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)  $default,) {final _that = this;
+switch (_that) {
+case _Age():
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
 
-    return $ElementCopyWith<$Res>(_value.systemElement!, (value) {
-      return _then(_value.copyWith(systemElement: value) as $Val);
-    });
-  }
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( FhirDecimal? value, @JsonKey(name: '_value')  Element? valueElement,  QuantityComparator? comparator, @JsonKey(name: '_comparator')  Element? comparatorElement,  String? unit, @JsonKey(name: '_unit')  Element? unitElement,  String? system, @JsonKey(name: '_system')  Element? systemElement,  FhirCode? code, @JsonKey(name: '_code')  Element? codeElement)?  $default,) {final _that = this;
+switch (_that) {
+case _Age() when $default != null:
+return $default(_that.value,_that.valueElement,_that.comparator,_that.comparatorElement,_that.unit,_that.unitElement,_that.system,_that.systemElement,_that.code,_that.codeElement);case _:
+  return null;
 
-  /// Create a copy of Age
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get codeElement {
-    if (_value.codeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.codeElement!, (value) {
-      return _then(_value.copyWith(codeElement: value) as $Val);
-    });
-  }
+}
 }
 
-/// @nodoc
-abstract class _$$AgeImplCopyWith<$Res> implements $AgeCopyWith<$Res> {
-  factory _$$AgeImplCopyWith(_$AgeImpl value, $Res Function(_$AgeImpl) then) =
-      __$$AgeImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {FhirDecimal? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') Element? comparatorElement,
-      String? unit,
-      @JsonKey(name: '_unit') Element? unitElement,
-      String? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      FhirCode? code,
-      @JsonKey(name: '_code') Element? codeElement});
-
-  @override
-  $ElementCopyWith<$Res>? get valueElement;
-  @override
-  $ElementCopyWith<$Res>? get comparatorElement;
-  @override
-  $ElementCopyWith<$Res>? get unitElement;
-  @override
-  $ElementCopyWith<$Res>? get systemElement;
-  @override
-  $ElementCopyWith<$Res>? get codeElement;
-}
-
-/// @nodoc
-class __$$AgeImplCopyWithImpl<$Res> extends _$AgeCopyWithImpl<$Res, _$AgeImpl>
-    implements _$$AgeImplCopyWith<$Res> {
-  __$$AgeImplCopyWithImpl(_$AgeImpl _value, $Res Function(_$AgeImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Age
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? comparator = freezed,
-    Object? comparatorElement = freezed,
-    Object? unit = freezed,
-    Object? unitElement = freezed,
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? code = freezed,
-    Object? codeElement = freezed,
-  }) {
-    return _then(_$AgeImpl(
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      comparator: freezed == comparator
-          ? _value.comparator
-          : comparator // ignore: cast_nullable_to_non_nullable
-              as QuantityComparator?,
-      comparatorElement: freezed == comparatorElement
-          ? _value.comparatorElement
-          : comparatorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      unit: freezed == unit
-          ? _value.unit
-          : unit // ignore: cast_nullable_to_non_nullable
-              as String?,
-      unitElement: freezed == unitElement
-          ? _value.unitElement
-          : unitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as String?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$AgeImpl extends _Age {
-  const _$AgeImpl(
-      {this.value,
-      @JsonKey(name: '_value') this.valueElement,
-      this.comparator,
-      @JsonKey(name: '_comparator') this.comparatorElement,
-      this.unit,
-      @JsonKey(name: '_unit') this.unitElement,
-      this.system,
-      @JsonKey(name: '_system') this.systemElement,
-      this.code,
-      @JsonKey(name: '_code') this.codeElement})
-      : super._();
 
-  factory _$AgeImpl.fromJson(Map<String, dynamic> json) =>
-      _$$AgeImplFromJson(json);
+class _Age extends Age {
+  const _Age({this.value, @JsonKey(name: '_value') this.valueElement, this.comparator, @JsonKey(name: '_comparator') this.comparatorElement, this.unit, @JsonKey(name: '_unit') this.unitElement, this.system, @JsonKey(name: '_system') this.systemElement, this.code, @JsonKey(name: '_code') this.codeElement}): super._();
+  factory _Age.fromJson(Map<String, dynamic> json) => _$AgeFromJson(json);
 
-  @override
-  final FhirDecimal? value;
-  @override
-  @JsonKey(name: '_value')
-  final Element? valueElement;
-  @override
-  final QuantityComparator? comparator;
-  @override
-  @JsonKey(name: '_comparator')
-  final Element? comparatorElement;
-  @override
-  final String? unit;
-  @override
-  @JsonKey(name: '_unit')
-  final Element? unitElement;
-  @override
-  final String? system;
-  @override
-  @JsonKey(name: '_system')
-  final Element? systemElement;
-  @override
-  final FhirCode? code;
-  @override
-  @JsonKey(name: '_code')
-  final Element? codeElement;
+@override final  FhirDecimal? value;
+@override@JsonKey(name: '_value') final  Element? valueElement;
+@override final  QuantityComparator? comparator;
+@override@JsonKey(name: '_comparator') final  Element? comparatorElement;
+@override final  String? unit;
+@override@JsonKey(name: '_unit') final  Element? unitElement;
+@override final  String? system;
+@override@JsonKey(name: '_system') final  Element? systemElement;
+@override final  FhirCode? code;
+@override@JsonKey(name: '_code') final  Element? codeElement;
 
-  @override
-  String toString() {
-    return 'Age(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
-  }
+/// Create a copy of Age
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$AgeCopyWith<_Age> get copyWith => __$AgeCopyWithImpl<_Age>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AgeImpl &&
-            (identical(other.value, value) || other.value == value) &&
-            (identical(other.valueElement, valueElement) ||
-                other.valueElement == valueElement) &&
-            (identical(other.comparator, comparator) ||
-                other.comparator == comparator) &&
-            (identical(other.comparatorElement, comparatorElement) ||
-                other.comparatorElement == comparatorElement) &&
-            (identical(other.unit, unit) || other.unit == unit) &&
-            (identical(other.unitElement, unitElement) ||
-                other.unitElement == unitElement) &&
-            (identical(other.system, system) || other.system == system) &&
-            (identical(other.systemElement, systemElement) ||
-                other.systemElement == systemElement) &&
-            (identical(other.code, code) || other.code == code) &&
-            (identical(other.codeElement, codeElement) ||
-                other.codeElement == codeElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      value,
-      valueElement,
-      comparator,
-      comparatorElement,
-      unit,
-      unitElement,
-      system,
-      systemElement,
-      code,
-      codeElement);
-
-  /// Create a copy of Age
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$AgeImplCopyWith<_$AgeImpl> get copyWith =>
-      __$$AgeImplCopyWithImpl<_$AgeImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$AgeImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$AgeToJson(this, );
 }
 
-abstract class _Age extends Age {
-  const factory _Age(
-      {final FhirDecimal? value,
-      @JsonKey(name: '_value') final Element? valueElement,
-      final QuantityComparator? comparator,
-      @JsonKey(name: '_comparator') final Element? comparatorElement,
-      final String? unit,
-      @JsonKey(name: '_unit') final Element? unitElement,
-      final String? system,
-      @JsonKey(name: '_system') final Element? systemElement,
-      final FhirCode? code,
-      @JsonKey(name: '_code') final Element? codeElement}) = _$AgeImpl;
-  const _Age._() : super._();
-
-  factory _Age.fromJson(Map<String, dynamic> json) = _$AgeImpl.fromJson;
-
-  @override
-  FhirDecimal? get value;
-  @override
-  @JsonKey(name: '_value')
-  Element? get valueElement;
-  @override
-  QuantityComparator? get comparator;
-  @override
-  @JsonKey(name: '_comparator')
-  Element? get comparatorElement;
-  @override
-  String? get unit;
-  @override
-  @JsonKey(name: '_unit')
-  Element? get unitElement;
-  @override
-  String? get system;
-  @override
-  @JsonKey(name: '_system')
-  Element? get systemElement;
-  @override
-  FhirCode? get code;
-  @override
-  @JsonKey(name: '_code')
-  Element? get codeElement;
-
-  /// Create a copy of Age
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$AgeImplCopyWith<_$AgeImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Age&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.comparator, comparator) || other.comparator == comparator)&&(identical(other.comparatorElement, comparatorElement) || other.comparatorElement == comparatorElement)&&(identical(other.unit, unit) || other.unit == unit)&&(identical(other.unitElement, unitElement) || other.unitElement == unitElement)&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement));
 }
 
-Range _$RangeFromJson(Map<String, dynamic> json) {
-  return _Range.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,value,valueElement,comparator,comparatorElement,unit,unitElement,system,systemElement,code,codeElement);
+
+@override
+String toString() {
+  return 'Age(value: $value, valueElement: $valueElement, comparator: $comparator, comparatorElement: $comparatorElement, unit: $unit, unitElement: $unitElement, system: $system, systemElement: $systemElement, code: $code, codeElement: $codeElement)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$AgeCopyWith<$Res> implements $AgeCopyWith<$Res> {
+  factory _$AgeCopyWith(_Age value, $Res Function(_Age) _then) = __$AgeCopyWithImpl;
+@override @useResult
+$Res call({
+ FhirDecimal? value,@JsonKey(name: '_value') Element? valueElement, QuantityComparator? comparator,@JsonKey(name: '_comparator') Element? comparatorElement, String? unit,@JsonKey(name: '_unit') Element? unitElement, String? system,@JsonKey(name: '_system') Element? systemElement, FhirCode? code,@JsonKey(name: '_code') Element? codeElement
+});
+
+
+@override $ElementCopyWith<$Res>? get valueElement;@override $ElementCopyWith<$Res>? get comparatorElement;@override $ElementCopyWith<$Res>? get unitElement;@override $ElementCopyWith<$Res>? get systemElement;@override $ElementCopyWith<$Res>? get codeElement;
+
+}
+/// @nodoc
+class __$AgeCopyWithImpl<$Res>
+    implements _$AgeCopyWith<$Res> {
+  __$AgeCopyWithImpl(this._self, this._then);
+
+  final _Age _self;
+  final $Res Function(_Age) _then;
+
+/// Create a copy of Age
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? value = freezed,Object? valueElement = freezed,Object? comparator = freezed,Object? comparatorElement = freezed,Object? unit = freezed,Object? unitElement = freezed,Object? system = freezed,Object? systemElement = freezed,Object? code = freezed,Object? codeElement = freezed,}) {
+  return _then(_Age(
+value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,comparator: freezed == comparator ? _self.comparator : comparator // ignore: cast_nullable_to_non_nullable
+as QuantityComparator?,comparatorElement: freezed == comparatorElement ? _self.comparatorElement : comparatorElement // ignore: cast_nullable_to_non_nullable
+as Element?,unit: freezed == unit ? _self.unit : unit // ignore: cast_nullable_to_non_nullable
+as String?,unitElement: freezed == unitElement ? _self.unitElement : unitElement // ignore: cast_nullable_to_non_nullable
+as Element?,system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as String?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as FhirCode?,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of Age
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of Age
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get comparatorElement {
+    if (_self.comparatorElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.comparatorElement!, (value) {
+    return _then(_self.copyWith(comparatorElement: value));
+  });
+}/// Create a copy of Age
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get unitElement {
+    if (_self.unitElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.unitElement!, (value) {
+    return _then(_self.copyWith(unitElement: value));
+  });
+}/// Create a copy of Age
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of Age
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$Range {
-  Quantity? get low => throw _privateConstructorUsedError;
-  Quantity? get high => throw _privateConstructorUsedError;
+
+ Quantity? get low; Quantity? get high;
+/// Create a copy of Range
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$RangeCopyWith<Range> get copyWith => _$RangeCopyWithImpl<Range>(this as Range, _$identity);
 
   /// Serializes this Range to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Range
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $RangeCopyWith<Range> get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Range&&(identical(other.low, low) || other.low == low)&&(identical(other.high, high) || other.high == high));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,low,high);
+
+@override
+String toString() {
+  return 'Range(low: $low, high: $high)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $RangeCopyWith<$Res> {
-  factory $RangeCopyWith(Range value, $Res Function(Range) then) =
-      _$RangeCopyWithImpl<$Res, Range>;
-  @useResult
-  $Res call({Quantity? low, Quantity? high});
+abstract mixin class $RangeCopyWith<$Res>  {
+  factory $RangeCopyWith(Range value, $Res Function(Range) _then) = _$RangeCopyWithImpl;
+@useResult
+$Res call({
+ Quantity? low, Quantity? high
+});
 
-  $QuantityCopyWith<$Res>? get low;
-  $QuantityCopyWith<$Res>? get high;
+
+$QuantityCopyWith<$Res>? get low;$QuantityCopyWith<$Res>? get high;
+
 }
-
 /// @nodoc
-class _$RangeCopyWithImpl<$Res, $Val extends Range>
+class _$RangeCopyWithImpl<$Res>
     implements $RangeCopyWith<$Res> {
-  _$RangeCopyWithImpl(this._value, this._then);
+  _$RangeCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Range _self;
+  final $Res Function(Range) _then;
 
-  /// Create a copy of Range
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? low = freezed,
-    Object? high = freezed,
-  }) {
-    return _then(_value.copyWith(
-      low: freezed == low
-          ? _value.low
-          : low // ignore: cast_nullable_to_non_nullable
-              as Quantity?,
-      high: freezed == high
-          ? _value.high
-          : high // ignore: cast_nullable_to_non_nullable
-              as Quantity?,
-    ) as $Val);
+/// Create a copy of Range
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? low = freezed,Object? high = freezed,}) {
+  return _then(_self.copyWith(
+low: freezed == low ? _self.low : low // ignore: cast_nullable_to_non_nullable
+as Quantity?,high: freezed == high ? _self.high : high // ignore: cast_nullable_to_non_nullable
+as Quantity?,
+  ));
+}
+/// Create a copy of Range
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$QuantityCopyWith<$Res>? get low {
+    if (_self.low == null) {
+    return null;
   }
 
-  /// Create a copy of Range
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $QuantityCopyWith<$Res>? get low {
-    if (_value.low == null) {
-      return null;
-    }
-
-    return $QuantityCopyWith<$Res>(_value.low!, (value) {
-      return _then(_value.copyWith(low: value) as $Val);
-    });
+  return $QuantityCopyWith<$Res>(_self.low!, (value) {
+    return _then(_self.copyWith(low: value));
+  });
+}/// Create a copy of Range
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$QuantityCopyWith<$Res>? get high {
+    if (_self.high == null) {
+    return null;
   }
 
-  /// Create a copy of Range
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $QuantityCopyWith<$Res>? get high {
-    if (_value.high == null) {
-      return null;
-    }
-
-    return $QuantityCopyWith<$Res>(_value.high!, (value) {
-      return _then(_value.copyWith(high: value) as $Val);
-    });
-  }
+  return $QuantityCopyWith<$Res>(_self.high!, (value) {
+    return _then(_self.copyWith(high: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$RangeImplCopyWith<$Res> implements $RangeCopyWith<$Res> {
-  factory _$$RangeImplCopyWith(
-          _$RangeImpl value, $Res Function(_$RangeImpl) then) =
-      __$$RangeImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({Quantity? low, Quantity? high});
 
-  @override
-  $QuantityCopyWith<$Res>? get low;
-  @override
-  $QuantityCopyWith<$Res>? get high;
+/// Adds pattern-matching-related methods to [Range].
+extension RangePatterns on Range {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Range value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Range() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Range value)  $default,){
+final _that = this;
+switch (_that) {
+case _Range():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Range value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Range() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( Quantity? low,  Quantity? high)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Range() when $default != null:
+return $default(_that.low,_that.high);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( Quantity? low,  Quantity? high)  $default,) {final _that = this;
+switch (_that) {
+case _Range():
+return $default(_that.low,_that.high);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( Quantity? low,  Quantity? high)?  $default,) {final _that = this;
+switch (_that) {
+case _Range() when $default != null:
+return $default(_that.low,_that.high);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$RangeImplCopyWithImpl<$Res>
-    extends _$RangeCopyWithImpl<$Res, _$RangeImpl>
-    implements _$$RangeImplCopyWith<$Res> {
-  __$$RangeImplCopyWithImpl(
-      _$RangeImpl _value, $Res Function(_$RangeImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Range
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? low = freezed,
-    Object? high = freezed,
-  }) {
-    return _then(_$RangeImpl(
-      low: freezed == low
-          ? _value.low
-          : low // ignore: cast_nullable_to_non_nullable
-              as Quantity?,
-      high: freezed == high
-          ? _value.high
-          : high // ignore: cast_nullable_to_non_nullable
-              as Quantity?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$RangeImpl extends _Range {
-  const _$RangeImpl({this.low, this.high}) : super._();
 
-  factory _$RangeImpl.fromJson(Map<String, dynamic> json) =>
-      _$$RangeImplFromJson(json);
+class _Range extends Range {
+  const _Range({this.low, this.high}): super._();
+  factory _Range.fromJson(Map<String, dynamic> json) => _$RangeFromJson(json);
 
-  @override
-  final Quantity? low;
-  @override
-  final Quantity? high;
+@override final  Quantity? low;
+@override final  Quantity? high;
 
-  @override
-  String toString() {
-    return 'Range(low: $low, high: $high)';
-  }
+/// Create a copy of Range
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$RangeCopyWith<_Range> get copyWith => __$RangeCopyWithImpl<_Range>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$RangeImpl &&
-            (identical(other.low, low) || other.low == low) &&
-            (identical(other.high, high) || other.high == high));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(runtimeType, low, high);
-
-  /// Create a copy of Range
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$RangeImplCopyWith<_$RangeImpl> get copyWith =>
-      __$$RangeImplCopyWithImpl<_$RangeImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$RangeImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$RangeToJson(this, );
 }
 
-abstract class _Range extends Range {
-  const factory _Range({final Quantity? low, final Quantity? high}) =
-      _$RangeImpl;
-  const _Range._() : super._();
-
-  factory _Range.fromJson(Map<String, dynamic> json) = _$RangeImpl.fromJson;
-
-  @override
-  Quantity? get low;
-  @override
-  Quantity? get high;
-
-  /// Create a copy of Range
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$RangeImplCopyWith<_$RangeImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Range&&(identical(other.low, low) || other.low == low)&&(identical(other.high, high) || other.high == high));
 }
 
-Period _$PeriodFromJson(Map<String, dynamic> json) {
-  return _Period.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,low,high);
+
+@override
+String toString() {
+  return 'Range(low: $low, high: $high)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$RangeCopyWith<$Res> implements $RangeCopyWith<$Res> {
+  factory _$RangeCopyWith(_Range value, $Res Function(_Range) _then) = __$RangeCopyWithImpl;
+@override @useResult
+$Res call({
+ Quantity? low, Quantity? high
+});
+
+
+@override $QuantityCopyWith<$Res>? get low;@override $QuantityCopyWith<$Res>? get high;
+
+}
+/// @nodoc
+class __$RangeCopyWithImpl<$Res>
+    implements _$RangeCopyWith<$Res> {
+  __$RangeCopyWithImpl(this._self, this._then);
+
+  final _Range _self;
+  final $Res Function(_Range) _then;
+
+/// Create a copy of Range
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? low = freezed,Object? high = freezed,}) {
+  return _then(_Range(
+low: freezed == low ? _self.low : low // ignore: cast_nullable_to_non_nullable
+as Quantity?,high: freezed == high ? _self.high : high // ignore: cast_nullable_to_non_nullable
+as Quantity?,
+  ));
+}
+
+/// Create a copy of Range
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$QuantityCopyWith<$Res>? get low {
+    if (_self.low == null) {
+    return null;
+  }
+
+  return $QuantityCopyWith<$Res>(_self.low!, (value) {
+    return _then(_self.copyWith(low: value));
+  });
+}/// Create a copy of Range
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$QuantityCopyWith<$Res>? get high {
+    if (_self.high == null) {
+    return null;
+  }
+
+  return $QuantityCopyWith<$Res>(_self.high!, (value) {
+    return _then(_self.copyWith(high: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$Period {
-  String? get start => throw _privateConstructorUsedError;
-  @JsonKey(name: '_start')
-  Element? get startElement => throw _privateConstructorUsedError;
-  String? get end => throw _privateConstructorUsedError;
-  @JsonKey(name: '_end')
-  Element? get endElement => throw _privateConstructorUsedError;
+
+ String? get start;@JsonKey(name: '_start') Element? get startElement; String? get end;@JsonKey(name: '_end') Element? get endElement;
+/// Create a copy of Period
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<Period> get copyWith => _$PeriodCopyWithImpl<Period>(this as Period, _$identity);
 
   /// Serializes this Period to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Period
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $PeriodCopyWith<Period> get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Period&&(identical(other.start, start) || other.start == start)&&(identical(other.startElement, startElement) || other.startElement == startElement)&&(identical(other.end, end) || other.end == end)&&(identical(other.endElement, endElement) || other.endElement == endElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,start,startElement,end,endElement);
+
+@override
+String toString() {
+  return 'Period(start: $start, startElement: $startElement, end: $end, endElement: $endElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $PeriodCopyWith<$Res> {
-  factory $PeriodCopyWith(Period value, $Res Function(Period) then) =
-      _$PeriodCopyWithImpl<$Res, Period>;
-  @useResult
-  $Res call(
-      {String? start,
-      @JsonKey(name: '_start') Element? startElement,
-      String? end,
-      @JsonKey(name: '_end') Element? endElement});
+abstract mixin class $PeriodCopyWith<$Res>  {
+  factory $PeriodCopyWith(Period value, $Res Function(Period) _then) = _$PeriodCopyWithImpl;
+@useResult
+$Res call({
+ String? start,@JsonKey(name: '_start') Element? startElement, String? end,@JsonKey(name: '_end') Element? endElement
+});
 
-  $ElementCopyWith<$Res>? get startElement;
-  $ElementCopyWith<$Res>? get endElement;
+
+$ElementCopyWith<$Res>? get startElement;$ElementCopyWith<$Res>? get endElement;
+
 }
-
 /// @nodoc
-class _$PeriodCopyWithImpl<$Res, $Val extends Period>
+class _$PeriodCopyWithImpl<$Res>
     implements $PeriodCopyWith<$Res> {
-  _$PeriodCopyWithImpl(this._value, this._then);
+  _$PeriodCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Period _self;
+  final $Res Function(Period) _then;
 
-  /// Create a copy of Period
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? start = freezed,
-    Object? startElement = freezed,
-    Object? end = freezed,
-    Object? endElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      start: freezed == start
-          ? _value.start
-          : start // ignore: cast_nullable_to_non_nullable
-              as String?,
-      startElement: freezed == startElement
-          ? _value.startElement
-          : startElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      end: freezed == end
-          ? _value.end
-          : end // ignore: cast_nullable_to_non_nullable
-              as String?,
-      endElement: freezed == endElement
-          ? _value.endElement
-          : endElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of Period
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? start = freezed,Object? startElement = freezed,Object? end = freezed,Object? endElement = freezed,}) {
+  return _then(_self.copyWith(
+start: freezed == start ? _self.start : start // ignore: cast_nullable_to_non_nullable
+as String?,startElement: freezed == startElement ? _self.startElement : startElement // ignore: cast_nullable_to_non_nullable
+as Element?,end: freezed == end ? _self.end : end // ignore: cast_nullable_to_non_nullable
+as String?,endElement: freezed == endElement ? _self.endElement : endElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of Period
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get startElement {
+    if (_self.startElement == null) {
+    return null;
   }
 
-  /// Create a copy of Period
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get startElement {
-    if (_value.startElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.startElement!, (value) {
-      return _then(_value.copyWith(startElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.startElement!, (value) {
+    return _then(_self.copyWith(startElement: value));
+  });
+}/// Create a copy of Period
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get endElement {
+    if (_self.endElement == null) {
+    return null;
   }
 
-  /// Create a copy of Period
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get endElement {
-    if (_value.endElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.endElement!, (value) {
-      return _then(_value.copyWith(endElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.endElement!, (value) {
+    return _then(_self.copyWith(endElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$PeriodImplCopyWith<$Res> implements $PeriodCopyWith<$Res> {
-  factory _$$PeriodImplCopyWith(
-          _$PeriodImpl value, $Res Function(_$PeriodImpl) then) =
-      __$$PeriodImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {String? start,
-      @JsonKey(name: '_start') Element? startElement,
-      String? end,
-      @JsonKey(name: '_end') Element? endElement});
 
-  @override
-  $ElementCopyWith<$Res>? get startElement;
-  @override
-  $ElementCopyWith<$Res>? get endElement;
+/// Adds pattern-matching-related methods to [Period].
+extension PeriodPatterns on Period {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Period value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Period() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Period value)  $default,){
+final _that = this;
+switch (_that) {
+case _Period():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Period value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Period() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String? start, @JsonKey(name: '_start')  Element? startElement,  String? end, @JsonKey(name: '_end')  Element? endElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Period() when $default != null:
+return $default(_that.start,_that.startElement,_that.end,_that.endElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String? start, @JsonKey(name: '_start')  Element? startElement,  String? end, @JsonKey(name: '_end')  Element? endElement)  $default,) {final _that = this;
+switch (_that) {
+case _Period():
+return $default(_that.start,_that.startElement,_that.end,_that.endElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String? start, @JsonKey(name: '_start')  Element? startElement,  String? end, @JsonKey(name: '_end')  Element? endElement)?  $default,) {final _that = this;
+switch (_that) {
+case _Period() when $default != null:
+return $default(_that.start,_that.startElement,_that.end,_that.endElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$PeriodImplCopyWithImpl<$Res>
-    extends _$PeriodCopyWithImpl<$Res, _$PeriodImpl>
-    implements _$$PeriodImplCopyWith<$Res> {
-  __$$PeriodImplCopyWithImpl(
-      _$PeriodImpl _value, $Res Function(_$PeriodImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Period
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? start = freezed,
-    Object? startElement = freezed,
-    Object? end = freezed,
-    Object? endElement = freezed,
-  }) {
-    return _then(_$PeriodImpl(
-      start: freezed == start
-          ? _value.start
-          : start // ignore: cast_nullable_to_non_nullable
-              as String?,
-      startElement: freezed == startElement
-          ? _value.startElement
-          : startElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      end: freezed == end
-          ? _value.end
-          : end // ignore: cast_nullable_to_non_nullable
-              as String?,
-      endElement: freezed == endElement
-          ? _value.endElement
-          : endElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$PeriodImpl extends _Period {
-  const _$PeriodImpl(
-      {this.start,
-      @JsonKey(name: '_start') this.startElement,
-      this.end,
-      @JsonKey(name: '_end') this.endElement})
-      : super._();
 
-  factory _$PeriodImpl.fromJson(Map<String, dynamic> json) =>
-      _$$PeriodImplFromJson(json);
+class _Period extends Period {
+  const _Period({this.start, @JsonKey(name: '_start') this.startElement, this.end, @JsonKey(name: '_end') this.endElement}): super._();
+  factory _Period.fromJson(Map<String, dynamic> json) => _$PeriodFromJson(json);
 
-  @override
-  final String? start;
-  @override
-  @JsonKey(name: '_start')
-  final Element? startElement;
-  @override
-  final String? end;
-  @override
-  @JsonKey(name: '_end')
-  final Element? endElement;
+@override final  String? start;
+@override@JsonKey(name: '_start') final  Element? startElement;
+@override final  String? end;
+@override@JsonKey(name: '_end') final  Element? endElement;
 
-  @override
-  String toString() {
-    return 'Period(start: $start, startElement: $startElement, end: $end, endElement: $endElement)';
-  }
+/// Create a copy of Period
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$PeriodCopyWith<_Period> get copyWith => __$PeriodCopyWithImpl<_Period>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$PeriodImpl &&
-            (identical(other.start, start) || other.start == start) &&
-            (identical(other.startElement, startElement) ||
-                other.startElement == startElement) &&
-            (identical(other.end, end) || other.end == end) &&
-            (identical(other.endElement, endElement) ||
-                other.endElement == endElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode =>
-      Object.hash(runtimeType, start, startElement, end, endElement);
-
-  /// Create a copy of Period
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$PeriodImplCopyWith<_$PeriodImpl> get copyWith =>
-      __$$PeriodImplCopyWithImpl<_$PeriodImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$PeriodImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$PeriodToJson(this, );
 }
 
-abstract class _Period extends Period {
-  const factory _Period(
-      {final String? start,
-      @JsonKey(name: '_start') final Element? startElement,
-      final String? end,
-      @JsonKey(name: '_end') final Element? endElement}) = _$PeriodImpl;
-  const _Period._() : super._();
-
-  factory _Period.fromJson(Map<String, dynamic> json) = _$PeriodImpl.fromJson;
-
-  @override
-  String? get start;
-  @override
-  @JsonKey(name: '_start')
-  Element? get startElement;
-  @override
-  String? get end;
-  @override
-  @JsonKey(name: '_end')
-  Element? get endElement;
-
-  /// Create a copy of Period
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$PeriodImplCopyWith<_$PeriodImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Period&&(identical(other.start, start) || other.start == start)&&(identical(other.startElement, startElement) || other.startElement == startElement)&&(identical(other.end, end) || other.end == end)&&(identical(other.endElement, endElement) || other.endElement == endElement));
 }
 
-Ratio _$RatioFromJson(Map<String, dynamic> json) {
-  return _Ratio.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,start,startElement,end,endElement);
+
+@override
+String toString() {
+  return 'Period(start: $start, startElement: $startElement, end: $end, endElement: $endElement)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$PeriodCopyWith<$Res> implements $PeriodCopyWith<$Res> {
+  factory _$PeriodCopyWith(_Period value, $Res Function(_Period) _then) = __$PeriodCopyWithImpl;
+@override @useResult
+$Res call({
+ String? start,@JsonKey(name: '_start') Element? startElement, String? end,@JsonKey(name: '_end') Element? endElement
+});
+
+
+@override $ElementCopyWith<$Res>? get startElement;@override $ElementCopyWith<$Res>? get endElement;
+
+}
+/// @nodoc
+class __$PeriodCopyWithImpl<$Res>
+    implements _$PeriodCopyWith<$Res> {
+  __$PeriodCopyWithImpl(this._self, this._then);
+
+  final _Period _self;
+  final $Res Function(_Period) _then;
+
+/// Create a copy of Period
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? start = freezed,Object? startElement = freezed,Object? end = freezed,Object? endElement = freezed,}) {
+  return _then(_Period(
+start: freezed == start ? _self.start : start // ignore: cast_nullable_to_non_nullable
+as String?,startElement: freezed == startElement ? _self.startElement : startElement // ignore: cast_nullable_to_non_nullable
+as Element?,end: freezed == end ? _self.end : end // ignore: cast_nullable_to_non_nullable
+as String?,endElement: freezed == endElement ? _self.endElement : endElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of Period
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get startElement {
+    if (_self.startElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.startElement!, (value) {
+    return _then(_self.copyWith(startElement: value));
+  });
+}/// Create a copy of Period
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get endElement {
+    if (_self.endElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.endElement!, (value) {
+    return _then(_self.copyWith(endElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$Ratio {
-  Quantity? get numerator => throw _privateConstructorUsedError;
-  Quantity? get denominator => throw _privateConstructorUsedError;
+
+ Quantity? get numerator; Quantity? get denominator;
+/// Create a copy of Ratio
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$RatioCopyWith<Ratio> get copyWith => _$RatioCopyWithImpl<Ratio>(this as Ratio, _$identity);
 
   /// Serializes this Ratio to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Ratio
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $RatioCopyWith<Ratio> get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Ratio&&(identical(other.numerator, numerator) || other.numerator == numerator)&&(identical(other.denominator, denominator) || other.denominator == denominator));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,numerator,denominator);
+
+@override
+String toString() {
+  return 'Ratio(numerator: $numerator, denominator: $denominator)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $RatioCopyWith<$Res> {
-  factory $RatioCopyWith(Ratio value, $Res Function(Ratio) then) =
-      _$RatioCopyWithImpl<$Res, Ratio>;
-  @useResult
-  $Res call({Quantity? numerator, Quantity? denominator});
+abstract mixin class $RatioCopyWith<$Res>  {
+  factory $RatioCopyWith(Ratio value, $Res Function(Ratio) _then) = _$RatioCopyWithImpl;
+@useResult
+$Res call({
+ Quantity? numerator, Quantity? denominator
+});
 
-  $QuantityCopyWith<$Res>? get numerator;
-  $QuantityCopyWith<$Res>? get denominator;
+
+$QuantityCopyWith<$Res>? get numerator;$QuantityCopyWith<$Res>? get denominator;
+
 }
-
 /// @nodoc
-class _$RatioCopyWithImpl<$Res, $Val extends Ratio>
+class _$RatioCopyWithImpl<$Res>
     implements $RatioCopyWith<$Res> {
-  _$RatioCopyWithImpl(this._value, this._then);
+  _$RatioCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Ratio _self;
+  final $Res Function(Ratio) _then;
 
-  /// Create a copy of Ratio
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? numerator = freezed,
-    Object? denominator = freezed,
-  }) {
-    return _then(_value.copyWith(
-      numerator: freezed == numerator
-          ? _value.numerator
-          : numerator // ignore: cast_nullable_to_non_nullable
-              as Quantity?,
-      denominator: freezed == denominator
-          ? _value.denominator
-          : denominator // ignore: cast_nullable_to_non_nullable
-              as Quantity?,
-    ) as $Val);
+/// Create a copy of Ratio
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? numerator = freezed,Object? denominator = freezed,}) {
+  return _then(_self.copyWith(
+numerator: freezed == numerator ? _self.numerator : numerator // ignore: cast_nullable_to_non_nullable
+as Quantity?,denominator: freezed == denominator ? _self.denominator : denominator // ignore: cast_nullable_to_non_nullable
+as Quantity?,
+  ));
+}
+/// Create a copy of Ratio
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$QuantityCopyWith<$Res>? get numerator {
+    if (_self.numerator == null) {
+    return null;
   }
 
-  /// Create a copy of Ratio
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $QuantityCopyWith<$Res>? get numerator {
-    if (_value.numerator == null) {
-      return null;
-    }
-
-    return $QuantityCopyWith<$Res>(_value.numerator!, (value) {
-      return _then(_value.copyWith(numerator: value) as $Val);
-    });
+  return $QuantityCopyWith<$Res>(_self.numerator!, (value) {
+    return _then(_self.copyWith(numerator: value));
+  });
+}/// Create a copy of Ratio
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$QuantityCopyWith<$Res>? get denominator {
+    if (_self.denominator == null) {
+    return null;
   }
 
-  /// Create a copy of Ratio
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $QuantityCopyWith<$Res>? get denominator {
-    if (_value.denominator == null) {
-      return null;
-    }
-
-    return $QuantityCopyWith<$Res>(_value.denominator!, (value) {
-      return _then(_value.copyWith(denominator: value) as $Val);
-    });
-  }
+  return $QuantityCopyWith<$Res>(_self.denominator!, (value) {
+    return _then(_self.copyWith(denominator: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$RatioImplCopyWith<$Res> implements $RatioCopyWith<$Res> {
-  factory _$$RatioImplCopyWith(
-          _$RatioImpl value, $Res Function(_$RatioImpl) then) =
-      __$$RatioImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({Quantity? numerator, Quantity? denominator});
 
-  @override
-  $QuantityCopyWith<$Res>? get numerator;
-  @override
-  $QuantityCopyWith<$Res>? get denominator;
+/// Adds pattern-matching-related methods to [Ratio].
+extension RatioPatterns on Ratio {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Ratio value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Ratio() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Ratio value)  $default,){
+final _that = this;
+switch (_that) {
+case _Ratio():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Ratio value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Ratio() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( Quantity? numerator,  Quantity? denominator)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Ratio() when $default != null:
+return $default(_that.numerator,_that.denominator);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( Quantity? numerator,  Quantity? denominator)  $default,) {final _that = this;
+switch (_that) {
+case _Ratio():
+return $default(_that.numerator,_that.denominator);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( Quantity? numerator,  Quantity? denominator)?  $default,) {final _that = this;
+switch (_that) {
+case _Ratio() when $default != null:
+return $default(_that.numerator,_that.denominator);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$RatioImplCopyWithImpl<$Res>
-    extends _$RatioCopyWithImpl<$Res, _$RatioImpl>
-    implements _$$RatioImplCopyWith<$Res> {
-  __$$RatioImplCopyWithImpl(
-      _$RatioImpl _value, $Res Function(_$RatioImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Ratio
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? numerator = freezed,
-    Object? denominator = freezed,
-  }) {
-    return _then(_$RatioImpl(
-      numerator: freezed == numerator
-          ? _value.numerator
-          : numerator // ignore: cast_nullable_to_non_nullable
-              as Quantity?,
-      denominator: freezed == denominator
-          ? _value.denominator
-          : denominator // ignore: cast_nullable_to_non_nullable
-              as Quantity?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$RatioImpl extends _Ratio {
-  const _$RatioImpl({this.numerator, this.denominator}) : super._();
 
-  factory _$RatioImpl.fromJson(Map<String, dynamic> json) =>
-      _$$RatioImplFromJson(json);
+class _Ratio extends Ratio {
+  const _Ratio({this.numerator, this.denominator}): super._();
+  factory _Ratio.fromJson(Map<String, dynamic> json) => _$RatioFromJson(json);
 
-  @override
-  final Quantity? numerator;
-  @override
-  final Quantity? denominator;
+@override final  Quantity? numerator;
+@override final  Quantity? denominator;
 
-  @override
-  String toString() {
-    return 'Ratio(numerator: $numerator, denominator: $denominator)';
-  }
+/// Create a copy of Ratio
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$RatioCopyWith<_Ratio> get copyWith => __$RatioCopyWithImpl<_Ratio>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$RatioImpl &&
-            (identical(other.numerator, numerator) ||
-                other.numerator == numerator) &&
-            (identical(other.denominator, denominator) ||
-                other.denominator == denominator));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(runtimeType, numerator, denominator);
-
-  /// Create a copy of Ratio
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$RatioImplCopyWith<_$RatioImpl> get copyWith =>
-      __$$RatioImplCopyWithImpl<_$RatioImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$RatioImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$RatioToJson(this, );
 }
 
-abstract class _Ratio extends Ratio {
-  const factory _Ratio(
-      {final Quantity? numerator, final Quantity? denominator}) = _$RatioImpl;
-  const _Ratio._() : super._();
-
-  factory _Ratio.fromJson(Map<String, dynamic> json) = _$RatioImpl.fromJson;
-
-  @override
-  Quantity? get numerator;
-  @override
-  Quantity? get denominator;
-
-  /// Create a copy of Ratio
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$RatioImplCopyWith<_$RatioImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Ratio&&(identical(other.numerator, numerator) || other.numerator == numerator)&&(identical(other.denominator, denominator) || other.denominator == denominator));
 }
 
-SampledData _$SampledDataFromJson(Map<String, dynamic> json) {
-  return _SampledData.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,numerator,denominator);
+
+@override
+String toString() {
+  return 'Ratio(numerator: $numerator, denominator: $denominator)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$RatioCopyWith<$Res> implements $RatioCopyWith<$Res> {
+  factory _$RatioCopyWith(_Ratio value, $Res Function(_Ratio) _then) = __$RatioCopyWithImpl;
+@override @useResult
+$Res call({
+ Quantity? numerator, Quantity? denominator
+});
+
+
+@override $QuantityCopyWith<$Res>? get numerator;@override $QuantityCopyWith<$Res>? get denominator;
+
+}
+/// @nodoc
+class __$RatioCopyWithImpl<$Res>
+    implements _$RatioCopyWith<$Res> {
+  __$RatioCopyWithImpl(this._self, this._then);
+
+  final _Ratio _self;
+  final $Res Function(_Ratio) _then;
+
+/// Create a copy of Ratio
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? numerator = freezed,Object? denominator = freezed,}) {
+  return _then(_Ratio(
+numerator: freezed == numerator ? _self.numerator : numerator // ignore: cast_nullable_to_non_nullable
+as Quantity?,denominator: freezed == denominator ? _self.denominator : denominator // ignore: cast_nullable_to_non_nullable
+as Quantity?,
+  ));
+}
+
+/// Create a copy of Ratio
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$QuantityCopyWith<$Res>? get numerator {
+    if (_self.numerator == null) {
+    return null;
+  }
+
+  return $QuantityCopyWith<$Res>(_self.numerator!, (value) {
+    return _then(_self.copyWith(numerator: value));
+  });
+}/// Create a copy of Ratio
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$QuantityCopyWith<$Res>? get denominator {
+    if (_self.denominator == null) {
+    return null;
+  }
+
+  return $QuantityCopyWith<$Res>(_self.denominator!, (value) {
+    return _then(_self.copyWith(denominator: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$SampledData {
-  Quantity get origin => throw _privateConstructorUsedError;
-  FhirDecimal? get period => throw _privateConstructorUsedError;
-  @JsonKey(name: '_period')
-  Element? get periodElement => throw _privateConstructorUsedError;
-  FhirDecimal? get factor => throw _privateConstructorUsedError;
-  @JsonKey(name: '_factor')
-  Element? get factorElement => throw _privateConstructorUsedError;
-  FhirDecimal? get lowerLimit => throw _privateConstructorUsedError;
-  @JsonKey(name: '_lowerLimit')
-  Element? get lowerLimitElement => throw _privateConstructorUsedError;
-  FhirDecimal? get upperLimit => throw _privateConstructorUsedError;
-  @JsonKey(name: '_upperLimit')
-  Element? get upperLimitElement => throw _privateConstructorUsedError;
-  FhirDecimal? get dimensions => throw _privateConstructorUsedError;
-  @JsonKey(name: '_dimensions')
-  Element? get dimensionsElement => throw _privateConstructorUsedError;
-  String? get data => throw _privateConstructorUsedError;
-  @JsonKey(name: '_data')
-  Element? get dataElement => throw _privateConstructorUsedError;
+
+ Quantity get origin; FhirDecimal? get period;@JsonKey(name: '_period') Element? get periodElement; FhirDecimal? get factor;@JsonKey(name: '_factor') Element? get factorElement; FhirDecimal? get lowerLimit;@JsonKey(name: '_lowerLimit') Element? get lowerLimitElement; FhirDecimal? get upperLimit;@JsonKey(name: '_upperLimit') Element? get upperLimitElement; FhirDecimal? get dimensions;@JsonKey(name: '_dimensions') Element? get dimensionsElement; String? get data;@JsonKey(name: '_data') Element? get dataElement;
+/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$SampledDataCopyWith<SampledData> get copyWith => _$SampledDataCopyWithImpl<SampledData>(this as SampledData, _$identity);
 
   /// Serializes this SampledData to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of SampledData
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $SampledDataCopyWith<SampledData> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SampledData&&(identical(other.origin, origin) || other.origin == origin)&&(identical(other.period, period) || other.period == period)&&(identical(other.periodElement, periodElement) || other.periodElement == periodElement)&&(identical(other.factor, factor) || other.factor == factor)&&(identical(other.factorElement, factorElement) || other.factorElement == factorElement)&&(identical(other.lowerLimit, lowerLimit) || other.lowerLimit == lowerLimit)&&(identical(other.lowerLimitElement, lowerLimitElement) || other.lowerLimitElement == lowerLimitElement)&&(identical(other.upperLimit, upperLimit) || other.upperLimit == upperLimit)&&(identical(other.upperLimitElement, upperLimitElement) || other.upperLimitElement == upperLimitElement)&&(identical(other.dimensions, dimensions) || other.dimensions == dimensions)&&(identical(other.dimensionsElement, dimensionsElement) || other.dimensionsElement == dimensionsElement)&&(identical(other.data, data) || other.data == data)&&(identical(other.dataElement, dataElement) || other.dataElement == dataElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,origin,period,periodElement,factor,factorElement,lowerLimit,lowerLimitElement,upperLimit,upperLimitElement,dimensions,dimensionsElement,data,dataElement);
+
+@override
+String toString() {
+  return 'SampledData(origin: $origin, period: $period, periodElement: $periodElement, factor: $factor, factorElement: $factorElement, lowerLimit: $lowerLimit, lowerLimitElement: $lowerLimitElement, upperLimit: $upperLimit, upperLimitElement: $upperLimitElement, dimensions: $dimensions, dimensionsElement: $dimensionsElement, data: $data, dataElement: $dataElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $SampledDataCopyWith<$Res> {
-  factory $SampledDataCopyWith(
-          SampledData value, $Res Function(SampledData) then) =
-      _$SampledDataCopyWithImpl<$Res, SampledData>;
-  @useResult
-  $Res call(
-      {Quantity origin,
-      FhirDecimal? period,
-      @JsonKey(name: '_period') Element? periodElement,
-      FhirDecimal? factor,
-      @JsonKey(name: '_factor') Element? factorElement,
-      FhirDecimal? lowerLimit,
-      @JsonKey(name: '_lowerLimit') Element? lowerLimitElement,
-      FhirDecimal? upperLimit,
-      @JsonKey(name: '_upperLimit') Element? upperLimitElement,
-      FhirDecimal? dimensions,
-      @JsonKey(name: '_dimensions') Element? dimensionsElement,
-      String? data,
-      @JsonKey(name: '_data') Element? dataElement});
+abstract mixin class $SampledDataCopyWith<$Res>  {
+  factory $SampledDataCopyWith(SampledData value, $Res Function(SampledData) _then) = _$SampledDataCopyWithImpl;
+@useResult
+$Res call({
+ Quantity origin, FhirDecimal? period,@JsonKey(name: '_period') Element? periodElement, FhirDecimal? factor,@JsonKey(name: '_factor') Element? factorElement, FhirDecimal? lowerLimit,@JsonKey(name: '_lowerLimit') Element? lowerLimitElement, FhirDecimal? upperLimit,@JsonKey(name: '_upperLimit') Element? upperLimitElement, FhirDecimal? dimensions,@JsonKey(name: '_dimensions') Element? dimensionsElement, String? data,@JsonKey(name: '_data') Element? dataElement
+});
 
-  $QuantityCopyWith<$Res> get origin;
-  $ElementCopyWith<$Res>? get periodElement;
-  $ElementCopyWith<$Res>? get factorElement;
-  $ElementCopyWith<$Res>? get lowerLimitElement;
-  $ElementCopyWith<$Res>? get upperLimitElement;
-  $ElementCopyWith<$Res>? get dimensionsElement;
-  $ElementCopyWith<$Res>? get dataElement;
+
+$QuantityCopyWith<$Res> get origin;$ElementCopyWith<$Res>? get periodElement;$ElementCopyWith<$Res>? get factorElement;$ElementCopyWith<$Res>? get lowerLimitElement;$ElementCopyWith<$Res>? get upperLimitElement;$ElementCopyWith<$Res>? get dimensionsElement;$ElementCopyWith<$Res>? get dataElement;
+
 }
-
 /// @nodoc
-class _$SampledDataCopyWithImpl<$Res, $Val extends SampledData>
+class _$SampledDataCopyWithImpl<$Res>
     implements $SampledDataCopyWith<$Res> {
-  _$SampledDataCopyWithImpl(this._value, this._then);
+  _$SampledDataCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final SampledData _self;
+  final $Res Function(SampledData) _then;
 
-  /// Create a copy of SampledData
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? origin = null,
-    Object? period = freezed,
-    Object? periodElement = freezed,
-    Object? factor = freezed,
-    Object? factorElement = freezed,
-    Object? lowerLimit = freezed,
-    Object? lowerLimitElement = freezed,
-    Object? upperLimit = freezed,
-    Object? upperLimitElement = freezed,
-    Object? dimensions = freezed,
-    Object? dimensionsElement = freezed,
-    Object? data = freezed,
-    Object? dataElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      origin: null == origin
-          ? _value.origin
-          : origin // ignore: cast_nullable_to_non_nullable
-              as Quantity,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      periodElement: freezed == periodElement
-          ? _value.periodElement
-          : periodElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      factor: freezed == factor
-          ? _value.factor
-          : factor // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      factorElement: freezed == factorElement
-          ? _value.factorElement
-          : factorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      lowerLimit: freezed == lowerLimit
-          ? _value.lowerLimit
-          : lowerLimit // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      lowerLimitElement: freezed == lowerLimitElement
-          ? _value.lowerLimitElement
-          : lowerLimitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      upperLimit: freezed == upperLimit
-          ? _value.upperLimit
-          : upperLimit // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      upperLimitElement: freezed == upperLimitElement
-          ? _value.upperLimitElement
-          : upperLimitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      dimensions: freezed == dimensions
-          ? _value.dimensions
-          : dimensions // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      dimensionsElement: freezed == dimensionsElement
-          ? _value.dimensionsElement
-          : dimensionsElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      data: freezed == data
-          ? _value.data
-          : data // ignore: cast_nullable_to_non_nullable
-              as String?,
-      dataElement: freezed == dataElement
-          ? _value.dataElement
-          : dataElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? origin = null,Object? period = freezed,Object? periodElement = freezed,Object? factor = freezed,Object? factorElement = freezed,Object? lowerLimit = freezed,Object? lowerLimitElement = freezed,Object? upperLimit = freezed,Object? upperLimitElement = freezed,Object? dimensions = freezed,Object? dimensionsElement = freezed,Object? data = freezed,Object? dataElement = freezed,}) {
+  return _then(_self.copyWith(
+origin: null == origin ? _self.origin : origin // ignore: cast_nullable_to_non_nullable
+as Quantity,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,periodElement: freezed == periodElement ? _self.periodElement : periodElement // ignore: cast_nullable_to_non_nullable
+as Element?,factor: freezed == factor ? _self.factor : factor // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,factorElement: freezed == factorElement ? _self.factorElement : factorElement // ignore: cast_nullable_to_non_nullable
+as Element?,lowerLimit: freezed == lowerLimit ? _self.lowerLimit : lowerLimit // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,lowerLimitElement: freezed == lowerLimitElement ? _self.lowerLimitElement : lowerLimitElement // ignore: cast_nullable_to_non_nullable
+as Element?,upperLimit: freezed == upperLimit ? _self.upperLimit : upperLimit // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,upperLimitElement: freezed == upperLimitElement ? _self.upperLimitElement : upperLimitElement // ignore: cast_nullable_to_non_nullable
+as Element?,dimensions: freezed == dimensions ? _self.dimensions : dimensions // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,dimensionsElement: freezed == dimensionsElement ? _self.dimensionsElement : dimensionsElement // ignore: cast_nullable_to_non_nullable
+as Element?,data: freezed == data ? _self.data : data // ignore: cast_nullable_to_non_nullable
+as String?,dataElement: freezed == dataElement ? _self.dataElement : dataElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$QuantityCopyWith<$Res> get origin {
+  
+  return $QuantityCopyWith<$Res>(_self.origin, (value) {
+    return _then(_self.copyWith(origin: value));
+  });
+}/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get periodElement {
+    if (_self.periodElement == null) {
+    return null;
   }
 
-  /// Create a copy of SampledData
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $QuantityCopyWith<$Res> get origin {
-    return $QuantityCopyWith<$Res>(_value.origin, (value) {
-      return _then(_value.copyWith(origin: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.periodElement!, (value) {
+    return _then(_self.copyWith(periodElement: value));
+  });
+}/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get factorElement {
+    if (_self.factorElement == null) {
+    return null;
   }
 
-  /// Create a copy of SampledData
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get periodElement {
-    if (_value.periodElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.periodElement!, (value) {
-      return _then(_value.copyWith(periodElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.factorElement!, (value) {
+    return _then(_self.copyWith(factorElement: value));
+  });
+}/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get lowerLimitElement {
+    if (_self.lowerLimitElement == null) {
+    return null;
   }
 
-  /// Create a copy of SampledData
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get factorElement {
-    if (_value.factorElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.factorElement!, (value) {
-      return _then(_value.copyWith(factorElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.lowerLimitElement!, (value) {
+    return _then(_self.copyWith(lowerLimitElement: value));
+  });
+}/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get upperLimitElement {
+    if (_self.upperLimitElement == null) {
+    return null;
   }
 
-  /// Create a copy of SampledData
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get lowerLimitElement {
-    if (_value.lowerLimitElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.lowerLimitElement!, (value) {
-      return _then(_value.copyWith(lowerLimitElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.upperLimitElement!, (value) {
+    return _then(_self.copyWith(upperLimitElement: value));
+  });
+}/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dimensionsElement {
+    if (_self.dimensionsElement == null) {
+    return null;
   }
 
-  /// Create a copy of SampledData
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get upperLimitElement {
-    if (_value.upperLimitElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.upperLimitElement!, (value) {
-      return _then(_value.copyWith(upperLimitElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.dimensionsElement!, (value) {
+    return _then(_self.copyWith(dimensionsElement: value));
+  });
+}/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dataElement {
+    if (_self.dataElement == null) {
+    return null;
   }
 
-  /// Create a copy of SampledData
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get dimensionsElement {
-    if (_value.dimensionsElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.dimensionsElement!, (value) {
-      return _then(_value.copyWith(dimensionsElement: value) as $Val);
-    });
-  }
-
-  /// Create a copy of SampledData
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get dataElement {
-    if (_value.dataElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.dataElement!, (value) {
-      return _then(_value.copyWith(dataElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.dataElement!, (value) {
+    return _then(_self.copyWith(dataElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$SampledDataImplCopyWith<$Res>
-    implements $SampledDataCopyWith<$Res> {
-  factory _$$SampledDataImplCopyWith(
-          _$SampledDataImpl value, $Res Function(_$SampledDataImpl) then) =
-      __$$SampledDataImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {Quantity origin,
-      FhirDecimal? period,
-      @JsonKey(name: '_period') Element? periodElement,
-      FhirDecimal? factor,
-      @JsonKey(name: '_factor') Element? factorElement,
-      FhirDecimal? lowerLimit,
-      @JsonKey(name: '_lowerLimit') Element? lowerLimitElement,
-      FhirDecimal? upperLimit,
-      @JsonKey(name: '_upperLimit') Element? upperLimitElement,
-      FhirDecimal? dimensions,
-      @JsonKey(name: '_dimensions') Element? dimensionsElement,
-      String? data,
-      @JsonKey(name: '_data') Element? dataElement});
 
-  @override
-  $QuantityCopyWith<$Res> get origin;
-  @override
-  $ElementCopyWith<$Res>? get periodElement;
-  @override
-  $ElementCopyWith<$Res>? get factorElement;
-  @override
-  $ElementCopyWith<$Res>? get lowerLimitElement;
-  @override
-  $ElementCopyWith<$Res>? get upperLimitElement;
-  @override
-  $ElementCopyWith<$Res>? get dimensionsElement;
-  @override
-  $ElementCopyWith<$Res>? get dataElement;
+/// Adds pattern-matching-related methods to [SampledData].
+extension SampledDataPatterns on SampledData {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _SampledData value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _SampledData() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _SampledData value)  $default,){
+final _that = this;
+switch (_that) {
+case _SampledData():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _SampledData value)?  $default,){
+final _that = this;
+switch (_that) {
+case _SampledData() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( Quantity origin,  FhirDecimal? period, @JsonKey(name: '_period')  Element? periodElement,  FhirDecimal? factor, @JsonKey(name: '_factor')  Element? factorElement,  FhirDecimal? lowerLimit, @JsonKey(name: '_lowerLimit')  Element? lowerLimitElement,  FhirDecimal? upperLimit, @JsonKey(name: '_upperLimit')  Element? upperLimitElement,  FhirDecimal? dimensions, @JsonKey(name: '_dimensions')  Element? dimensionsElement,  String? data, @JsonKey(name: '_data')  Element? dataElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _SampledData() when $default != null:
+return $default(_that.origin,_that.period,_that.periodElement,_that.factor,_that.factorElement,_that.lowerLimit,_that.lowerLimitElement,_that.upperLimit,_that.upperLimitElement,_that.dimensions,_that.dimensionsElement,_that.data,_that.dataElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( Quantity origin,  FhirDecimal? period, @JsonKey(name: '_period')  Element? periodElement,  FhirDecimal? factor, @JsonKey(name: '_factor')  Element? factorElement,  FhirDecimal? lowerLimit, @JsonKey(name: '_lowerLimit')  Element? lowerLimitElement,  FhirDecimal? upperLimit, @JsonKey(name: '_upperLimit')  Element? upperLimitElement,  FhirDecimal? dimensions, @JsonKey(name: '_dimensions')  Element? dimensionsElement,  String? data, @JsonKey(name: '_data')  Element? dataElement)  $default,) {final _that = this;
+switch (_that) {
+case _SampledData():
+return $default(_that.origin,_that.period,_that.periodElement,_that.factor,_that.factorElement,_that.lowerLimit,_that.lowerLimitElement,_that.upperLimit,_that.upperLimitElement,_that.dimensions,_that.dimensionsElement,_that.data,_that.dataElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( Quantity origin,  FhirDecimal? period, @JsonKey(name: '_period')  Element? periodElement,  FhirDecimal? factor, @JsonKey(name: '_factor')  Element? factorElement,  FhirDecimal? lowerLimit, @JsonKey(name: '_lowerLimit')  Element? lowerLimitElement,  FhirDecimal? upperLimit, @JsonKey(name: '_upperLimit')  Element? upperLimitElement,  FhirDecimal? dimensions, @JsonKey(name: '_dimensions')  Element? dimensionsElement,  String? data, @JsonKey(name: '_data')  Element? dataElement)?  $default,) {final _that = this;
+switch (_that) {
+case _SampledData() when $default != null:
+return $default(_that.origin,_that.period,_that.periodElement,_that.factor,_that.factorElement,_that.lowerLimit,_that.lowerLimitElement,_that.upperLimit,_that.upperLimitElement,_that.dimensions,_that.dimensionsElement,_that.data,_that.dataElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$SampledDataImplCopyWithImpl<$Res>
-    extends _$SampledDataCopyWithImpl<$Res, _$SampledDataImpl>
-    implements _$$SampledDataImplCopyWith<$Res> {
-  __$$SampledDataImplCopyWithImpl(
-      _$SampledDataImpl _value, $Res Function(_$SampledDataImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of SampledData
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? origin = null,
-    Object? period = freezed,
-    Object? periodElement = freezed,
-    Object? factor = freezed,
-    Object? factorElement = freezed,
-    Object? lowerLimit = freezed,
-    Object? lowerLimitElement = freezed,
-    Object? upperLimit = freezed,
-    Object? upperLimitElement = freezed,
-    Object? dimensions = freezed,
-    Object? dimensionsElement = freezed,
-    Object? data = freezed,
-    Object? dataElement = freezed,
-  }) {
-    return _then(_$SampledDataImpl(
-      origin: null == origin
-          ? _value.origin
-          : origin // ignore: cast_nullable_to_non_nullable
-              as Quantity,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      periodElement: freezed == periodElement
-          ? _value.periodElement
-          : periodElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      factor: freezed == factor
-          ? _value.factor
-          : factor // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      factorElement: freezed == factorElement
-          ? _value.factorElement
-          : factorElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      lowerLimit: freezed == lowerLimit
-          ? _value.lowerLimit
-          : lowerLimit // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      lowerLimitElement: freezed == lowerLimitElement
-          ? _value.lowerLimitElement
-          : lowerLimitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      upperLimit: freezed == upperLimit
-          ? _value.upperLimit
-          : upperLimit // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      upperLimitElement: freezed == upperLimitElement
-          ? _value.upperLimitElement
-          : upperLimitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      dimensions: freezed == dimensions
-          ? _value.dimensions
-          : dimensions // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      dimensionsElement: freezed == dimensionsElement
-          ? _value.dimensionsElement
-          : dimensionsElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      data: freezed == data
-          ? _value.data
-          : data // ignore: cast_nullable_to_non_nullable
-              as String?,
-      dataElement: freezed == dataElement
-          ? _value.dataElement
-          : dataElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$SampledDataImpl extends _SampledData {
-  const _$SampledDataImpl(
-      {required this.origin,
-      this.period,
-      @JsonKey(name: '_period') this.periodElement,
-      this.factor,
-      @JsonKey(name: '_factor') this.factorElement,
-      this.lowerLimit,
-      @JsonKey(name: '_lowerLimit') this.lowerLimitElement,
-      this.upperLimit,
-      @JsonKey(name: '_upperLimit') this.upperLimitElement,
-      this.dimensions,
-      @JsonKey(name: '_dimensions') this.dimensionsElement,
-      this.data,
-      @JsonKey(name: '_data') this.dataElement})
-      : super._();
 
-  factory _$SampledDataImpl.fromJson(Map<String, dynamic> json) =>
-      _$$SampledDataImplFromJson(json);
+class _SampledData extends SampledData {
+  const _SampledData({required this.origin, this.period, @JsonKey(name: '_period') this.periodElement, this.factor, @JsonKey(name: '_factor') this.factorElement, this.lowerLimit, @JsonKey(name: '_lowerLimit') this.lowerLimitElement, this.upperLimit, @JsonKey(name: '_upperLimit') this.upperLimitElement, this.dimensions, @JsonKey(name: '_dimensions') this.dimensionsElement, this.data, @JsonKey(name: '_data') this.dataElement}): super._();
+  factory _SampledData.fromJson(Map<String, dynamic> json) => _$SampledDataFromJson(json);
 
-  @override
-  final Quantity origin;
-  @override
-  final FhirDecimal? period;
-  @override
-  @JsonKey(name: '_period')
-  final Element? periodElement;
-  @override
-  final FhirDecimal? factor;
-  @override
-  @JsonKey(name: '_factor')
-  final Element? factorElement;
-  @override
-  final FhirDecimal? lowerLimit;
-  @override
-  @JsonKey(name: '_lowerLimit')
-  final Element? lowerLimitElement;
-  @override
-  final FhirDecimal? upperLimit;
-  @override
-  @JsonKey(name: '_upperLimit')
-  final Element? upperLimitElement;
-  @override
-  final FhirDecimal? dimensions;
-  @override
-  @JsonKey(name: '_dimensions')
-  final Element? dimensionsElement;
-  @override
-  final String? data;
-  @override
-  @JsonKey(name: '_data')
-  final Element? dataElement;
+@override final  Quantity origin;
+@override final  FhirDecimal? period;
+@override@JsonKey(name: '_period') final  Element? periodElement;
+@override final  FhirDecimal? factor;
+@override@JsonKey(name: '_factor') final  Element? factorElement;
+@override final  FhirDecimal? lowerLimit;
+@override@JsonKey(name: '_lowerLimit') final  Element? lowerLimitElement;
+@override final  FhirDecimal? upperLimit;
+@override@JsonKey(name: '_upperLimit') final  Element? upperLimitElement;
+@override final  FhirDecimal? dimensions;
+@override@JsonKey(name: '_dimensions') final  Element? dimensionsElement;
+@override final  String? data;
+@override@JsonKey(name: '_data') final  Element? dataElement;
 
-  @override
-  String toString() {
-    return 'SampledData(origin: $origin, period: $period, periodElement: $periodElement, factor: $factor, factorElement: $factorElement, lowerLimit: $lowerLimit, lowerLimitElement: $lowerLimitElement, upperLimit: $upperLimit, upperLimitElement: $upperLimitElement, dimensions: $dimensions, dimensionsElement: $dimensionsElement, data: $data, dataElement: $dataElement)';
-  }
+/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$SampledDataCopyWith<_SampledData> get copyWith => __$SampledDataCopyWithImpl<_SampledData>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$SampledDataImpl &&
-            (identical(other.origin, origin) || other.origin == origin) &&
-            (identical(other.period, period) || other.period == period) &&
-            (identical(other.periodElement, periodElement) ||
-                other.periodElement == periodElement) &&
-            (identical(other.factor, factor) || other.factor == factor) &&
-            (identical(other.factorElement, factorElement) ||
-                other.factorElement == factorElement) &&
-            (identical(other.lowerLimit, lowerLimit) ||
-                other.lowerLimit == lowerLimit) &&
-            (identical(other.lowerLimitElement, lowerLimitElement) ||
-                other.lowerLimitElement == lowerLimitElement) &&
-            (identical(other.upperLimit, upperLimit) ||
-                other.upperLimit == upperLimit) &&
-            (identical(other.upperLimitElement, upperLimitElement) ||
-                other.upperLimitElement == upperLimitElement) &&
-            (identical(other.dimensions, dimensions) ||
-                other.dimensions == dimensions) &&
-            (identical(other.dimensionsElement, dimensionsElement) ||
-                other.dimensionsElement == dimensionsElement) &&
-            (identical(other.data, data) || other.data == data) &&
-            (identical(other.dataElement, dataElement) ||
-                other.dataElement == dataElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      origin,
-      period,
-      periodElement,
-      factor,
-      factorElement,
-      lowerLimit,
-      lowerLimitElement,
-      upperLimit,
-      upperLimitElement,
-      dimensions,
-      dimensionsElement,
-      data,
-      dataElement);
-
-  /// Create a copy of SampledData
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$SampledDataImplCopyWith<_$SampledDataImpl> get copyWith =>
-      __$$SampledDataImplCopyWithImpl<_$SampledDataImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$SampledDataImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$SampledDataToJson(this, );
 }
 
-abstract class _SampledData extends SampledData {
-  const factory _SampledData(
-      {required final Quantity origin,
-      final FhirDecimal? period,
-      @JsonKey(name: '_period') final Element? periodElement,
-      final FhirDecimal? factor,
-      @JsonKey(name: '_factor') final Element? factorElement,
-      final FhirDecimal? lowerLimit,
-      @JsonKey(name: '_lowerLimit') final Element? lowerLimitElement,
-      final FhirDecimal? upperLimit,
-      @JsonKey(name: '_upperLimit') final Element? upperLimitElement,
-      final FhirDecimal? dimensions,
-      @JsonKey(name: '_dimensions') final Element? dimensionsElement,
-      final String? data,
-      @JsonKey(name: '_data') final Element? dataElement}) = _$SampledDataImpl;
-  const _SampledData._() : super._();
-
-  factory _SampledData.fromJson(Map<String, dynamic> json) =
-      _$SampledDataImpl.fromJson;
-
-  @override
-  Quantity get origin;
-  @override
-  FhirDecimal? get period;
-  @override
-  @JsonKey(name: '_period')
-  Element? get periodElement;
-  @override
-  FhirDecimal? get factor;
-  @override
-  @JsonKey(name: '_factor')
-  Element? get factorElement;
-  @override
-  FhirDecimal? get lowerLimit;
-  @override
-  @JsonKey(name: '_lowerLimit')
-  Element? get lowerLimitElement;
-  @override
-  FhirDecimal? get upperLimit;
-  @override
-  @JsonKey(name: '_upperLimit')
-  Element? get upperLimitElement;
-  @override
-  FhirDecimal? get dimensions;
-  @override
-  @JsonKey(name: '_dimensions')
-  Element? get dimensionsElement;
-  @override
-  String? get data;
-  @override
-  @JsonKey(name: '_data')
-  Element? get dataElement;
-
-  /// Create a copy of SampledData
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$SampledDataImplCopyWith<_$SampledDataImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SampledData&&(identical(other.origin, origin) || other.origin == origin)&&(identical(other.period, period) || other.period == period)&&(identical(other.periodElement, periodElement) || other.periodElement == periodElement)&&(identical(other.factor, factor) || other.factor == factor)&&(identical(other.factorElement, factorElement) || other.factorElement == factorElement)&&(identical(other.lowerLimit, lowerLimit) || other.lowerLimit == lowerLimit)&&(identical(other.lowerLimitElement, lowerLimitElement) || other.lowerLimitElement == lowerLimitElement)&&(identical(other.upperLimit, upperLimit) || other.upperLimit == upperLimit)&&(identical(other.upperLimitElement, upperLimitElement) || other.upperLimitElement == upperLimitElement)&&(identical(other.dimensions, dimensions) || other.dimensions == dimensions)&&(identical(other.dimensionsElement, dimensionsElement) || other.dimensionsElement == dimensionsElement)&&(identical(other.data, data) || other.data == data)&&(identical(other.dataElement, dataElement) || other.dataElement == dataElement));
 }
 
-Signature _$SignatureFromJson(Map<String, dynamic> json) {
-  return _Signature.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,origin,period,periodElement,factor,factorElement,lowerLimit,lowerLimitElement,upperLimit,upperLimitElement,dimensions,dimensionsElement,data,dataElement);
+
+@override
+String toString() {
+  return 'SampledData(origin: $origin, period: $period, periodElement: $periodElement, factor: $factor, factorElement: $factorElement, lowerLimit: $lowerLimit, lowerLimitElement: $lowerLimitElement, upperLimit: $upperLimit, upperLimitElement: $upperLimitElement, dimensions: $dimensions, dimensionsElement: $dimensionsElement, data: $data, dataElement: $dataElement)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$SampledDataCopyWith<$Res> implements $SampledDataCopyWith<$Res> {
+  factory _$SampledDataCopyWith(_SampledData value, $Res Function(_SampledData) _then) = __$SampledDataCopyWithImpl;
+@override @useResult
+$Res call({
+ Quantity origin, FhirDecimal? period,@JsonKey(name: '_period') Element? periodElement, FhirDecimal? factor,@JsonKey(name: '_factor') Element? factorElement, FhirDecimal? lowerLimit,@JsonKey(name: '_lowerLimit') Element? lowerLimitElement, FhirDecimal? upperLimit,@JsonKey(name: '_upperLimit') Element? upperLimitElement, FhirDecimal? dimensions,@JsonKey(name: '_dimensions') Element? dimensionsElement, String? data,@JsonKey(name: '_data') Element? dataElement
+});
+
+
+@override $QuantityCopyWith<$Res> get origin;@override $ElementCopyWith<$Res>? get periodElement;@override $ElementCopyWith<$Res>? get factorElement;@override $ElementCopyWith<$Res>? get lowerLimitElement;@override $ElementCopyWith<$Res>? get upperLimitElement;@override $ElementCopyWith<$Res>? get dimensionsElement;@override $ElementCopyWith<$Res>? get dataElement;
+
+}
+/// @nodoc
+class __$SampledDataCopyWithImpl<$Res>
+    implements _$SampledDataCopyWith<$Res> {
+  __$SampledDataCopyWithImpl(this._self, this._then);
+
+  final _SampledData _self;
+  final $Res Function(_SampledData) _then;
+
+/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? origin = null,Object? period = freezed,Object? periodElement = freezed,Object? factor = freezed,Object? factorElement = freezed,Object? lowerLimit = freezed,Object? lowerLimitElement = freezed,Object? upperLimit = freezed,Object? upperLimitElement = freezed,Object? dimensions = freezed,Object? dimensionsElement = freezed,Object? data = freezed,Object? dataElement = freezed,}) {
+  return _then(_SampledData(
+origin: null == origin ? _self.origin : origin // ignore: cast_nullable_to_non_nullable
+as Quantity,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,periodElement: freezed == periodElement ? _self.periodElement : periodElement // ignore: cast_nullable_to_non_nullable
+as Element?,factor: freezed == factor ? _self.factor : factor // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,factorElement: freezed == factorElement ? _self.factorElement : factorElement // ignore: cast_nullable_to_non_nullable
+as Element?,lowerLimit: freezed == lowerLimit ? _self.lowerLimit : lowerLimit // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,lowerLimitElement: freezed == lowerLimitElement ? _self.lowerLimitElement : lowerLimitElement // ignore: cast_nullable_to_non_nullable
+as Element?,upperLimit: freezed == upperLimit ? _self.upperLimit : upperLimit // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,upperLimitElement: freezed == upperLimitElement ? _self.upperLimitElement : upperLimitElement // ignore: cast_nullable_to_non_nullable
+as Element?,dimensions: freezed == dimensions ? _self.dimensions : dimensions // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,dimensionsElement: freezed == dimensionsElement ? _self.dimensionsElement : dimensionsElement // ignore: cast_nullable_to_non_nullable
+as Element?,data: freezed == data ? _self.data : data // ignore: cast_nullable_to_non_nullable
+as String?,dataElement: freezed == dataElement ? _self.dataElement : dataElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$QuantityCopyWith<$Res> get origin {
+  
+  return $QuantityCopyWith<$Res>(_self.origin, (value) {
+    return _then(_self.copyWith(origin: value));
+  });
+}/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get periodElement {
+    if (_self.periodElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.periodElement!, (value) {
+    return _then(_self.copyWith(periodElement: value));
+  });
+}/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get factorElement {
+    if (_self.factorElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.factorElement!, (value) {
+    return _then(_self.copyWith(factorElement: value));
+  });
+}/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get lowerLimitElement {
+    if (_self.lowerLimitElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.lowerLimitElement!, (value) {
+    return _then(_self.copyWith(lowerLimitElement: value));
+  });
+}/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get upperLimitElement {
+    if (_self.upperLimitElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.upperLimitElement!, (value) {
+    return _then(_self.copyWith(upperLimitElement: value));
+  });
+}/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dimensionsElement {
+    if (_self.dimensionsElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.dimensionsElement!, (value) {
+    return _then(_self.copyWith(dimensionsElement: value));
+  });
+}/// Create a copy of SampledData
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dataElement {
+    if (_self.dataElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.dataElement!, (value) {
+    return _then(_self.copyWith(dataElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$Signature {
-  List<Coding> get type => throw _privateConstructorUsedError;
-  String? get when => throw _privateConstructorUsedError;
-  @JsonKey(name: '_when')
-  Element? get whenElement => throw _privateConstructorUsedError;
-  String? get whoUri => throw _privateConstructorUsedError;
-  @JsonKey(name: '_whoUri')
-  Element? get whoUriElement => throw _privateConstructorUsedError;
-  Reference? get whoReference => throw _privateConstructorUsedError;
-  String? get onBehalfOfUri => throw _privateConstructorUsedError;
-  @JsonKey(name: '_onBehalfOfUri')
-  Element? get onBehalfOfUriElement => throw _privateConstructorUsedError;
-  Reference? get onBehalfOfReference => throw _privateConstructorUsedError;
-  String? get contentType => throw _privateConstructorUsedError;
-  @JsonKey(name: '_contentType')
-  Element? get contentTypeElement => throw _privateConstructorUsedError;
-  String? get blob => throw _privateConstructorUsedError;
-  @JsonKey(name: '_blob')
-  Element? get blobElement => throw _privateConstructorUsedError;
+
+ List<Coding> get type; String? get when;@JsonKey(name: '_when') Element? get whenElement; String? get whoUri;@JsonKey(name: '_whoUri') Element? get whoUriElement; Reference? get whoReference; String? get onBehalfOfUri;@JsonKey(name: '_onBehalfOfUri') Element? get onBehalfOfUriElement; Reference? get onBehalfOfReference; String? get contentType;@JsonKey(name: '_contentType') Element? get contentTypeElement; String? get blob;@JsonKey(name: '_blob') Element? get blobElement;
+/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$SignatureCopyWith<Signature> get copyWith => _$SignatureCopyWithImpl<Signature>(this as Signature, _$identity);
 
   /// Serializes this Signature to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Signature
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $SignatureCopyWith<Signature> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Signature&&const DeepCollectionEquality().equals(other.type, type)&&(identical(other.when, when) || other.when == when)&&(identical(other.whenElement, whenElement) || other.whenElement == whenElement)&&(identical(other.whoUri, whoUri) || other.whoUri == whoUri)&&(identical(other.whoUriElement, whoUriElement) || other.whoUriElement == whoUriElement)&&(identical(other.whoReference, whoReference) || other.whoReference == whoReference)&&(identical(other.onBehalfOfUri, onBehalfOfUri) || other.onBehalfOfUri == onBehalfOfUri)&&(identical(other.onBehalfOfUriElement, onBehalfOfUriElement) || other.onBehalfOfUriElement == onBehalfOfUriElement)&&(identical(other.onBehalfOfReference, onBehalfOfReference) || other.onBehalfOfReference == onBehalfOfReference)&&(identical(other.contentType, contentType) || other.contentType == contentType)&&(identical(other.contentTypeElement, contentTypeElement) || other.contentTypeElement == contentTypeElement)&&(identical(other.blob, blob) || other.blob == blob)&&(identical(other.blobElement, blobElement) || other.blobElement == blobElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(type),when,whenElement,whoUri,whoUriElement,whoReference,onBehalfOfUri,onBehalfOfUriElement,onBehalfOfReference,contentType,contentTypeElement,blob,blobElement);
+
+@override
+String toString() {
+  return 'Signature(type: $type, when: $when, whenElement: $whenElement, whoUri: $whoUri, whoUriElement: $whoUriElement, whoReference: $whoReference, onBehalfOfUri: $onBehalfOfUri, onBehalfOfUriElement: $onBehalfOfUriElement, onBehalfOfReference: $onBehalfOfReference, contentType: $contentType, contentTypeElement: $contentTypeElement, blob: $blob, blobElement: $blobElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $SignatureCopyWith<$Res> {
-  factory $SignatureCopyWith(Signature value, $Res Function(Signature) then) =
-      _$SignatureCopyWithImpl<$Res, Signature>;
-  @useResult
-  $Res call(
-      {List<Coding> type,
-      String? when,
-      @JsonKey(name: '_when') Element? whenElement,
-      String? whoUri,
-      @JsonKey(name: '_whoUri') Element? whoUriElement,
-      Reference? whoReference,
-      String? onBehalfOfUri,
-      @JsonKey(name: '_onBehalfOfUri') Element? onBehalfOfUriElement,
-      Reference? onBehalfOfReference,
-      String? contentType,
-      @JsonKey(name: '_contentType') Element? contentTypeElement,
-      String? blob,
-      @JsonKey(name: '_blob') Element? blobElement});
+abstract mixin class $SignatureCopyWith<$Res>  {
+  factory $SignatureCopyWith(Signature value, $Res Function(Signature) _then) = _$SignatureCopyWithImpl;
+@useResult
+$Res call({
+ List<Coding> type, String? when,@JsonKey(name: '_when') Element? whenElement, String? whoUri,@JsonKey(name: '_whoUri') Element? whoUriElement, Reference? whoReference, String? onBehalfOfUri,@JsonKey(name: '_onBehalfOfUri') Element? onBehalfOfUriElement, Reference? onBehalfOfReference, String? contentType,@JsonKey(name: '_contentType') Element? contentTypeElement, String? blob,@JsonKey(name: '_blob') Element? blobElement
+});
 
-  $ElementCopyWith<$Res>? get whenElement;
-  $ElementCopyWith<$Res>? get whoUriElement;
-  $ReferenceCopyWith<$Res>? get whoReference;
-  $ElementCopyWith<$Res>? get onBehalfOfUriElement;
-  $ReferenceCopyWith<$Res>? get onBehalfOfReference;
-  $ElementCopyWith<$Res>? get contentTypeElement;
-  $ElementCopyWith<$Res>? get blobElement;
+
+$ElementCopyWith<$Res>? get whenElement;$ElementCopyWith<$Res>? get whoUriElement;$ReferenceCopyWith<$Res>? get whoReference;$ElementCopyWith<$Res>? get onBehalfOfUriElement;$ReferenceCopyWith<$Res>? get onBehalfOfReference;$ElementCopyWith<$Res>? get contentTypeElement;$ElementCopyWith<$Res>? get blobElement;
+
 }
-
 /// @nodoc
-class _$SignatureCopyWithImpl<$Res, $Val extends Signature>
+class _$SignatureCopyWithImpl<$Res>
     implements $SignatureCopyWith<$Res> {
-  _$SignatureCopyWithImpl(this._value, this._then);
+  _$SignatureCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Signature _self;
+  final $Res Function(Signature) _then;
 
-  /// Create a copy of Signature
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? type = null,
-    Object? when = freezed,
-    Object? whenElement = freezed,
-    Object? whoUri = freezed,
-    Object? whoUriElement = freezed,
-    Object? whoReference = freezed,
-    Object? onBehalfOfUri = freezed,
-    Object? onBehalfOfUriElement = freezed,
-    Object? onBehalfOfReference = freezed,
-    Object? contentType = freezed,
-    Object? contentTypeElement = freezed,
-    Object? blob = freezed,
-    Object? blobElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as List<Coding>,
-      when: freezed == when
-          ? _value.when
-          : when // ignore: cast_nullable_to_non_nullable
-              as String?,
-      whenElement: freezed == whenElement
-          ? _value.whenElement
-          : whenElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      whoUri: freezed == whoUri
-          ? _value.whoUri
-          : whoUri // ignore: cast_nullable_to_non_nullable
-              as String?,
-      whoUriElement: freezed == whoUriElement
-          ? _value.whoUriElement
-          : whoUriElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      whoReference: freezed == whoReference
-          ? _value.whoReference
-          : whoReference // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      onBehalfOfUri: freezed == onBehalfOfUri
-          ? _value.onBehalfOfUri
-          : onBehalfOfUri // ignore: cast_nullable_to_non_nullable
-              as String?,
-      onBehalfOfUriElement: freezed == onBehalfOfUriElement
-          ? _value.onBehalfOfUriElement
-          : onBehalfOfUriElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      onBehalfOfReference: freezed == onBehalfOfReference
-          ? _value.onBehalfOfReference
-          : onBehalfOfReference // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      contentType: freezed == contentType
-          ? _value.contentType
-          : contentType // ignore: cast_nullable_to_non_nullable
-              as String?,
-      contentTypeElement: freezed == contentTypeElement
-          ? _value.contentTypeElement
-          : contentTypeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      blob: freezed == blob
-          ? _value.blob
-          : blob // ignore: cast_nullable_to_non_nullable
-              as String?,
-      blobElement: freezed == blobElement
-          ? _value.blobElement
-          : blobElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? type = null,Object? when = freezed,Object? whenElement = freezed,Object? whoUri = freezed,Object? whoUriElement = freezed,Object? whoReference = freezed,Object? onBehalfOfUri = freezed,Object? onBehalfOfUriElement = freezed,Object? onBehalfOfReference = freezed,Object? contentType = freezed,Object? contentTypeElement = freezed,Object? blob = freezed,Object? blobElement = freezed,}) {
+  return _then(_self.copyWith(
+type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as List<Coding>,when: freezed == when ? _self.when : when // ignore: cast_nullable_to_non_nullable
+as String?,whenElement: freezed == whenElement ? _self.whenElement : whenElement // ignore: cast_nullable_to_non_nullable
+as Element?,whoUri: freezed == whoUri ? _self.whoUri : whoUri // ignore: cast_nullable_to_non_nullable
+as String?,whoUriElement: freezed == whoUriElement ? _self.whoUriElement : whoUriElement // ignore: cast_nullable_to_non_nullable
+as Element?,whoReference: freezed == whoReference ? _self.whoReference : whoReference // ignore: cast_nullable_to_non_nullable
+as Reference?,onBehalfOfUri: freezed == onBehalfOfUri ? _self.onBehalfOfUri : onBehalfOfUri // ignore: cast_nullable_to_non_nullable
+as String?,onBehalfOfUriElement: freezed == onBehalfOfUriElement ? _self.onBehalfOfUriElement : onBehalfOfUriElement // ignore: cast_nullable_to_non_nullable
+as Element?,onBehalfOfReference: freezed == onBehalfOfReference ? _self.onBehalfOfReference : onBehalfOfReference // ignore: cast_nullable_to_non_nullable
+as Reference?,contentType: freezed == contentType ? _self.contentType : contentType // ignore: cast_nullable_to_non_nullable
+as String?,contentTypeElement: freezed == contentTypeElement ? _self.contentTypeElement : contentTypeElement // ignore: cast_nullable_to_non_nullable
+as Element?,blob: freezed == blob ? _self.blob : blob // ignore: cast_nullable_to_non_nullable
+as String?,blobElement: freezed == blobElement ? _self.blobElement : blobElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get whenElement {
+    if (_self.whenElement == null) {
+    return null;
   }
 
-  /// Create a copy of Signature
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get whenElement {
-    if (_value.whenElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.whenElement!, (value) {
-      return _then(_value.copyWith(whenElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.whenElement!, (value) {
+    return _then(_self.copyWith(whenElement: value));
+  });
+}/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get whoUriElement {
+    if (_self.whoUriElement == null) {
+    return null;
   }
 
-  /// Create a copy of Signature
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get whoUriElement {
-    if (_value.whoUriElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.whoUriElement!, (value) {
-      return _then(_value.copyWith(whoUriElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.whoUriElement!, (value) {
+    return _then(_self.copyWith(whoUriElement: value));
+  });
+}/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get whoReference {
+    if (_self.whoReference == null) {
+    return null;
   }
 
-  /// Create a copy of Signature
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get whoReference {
-    if (_value.whoReference == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.whoReference!, (value) {
-      return _then(_value.copyWith(whoReference: value) as $Val);
-    });
+  return $ReferenceCopyWith<$Res>(_self.whoReference!, (value) {
+    return _then(_self.copyWith(whoReference: value));
+  });
+}/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get onBehalfOfUriElement {
+    if (_self.onBehalfOfUriElement == null) {
+    return null;
   }
 
-  /// Create a copy of Signature
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get onBehalfOfUriElement {
-    if (_value.onBehalfOfUriElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.onBehalfOfUriElement!, (value) {
-      return _then(_value.copyWith(onBehalfOfUriElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.onBehalfOfUriElement!, (value) {
+    return _then(_self.copyWith(onBehalfOfUriElement: value));
+  });
+}/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get onBehalfOfReference {
+    if (_self.onBehalfOfReference == null) {
+    return null;
   }
 
-  /// Create a copy of Signature
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get onBehalfOfReference {
-    if (_value.onBehalfOfReference == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.onBehalfOfReference!, (value) {
-      return _then(_value.copyWith(onBehalfOfReference: value) as $Val);
-    });
+  return $ReferenceCopyWith<$Res>(_self.onBehalfOfReference!, (value) {
+    return _then(_self.copyWith(onBehalfOfReference: value));
+  });
+}/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get contentTypeElement {
+    if (_self.contentTypeElement == null) {
+    return null;
   }
 
-  /// Create a copy of Signature
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get contentTypeElement {
-    if (_value.contentTypeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.contentTypeElement!, (value) {
-      return _then(_value.copyWith(contentTypeElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.contentTypeElement!, (value) {
+    return _then(_self.copyWith(contentTypeElement: value));
+  });
+}/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get blobElement {
+    if (_self.blobElement == null) {
+    return null;
   }
 
-  /// Create a copy of Signature
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get blobElement {
-    if (_value.blobElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.blobElement!, (value) {
-      return _then(_value.copyWith(blobElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.blobElement!, (value) {
+    return _then(_self.copyWith(blobElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$SignatureImplCopyWith<$Res>
-    implements $SignatureCopyWith<$Res> {
-  factory _$$SignatureImplCopyWith(
-          _$SignatureImpl value, $Res Function(_$SignatureImpl) then) =
-      __$$SignatureImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {List<Coding> type,
-      String? when,
-      @JsonKey(name: '_when') Element? whenElement,
-      String? whoUri,
-      @JsonKey(name: '_whoUri') Element? whoUriElement,
-      Reference? whoReference,
-      String? onBehalfOfUri,
-      @JsonKey(name: '_onBehalfOfUri') Element? onBehalfOfUriElement,
-      Reference? onBehalfOfReference,
-      String? contentType,
-      @JsonKey(name: '_contentType') Element? contentTypeElement,
-      String? blob,
-      @JsonKey(name: '_blob') Element? blobElement});
 
-  @override
-  $ElementCopyWith<$Res>? get whenElement;
-  @override
-  $ElementCopyWith<$Res>? get whoUriElement;
-  @override
-  $ReferenceCopyWith<$Res>? get whoReference;
-  @override
-  $ElementCopyWith<$Res>? get onBehalfOfUriElement;
-  @override
-  $ReferenceCopyWith<$Res>? get onBehalfOfReference;
-  @override
-  $ElementCopyWith<$Res>? get contentTypeElement;
-  @override
-  $ElementCopyWith<$Res>? get blobElement;
+/// Adds pattern-matching-related methods to [Signature].
+extension SignaturePatterns on Signature {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Signature value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Signature() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Signature value)  $default,){
+final _that = this;
+switch (_that) {
+case _Signature():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Signature value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Signature() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( List<Coding> type,  String? when, @JsonKey(name: '_when')  Element? whenElement,  String? whoUri, @JsonKey(name: '_whoUri')  Element? whoUriElement,  Reference? whoReference,  String? onBehalfOfUri, @JsonKey(name: '_onBehalfOfUri')  Element? onBehalfOfUriElement,  Reference? onBehalfOfReference,  String? contentType, @JsonKey(name: '_contentType')  Element? contentTypeElement,  String? blob, @JsonKey(name: '_blob')  Element? blobElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Signature() when $default != null:
+return $default(_that.type,_that.when,_that.whenElement,_that.whoUri,_that.whoUriElement,_that.whoReference,_that.onBehalfOfUri,_that.onBehalfOfUriElement,_that.onBehalfOfReference,_that.contentType,_that.contentTypeElement,_that.blob,_that.blobElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( List<Coding> type,  String? when, @JsonKey(name: '_when')  Element? whenElement,  String? whoUri, @JsonKey(name: '_whoUri')  Element? whoUriElement,  Reference? whoReference,  String? onBehalfOfUri, @JsonKey(name: '_onBehalfOfUri')  Element? onBehalfOfUriElement,  Reference? onBehalfOfReference,  String? contentType, @JsonKey(name: '_contentType')  Element? contentTypeElement,  String? blob, @JsonKey(name: '_blob')  Element? blobElement)  $default,) {final _that = this;
+switch (_that) {
+case _Signature():
+return $default(_that.type,_that.when,_that.whenElement,_that.whoUri,_that.whoUriElement,_that.whoReference,_that.onBehalfOfUri,_that.onBehalfOfUriElement,_that.onBehalfOfReference,_that.contentType,_that.contentTypeElement,_that.blob,_that.blobElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( List<Coding> type,  String? when, @JsonKey(name: '_when')  Element? whenElement,  String? whoUri, @JsonKey(name: '_whoUri')  Element? whoUriElement,  Reference? whoReference,  String? onBehalfOfUri, @JsonKey(name: '_onBehalfOfUri')  Element? onBehalfOfUriElement,  Reference? onBehalfOfReference,  String? contentType, @JsonKey(name: '_contentType')  Element? contentTypeElement,  String? blob, @JsonKey(name: '_blob')  Element? blobElement)?  $default,) {final _that = this;
+switch (_that) {
+case _Signature() when $default != null:
+return $default(_that.type,_that.when,_that.whenElement,_that.whoUri,_that.whoUriElement,_that.whoReference,_that.onBehalfOfUri,_that.onBehalfOfUriElement,_that.onBehalfOfReference,_that.contentType,_that.contentTypeElement,_that.blob,_that.blobElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$SignatureImplCopyWithImpl<$Res>
-    extends _$SignatureCopyWithImpl<$Res, _$SignatureImpl>
-    implements _$$SignatureImplCopyWith<$Res> {
-  __$$SignatureImplCopyWithImpl(
-      _$SignatureImpl _value, $Res Function(_$SignatureImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Signature
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? type = null,
-    Object? when = freezed,
-    Object? whenElement = freezed,
-    Object? whoUri = freezed,
-    Object? whoUriElement = freezed,
-    Object? whoReference = freezed,
-    Object? onBehalfOfUri = freezed,
-    Object? onBehalfOfUriElement = freezed,
-    Object? onBehalfOfReference = freezed,
-    Object? contentType = freezed,
-    Object? contentTypeElement = freezed,
-    Object? blob = freezed,
-    Object? blobElement = freezed,
-  }) {
-    return _then(_$SignatureImpl(
-      type: null == type
-          ? _value._type
-          : type // ignore: cast_nullable_to_non_nullable
-              as List<Coding>,
-      when: freezed == when
-          ? _value.when
-          : when // ignore: cast_nullable_to_non_nullable
-              as String?,
-      whenElement: freezed == whenElement
-          ? _value.whenElement
-          : whenElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      whoUri: freezed == whoUri
-          ? _value.whoUri
-          : whoUri // ignore: cast_nullable_to_non_nullable
-              as String?,
-      whoUriElement: freezed == whoUriElement
-          ? _value.whoUriElement
-          : whoUriElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      whoReference: freezed == whoReference
-          ? _value.whoReference
-          : whoReference // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      onBehalfOfUri: freezed == onBehalfOfUri
-          ? _value.onBehalfOfUri
-          : onBehalfOfUri // ignore: cast_nullable_to_non_nullable
-              as String?,
-      onBehalfOfUriElement: freezed == onBehalfOfUriElement
-          ? _value.onBehalfOfUriElement
-          : onBehalfOfUriElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      onBehalfOfReference: freezed == onBehalfOfReference
-          ? _value.onBehalfOfReference
-          : onBehalfOfReference // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      contentType: freezed == contentType
-          ? _value.contentType
-          : contentType // ignore: cast_nullable_to_non_nullable
-              as String?,
-      contentTypeElement: freezed == contentTypeElement
-          ? _value.contentTypeElement
-          : contentTypeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      blob: freezed == blob
-          ? _value.blob
-          : blob // ignore: cast_nullable_to_non_nullable
-              as String?,
-      blobElement: freezed == blobElement
-          ? _value.blobElement
-          : blobElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$SignatureImpl extends _Signature {
-  const _$SignatureImpl(
-      {required final List<Coding> type,
-      this.when,
-      @JsonKey(name: '_when') this.whenElement,
-      this.whoUri,
-      @JsonKey(name: '_whoUri') this.whoUriElement,
-      this.whoReference,
-      this.onBehalfOfUri,
-      @JsonKey(name: '_onBehalfOfUri') this.onBehalfOfUriElement,
-      this.onBehalfOfReference,
-      this.contentType,
-      @JsonKey(name: '_contentType') this.contentTypeElement,
-      this.blob,
-      @JsonKey(name: '_blob') this.blobElement})
-      : _type = type,
-        super._();
 
-  factory _$SignatureImpl.fromJson(Map<String, dynamic> json) =>
-      _$$SignatureImplFromJson(json);
+class _Signature extends Signature {
+  const _Signature({required final  List<Coding> type, this.when, @JsonKey(name: '_when') this.whenElement, this.whoUri, @JsonKey(name: '_whoUri') this.whoUriElement, this.whoReference, this.onBehalfOfUri, @JsonKey(name: '_onBehalfOfUri') this.onBehalfOfUriElement, this.onBehalfOfReference, this.contentType, @JsonKey(name: '_contentType') this.contentTypeElement, this.blob, @JsonKey(name: '_blob') this.blobElement}): _type = type,super._();
+  factory _Signature.fromJson(Map<String, dynamic> json) => _$SignatureFromJson(json);
 
-  final List<Coding> _type;
-  @override
-  List<Coding> get type {
-    if (_type is EqualUnmodifiableListView) return _type;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_type);
-  }
-
-  @override
-  final String? when;
-  @override
-  @JsonKey(name: '_when')
-  final Element? whenElement;
-  @override
-  final String? whoUri;
-  @override
-  @JsonKey(name: '_whoUri')
-  final Element? whoUriElement;
-  @override
-  final Reference? whoReference;
-  @override
-  final String? onBehalfOfUri;
-  @override
-  @JsonKey(name: '_onBehalfOfUri')
-  final Element? onBehalfOfUriElement;
-  @override
-  final Reference? onBehalfOfReference;
-  @override
-  final String? contentType;
-  @override
-  @JsonKey(name: '_contentType')
-  final Element? contentTypeElement;
-  @override
-  final String? blob;
-  @override
-  @JsonKey(name: '_blob')
-  final Element? blobElement;
-
-  @override
-  String toString() {
-    return 'Signature(type: $type, when: $when, whenElement: $whenElement, whoUri: $whoUri, whoUriElement: $whoUriElement, whoReference: $whoReference, onBehalfOfUri: $onBehalfOfUri, onBehalfOfUriElement: $onBehalfOfUriElement, onBehalfOfReference: $onBehalfOfReference, contentType: $contentType, contentTypeElement: $contentTypeElement, blob: $blob, blobElement: $blobElement)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$SignatureImpl &&
-            const DeepCollectionEquality().equals(other._type, _type) &&
-            (identical(other.when, when) || other.when == when) &&
-            (identical(other.whenElement, whenElement) ||
-                other.whenElement == whenElement) &&
-            (identical(other.whoUri, whoUri) || other.whoUri == whoUri) &&
-            (identical(other.whoUriElement, whoUriElement) ||
-                other.whoUriElement == whoUriElement) &&
-            (identical(other.whoReference, whoReference) ||
-                other.whoReference == whoReference) &&
-            (identical(other.onBehalfOfUri, onBehalfOfUri) ||
-                other.onBehalfOfUri == onBehalfOfUri) &&
-            (identical(other.onBehalfOfUriElement, onBehalfOfUriElement) ||
-                other.onBehalfOfUriElement == onBehalfOfUriElement) &&
-            (identical(other.onBehalfOfReference, onBehalfOfReference) ||
-                other.onBehalfOfReference == onBehalfOfReference) &&
-            (identical(other.contentType, contentType) ||
-                other.contentType == contentType) &&
-            (identical(other.contentTypeElement, contentTypeElement) ||
-                other.contentTypeElement == contentTypeElement) &&
-            (identical(other.blob, blob) || other.blob == blob) &&
-            (identical(other.blobElement, blobElement) ||
-                other.blobElement == blobElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      const DeepCollectionEquality().hash(_type),
-      when,
-      whenElement,
-      whoUri,
-      whoUriElement,
-      whoReference,
-      onBehalfOfUri,
-      onBehalfOfUriElement,
-      onBehalfOfReference,
-      contentType,
-      contentTypeElement,
-      blob,
-      blobElement);
-
-  /// Create a copy of Signature
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$SignatureImplCopyWith<_$SignatureImpl> get copyWith =>
-      __$$SignatureImplCopyWithImpl<_$SignatureImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$SignatureImplToJson(
-      this,
-    );
-  }
+ final  List<Coding> _type;
+@override List<Coding> get type {
+  if (_type is EqualUnmodifiableListView) return _type;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_type);
 }
 
-abstract class _Signature extends Signature {
-  const factory _Signature(
-      {required final List<Coding> type,
-      final String? when,
-      @JsonKey(name: '_when') final Element? whenElement,
-      final String? whoUri,
-      @JsonKey(name: '_whoUri') final Element? whoUriElement,
-      final Reference? whoReference,
-      final String? onBehalfOfUri,
-      @JsonKey(name: '_onBehalfOfUri') final Element? onBehalfOfUriElement,
-      final Reference? onBehalfOfReference,
-      final String? contentType,
-      @JsonKey(name: '_contentType') final Element? contentTypeElement,
-      final String? blob,
-      @JsonKey(name: '_blob') final Element? blobElement}) = _$SignatureImpl;
-  const _Signature._() : super._();
+@override final  String? when;
+@override@JsonKey(name: '_when') final  Element? whenElement;
+@override final  String? whoUri;
+@override@JsonKey(name: '_whoUri') final  Element? whoUriElement;
+@override final  Reference? whoReference;
+@override final  String? onBehalfOfUri;
+@override@JsonKey(name: '_onBehalfOfUri') final  Element? onBehalfOfUriElement;
+@override final  Reference? onBehalfOfReference;
+@override final  String? contentType;
+@override@JsonKey(name: '_contentType') final  Element? contentTypeElement;
+@override final  String? blob;
+@override@JsonKey(name: '_blob') final  Element? blobElement;
 
-  factory _Signature.fromJson(Map<String, dynamic> json) =
-      _$SignatureImpl.fromJson;
+/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$SignatureCopyWith<_Signature> get copyWith => __$SignatureCopyWithImpl<_Signature>(this, _$identity);
 
-  @override
-  List<Coding> get type;
-  @override
-  String? get when;
-  @override
-  @JsonKey(name: '_when')
-  Element? get whenElement;
-  @override
-  String? get whoUri;
-  @override
-  @JsonKey(name: '_whoUri')
-  Element? get whoUriElement;
-  @override
-  Reference? get whoReference;
-  @override
-  String? get onBehalfOfUri;
-  @override
-  @JsonKey(name: '_onBehalfOfUri')
-  Element? get onBehalfOfUriElement;
-  @override
-  Reference? get onBehalfOfReference;
-  @override
-  String? get contentType;
-  @override
-  @JsonKey(name: '_contentType')
-  Element? get contentTypeElement;
-  @override
-  String? get blob;
-  @override
-  @JsonKey(name: '_blob')
-  Element? get blobElement;
-
-  /// Create a copy of Signature
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$SignatureImplCopyWith<_$SignatureImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+Map<String, dynamic> toJson() {
+  return _$SignatureToJson(this, );
 }
 
-HumanName _$HumanNameFromJson(Map<String, dynamic> json) {
-  return _HumanName.fromJson(json);
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Signature&&const DeepCollectionEquality().equals(other._type, _type)&&(identical(other.when, when) || other.when == when)&&(identical(other.whenElement, whenElement) || other.whenElement == whenElement)&&(identical(other.whoUri, whoUri) || other.whoUri == whoUri)&&(identical(other.whoUriElement, whoUriElement) || other.whoUriElement == whoUriElement)&&(identical(other.whoReference, whoReference) || other.whoReference == whoReference)&&(identical(other.onBehalfOfUri, onBehalfOfUri) || other.onBehalfOfUri == onBehalfOfUri)&&(identical(other.onBehalfOfUriElement, onBehalfOfUriElement) || other.onBehalfOfUriElement == onBehalfOfUriElement)&&(identical(other.onBehalfOfReference, onBehalfOfReference) || other.onBehalfOfReference == onBehalfOfReference)&&(identical(other.contentType, contentType) || other.contentType == contentType)&&(identical(other.contentTypeElement, contentTypeElement) || other.contentTypeElement == contentTypeElement)&&(identical(other.blob, blob) || other.blob == blob)&&(identical(other.blobElement, blobElement) || other.blobElement == blobElement));
 }
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_type),when,whenElement,whoUri,whoUriElement,whoReference,onBehalfOfUri,onBehalfOfUriElement,onBehalfOfReference,contentType,contentTypeElement,blob,blobElement);
+
+@override
+String toString() {
+  return 'Signature(type: $type, when: $when, whenElement: $whenElement, whoUri: $whoUri, whoUriElement: $whoUriElement, whoReference: $whoReference, onBehalfOfUri: $onBehalfOfUri, onBehalfOfUriElement: $onBehalfOfUriElement, onBehalfOfReference: $onBehalfOfReference, contentType: $contentType, contentTypeElement: $contentTypeElement, blob: $blob, blobElement: $blobElement)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$SignatureCopyWith<$Res> implements $SignatureCopyWith<$Res> {
+  factory _$SignatureCopyWith(_Signature value, $Res Function(_Signature) _then) = __$SignatureCopyWithImpl;
+@override @useResult
+$Res call({
+ List<Coding> type, String? when,@JsonKey(name: '_when') Element? whenElement, String? whoUri,@JsonKey(name: '_whoUri') Element? whoUriElement, Reference? whoReference, String? onBehalfOfUri,@JsonKey(name: '_onBehalfOfUri') Element? onBehalfOfUriElement, Reference? onBehalfOfReference, String? contentType,@JsonKey(name: '_contentType') Element? contentTypeElement, String? blob,@JsonKey(name: '_blob') Element? blobElement
+});
+
+
+@override $ElementCopyWith<$Res>? get whenElement;@override $ElementCopyWith<$Res>? get whoUriElement;@override $ReferenceCopyWith<$Res>? get whoReference;@override $ElementCopyWith<$Res>? get onBehalfOfUriElement;@override $ReferenceCopyWith<$Res>? get onBehalfOfReference;@override $ElementCopyWith<$Res>? get contentTypeElement;@override $ElementCopyWith<$Res>? get blobElement;
+
+}
+/// @nodoc
+class __$SignatureCopyWithImpl<$Res>
+    implements _$SignatureCopyWith<$Res> {
+  __$SignatureCopyWithImpl(this._self, this._then);
+
+  final _Signature _self;
+  final $Res Function(_Signature) _then;
+
+/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? type = null,Object? when = freezed,Object? whenElement = freezed,Object? whoUri = freezed,Object? whoUriElement = freezed,Object? whoReference = freezed,Object? onBehalfOfUri = freezed,Object? onBehalfOfUriElement = freezed,Object? onBehalfOfReference = freezed,Object? contentType = freezed,Object? contentTypeElement = freezed,Object? blob = freezed,Object? blobElement = freezed,}) {
+  return _then(_Signature(
+type: null == type ? _self._type : type // ignore: cast_nullable_to_non_nullable
+as List<Coding>,when: freezed == when ? _self.when : when // ignore: cast_nullable_to_non_nullable
+as String?,whenElement: freezed == whenElement ? _self.whenElement : whenElement // ignore: cast_nullable_to_non_nullable
+as Element?,whoUri: freezed == whoUri ? _self.whoUri : whoUri // ignore: cast_nullable_to_non_nullable
+as String?,whoUriElement: freezed == whoUriElement ? _self.whoUriElement : whoUriElement // ignore: cast_nullable_to_non_nullable
+as Element?,whoReference: freezed == whoReference ? _self.whoReference : whoReference // ignore: cast_nullable_to_non_nullable
+as Reference?,onBehalfOfUri: freezed == onBehalfOfUri ? _self.onBehalfOfUri : onBehalfOfUri // ignore: cast_nullable_to_non_nullable
+as String?,onBehalfOfUriElement: freezed == onBehalfOfUriElement ? _self.onBehalfOfUriElement : onBehalfOfUriElement // ignore: cast_nullable_to_non_nullable
+as Element?,onBehalfOfReference: freezed == onBehalfOfReference ? _self.onBehalfOfReference : onBehalfOfReference // ignore: cast_nullable_to_non_nullable
+as Reference?,contentType: freezed == contentType ? _self.contentType : contentType // ignore: cast_nullable_to_non_nullable
+as String?,contentTypeElement: freezed == contentTypeElement ? _self.contentTypeElement : contentTypeElement // ignore: cast_nullable_to_non_nullable
+as Element?,blob: freezed == blob ? _self.blob : blob // ignore: cast_nullable_to_non_nullable
+as String?,blobElement: freezed == blobElement ? _self.blobElement : blobElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get whenElement {
+    if (_self.whenElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.whenElement!, (value) {
+    return _then(_self.copyWith(whenElement: value));
+  });
+}/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get whoUriElement {
+    if (_self.whoUriElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.whoUriElement!, (value) {
+    return _then(_self.copyWith(whoUriElement: value));
+  });
+}/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get whoReference {
+    if (_self.whoReference == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.whoReference!, (value) {
+    return _then(_self.copyWith(whoReference: value));
+  });
+}/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get onBehalfOfUriElement {
+    if (_self.onBehalfOfUriElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.onBehalfOfUriElement!, (value) {
+    return _then(_self.copyWith(onBehalfOfUriElement: value));
+  });
+}/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get onBehalfOfReference {
+    if (_self.onBehalfOfReference == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.onBehalfOfReference!, (value) {
+    return _then(_self.copyWith(onBehalfOfReference: value));
+  });
+}/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get contentTypeElement {
+    if (_self.contentTypeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.contentTypeElement!, (value) {
+    return _then(_self.copyWith(contentTypeElement: value));
+  });
+}/// Create a copy of Signature
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get blobElement {
+    if (_self.blobElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.blobElement!, (value) {
+    return _then(_self.copyWith(blobElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$HumanName {
-  HumanNameUse? get use => throw _privateConstructorUsedError;
-  @JsonKey(name: '_use')
-  Element? get useElement => throw _privateConstructorUsedError;
-  String? get text => throw _privateConstructorUsedError;
-  @JsonKey(name: '_text')
-  Element? get textElement => throw _privateConstructorUsedError;
-  String? get family => throw _privateConstructorUsedError;
-  @JsonKey(name: '_family')
-  Element? get familyElement => throw _privateConstructorUsedError;
-  List<String>? get given => throw _privateConstructorUsedError;
-  @JsonKey(name: '_given')
-  List<Element?>? get givenElement => throw _privateConstructorUsedError;
-  List<String>? get prefix => throw _privateConstructorUsedError;
-  @JsonKey(name: '_prefix')
-  List<Element?>? get prefixElement => throw _privateConstructorUsedError;
-  List<String>? get suffix => throw _privateConstructorUsedError;
-  @JsonKey(name: '_suffix')
-  List<Element?>? get suffixElement => throw _privateConstructorUsedError;
-  Period? get period => throw _privateConstructorUsedError;
+
+ HumanNameUse? get use;@JsonKey(name: '_use') Element? get useElement; String? get text;@JsonKey(name: '_text') Element? get textElement; String? get family;@JsonKey(name: '_family') Element? get familyElement; List<String>? get given;@JsonKey(name: '_given') List<Element?>? get givenElement; List<String>? get prefix;@JsonKey(name: '_prefix') List<Element?>? get prefixElement; List<String>? get suffix;@JsonKey(name: '_suffix') List<Element?>? get suffixElement; Period? get period;
+/// Create a copy of HumanName
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$HumanNameCopyWith<HumanName> get copyWith => _$HumanNameCopyWithImpl<HumanName>(this as HumanName, _$identity);
 
   /// Serializes this HumanName to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of HumanName
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $HumanNameCopyWith<HumanName> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is HumanName&&(identical(other.use, use) || other.use == use)&&(identical(other.useElement, useElement) || other.useElement == useElement)&&(identical(other.text, text) || other.text == text)&&(identical(other.textElement, textElement) || other.textElement == textElement)&&(identical(other.family, family) || other.family == family)&&(identical(other.familyElement, familyElement) || other.familyElement == familyElement)&&const DeepCollectionEquality().equals(other.given, given)&&const DeepCollectionEquality().equals(other.givenElement, givenElement)&&const DeepCollectionEquality().equals(other.prefix, prefix)&&const DeepCollectionEquality().equals(other.prefixElement, prefixElement)&&const DeepCollectionEquality().equals(other.suffix, suffix)&&const DeepCollectionEquality().equals(other.suffixElement, suffixElement)&&(identical(other.period, period) || other.period == period));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,use,useElement,text,textElement,family,familyElement,const DeepCollectionEquality().hash(given),const DeepCollectionEquality().hash(givenElement),const DeepCollectionEquality().hash(prefix),const DeepCollectionEquality().hash(prefixElement),const DeepCollectionEquality().hash(suffix),const DeepCollectionEquality().hash(suffixElement),period);
+
+@override
+String toString() {
+  return 'HumanName(use: $use, useElement: $useElement, text: $text, textElement: $textElement, family: $family, familyElement: $familyElement, given: $given, givenElement: $givenElement, prefix: $prefix, prefixElement: $prefixElement, suffix: $suffix, suffixElement: $suffixElement, period: $period)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $HumanNameCopyWith<$Res> {
-  factory $HumanNameCopyWith(HumanName value, $Res Function(HumanName) then) =
-      _$HumanNameCopyWithImpl<$Res, HumanName>;
-  @useResult
-  $Res call(
-      {HumanNameUse? use,
-      @JsonKey(name: '_use') Element? useElement,
-      String? text,
-      @JsonKey(name: '_text') Element? textElement,
-      String? family,
-      @JsonKey(name: '_family') Element? familyElement,
-      List<String>? given,
-      @JsonKey(name: '_given') List<Element?>? givenElement,
-      List<String>? prefix,
-      @JsonKey(name: '_prefix') List<Element?>? prefixElement,
-      List<String>? suffix,
-      @JsonKey(name: '_suffix') List<Element?>? suffixElement,
-      Period? period});
+abstract mixin class $HumanNameCopyWith<$Res>  {
+  factory $HumanNameCopyWith(HumanName value, $Res Function(HumanName) _then) = _$HumanNameCopyWithImpl;
+@useResult
+$Res call({
+ HumanNameUse? use,@JsonKey(name: '_use') Element? useElement, String? text,@JsonKey(name: '_text') Element? textElement, String? family,@JsonKey(name: '_family') Element? familyElement, List<String>? given,@JsonKey(name: '_given') List<Element?>? givenElement, List<String>? prefix,@JsonKey(name: '_prefix') List<Element?>? prefixElement, List<String>? suffix,@JsonKey(name: '_suffix') List<Element?>? suffixElement, Period? period
+});
 
-  $ElementCopyWith<$Res>? get useElement;
-  $ElementCopyWith<$Res>? get textElement;
-  $ElementCopyWith<$Res>? get familyElement;
-  $PeriodCopyWith<$Res>? get period;
+
+$ElementCopyWith<$Res>? get useElement;$ElementCopyWith<$Res>? get textElement;$ElementCopyWith<$Res>? get familyElement;$PeriodCopyWith<$Res>? get period;
+
 }
-
 /// @nodoc
-class _$HumanNameCopyWithImpl<$Res, $Val extends HumanName>
+class _$HumanNameCopyWithImpl<$Res>
     implements $HumanNameCopyWith<$Res> {
-  _$HumanNameCopyWithImpl(this._value, this._then);
+  _$HumanNameCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final HumanName _self;
+  final $Res Function(HumanName) _then;
 
-  /// Create a copy of HumanName
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? use = freezed,
-    Object? useElement = freezed,
-    Object? text = freezed,
-    Object? textElement = freezed,
-    Object? family = freezed,
-    Object? familyElement = freezed,
-    Object? given = freezed,
-    Object? givenElement = freezed,
-    Object? prefix = freezed,
-    Object? prefixElement = freezed,
-    Object? suffix = freezed,
-    Object? suffixElement = freezed,
-    Object? period = freezed,
-  }) {
-    return _then(_value.copyWith(
-      use: freezed == use
-          ? _value.use
-          : use // ignore: cast_nullable_to_non_nullable
-              as HumanNameUse?,
-      useElement: freezed == useElement
-          ? _value.useElement
-          : useElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as String?,
-      textElement: freezed == textElement
-          ? _value.textElement
-          : textElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      family: freezed == family
-          ? _value.family
-          : family // ignore: cast_nullable_to_non_nullable
-              as String?,
-      familyElement: freezed == familyElement
-          ? _value.familyElement
-          : familyElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      given: freezed == given
-          ? _value.given
-          : given // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      givenElement: freezed == givenElement
-          ? _value.givenElement
-          : givenElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      prefix: freezed == prefix
-          ? _value.prefix
-          : prefix // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      prefixElement: freezed == prefixElement
-          ? _value.prefixElement
-          : prefixElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      suffix: freezed == suffix
-          ? _value.suffix
-          : suffix // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      suffixElement: freezed == suffixElement
-          ? _value.suffixElement
-          : suffixElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as Period?,
-    ) as $Val);
+/// Create a copy of HumanName
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? use = freezed,Object? useElement = freezed,Object? text = freezed,Object? textElement = freezed,Object? family = freezed,Object? familyElement = freezed,Object? given = freezed,Object? givenElement = freezed,Object? prefix = freezed,Object? prefixElement = freezed,Object? suffix = freezed,Object? suffixElement = freezed,Object? period = freezed,}) {
+  return _then(_self.copyWith(
+use: freezed == use ? _self.use : use // ignore: cast_nullable_to_non_nullable
+as HumanNameUse?,useElement: freezed == useElement ? _self.useElement : useElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as String?,textElement: freezed == textElement ? _self.textElement : textElement // ignore: cast_nullable_to_non_nullable
+as Element?,family: freezed == family ? _self.family : family // ignore: cast_nullable_to_non_nullable
+as String?,familyElement: freezed == familyElement ? _self.familyElement : familyElement // ignore: cast_nullable_to_non_nullable
+as Element?,given: freezed == given ? _self.given : given // ignore: cast_nullable_to_non_nullable
+as List<String>?,givenElement: freezed == givenElement ? _self.givenElement : givenElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,prefix: freezed == prefix ? _self.prefix : prefix // ignore: cast_nullable_to_non_nullable
+as List<String>?,prefixElement: freezed == prefixElement ? _self.prefixElement : prefixElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,suffix: freezed == suffix ? _self.suffix : suffix // ignore: cast_nullable_to_non_nullable
+as List<String>?,suffixElement: freezed == suffixElement ? _self.suffixElement : suffixElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as Period?,
+  ));
+}
+/// Create a copy of HumanName
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get useElement {
+    if (_self.useElement == null) {
+    return null;
   }
 
-  /// Create a copy of HumanName
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get useElement {
-    if (_value.useElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.useElement!, (value) {
-      return _then(_value.copyWith(useElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.useElement!, (value) {
+    return _then(_self.copyWith(useElement: value));
+  });
+}/// Create a copy of HumanName
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get textElement {
+    if (_self.textElement == null) {
+    return null;
   }
 
-  /// Create a copy of HumanName
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get textElement {
-    if (_value.textElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.textElement!, (value) {
-      return _then(_value.copyWith(textElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.textElement!, (value) {
+    return _then(_self.copyWith(textElement: value));
+  });
+}/// Create a copy of HumanName
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get familyElement {
+    if (_self.familyElement == null) {
+    return null;
   }
 
-  /// Create a copy of HumanName
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get familyElement {
-    if (_value.familyElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.familyElement!, (value) {
-      return _then(_value.copyWith(familyElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.familyElement!, (value) {
+    return _then(_self.copyWith(familyElement: value));
+  });
+}/// Create a copy of HumanName
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<$Res>? get period {
+    if (_self.period == null) {
+    return null;
   }
 
-  /// Create a copy of HumanName
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $PeriodCopyWith<$Res>? get period {
-    if (_value.period == null) {
-      return null;
-    }
-
-    return $PeriodCopyWith<$Res>(_value.period!, (value) {
-      return _then(_value.copyWith(period: value) as $Val);
-    });
-  }
+  return $PeriodCopyWith<$Res>(_self.period!, (value) {
+    return _then(_self.copyWith(period: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$HumanNameImplCopyWith<$Res>
-    implements $HumanNameCopyWith<$Res> {
-  factory _$$HumanNameImplCopyWith(
-          _$HumanNameImpl value, $Res Function(_$HumanNameImpl) then) =
-      __$$HumanNameImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {HumanNameUse? use,
-      @JsonKey(name: '_use') Element? useElement,
-      String? text,
-      @JsonKey(name: '_text') Element? textElement,
-      String? family,
-      @JsonKey(name: '_family') Element? familyElement,
-      List<String>? given,
-      @JsonKey(name: '_given') List<Element?>? givenElement,
-      List<String>? prefix,
-      @JsonKey(name: '_prefix') List<Element?>? prefixElement,
-      List<String>? suffix,
-      @JsonKey(name: '_suffix') List<Element?>? suffixElement,
-      Period? period});
 
-  @override
-  $ElementCopyWith<$Res>? get useElement;
-  @override
-  $ElementCopyWith<$Res>? get textElement;
-  @override
-  $ElementCopyWith<$Res>? get familyElement;
-  @override
-  $PeriodCopyWith<$Res>? get period;
+/// Adds pattern-matching-related methods to [HumanName].
+extension HumanNamePatterns on HumanName {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _HumanName value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _HumanName() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _HumanName value)  $default,){
+final _that = this;
+switch (_that) {
+case _HumanName():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _HumanName value)?  $default,){
+final _that = this;
+switch (_that) {
+case _HumanName() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( HumanNameUse? use, @JsonKey(name: '_use')  Element? useElement,  String? text, @JsonKey(name: '_text')  Element? textElement,  String? family, @JsonKey(name: '_family')  Element? familyElement,  List<String>? given, @JsonKey(name: '_given')  List<Element?>? givenElement,  List<String>? prefix, @JsonKey(name: '_prefix')  List<Element?>? prefixElement,  List<String>? suffix, @JsonKey(name: '_suffix')  List<Element?>? suffixElement,  Period? period)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _HumanName() when $default != null:
+return $default(_that.use,_that.useElement,_that.text,_that.textElement,_that.family,_that.familyElement,_that.given,_that.givenElement,_that.prefix,_that.prefixElement,_that.suffix,_that.suffixElement,_that.period);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( HumanNameUse? use, @JsonKey(name: '_use')  Element? useElement,  String? text, @JsonKey(name: '_text')  Element? textElement,  String? family, @JsonKey(name: '_family')  Element? familyElement,  List<String>? given, @JsonKey(name: '_given')  List<Element?>? givenElement,  List<String>? prefix, @JsonKey(name: '_prefix')  List<Element?>? prefixElement,  List<String>? suffix, @JsonKey(name: '_suffix')  List<Element?>? suffixElement,  Period? period)  $default,) {final _that = this;
+switch (_that) {
+case _HumanName():
+return $default(_that.use,_that.useElement,_that.text,_that.textElement,_that.family,_that.familyElement,_that.given,_that.givenElement,_that.prefix,_that.prefixElement,_that.suffix,_that.suffixElement,_that.period);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( HumanNameUse? use, @JsonKey(name: '_use')  Element? useElement,  String? text, @JsonKey(name: '_text')  Element? textElement,  String? family, @JsonKey(name: '_family')  Element? familyElement,  List<String>? given, @JsonKey(name: '_given')  List<Element?>? givenElement,  List<String>? prefix, @JsonKey(name: '_prefix')  List<Element?>? prefixElement,  List<String>? suffix, @JsonKey(name: '_suffix')  List<Element?>? suffixElement,  Period? period)?  $default,) {final _that = this;
+switch (_that) {
+case _HumanName() when $default != null:
+return $default(_that.use,_that.useElement,_that.text,_that.textElement,_that.family,_that.familyElement,_that.given,_that.givenElement,_that.prefix,_that.prefixElement,_that.suffix,_that.suffixElement,_that.period);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$HumanNameImplCopyWithImpl<$Res>
-    extends _$HumanNameCopyWithImpl<$Res, _$HumanNameImpl>
-    implements _$$HumanNameImplCopyWith<$Res> {
-  __$$HumanNameImplCopyWithImpl(
-      _$HumanNameImpl _value, $Res Function(_$HumanNameImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of HumanName
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? use = freezed,
-    Object? useElement = freezed,
-    Object? text = freezed,
-    Object? textElement = freezed,
-    Object? family = freezed,
-    Object? familyElement = freezed,
-    Object? given = freezed,
-    Object? givenElement = freezed,
-    Object? prefix = freezed,
-    Object? prefixElement = freezed,
-    Object? suffix = freezed,
-    Object? suffixElement = freezed,
-    Object? period = freezed,
-  }) {
-    return _then(_$HumanNameImpl(
-      use: freezed == use
-          ? _value.use
-          : use // ignore: cast_nullable_to_non_nullable
-              as HumanNameUse?,
-      useElement: freezed == useElement
-          ? _value.useElement
-          : useElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as String?,
-      textElement: freezed == textElement
-          ? _value.textElement
-          : textElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      family: freezed == family
-          ? _value.family
-          : family // ignore: cast_nullable_to_non_nullable
-              as String?,
-      familyElement: freezed == familyElement
-          ? _value.familyElement
-          : familyElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      given: freezed == given
-          ? _value._given
-          : given // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      givenElement: freezed == givenElement
-          ? _value._givenElement
-          : givenElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      prefix: freezed == prefix
-          ? _value._prefix
-          : prefix // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      prefixElement: freezed == prefixElement
-          ? _value._prefixElement
-          : prefixElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      suffix: freezed == suffix
-          ? _value._suffix
-          : suffix // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      suffixElement: freezed == suffixElement
-          ? _value._suffixElement
-          : suffixElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as Period?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$HumanNameImpl extends _HumanName {
-  const _$HumanNameImpl(
-      {this.use,
-      @JsonKey(name: '_use') this.useElement,
-      this.text,
-      @JsonKey(name: '_text') this.textElement,
-      this.family,
-      @JsonKey(name: '_family') this.familyElement,
-      final List<String>? given,
-      @JsonKey(name: '_given') final List<Element?>? givenElement,
-      final List<String>? prefix,
-      @JsonKey(name: '_prefix') final List<Element?>? prefixElement,
-      final List<String>? suffix,
-      @JsonKey(name: '_suffix') final List<Element?>? suffixElement,
-      this.period})
-      : _given = given,
-        _givenElement = givenElement,
-        _prefix = prefix,
-        _prefixElement = prefixElement,
-        _suffix = suffix,
-        _suffixElement = suffixElement,
-        super._();
 
-  factory _$HumanNameImpl.fromJson(Map<String, dynamic> json) =>
-      _$$HumanNameImplFromJson(json);
+class _HumanName extends HumanName {
+  const _HumanName({this.use, @JsonKey(name: '_use') this.useElement, this.text, @JsonKey(name: '_text') this.textElement, this.family, @JsonKey(name: '_family') this.familyElement, final  List<String>? given, @JsonKey(name: '_given') final  List<Element?>? givenElement, final  List<String>? prefix, @JsonKey(name: '_prefix') final  List<Element?>? prefixElement, final  List<String>? suffix, @JsonKey(name: '_suffix') final  List<Element?>? suffixElement, this.period}): _given = given,_givenElement = givenElement,_prefix = prefix,_prefixElement = prefixElement,_suffix = suffix,_suffixElement = suffixElement,super._();
+  factory _HumanName.fromJson(Map<String, dynamic> json) => _$HumanNameFromJson(json);
 
-  @override
-  final HumanNameUse? use;
-  @override
-  @JsonKey(name: '_use')
-  final Element? useElement;
-  @override
-  final String? text;
-  @override
-  @JsonKey(name: '_text')
-  final Element? textElement;
-  @override
-  final String? family;
-  @override
-  @JsonKey(name: '_family')
-  final Element? familyElement;
-  final List<String>? _given;
-  @override
-  List<String>? get given {
-    final value = _given;
-    if (value == null) return null;
-    if (_given is EqualUnmodifiableListView) return _given;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<Element?>? _givenElement;
-  @override
-  @JsonKey(name: '_given')
-  List<Element?>? get givenElement {
-    final value = _givenElement;
-    if (value == null) return null;
-    if (_givenElement is EqualUnmodifiableListView) return _givenElement;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<String>? _prefix;
-  @override
-  List<String>? get prefix {
-    final value = _prefix;
-    if (value == null) return null;
-    if (_prefix is EqualUnmodifiableListView) return _prefix;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<Element?>? _prefixElement;
-  @override
-  @JsonKey(name: '_prefix')
-  List<Element?>? get prefixElement {
-    final value = _prefixElement;
-    if (value == null) return null;
-    if (_prefixElement is EqualUnmodifiableListView) return _prefixElement;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<String>? _suffix;
-  @override
-  List<String>? get suffix {
-    final value = _suffix;
-    if (value == null) return null;
-    if (_suffix is EqualUnmodifiableListView) return _suffix;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<Element?>? _suffixElement;
-  @override
-  @JsonKey(name: '_suffix')
-  List<Element?>? get suffixElement {
-    final value = _suffixElement;
-    if (value == null) return null;
-    if (_suffixElement is EqualUnmodifiableListView) return _suffixElement;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Period? period;
-
-  @override
-  String toString() {
-    return 'HumanName(use: $use, useElement: $useElement, text: $text, textElement: $textElement, family: $family, familyElement: $familyElement, given: $given, givenElement: $givenElement, prefix: $prefix, prefixElement: $prefixElement, suffix: $suffix, suffixElement: $suffixElement, period: $period)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$HumanNameImpl &&
-            (identical(other.use, use) || other.use == use) &&
-            (identical(other.useElement, useElement) ||
-                other.useElement == useElement) &&
-            (identical(other.text, text) || other.text == text) &&
-            (identical(other.textElement, textElement) ||
-                other.textElement == textElement) &&
-            (identical(other.family, family) || other.family == family) &&
-            (identical(other.familyElement, familyElement) ||
-                other.familyElement == familyElement) &&
-            const DeepCollectionEquality().equals(other._given, _given) &&
-            const DeepCollectionEquality()
-                .equals(other._givenElement, _givenElement) &&
-            const DeepCollectionEquality().equals(other._prefix, _prefix) &&
-            const DeepCollectionEquality()
-                .equals(other._prefixElement, _prefixElement) &&
-            const DeepCollectionEquality().equals(other._suffix, _suffix) &&
-            const DeepCollectionEquality()
-                .equals(other._suffixElement, _suffixElement) &&
-            (identical(other.period, period) || other.period == period));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      use,
-      useElement,
-      text,
-      textElement,
-      family,
-      familyElement,
-      const DeepCollectionEquality().hash(_given),
-      const DeepCollectionEquality().hash(_givenElement),
-      const DeepCollectionEquality().hash(_prefix),
-      const DeepCollectionEquality().hash(_prefixElement),
-      const DeepCollectionEquality().hash(_suffix),
-      const DeepCollectionEquality().hash(_suffixElement),
-      period);
-
-  /// Create a copy of HumanName
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$HumanNameImplCopyWith<_$HumanNameImpl> get copyWith =>
-      __$$HumanNameImplCopyWithImpl<_$HumanNameImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$HumanNameImplToJson(
-      this,
-    );
-  }
+@override final  HumanNameUse? use;
+@override@JsonKey(name: '_use') final  Element? useElement;
+@override final  String? text;
+@override@JsonKey(name: '_text') final  Element? textElement;
+@override final  String? family;
+@override@JsonKey(name: '_family') final  Element? familyElement;
+ final  List<String>? _given;
+@override List<String>? get given {
+  final value = _given;
+  if (value == null) return null;
+  if (_given is EqualUnmodifiableListView) return _given;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _HumanName extends HumanName {
-  const factory _HumanName(
-      {final HumanNameUse? use,
-      @JsonKey(name: '_use') final Element? useElement,
-      final String? text,
-      @JsonKey(name: '_text') final Element? textElement,
-      final String? family,
-      @JsonKey(name: '_family') final Element? familyElement,
-      final List<String>? given,
-      @JsonKey(name: '_given') final List<Element?>? givenElement,
-      final List<String>? prefix,
-      @JsonKey(name: '_prefix') final List<Element?>? prefixElement,
-      final List<String>? suffix,
-      @JsonKey(name: '_suffix') final List<Element?>? suffixElement,
-      final Period? period}) = _$HumanNameImpl;
-  const _HumanName._() : super._();
-
-  factory _HumanName.fromJson(Map<String, dynamic> json) =
-      _$HumanNameImpl.fromJson;
-
-  @override
-  HumanNameUse? get use;
-  @override
-  @JsonKey(name: '_use')
-  Element? get useElement;
-  @override
-  String? get text;
-  @override
-  @JsonKey(name: '_text')
-  Element? get textElement;
-  @override
-  String? get family;
-  @override
-  @JsonKey(name: '_family')
-  Element? get familyElement;
-  @override
-  List<String>? get given;
-  @override
-  @JsonKey(name: '_given')
-  List<Element?>? get givenElement;
-  @override
-  List<String>? get prefix;
-  @override
-  @JsonKey(name: '_prefix')
-  List<Element?>? get prefixElement;
-  @override
-  List<String>? get suffix;
-  @override
-  @JsonKey(name: '_suffix')
-  List<Element?>? get suffixElement;
-  @override
-  Period? get period;
-
-  /// Create a copy of HumanName
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$HumanNameImplCopyWith<_$HumanNameImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<Element?>? _givenElement;
+@override@JsonKey(name: '_given') List<Element?>? get givenElement {
+  final value = _givenElement;
+  if (value == null) return null;
+  if (_givenElement is EqualUnmodifiableListView) return _givenElement;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-Address _$AddressFromJson(Map<String, dynamic> json) {
-  return _Address.fromJson(json);
+ final  List<String>? _prefix;
+@override List<String>? get prefix {
+  final value = _prefix;
+  if (value == null) return null;
+  if (_prefix is EqualUnmodifiableListView) return _prefix;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+ final  List<Element?>? _prefixElement;
+@override@JsonKey(name: '_prefix') List<Element?>? get prefixElement {
+  final value = _prefixElement;
+  if (value == null) return null;
+  if (_prefixElement is EqualUnmodifiableListView) return _prefixElement;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+ final  List<String>? _suffix;
+@override List<String>? get suffix {
+  final value = _suffix;
+  if (value == null) return null;
+  if (_suffix is EqualUnmodifiableListView) return _suffix;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+ final  List<Element?>? _suffixElement;
+@override@JsonKey(name: '_suffix') List<Element?>? get suffixElement {
+  final value = _suffixElement;
+  if (value == null) return null;
+  if (_suffixElement is EqualUnmodifiableListView) return _suffixElement;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  Period? period;
+
+/// Create a copy of HumanName
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$HumanNameCopyWith<_HumanName> get copyWith => __$HumanNameCopyWithImpl<_HumanName>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$HumanNameToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _HumanName&&(identical(other.use, use) || other.use == use)&&(identical(other.useElement, useElement) || other.useElement == useElement)&&(identical(other.text, text) || other.text == text)&&(identical(other.textElement, textElement) || other.textElement == textElement)&&(identical(other.family, family) || other.family == family)&&(identical(other.familyElement, familyElement) || other.familyElement == familyElement)&&const DeepCollectionEquality().equals(other._given, _given)&&const DeepCollectionEquality().equals(other._givenElement, _givenElement)&&const DeepCollectionEquality().equals(other._prefix, _prefix)&&const DeepCollectionEquality().equals(other._prefixElement, _prefixElement)&&const DeepCollectionEquality().equals(other._suffix, _suffix)&&const DeepCollectionEquality().equals(other._suffixElement, _suffixElement)&&(identical(other.period, period) || other.period == period));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,use,useElement,text,textElement,family,familyElement,const DeepCollectionEquality().hash(_given),const DeepCollectionEquality().hash(_givenElement),const DeepCollectionEquality().hash(_prefix),const DeepCollectionEquality().hash(_prefixElement),const DeepCollectionEquality().hash(_suffix),const DeepCollectionEquality().hash(_suffixElement),period);
+
+@override
+String toString() {
+  return 'HumanName(use: $use, useElement: $useElement, text: $text, textElement: $textElement, family: $family, familyElement: $familyElement, given: $given, givenElement: $givenElement, prefix: $prefix, prefixElement: $prefixElement, suffix: $suffix, suffixElement: $suffixElement, period: $period)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$HumanNameCopyWith<$Res> implements $HumanNameCopyWith<$Res> {
+  factory _$HumanNameCopyWith(_HumanName value, $Res Function(_HumanName) _then) = __$HumanNameCopyWithImpl;
+@override @useResult
+$Res call({
+ HumanNameUse? use,@JsonKey(name: '_use') Element? useElement, String? text,@JsonKey(name: '_text') Element? textElement, String? family,@JsonKey(name: '_family') Element? familyElement, List<String>? given,@JsonKey(name: '_given') List<Element?>? givenElement, List<String>? prefix,@JsonKey(name: '_prefix') List<Element?>? prefixElement, List<String>? suffix,@JsonKey(name: '_suffix') List<Element?>? suffixElement, Period? period
+});
+
+
+@override $ElementCopyWith<$Res>? get useElement;@override $ElementCopyWith<$Res>? get textElement;@override $ElementCopyWith<$Res>? get familyElement;@override $PeriodCopyWith<$Res>? get period;
+
+}
+/// @nodoc
+class __$HumanNameCopyWithImpl<$Res>
+    implements _$HumanNameCopyWith<$Res> {
+  __$HumanNameCopyWithImpl(this._self, this._then);
+
+  final _HumanName _self;
+  final $Res Function(_HumanName) _then;
+
+/// Create a copy of HumanName
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? use = freezed,Object? useElement = freezed,Object? text = freezed,Object? textElement = freezed,Object? family = freezed,Object? familyElement = freezed,Object? given = freezed,Object? givenElement = freezed,Object? prefix = freezed,Object? prefixElement = freezed,Object? suffix = freezed,Object? suffixElement = freezed,Object? period = freezed,}) {
+  return _then(_HumanName(
+use: freezed == use ? _self.use : use // ignore: cast_nullable_to_non_nullable
+as HumanNameUse?,useElement: freezed == useElement ? _self.useElement : useElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as String?,textElement: freezed == textElement ? _self.textElement : textElement // ignore: cast_nullable_to_non_nullable
+as Element?,family: freezed == family ? _self.family : family // ignore: cast_nullable_to_non_nullable
+as String?,familyElement: freezed == familyElement ? _self.familyElement : familyElement // ignore: cast_nullable_to_non_nullable
+as Element?,given: freezed == given ? _self._given : given // ignore: cast_nullable_to_non_nullable
+as List<String>?,givenElement: freezed == givenElement ? _self._givenElement : givenElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,prefix: freezed == prefix ? _self._prefix : prefix // ignore: cast_nullable_to_non_nullable
+as List<String>?,prefixElement: freezed == prefixElement ? _self._prefixElement : prefixElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,suffix: freezed == suffix ? _self._suffix : suffix // ignore: cast_nullable_to_non_nullable
+as List<String>?,suffixElement: freezed == suffixElement ? _self._suffixElement : suffixElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as Period?,
+  ));
+}
+
+/// Create a copy of HumanName
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get useElement {
+    if (_self.useElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.useElement!, (value) {
+    return _then(_self.copyWith(useElement: value));
+  });
+}/// Create a copy of HumanName
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get textElement {
+    if (_self.textElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.textElement!, (value) {
+    return _then(_self.copyWith(textElement: value));
+  });
+}/// Create a copy of HumanName
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get familyElement {
+    if (_self.familyElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.familyElement!, (value) {
+    return _then(_self.copyWith(familyElement: value));
+  });
+}/// Create a copy of HumanName
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<$Res>? get period {
+    if (_self.period == null) {
+    return null;
+  }
+
+  return $PeriodCopyWith<$Res>(_self.period!, (value) {
+    return _then(_self.copyWith(period: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$Address {
-  AddressUse? get use => throw _privateConstructorUsedError;
-  @JsonKey(name: '_use')
-  Element? get useElement => throw _privateConstructorUsedError;
-  AddressType? get type => throw _privateConstructorUsedError;
-  @JsonKey(name: '_type')
-  Element? get typeElement => throw _privateConstructorUsedError;
-  String? get text => throw _privateConstructorUsedError;
-  @JsonKey(name: '_text')
-  Element? get textElement => throw _privateConstructorUsedError;
-  List<String>? get line => throw _privateConstructorUsedError;
-  @JsonKey(name: '_line')
-  List<Element?>? get lineElement => throw _privateConstructorUsedError;
-  String? get city => throw _privateConstructorUsedError;
-  @JsonKey(name: '_city')
-  Element? get cityElement => throw _privateConstructorUsedError;
-  String? get district => throw _privateConstructorUsedError;
-  @JsonKey(name: '_district')
-  Element? get districtElement => throw _privateConstructorUsedError;
-  String? get state => throw _privateConstructorUsedError;
-  @JsonKey(name: '_state')
-  Element? get stateElement => throw _privateConstructorUsedError;
-  String? get postalCode => throw _privateConstructorUsedError;
-  @JsonKey(name: '_postalCode')
-  Element? get postalCodeElement => throw _privateConstructorUsedError;
-  String? get country => throw _privateConstructorUsedError;
-  @JsonKey(name: '_country')
-  Element? get countryElement => throw _privateConstructorUsedError;
-  Period? get period => throw _privateConstructorUsedError;
+
+ AddressUse? get use;@JsonKey(name: '_use') Element? get useElement; AddressType? get type;@JsonKey(name: '_type') Element? get typeElement; String? get text;@JsonKey(name: '_text') Element? get textElement; List<String>? get line;@JsonKey(name: '_line') List<Element?>? get lineElement; String? get city;@JsonKey(name: '_city') Element? get cityElement; String? get district;@JsonKey(name: '_district') Element? get districtElement; String? get state;@JsonKey(name: '_state') Element? get stateElement; String? get postalCode;@JsonKey(name: '_postalCode') Element? get postalCodeElement; String? get country;@JsonKey(name: '_country') Element? get countryElement; Period? get period;
+/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$AddressCopyWith<Address> get copyWith => _$AddressCopyWithImpl<Address>(this as Address, _$identity);
 
   /// Serializes this Address to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Address
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $AddressCopyWith<Address> get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Address&&(identical(other.use, use) || other.use == use)&&(identical(other.useElement, useElement) || other.useElement == useElement)&&(identical(other.type, type) || other.type == type)&&(identical(other.typeElement, typeElement) || other.typeElement == typeElement)&&(identical(other.text, text) || other.text == text)&&(identical(other.textElement, textElement) || other.textElement == textElement)&&const DeepCollectionEquality().equals(other.line, line)&&const DeepCollectionEquality().equals(other.lineElement, lineElement)&&(identical(other.city, city) || other.city == city)&&(identical(other.cityElement, cityElement) || other.cityElement == cityElement)&&(identical(other.district, district) || other.district == district)&&(identical(other.districtElement, districtElement) || other.districtElement == districtElement)&&(identical(other.state, state) || other.state == state)&&(identical(other.stateElement, stateElement) || other.stateElement == stateElement)&&(identical(other.postalCode, postalCode) || other.postalCode == postalCode)&&(identical(other.postalCodeElement, postalCodeElement) || other.postalCodeElement == postalCodeElement)&&(identical(other.country, country) || other.country == country)&&(identical(other.countryElement, countryElement) || other.countryElement == countryElement)&&(identical(other.period, period) || other.period == period));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,use,useElement,type,typeElement,text,textElement,const DeepCollectionEquality().hash(line),const DeepCollectionEquality().hash(lineElement),city,cityElement,district,districtElement,state,stateElement,postalCode,postalCodeElement,country,countryElement,period]);
+
+@override
+String toString() {
+  return 'Address(use: $use, useElement: $useElement, type: $type, typeElement: $typeElement, text: $text, textElement: $textElement, line: $line, lineElement: $lineElement, city: $city, cityElement: $cityElement, district: $district, districtElement: $districtElement, state: $state, stateElement: $stateElement, postalCode: $postalCode, postalCodeElement: $postalCodeElement, country: $country, countryElement: $countryElement, period: $period)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $AddressCopyWith<$Res> {
-  factory $AddressCopyWith(Address value, $Res Function(Address) then) =
-      _$AddressCopyWithImpl<$Res, Address>;
-  @useResult
-  $Res call(
-      {AddressUse? use,
-      @JsonKey(name: '_use') Element? useElement,
-      AddressType? type,
-      @JsonKey(name: '_type') Element? typeElement,
-      String? text,
-      @JsonKey(name: '_text') Element? textElement,
-      List<String>? line,
-      @JsonKey(name: '_line') List<Element?>? lineElement,
-      String? city,
-      @JsonKey(name: '_city') Element? cityElement,
-      String? district,
-      @JsonKey(name: '_district') Element? districtElement,
-      String? state,
-      @JsonKey(name: '_state') Element? stateElement,
-      String? postalCode,
-      @JsonKey(name: '_postalCode') Element? postalCodeElement,
-      String? country,
-      @JsonKey(name: '_country') Element? countryElement,
-      Period? period});
+abstract mixin class $AddressCopyWith<$Res>  {
+  factory $AddressCopyWith(Address value, $Res Function(Address) _then) = _$AddressCopyWithImpl;
+@useResult
+$Res call({
+ AddressUse? use,@JsonKey(name: '_use') Element? useElement, AddressType? type,@JsonKey(name: '_type') Element? typeElement, String? text,@JsonKey(name: '_text') Element? textElement, List<String>? line,@JsonKey(name: '_line') List<Element?>? lineElement, String? city,@JsonKey(name: '_city') Element? cityElement, String? district,@JsonKey(name: '_district') Element? districtElement, String? state,@JsonKey(name: '_state') Element? stateElement, String? postalCode,@JsonKey(name: '_postalCode') Element? postalCodeElement, String? country,@JsonKey(name: '_country') Element? countryElement, Period? period
+});
 
-  $ElementCopyWith<$Res>? get useElement;
-  $ElementCopyWith<$Res>? get typeElement;
-  $ElementCopyWith<$Res>? get textElement;
-  $ElementCopyWith<$Res>? get cityElement;
-  $ElementCopyWith<$Res>? get districtElement;
-  $ElementCopyWith<$Res>? get stateElement;
-  $ElementCopyWith<$Res>? get postalCodeElement;
-  $ElementCopyWith<$Res>? get countryElement;
-  $PeriodCopyWith<$Res>? get period;
+
+$ElementCopyWith<$Res>? get useElement;$ElementCopyWith<$Res>? get typeElement;$ElementCopyWith<$Res>? get textElement;$ElementCopyWith<$Res>? get cityElement;$ElementCopyWith<$Res>? get districtElement;$ElementCopyWith<$Res>? get stateElement;$ElementCopyWith<$Res>? get postalCodeElement;$ElementCopyWith<$Res>? get countryElement;$PeriodCopyWith<$Res>? get period;
+
 }
-
 /// @nodoc
-class _$AddressCopyWithImpl<$Res, $Val extends Address>
+class _$AddressCopyWithImpl<$Res>
     implements $AddressCopyWith<$Res> {
-  _$AddressCopyWithImpl(this._value, this._then);
+  _$AddressCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Address _self;
+  final $Res Function(Address) _then;
 
-  /// Create a copy of Address
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? use = freezed,
-    Object? useElement = freezed,
-    Object? type = freezed,
-    Object? typeElement = freezed,
-    Object? text = freezed,
-    Object? textElement = freezed,
-    Object? line = freezed,
-    Object? lineElement = freezed,
-    Object? city = freezed,
-    Object? cityElement = freezed,
-    Object? district = freezed,
-    Object? districtElement = freezed,
-    Object? state = freezed,
-    Object? stateElement = freezed,
-    Object? postalCode = freezed,
-    Object? postalCodeElement = freezed,
-    Object? country = freezed,
-    Object? countryElement = freezed,
-    Object? period = freezed,
-  }) {
-    return _then(_value.copyWith(
-      use: freezed == use
-          ? _value.use
-          : use // ignore: cast_nullable_to_non_nullable
-              as AddressUse?,
-      useElement: freezed == useElement
-          ? _value.useElement
-          : useElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      type: freezed == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as AddressType?,
-      typeElement: freezed == typeElement
-          ? _value.typeElement
-          : typeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as String?,
-      textElement: freezed == textElement
-          ? _value.textElement
-          : textElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      line: freezed == line
-          ? _value.line
-          : line // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      lineElement: freezed == lineElement
-          ? _value.lineElement
-          : lineElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      city: freezed == city
-          ? _value.city
-          : city // ignore: cast_nullable_to_non_nullable
-              as String?,
-      cityElement: freezed == cityElement
-          ? _value.cityElement
-          : cityElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      district: freezed == district
-          ? _value.district
-          : district // ignore: cast_nullable_to_non_nullable
-              as String?,
-      districtElement: freezed == districtElement
-          ? _value.districtElement
-          : districtElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      state: freezed == state
-          ? _value.state
-          : state // ignore: cast_nullable_to_non_nullable
-              as String?,
-      stateElement: freezed == stateElement
-          ? _value.stateElement
-          : stateElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      postalCode: freezed == postalCode
-          ? _value.postalCode
-          : postalCode // ignore: cast_nullable_to_non_nullable
-              as String?,
-      postalCodeElement: freezed == postalCodeElement
-          ? _value.postalCodeElement
-          : postalCodeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      country: freezed == country
-          ? _value.country
-          : country // ignore: cast_nullable_to_non_nullable
-              as String?,
-      countryElement: freezed == countryElement
-          ? _value.countryElement
-          : countryElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as Period?,
-    ) as $Val);
+/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? use = freezed,Object? useElement = freezed,Object? type = freezed,Object? typeElement = freezed,Object? text = freezed,Object? textElement = freezed,Object? line = freezed,Object? lineElement = freezed,Object? city = freezed,Object? cityElement = freezed,Object? district = freezed,Object? districtElement = freezed,Object? state = freezed,Object? stateElement = freezed,Object? postalCode = freezed,Object? postalCodeElement = freezed,Object? country = freezed,Object? countryElement = freezed,Object? period = freezed,}) {
+  return _then(_self.copyWith(
+use: freezed == use ? _self.use : use // ignore: cast_nullable_to_non_nullable
+as AddressUse?,useElement: freezed == useElement ? _self.useElement : useElement // ignore: cast_nullable_to_non_nullable
+as Element?,type: freezed == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as AddressType?,typeElement: freezed == typeElement ? _self.typeElement : typeElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as String?,textElement: freezed == textElement ? _self.textElement : textElement // ignore: cast_nullable_to_non_nullable
+as Element?,line: freezed == line ? _self.line : line // ignore: cast_nullable_to_non_nullable
+as List<String>?,lineElement: freezed == lineElement ? _self.lineElement : lineElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,city: freezed == city ? _self.city : city // ignore: cast_nullable_to_non_nullable
+as String?,cityElement: freezed == cityElement ? _self.cityElement : cityElement // ignore: cast_nullable_to_non_nullable
+as Element?,district: freezed == district ? _self.district : district // ignore: cast_nullable_to_non_nullable
+as String?,districtElement: freezed == districtElement ? _self.districtElement : districtElement // ignore: cast_nullable_to_non_nullable
+as Element?,state: freezed == state ? _self.state : state // ignore: cast_nullable_to_non_nullable
+as String?,stateElement: freezed == stateElement ? _self.stateElement : stateElement // ignore: cast_nullable_to_non_nullable
+as Element?,postalCode: freezed == postalCode ? _self.postalCode : postalCode // ignore: cast_nullable_to_non_nullable
+as String?,postalCodeElement: freezed == postalCodeElement ? _self.postalCodeElement : postalCodeElement // ignore: cast_nullable_to_non_nullable
+as Element?,country: freezed == country ? _self.country : country // ignore: cast_nullable_to_non_nullable
+as String?,countryElement: freezed == countryElement ? _self.countryElement : countryElement // ignore: cast_nullable_to_non_nullable
+as Element?,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as Period?,
+  ));
+}
+/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get useElement {
+    if (_self.useElement == null) {
+    return null;
   }
 
-  /// Create a copy of Address
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get useElement {
-    if (_value.useElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.useElement!, (value) {
-      return _then(_value.copyWith(useElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.useElement!, (value) {
+    return _then(_self.copyWith(useElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get typeElement {
+    if (_self.typeElement == null) {
+    return null;
   }
 
-  /// Create a copy of Address
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get typeElement {
-    if (_value.typeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.typeElement!, (value) {
-      return _then(_value.copyWith(typeElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.typeElement!, (value) {
+    return _then(_self.copyWith(typeElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get textElement {
+    if (_self.textElement == null) {
+    return null;
   }
 
-  /// Create a copy of Address
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get textElement {
-    if (_value.textElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.textElement!, (value) {
-      return _then(_value.copyWith(textElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.textElement!, (value) {
+    return _then(_self.copyWith(textElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get cityElement {
+    if (_self.cityElement == null) {
+    return null;
   }
 
-  /// Create a copy of Address
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get cityElement {
-    if (_value.cityElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.cityElement!, (value) {
-      return _then(_value.copyWith(cityElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.cityElement!, (value) {
+    return _then(_self.copyWith(cityElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get districtElement {
+    if (_self.districtElement == null) {
+    return null;
   }
 
-  /// Create a copy of Address
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get districtElement {
-    if (_value.districtElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.districtElement!, (value) {
-      return _then(_value.copyWith(districtElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.districtElement!, (value) {
+    return _then(_self.copyWith(districtElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get stateElement {
+    if (_self.stateElement == null) {
+    return null;
   }
 
-  /// Create a copy of Address
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get stateElement {
-    if (_value.stateElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.stateElement!, (value) {
-      return _then(_value.copyWith(stateElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.stateElement!, (value) {
+    return _then(_self.copyWith(stateElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get postalCodeElement {
+    if (_self.postalCodeElement == null) {
+    return null;
   }
 
-  /// Create a copy of Address
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get postalCodeElement {
-    if (_value.postalCodeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.postalCodeElement!, (value) {
-      return _then(_value.copyWith(postalCodeElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.postalCodeElement!, (value) {
+    return _then(_self.copyWith(postalCodeElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get countryElement {
+    if (_self.countryElement == null) {
+    return null;
   }
 
-  /// Create a copy of Address
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get countryElement {
-    if (_value.countryElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.countryElement!, (value) {
-      return _then(_value.copyWith(countryElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.countryElement!, (value) {
+    return _then(_self.copyWith(countryElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<$Res>? get period {
+    if (_self.period == null) {
+    return null;
   }
 
-  /// Create a copy of Address
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $PeriodCopyWith<$Res>? get period {
-    if (_value.period == null) {
-      return null;
-    }
-
-    return $PeriodCopyWith<$Res>(_value.period!, (value) {
-      return _then(_value.copyWith(period: value) as $Val);
-    });
-  }
+  return $PeriodCopyWith<$Res>(_self.period!, (value) {
+    return _then(_self.copyWith(period: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$AddressImplCopyWith<$Res> implements $AddressCopyWith<$Res> {
-  factory _$$AddressImplCopyWith(
-          _$AddressImpl value, $Res Function(_$AddressImpl) then) =
-      __$$AddressImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {AddressUse? use,
-      @JsonKey(name: '_use') Element? useElement,
-      AddressType? type,
-      @JsonKey(name: '_type') Element? typeElement,
-      String? text,
-      @JsonKey(name: '_text') Element? textElement,
-      List<String>? line,
-      @JsonKey(name: '_line') List<Element?>? lineElement,
-      String? city,
-      @JsonKey(name: '_city') Element? cityElement,
-      String? district,
-      @JsonKey(name: '_district') Element? districtElement,
-      String? state,
-      @JsonKey(name: '_state') Element? stateElement,
-      String? postalCode,
-      @JsonKey(name: '_postalCode') Element? postalCodeElement,
-      String? country,
-      @JsonKey(name: '_country') Element? countryElement,
-      Period? period});
 
-  @override
-  $ElementCopyWith<$Res>? get useElement;
-  @override
-  $ElementCopyWith<$Res>? get typeElement;
-  @override
-  $ElementCopyWith<$Res>? get textElement;
-  @override
-  $ElementCopyWith<$Res>? get cityElement;
-  @override
-  $ElementCopyWith<$Res>? get districtElement;
-  @override
-  $ElementCopyWith<$Res>? get stateElement;
-  @override
-  $ElementCopyWith<$Res>? get postalCodeElement;
-  @override
-  $ElementCopyWith<$Res>? get countryElement;
-  @override
-  $PeriodCopyWith<$Res>? get period;
+/// Adds pattern-matching-related methods to [Address].
+extension AddressPatterns on Address {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Address value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Address() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Address value)  $default,){
+final _that = this;
+switch (_that) {
+case _Address():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Address value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Address() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( AddressUse? use, @JsonKey(name: '_use')  Element? useElement,  AddressType? type, @JsonKey(name: '_type')  Element? typeElement,  String? text, @JsonKey(name: '_text')  Element? textElement,  List<String>? line, @JsonKey(name: '_line')  List<Element?>? lineElement,  String? city, @JsonKey(name: '_city')  Element? cityElement,  String? district, @JsonKey(name: '_district')  Element? districtElement,  String? state, @JsonKey(name: '_state')  Element? stateElement,  String? postalCode, @JsonKey(name: '_postalCode')  Element? postalCodeElement,  String? country, @JsonKey(name: '_country')  Element? countryElement,  Period? period)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Address() when $default != null:
+return $default(_that.use,_that.useElement,_that.type,_that.typeElement,_that.text,_that.textElement,_that.line,_that.lineElement,_that.city,_that.cityElement,_that.district,_that.districtElement,_that.state,_that.stateElement,_that.postalCode,_that.postalCodeElement,_that.country,_that.countryElement,_that.period);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( AddressUse? use, @JsonKey(name: '_use')  Element? useElement,  AddressType? type, @JsonKey(name: '_type')  Element? typeElement,  String? text, @JsonKey(name: '_text')  Element? textElement,  List<String>? line, @JsonKey(name: '_line')  List<Element?>? lineElement,  String? city, @JsonKey(name: '_city')  Element? cityElement,  String? district, @JsonKey(name: '_district')  Element? districtElement,  String? state, @JsonKey(name: '_state')  Element? stateElement,  String? postalCode, @JsonKey(name: '_postalCode')  Element? postalCodeElement,  String? country, @JsonKey(name: '_country')  Element? countryElement,  Period? period)  $default,) {final _that = this;
+switch (_that) {
+case _Address():
+return $default(_that.use,_that.useElement,_that.type,_that.typeElement,_that.text,_that.textElement,_that.line,_that.lineElement,_that.city,_that.cityElement,_that.district,_that.districtElement,_that.state,_that.stateElement,_that.postalCode,_that.postalCodeElement,_that.country,_that.countryElement,_that.period);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( AddressUse? use, @JsonKey(name: '_use')  Element? useElement,  AddressType? type, @JsonKey(name: '_type')  Element? typeElement,  String? text, @JsonKey(name: '_text')  Element? textElement,  List<String>? line, @JsonKey(name: '_line')  List<Element?>? lineElement,  String? city, @JsonKey(name: '_city')  Element? cityElement,  String? district, @JsonKey(name: '_district')  Element? districtElement,  String? state, @JsonKey(name: '_state')  Element? stateElement,  String? postalCode, @JsonKey(name: '_postalCode')  Element? postalCodeElement,  String? country, @JsonKey(name: '_country')  Element? countryElement,  Period? period)?  $default,) {final _that = this;
+switch (_that) {
+case _Address() when $default != null:
+return $default(_that.use,_that.useElement,_that.type,_that.typeElement,_that.text,_that.textElement,_that.line,_that.lineElement,_that.city,_that.cityElement,_that.district,_that.districtElement,_that.state,_that.stateElement,_that.postalCode,_that.postalCodeElement,_that.country,_that.countryElement,_that.period);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$AddressImplCopyWithImpl<$Res>
-    extends _$AddressCopyWithImpl<$Res, _$AddressImpl>
-    implements _$$AddressImplCopyWith<$Res> {
-  __$$AddressImplCopyWithImpl(
-      _$AddressImpl _value, $Res Function(_$AddressImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Address
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? use = freezed,
-    Object? useElement = freezed,
-    Object? type = freezed,
-    Object? typeElement = freezed,
-    Object? text = freezed,
-    Object? textElement = freezed,
-    Object? line = freezed,
-    Object? lineElement = freezed,
-    Object? city = freezed,
-    Object? cityElement = freezed,
-    Object? district = freezed,
-    Object? districtElement = freezed,
-    Object? state = freezed,
-    Object? stateElement = freezed,
-    Object? postalCode = freezed,
-    Object? postalCodeElement = freezed,
-    Object? country = freezed,
-    Object? countryElement = freezed,
-    Object? period = freezed,
-  }) {
-    return _then(_$AddressImpl(
-      use: freezed == use
-          ? _value.use
-          : use // ignore: cast_nullable_to_non_nullable
-              as AddressUse?,
-      useElement: freezed == useElement
-          ? _value.useElement
-          : useElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      type: freezed == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as AddressType?,
-      typeElement: freezed == typeElement
-          ? _value.typeElement
-          : typeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as String?,
-      textElement: freezed == textElement
-          ? _value.textElement
-          : textElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      line: freezed == line
-          ? _value._line
-          : line // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      lineElement: freezed == lineElement
-          ? _value._lineElement
-          : lineElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      city: freezed == city
-          ? _value.city
-          : city // ignore: cast_nullable_to_non_nullable
-              as String?,
-      cityElement: freezed == cityElement
-          ? _value.cityElement
-          : cityElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      district: freezed == district
-          ? _value.district
-          : district // ignore: cast_nullable_to_non_nullable
-              as String?,
-      districtElement: freezed == districtElement
-          ? _value.districtElement
-          : districtElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      state: freezed == state
-          ? _value.state
-          : state // ignore: cast_nullable_to_non_nullable
-              as String?,
-      stateElement: freezed == stateElement
-          ? _value.stateElement
-          : stateElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      postalCode: freezed == postalCode
-          ? _value.postalCode
-          : postalCode // ignore: cast_nullable_to_non_nullable
-              as String?,
-      postalCodeElement: freezed == postalCodeElement
-          ? _value.postalCodeElement
-          : postalCodeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      country: freezed == country
-          ? _value.country
-          : country // ignore: cast_nullable_to_non_nullable
-              as String?,
-      countryElement: freezed == countryElement
-          ? _value.countryElement
-          : countryElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as Period?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$AddressImpl extends _Address {
-  const _$AddressImpl(
-      {this.use,
-      @JsonKey(name: '_use') this.useElement,
-      this.type,
-      @JsonKey(name: '_type') this.typeElement,
-      this.text,
-      @JsonKey(name: '_text') this.textElement,
-      final List<String>? line,
-      @JsonKey(name: '_line') final List<Element?>? lineElement,
-      this.city,
-      @JsonKey(name: '_city') this.cityElement,
-      this.district,
-      @JsonKey(name: '_district') this.districtElement,
-      this.state,
-      @JsonKey(name: '_state') this.stateElement,
-      this.postalCode,
-      @JsonKey(name: '_postalCode') this.postalCodeElement,
-      this.country,
-      @JsonKey(name: '_country') this.countryElement,
-      this.period})
-      : _line = line,
-        _lineElement = lineElement,
-        super._();
 
-  factory _$AddressImpl.fromJson(Map<String, dynamic> json) =>
-      _$$AddressImplFromJson(json);
+class _Address extends Address {
+  const _Address({this.use, @JsonKey(name: '_use') this.useElement, this.type, @JsonKey(name: '_type') this.typeElement, this.text, @JsonKey(name: '_text') this.textElement, final  List<String>? line, @JsonKey(name: '_line') final  List<Element?>? lineElement, this.city, @JsonKey(name: '_city') this.cityElement, this.district, @JsonKey(name: '_district') this.districtElement, this.state, @JsonKey(name: '_state') this.stateElement, this.postalCode, @JsonKey(name: '_postalCode') this.postalCodeElement, this.country, @JsonKey(name: '_country') this.countryElement, this.period}): _line = line,_lineElement = lineElement,super._();
+  factory _Address.fromJson(Map<String, dynamic> json) => _$AddressFromJson(json);
 
-  @override
-  final AddressUse? use;
-  @override
-  @JsonKey(name: '_use')
-  final Element? useElement;
-  @override
-  final AddressType? type;
-  @override
-  @JsonKey(name: '_type')
-  final Element? typeElement;
-  @override
-  final String? text;
-  @override
-  @JsonKey(name: '_text')
-  final Element? textElement;
-  final List<String>? _line;
-  @override
-  List<String>? get line {
-    final value = _line;
-    if (value == null) return null;
-    if (_line is EqualUnmodifiableListView) return _line;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<Element?>? _lineElement;
-  @override
-  @JsonKey(name: '_line')
-  List<Element?>? get lineElement {
-    final value = _lineElement;
-    if (value == null) return null;
-    if (_lineElement is EqualUnmodifiableListView) return _lineElement;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final String? city;
-  @override
-  @JsonKey(name: '_city')
-  final Element? cityElement;
-  @override
-  final String? district;
-  @override
-  @JsonKey(name: '_district')
-  final Element? districtElement;
-  @override
-  final String? state;
-  @override
-  @JsonKey(name: '_state')
-  final Element? stateElement;
-  @override
-  final String? postalCode;
-  @override
-  @JsonKey(name: '_postalCode')
-  final Element? postalCodeElement;
-  @override
-  final String? country;
-  @override
-  @JsonKey(name: '_country')
-  final Element? countryElement;
-  @override
-  final Period? period;
-
-  @override
-  String toString() {
-    return 'Address(use: $use, useElement: $useElement, type: $type, typeElement: $typeElement, text: $text, textElement: $textElement, line: $line, lineElement: $lineElement, city: $city, cityElement: $cityElement, district: $district, districtElement: $districtElement, state: $state, stateElement: $stateElement, postalCode: $postalCode, postalCodeElement: $postalCodeElement, country: $country, countryElement: $countryElement, period: $period)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AddressImpl &&
-            (identical(other.use, use) || other.use == use) &&
-            (identical(other.useElement, useElement) ||
-                other.useElement == useElement) &&
-            (identical(other.type, type) || other.type == type) &&
-            (identical(other.typeElement, typeElement) ||
-                other.typeElement == typeElement) &&
-            (identical(other.text, text) || other.text == text) &&
-            (identical(other.textElement, textElement) ||
-                other.textElement == textElement) &&
-            const DeepCollectionEquality().equals(other._line, _line) &&
-            const DeepCollectionEquality()
-                .equals(other._lineElement, _lineElement) &&
-            (identical(other.city, city) || other.city == city) &&
-            (identical(other.cityElement, cityElement) ||
-                other.cityElement == cityElement) &&
-            (identical(other.district, district) ||
-                other.district == district) &&
-            (identical(other.districtElement, districtElement) ||
-                other.districtElement == districtElement) &&
-            (identical(other.state, state) || other.state == state) &&
-            (identical(other.stateElement, stateElement) ||
-                other.stateElement == stateElement) &&
-            (identical(other.postalCode, postalCode) ||
-                other.postalCode == postalCode) &&
-            (identical(other.postalCodeElement, postalCodeElement) ||
-                other.postalCodeElement == postalCodeElement) &&
-            (identical(other.country, country) || other.country == country) &&
-            (identical(other.countryElement, countryElement) ||
-                other.countryElement == countryElement) &&
-            (identical(other.period, period) || other.period == period));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hashAll([
-        runtimeType,
-        use,
-        useElement,
-        type,
-        typeElement,
-        text,
-        textElement,
-        const DeepCollectionEquality().hash(_line),
-        const DeepCollectionEquality().hash(_lineElement),
-        city,
-        cityElement,
-        district,
-        districtElement,
-        state,
-        stateElement,
-        postalCode,
-        postalCodeElement,
-        country,
-        countryElement,
-        period
-      ]);
-
-  /// Create a copy of Address
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$AddressImplCopyWith<_$AddressImpl> get copyWith =>
-      __$$AddressImplCopyWithImpl<_$AddressImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$AddressImplToJson(
-      this,
-    );
-  }
+@override final  AddressUse? use;
+@override@JsonKey(name: '_use') final  Element? useElement;
+@override final  AddressType? type;
+@override@JsonKey(name: '_type') final  Element? typeElement;
+@override final  String? text;
+@override@JsonKey(name: '_text') final  Element? textElement;
+ final  List<String>? _line;
+@override List<String>? get line {
+  final value = _line;
+  if (value == null) return null;
+  if (_line is EqualUnmodifiableListView) return _line;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _Address extends Address {
-  const factory _Address(
-      {final AddressUse? use,
-      @JsonKey(name: '_use') final Element? useElement,
-      final AddressType? type,
-      @JsonKey(name: '_type') final Element? typeElement,
-      final String? text,
-      @JsonKey(name: '_text') final Element? textElement,
-      final List<String>? line,
-      @JsonKey(name: '_line') final List<Element?>? lineElement,
-      final String? city,
-      @JsonKey(name: '_city') final Element? cityElement,
-      final String? district,
-      @JsonKey(name: '_district') final Element? districtElement,
-      final String? state,
-      @JsonKey(name: '_state') final Element? stateElement,
-      final String? postalCode,
-      @JsonKey(name: '_postalCode') final Element? postalCodeElement,
-      final String? country,
-      @JsonKey(name: '_country') final Element? countryElement,
-      final Period? period}) = _$AddressImpl;
-  const _Address._() : super._();
-
-  factory _Address.fromJson(Map<String, dynamic> json) = _$AddressImpl.fromJson;
-
-  @override
-  AddressUse? get use;
-  @override
-  @JsonKey(name: '_use')
-  Element? get useElement;
-  @override
-  AddressType? get type;
-  @override
-  @JsonKey(name: '_type')
-  Element? get typeElement;
-  @override
-  String? get text;
-  @override
-  @JsonKey(name: '_text')
-  Element? get textElement;
-  @override
-  List<String>? get line;
-  @override
-  @JsonKey(name: '_line')
-  List<Element?>? get lineElement;
-  @override
-  String? get city;
-  @override
-  @JsonKey(name: '_city')
-  Element? get cityElement;
-  @override
-  String? get district;
-  @override
-  @JsonKey(name: '_district')
-  Element? get districtElement;
-  @override
-  String? get state;
-  @override
-  @JsonKey(name: '_state')
-  Element? get stateElement;
-  @override
-  String? get postalCode;
-  @override
-  @JsonKey(name: '_postalCode')
-  Element? get postalCodeElement;
-  @override
-  String? get country;
-  @override
-  @JsonKey(name: '_country')
-  Element? get countryElement;
-  @override
-  Period? get period;
-
-  /// Create a copy of Address
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$AddressImplCopyWith<_$AddressImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<Element?>? _lineElement;
+@override@JsonKey(name: '_line') List<Element?>? get lineElement {
+  final value = _lineElement;
+  if (value == null) return null;
+  if (_lineElement is EqualUnmodifiableListView) return _lineElement;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-ContactPoint _$ContactPointFromJson(Map<String, dynamic> json) {
-  return _ContactPoint.fromJson(json);
+@override final  String? city;
+@override@JsonKey(name: '_city') final  Element? cityElement;
+@override final  String? district;
+@override@JsonKey(name: '_district') final  Element? districtElement;
+@override final  String? state;
+@override@JsonKey(name: '_state') final  Element? stateElement;
+@override final  String? postalCode;
+@override@JsonKey(name: '_postalCode') final  Element? postalCodeElement;
+@override final  String? country;
+@override@JsonKey(name: '_country') final  Element? countryElement;
+@override final  Period? period;
+
+/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$AddressCopyWith<_Address> get copyWith => __$AddressCopyWithImpl<_Address>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$AddressToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Address&&(identical(other.use, use) || other.use == use)&&(identical(other.useElement, useElement) || other.useElement == useElement)&&(identical(other.type, type) || other.type == type)&&(identical(other.typeElement, typeElement) || other.typeElement == typeElement)&&(identical(other.text, text) || other.text == text)&&(identical(other.textElement, textElement) || other.textElement == textElement)&&const DeepCollectionEquality().equals(other._line, _line)&&const DeepCollectionEquality().equals(other._lineElement, _lineElement)&&(identical(other.city, city) || other.city == city)&&(identical(other.cityElement, cityElement) || other.cityElement == cityElement)&&(identical(other.district, district) || other.district == district)&&(identical(other.districtElement, districtElement) || other.districtElement == districtElement)&&(identical(other.state, state) || other.state == state)&&(identical(other.stateElement, stateElement) || other.stateElement == stateElement)&&(identical(other.postalCode, postalCode) || other.postalCode == postalCode)&&(identical(other.postalCodeElement, postalCodeElement) || other.postalCodeElement == postalCodeElement)&&(identical(other.country, country) || other.country == country)&&(identical(other.countryElement, countryElement) || other.countryElement == countryElement)&&(identical(other.period, period) || other.period == period));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,use,useElement,type,typeElement,text,textElement,const DeepCollectionEquality().hash(_line),const DeepCollectionEquality().hash(_lineElement),city,cityElement,district,districtElement,state,stateElement,postalCode,postalCodeElement,country,countryElement,period]);
+
+@override
+String toString() {
+  return 'Address(use: $use, useElement: $useElement, type: $type, typeElement: $typeElement, text: $text, textElement: $textElement, line: $line, lineElement: $lineElement, city: $city, cityElement: $cityElement, district: $district, districtElement: $districtElement, state: $state, stateElement: $stateElement, postalCode: $postalCode, postalCodeElement: $postalCodeElement, country: $country, countryElement: $countryElement, period: $period)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$AddressCopyWith<$Res> implements $AddressCopyWith<$Res> {
+  factory _$AddressCopyWith(_Address value, $Res Function(_Address) _then) = __$AddressCopyWithImpl;
+@override @useResult
+$Res call({
+ AddressUse? use,@JsonKey(name: '_use') Element? useElement, AddressType? type,@JsonKey(name: '_type') Element? typeElement, String? text,@JsonKey(name: '_text') Element? textElement, List<String>? line,@JsonKey(name: '_line') List<Element?>? lineElement, String? city,@JsonKey(name: '_city') Element? cityElement, String? district,@JsonKey(name: '_district') Element? districtElement, String? state,@JsonKey(name: '_state') Element? stateElement, String? postalCode,@JsonKey(name: '_postalCode') Element? postalCodeElement, String? country,@JsonKey(name: '_country') Element? countryElement, Period? period
+});
+
+
+@override $ElementCopyWith<$Res>? get useElement;@override $ElementCopyWith<$Res>? get typeElement;@override $ElementCopyWith<$Res>? get textElement;@override $ElementCopyWith<$Res>? get cityElement;@override $ElementCopyWith<$Res>? get districtElement;@override $ElementCopyWith<$Res>? get stateElement;@override $ElementCopyWith<$Res>? get postalCodeElement;@override $ElementCopyWith<$Res>? get countryElement;@override $PeriodCopyWith<$Res>? get period;
+
+}
+/// @nodoc
+class __$AddressCopyWithImpl<$Res>
+    implements _$AddressCopyWith<$Res> {
+  __$AddressCopyWithImpl(this._self, this._then);
+
+  final _Address _self;
+  final $Res Function(_Address) _then;
+
+/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? use = freezed,Object? useElement = freezed,Object? type = freezed,Object? typeElement = freezed,Object? text = freezed,Object? textElement = freezed,Object? line = freezed,Object? lineElement = freezed,Object? city = freezed,Object? cityElement = freezed,Object? district = freezed,Object? districtElement = freezed,Object? state = freezed,Object? stateElement = freezed,Object? postalCode = freezed,Object? postalCodeElement = freezed,Object? country = freezed,Object? countryElement = freezed,Object? period = freezed,}) {
+  return _then(_Address(
+use: freezed == use ? _self.use : use // ignore: cast_nullable_to_non_nullable
+as AddressUse?,useElement: freezed == useElement ? _self.useElement : useElement // ignore: cast_nullable_to_non_nullable
+as Element?,type: freezed == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as AddressType?,typeElement: freezed == typeElement ? _self.typeElement : typeElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as String?,textElement: freezed == textElement ? _self.textElement : textElement // ignore: cast_nullable_to_non_nullable
+as Element?,line: freezed == line ? _self._line : line // ignore: cast_nullable_to_non_nullable
+as List<String>?,lineElement: freezed == lineElement ? _self._lineElement : lineElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,city: freezed == city ? _self.city : city // ignore: cast_nullable_to_non_nullable
+as String?,cityElement: freezed == cityElement ? _self.cityElement : cityElement // ignore: cast_nullable_to_non_nullable
+as Element?,district: freezed == district ? _self.district : district // ignore: cast_nullable_to_non_nullable
+as String?,districtElement: freezed == districtElement ? _self.districtElement : districtElement // ignore: cast_nullable_to_non_nullable
+as Element?,state: freezed == state ? _self.state : state // ignore: cast_nullable_to_non_nullable
+as String?,stateElement: freezed == stateElement ? _self.stateElement : stateElement // ignore: cast_nullable_to_non_nullable
+as Element?,postalCode: freezed == postalCode ? _self.postalCode : postalCode // ignore: cast_nullable_to_non_nullable
+as String?,postalCodeElement: freezed == postalCodeElement ? _self.postalCodeElement : postalCodeElement // ignore: cast_nullable_to_non_nullable
+as Element?,country: freezed == country ? _self.country : country // ignore: cast_nullable_to_non_nullable
+as String?,countryElement: freezed == countryElement ? _self.countryElement : countryElement // ignore: cast_nullable_to_non_nullable
+as Element?,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as Period?,
+  ));
+}
+
+/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get useElement {
+    if (_self.useElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.useElement!, (value) {
+    return _then(_self.copyWith(useElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get typeElement {
+    if (_self.typeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.typeElement!, (value) {
+    return _then(_self.copyWith(typeElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get textElement {
+    if (_self.textElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.textElement!, (value) {
+    return _then(_self.copyWith(textElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get cityElement {
+    if (_self.cityElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.cityElement!, (value) {
+    return _then(_self.copyWith(cityElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get districtElement {
+    if (_self.districtElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.districtElement!, (value) {
+    return _then(_self.copyWith(districtElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get stateElement {
+    if (_self.stateElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.stateElement!, (value) {
+    return _then(_self.copyWith(stateElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get postalCodeElement {
+    if (_self.postalCodeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.postalCodeElement!, (value) {
+    return _then(_self.copyWith(postalCodeElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get countryElement {
+    if (_self.countryElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.countryElement!, (value) {
+    return _then(_self.copyWith(countryElement: value));
+  });
+}/// Create a copy of Address
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<$Res>? get period {
+    if (_self.period == null) {
+    return null;
+  }
+
+  return $PeriodCopyWith<$Res>(_self.period!, (value) {
+    return _then(_self.copyWith(period: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$ContactPoint {
-  ContactPointSystem? get system => throw _privateConstructorUsedError;
-  @JsonKey(name: '_system')
-  Element? get systemElement => throw _privateConstructorUsedError;
-  String? get value => throw _privateConstructorUsedError;
-  @JsonKey(name: '_value')
-  Element? get valueElement => throw _privateConstructorUsedError;
-  ContactPointUse? get use => throw _privateConstructorUsedError;
-  @JsonKey(name: '_use')
-  Element? get useElement => throw _privateConstructorUsedError;
-  FhirDecimal? get rank => throw _privateConstructorUsedError;
-  @JsonKey(name: '_rank')
-  Element? get rankElement => throw _privateConstructorUsedError;
-  Period? get period => throw _privateConstructorUsedError;
+
+ ContactPointSystem? get system;@JsonKey(name: '_system') Element? get systemElement; String? get value;@JsonKey(name: '_value') Element? get valueElement; ContactPointUse? get use;@JsonKey(name: '_use') Element? get useElement; FhirDecimal? get rank;@JsonKey(name: '_rank') Element? get rankElement; Period? get period;
+/// Create a copy of ContactPoint
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ContactPointCopyWith<ContactPoint> get copyWith => _$ContactPointCopyWithImpl<ContactPoint>(this as ContactPoint, _$identity);
 
   /// Serializes this ContactPoint to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of ContactPoint
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $ContactPointCopyWith<ContactPoint> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ContactPoint&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.use, use) || other.use == use)&&(identical(other.useElement, useElement) || other.useElement == useElement)&&(identical(other.rank, rank) || other.rank == rank)&&(identical(other.rankElement, rankElement) || other.rankElement == rankElement)&&(identical(other.period, period) || other.period == period));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,system,systemElement,value,valueElement,use,useElement,rank,rankElement,period);
+
+@override
+String toString() {
+  return 'ContactPoint(system: $system, systemElement: $systemElement, value: $value, valueElement: $valueElement, use: $use, useElement: $useElement, rank: $rank, rankElement: $rankElement, period: $period)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ContactPointCopyWith<$Res> {
-  factory $ContactPointCopyWith(
-          ContactPoint value, $Res Function(ContactPoint) then) =
-      _$ContactPointCopyWithImpl<$Res, ContactPoint>;
-  @useResult
-  $Res call(
-      {ContactPointSystem? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      String? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      ContactPointUse? use,
-      @JsonKey(name: '_use') Element? useElement,
-      FhirDecimal? rank,
-      @JsonKey(name: '_rank') Element? rankElement,
-      Period? period});
+abstract mixin class $ContactPointCopyWith<$Res>  {
+  factory $ContactPointCopyWith(ContactPoint value, $Res Function(ContactPoint) _then) = _$ContactPointCopyWithImpl;
+@useResult
+$Res call({
+ ContactPointSystem? system,@JsonKey(name: '_system') Element? systemElement, String? value,@JsonKey(name: '_value') Element? valueElement, ContactPointUse? use,@JsonKey(name: '_use') Element? useElement, FhirDecimal? rank,@JsonKey(name: '_rank') Element? rankElement, Period? period
+});
 
-  $ElementCopyWith<$Res>? get systemElement;
-  $ElementCopyWith<$Res>? get valueElement;
-  $ElementCopyWith<$Res>? get useElement;
-  $ElementCopyWith<$Res>? get rankElement;
-  $PeriodCopyWith<$Res>? get period;
+
+$ElementCopyWith<$Res>? get systemElement;$ElementCopyWith<$Res>? get valueElement;$ElementCopyWith<$Res>? get useElement;$ElementCopyWith<$Res>? get rankElement;$PeriodCopyWith<$Res>? get period;
+
 }
-
 /// @nodoc
-class _$ContactPointCopyWithImpl<$Res, $Val extends ContactPoint>
+class _$ContactPointCopyWithImpl<$Res>
     implements $ContactPointCopyWith<$Res> {
-  _$ContactPointCopyWithImpl(this._value, this._then);
+  _$ContactPointCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ContactPoint _self;
+  final $Res Function(ContactPoint) _then;
 
-  /// Create a copy of ContactPoint
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? use = freezed,
-    Object? useElement = freezed,
-    Object? rank = freezed,
-    Object? rankElement = freezed,
-    Object? period = freezed,
-  }) {
-    return _then(_value.copyWith(
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as ContactPointSystem?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as String?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      use: freezed == use
-          ? _value.use
-          : use // ignore: cast_nullable_to_non_nullable
-              as ContactPointUse?,
-      useElement: freezed == useElement
-          ? _value.useElement
-          : useElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      rank: freezed == rank
-          ? _value.rank
-          : rank // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      rankElement: freezed == rankElement
-          ? _value.rankElement
-          : rankElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as Period?,
-    ) as $Val);
+/// Create a copy of ContactPoint
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? system = freezed,Object? systemElement = freezed,Object? value = freezed,Object? valueElement = freezed,Object? use = freezed,Object? useElement = freezed,Object? rank = freezed,Object? rankElement = freezed,Object? period = freezed,}) {
+  return _then(_self.copyWith(
+system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as ContactPointSystem?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as String?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,use: freezed == use ? _self.use : use // ignore: cast_nullable_to_non_nullable
+as ContactPointUse?,useElement: freezed == useElement ? _self.useElement : useElement // ignore: cast_nullable_to_non_nullable
+as Element?,rank: freezed == rank ? _self.rank : rank // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,rankElement: freezed == rankElement ? _self.rankElement : rankElement // ignore: cast_nullable_to_non_nullable
+as Element?,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as Period?,
+  ));
+}
+/// Create a copy of ContactPoint
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
   }
 
-  /// Create a copy of ContactPoint
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get systemElement {
-    if (_value.systemElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.systemElement!, (value) {
-      return _then(_value.copyWith(systemElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of ContactPoint
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
   }
 
-  /// Create a copy of ContactPoint
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get valueElement {
-    if (_value.valueElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.valueElement!, (value) {
-      return _then(_value.copyWith(valueElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of ContactPoint
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get useElement {
+    if (_self.useElement == null) {
+    return null;
   }
 
-  /// Create a copy of ContactPoint
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get useElement {
-    if (_value.useElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.useElement!, (value) {
-      return _then(_value.copyWith(useElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.useElement!, (value) {
+    return _then(_self.copyWith(useElement: value));
+  });
+}/// Create a copy of ContactPoint
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get rankElement {
+    if (_self.rankElement == null) {
+    return null;
   }
 
-  /// Create a copy of ContactPoint
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get rankElement {
-    if (_value.rankElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.rankElement!, (value) {
-      return _then(_value.copyWith(rankElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.rankElement!, (value) {
+    return _then(_self.copyWith(rankElement: value));
+  });
+}/// Create a copy of ContactPoint
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<$Res>? get period {
+    if (_self.period == null) {
+    return null;
   }
 
-  /// Create a copy of ContactPoint
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $PeriodCopyWith<$Res>? get period {
-    if (_value.period == null) {
-      return null;
-    }
-
-    return $PeriodCopyWith<$Res>(_value.period!, (value) {
-      return _then(_value.copyWith(period: value) as $Val);
-    });
-  }
+  return $PeriodCopyWith<$Res>(_self.period!, (value) {
+    return _then(_self.copyWith(period: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$ContactPointImplCopyWith<$Res>
-    implements $ContactPointCopyWith<$Res> {
-  factory _$$ContactPointImplCopyWith(
-          _$ContactPointImpl value, $Res Function(_$ContactPointImpl) then) =
-      __$$ContactPointImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {ContactPointSystem? system,
-      @JsonKey(name: '_system') Element? systemElement,
-      String? value,
-      @JsonKey(name: '_value') Element? valueElement,
-      ContactPointUse? use,
-      @JsonKey(name: '_use') Element? useElement,
-      FhirDecimal? rank,
-      @JsonKey(name: '_rank') Element? rankElement,
-      Period? period});
 
-  @override
-  $ElementCopyWith<$Res>? get systemElement;
-  @override
-  $ElementCopyWith<$Res>? get valueElement;
-  @override
-  $ElementCopyWith<$Res>? get useElement;
-  @override
-  $ElementCopyWith<$Res>? get rankElement;
-  @override
-  $PeriodCopyWith<$Res>? get period;
+/// Adds pattern-matching-related methods to [ContactPoint].
+extension ContactPointPatterns on ContactPoint {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ContactPoint value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ContactPoint() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ContactPoint value)  $default,){
+final _that = this;
+switch (_that) {
+case _ContactPoint():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ContactPoint value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ContactPoint() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( ContactPointSystem? system, @JsonKey(name: '_system')  Element? systemElement,  String? value, @JsonKey(name: '_value')  Element? valueElement,  ContactPointUse? use, @JsonKey(name: '_use')  Element? useElement,  FhirDecimal? rank, @JsonKey(name: '_rank')  Element? rankElement,  Period? period)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ContactPoint() when $default != null:
+return $default(_that.system,_that.systemElement,_that.value,_that.valueElement,_that.use,_that.useElement,_that.rank,_that.rankElement,_that.period);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( ContactPointSystem? system, @JsonKey(name: '_system')  Element? systemElement,  String? value, @JsonKey(name: '_value')  Element? valueElement,  ContactPointUse? use, @JsonKey(name: '_use')  Element? useElement,  FhirDecimal? rank, @JsonKey(name: '_rank')  Element? rankElement,  Period? period)  $default,) {final _that = this;
+switch (_that) {
+case _ContactPoint():
+return $default(_that.system,_that.systemElement,_that.value,_that.valueElement,_that.use,_that.useElement,_that.rank,_that.rankElement,_that.period);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( ContactPointSystem? system, @JsonKey(name: '_system')  Element? systemElement,  String? value, @JsonKey(name: '_value')  Element? valueElement,  ContactPointUse? use, @JsonKey(name: '_use')  Element? useElement,  FhirDecimal? rank, @JsonKey(name: '_rank')  Element? rankElement,  Period? period)?  $default,) {final _that = this;
+switch (_that) {
+case _ContactPoint() when $default != null:
+return $default(_that.system,_that.systemElement,_that.value,_that.valueElement,_that.use,_that.useElement,_that.rank,_that.rankElement,_that.period);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$ContactPointImplCopyWithImpl<$Res>
-    extends _$ContactPointCopyWithImpl<$Res, _$ContactPointImpl>
-    implements _$$ContactPointImplCopyWith<$Res> {
-  __$$ContactPointImplCopyWithImpl(
-      _$ContactPointImpl _value, $Res Function(_$ContactPointImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of ContactPoint
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? system = freezed,
-    Object? systemElement = freezed,
-    Object? value = freezed,
-    Object? valueElement = freezed,
-    Object? use = freezed,
-    Object? useElement = freezed,
-    Object? rank = freezed,
-    Object? rankElement = freezed,
-    Object? period = freezed,
-  }) {
-    return _then(_$ContactPointImpl(
-      system: freezed == system
-          ? _value.system
-          : system // ignore: cast_nullable_to_non_nullable
-              as ContactPointSystem?,
-      systemElement: freezed == systemElement
-          ? _value.systemElement
-          : systemElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      value: freezed == value
-          ? _value.value
-          : value // ignore: cast_nullable_to_non_nullable
-              as String?,
-      valueElement: freezed == valueElement
-          ? _value.valueElement
-          : valueElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      use: freezed == use
-          ? _value.use
-          : use // ignore: cast_nullable_to_non_nullable
-              as ContactPointUse?,
-      useElement: freezed == useElement
-          ? _value.useElement
-          : useElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      rank: freezed == rank
-          ? _value.rank
-          : rank // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      rankElement: freezed == rankElement
-          ? _value.rankElement
-          : rankElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as Period?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$ContactPointImpl extends _ContactPoint {
-  const _$ContactPointImpl(
-      {this.system,
-      @JsonKey(name: '_system') this.systemElement,
-      this.value,
-      @JsonKey(name: '_value') this.valueElement,
-      this.use,
-      @JsonKey(name: '_use') this.useElement,
-      this.rank,
-      @JsonKey(name: '_rank') this.rankElement,
-      this.period})
-      : super._();
 
-  factory _$ContactPointImpl.fromJson(Map<String, dynamic> json) =>
-      _$$ContactPointImplFromJson(json);
+class _ContactPoint extends ContactPoint {
+  const _ContactPoint({this.system, @JsonKey(name: '_system') this.systemElement, this.value, @JsonKey(name: '_value') this.valueElement, this.use, @JsonKey(name: '_use') this.useElement, this.rank, @JsonKey(name: '_rank') this.rankElement, this.period}): super._();
+  factory _ContactPoint.fromJson(Map<String, dynamic> json) => _$ContactPointFromJson(json);
 
-  @override
-  final ContactPointSystem? system;
-  @override
-  @JsonKey(name: '_system')
-  final Element? systemElement;
-  @override
-  final String? value;
-  @override
-  @JsonKey(name: '_value')
-  final Element? valueElement;
-  @override
-  final ContactPointUse? use;
-  @override
-  @JsonKey(name: '_use')
-  final Element? useElement;
-  @override
-  final FhirDecimal? rank;
-  @override
-  @JsonKey(name: '_rank')
-  final Element? rankElement;
-  @override
-  final Period? period;
+@override final  ContactPointSystem? system;
+@override@JsonKey(name: '_system') final  Element? systemElement;
+@override final  String? value;
+@override@JsonKey(name: '_value') final  Element? valueElement;
+@override final  ContactPointUse? use;
+@override@JsonKey(name: '_use') final  Element? useElement;
+@override final  FhirDecimal? rank;
+@override@JsonKey(name: '_rank') final  Element? rankElement;
+@override final  Period? period;
 
-  @override
-  String toString() {
-    return 'ContactPoint(system: $system, systemElement: $systemElement, value: $value, valueElement: $valueElement, use: $use, useElement: $useElement, rank: $rank, rankElement: $rankElement, period: $period)';
-  }
+/// Create a copy of ContactPoint
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ContactPointCopyWith<_ContactPoint> get copyWith => __$ContactPointCopyWithImpl<_ContactPoint>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ContactPointImpl &&
-            (identical(other.system, system) || other.system == system) &&
-            (identical(other.systemElement, systemElement) ||
-                other.systemElement == systemElement) &&
-            (identical(other.value, value) || other.value == value) &&
-            (identical(other.valueElement, valueElement) ||
-                other.valueElement == valueElement) &&
-            (identical(other.use, use) || other.use == use) &&
-            (identical(other.useElement, useElement) ||
-                other.useElement == useElement) &&
-            (identical(other.rank, rank) || other.rank == rank) &&
-            (identical(other.rankElement, rankElement) ||
-                other.rankElement == rankElement) &&
-            (identical(other.period, period) || other.period == period));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(runtimeType, system, systemElement, value,
-      valueElement, use, useElement, rank, rankElement, period);
-
-  /// Create a copy of ContactPoint
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ContactPointImplCopyWith<_$ContactPointImpl> get copyWith =>
-      __$$ContactPointImplCopyWithImpl<_$ContactPointImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$ContactPointImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$ContactPointToJson(this, );
 }
 
-abstract class _ContactPoint extends ContactPoint {
-  const factory _ContactPoint(
-      {final ContactPointSystem? system,
-      @JsonKey(name: '_system') final Element? systemElement,
-      final String? value,
-      @JsonKey(name: '_value') final Element? valueElement,
-      final ContactPointUse? use,
-      @JsonKey(name: '_use') final Element? useElement,
-      final FhirDecimal? rank,
-      @JsonKey(name: '_rank') final Element? rankElement,
-      final Period? period}) = _$ContactPointImpl;
-  const _ContactPoint._() : super._();
-
-  factory _ContactPoint.fromJson(Map<String, dynamic> json) =
-      _$ContactPointImpl.fromJson;
-
-  @override
-  ContactPointSystem? get system;
-  @override
-  @JsonKey(name: '_system')
-  Element? get systemElement;
-  @override
-  String? get value;
-  @override
-  @JsonKey(name: '_value')
-  Element? get valueElement;
-  @override
-  ContactPointUse? get use;
-  @override
-  @JsonKey(name: '_use')
-  Element? get useElement;
-  @override
-  FhirDecimal? get rank;
-  @override
-  @JsonKey(name: '_rank')
-  Element? get rankElement;
-  @override
-  Period? get period;
-
-  /// Create a copy of ContactPoint
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$ContactPointImplCopyWith<_$ContactPointImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ContactPoint&&(identical(other.system, system) || other.system == system)&&(identical(other.systemElement, systemElement) || other.systemElement == systemElement)&&(identical(other.value, value) || other.value == value)&&(identical(other.valueElement, valueElement) || other.valueElement == valueElement)&&(identical(other.use, use) || other.use == use)&&(identical(other.useElement, useElement) || other.useElement == useElement)&&(identical(other.rank, rank) || other.rank == rank)&&(identical(other.rankElement, rankElement) || other.rankElement == rankElement)&&(identical(other.period, period) || other.period == period));
 }
 
-Timing _$TimingFromJson(Map<String, dynamic> json) {
-  return _Timing.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,system,systemElement,value,valueElement,use,useElement,rank,rankElement,period);
+
+@override
+String toString() {
+  return 'ContactPoint(system: $system, systemElement: $systemElement, value: $value, valueElement: $valueElement, use: $use, useElement: $useElement, rank: $rank, rankElement: $rankElement, period: $period)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ContactPointCopyWith<$Res> implements $ContactPointCopyWith<$Res> {
+  factory _$ContactPointCopyWith(_ContactPoint value, $Res Function(_ContactPoint) _then) = __$ContactPointCopyWithImpl;
+@override @useResult
+$Res call({
+ ContactPointSystem? system,@JsonKey(name: '_system') Element? systemElement, String? value,@JsonKey(name: '_value') Element? valueElement, ContactPointUse? use,@JsonKey(name: '_use') Element? useElement, FhirDecimal? rank,@JsonKey(name: '_rank') Element? rankElement, Period? period
+});
+
+
+@override $ElementCopyWith<$Res>? get systemElement;@override $ElementCopyWith<$Res>? get valueElement;@override $ElementCopyWith<$Res>? get useElement;@override $ElementCopyWith<$Res>? get rankElement;@override $PeriodCopyWith<$Res>? get period;
+
+}
+/// @nodoc
+class __$ContactPointCopyWithImpl<$Res>
+    implements _$ContactPointCopyWith<$Res> {
+  __$ContactPointCopyWithImpl(this._self, this._then);
+
+  final _ContactPoint _self;
+  final $Res Function(_ContactPoint) _then;
+
+/// Create a copy of ContactPoint
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? system = freezed,Object? systemElement = freezed,Object? value = freezed,Object? valueElement = freezed,Object? use = freezed,Object? useElement = freezed,Object? rank = freezed,Object? rankElement = freezed,Object? period = freezed,}) {
+  return _then(_ContactPoint(
+system: freezed == system ? _self.system : system // ignore: cast_nullable_to_non_nullable
+as ContactPointSystem?,systemElement: freezed == systemElement ? _self.systemElement : systemElement // ignore: cast_nullable_to_non_nullable
+as Element?,value: freezed == value ? _self.value : value // ignore: cast_nullable_to_non_nullable
+as String?,valueElement: freezed == valueElement ? _self.valueElement : valueElement // ignore: cast_nullable_to_non_nullable
+as Element?,use: freezed == use ? _self.use : use // ignore: cast_nullable_to_non_nullable
+as ContactPointUse?,useElement: freezed == useElement ? _self.useElement : useElement // ignore: cast_nullable_to_non_nullable
+as Element?,rank: freezed == rank ? _self.rank : rank // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,rankElement: freezed == rankElement ? _self.rankElement : rankElement // ignore: cast_nullable_to_non_nullable
+as Element?,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as Period?,
+  ));
+}
+
+/// Create a copy of ContactPoint
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get systemElement {
+    if (_self.systemElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.systemElement!, (value) {
+    return _then(_self.copyWith(systemElement: value));
+  });
+}/// Create a copy of ContactPoint
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get valueElement {
+    if (_self.valueElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.valueElement!, (value) {
+    return _then(_self.copyWith(valueElement: value));
+  });
+}/// Create a copy of ContactPoint
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get useElement {
+    if (_self.useElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.useElement!, (value) {
+    return _then(_self.copyWith(useElement: value));
+  });
+}/// Create a copy of ContactPoint
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get rankElement {
+    if (_self.rankElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.rankElement!, (value) {
+    return _then(_self.copyWith(rankElement: value));
+  });
+}/// Create a copy of ContactPoint
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<$Res>? get period {
+    if (_self.period == null) {
+    return null;
+  }
+
+  return $PeriodCopyWith<$Res>(_self.period!, (value) {
+    return _then(_self.copyWith(period: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$Timing {
-  List<String>? get event => throw _privateConstructorUsedError;
-  @JsonKey(name: '_event')
-  List<Element?>? get eventElement => throw _privateConstructorUsedError;
-  TimingRepeat? get repeat => throw _privateConstructorUsedError;
-  CodeableConcept? get code => throw _privateConstructorUsedError;
+
+ List<String>? get event;@JsonKey(name: '_event') List<Element?>? get eventElement; TimingRepeat? get repeat; CodeableConcept? get code;
+/// Create a copy of Timing
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TimingCopyWith<Timing> get copyWith => _$TimingCopyWithImpl<Timing>(this as Timing, _$identity);
 
   /// Serializes this Timing to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Timing
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TimingCopyWith<Timing> get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Timing&&const DeepCollectionEquality().equals(other.event, event)&&const DeepCollectionEquality().equals(other.eventElement, eventElement)&&(identical(other.repeat, repeat) || other.repeat == repeat)&&(identical(other.code, code) || other.code == code));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(event),const DeepCollectionEquality().hash(eventElement),repeat,code);
+
+@override
+String toString() {
+  return 'Timing(event: $event, eventElement: $eventElement, repeat: $repeat, code: $code)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TimingCopyWith<$Res> {
-  factory $TimingCopyWith(Timing value, $Res Function(Timing) then) =
-      _$TimingCopyWithImpl<$Res, Timing>;
-  @useResult
-  $Res call(
-      {List<String>? event,
-      @JsonKey(name: '_event') List<Element?>? eventElement,
-      TimingRepeat? repeat,
-      CodeableConcept? code});
+abstract mixin class $TimingCopyWith<$Res>  {
+  factory $TimingCopyWith(Timing value, $Res Function(Timing) _then) = _$TimingCopyWithImpl;
+@useResult
+$Res call({
+ List<String>? event,@JsonKey(name: '_event') List<Element?>? eventElement, TimingRepeat? repeat, CodeableConcept? code
+});
 
-  $TimingRepeatCopyWith<$Res>? get repeat;
-  $CodeableConceptCopyWith<$Res>? get code;
+
+$TimingRepeatCopyWith<$Res>? get repeat;$CodeableConceptCopyWith<$Res>? get code;
+
 }
-
 /// @nodoc
-class _$TimingCopyWithImpl<$Res, $Val extends Timing>
+class _$TimingCopyWithImpl<$Res>
     implements $TimingCopyWith<$Res> {
-  _$TimingCopyWithImpl(this._value, this._then);
+  _$TimingCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Timing _self;
+  final $Res Function(Timing) _then;
 
-  /// Create a copy of Timing
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? event = freezed,
-    Object? eventElement = freezed,
-    Object? repeat = freezed,
-    Object? code = freezed,
-  }) {
-    return _then(_value.copyWith(
-      event: freezed == event
-          ? _value.event
-          : event // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      eventElement: freezed == eventElement
-          ? _value.eventElement
-          : eventElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      repeat: freezed == repeat
-          ? _value.repeat
-          : repeat // ignore: cast_nullable_to_non_nullable
-              as TimingRepeat?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-    ) as $Val);
+/// Create a copy of Timing
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? event = freezed,Object? eventElement = freezed,Object? repeat = freezed,Object? code = freezed,}) {
+  return _then(_self.copyWith(
+event: freezed == event ? _self.event : event // ignore: cast_nullable_to_non_nullable
+as List<String>?,eventElement: freezed == eventElement ? _self.eventElement : eventElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,repeat: freezed == repeat ? _self.repeat : repeat // ignore: cast_nullable_to_non_nullable
+as TimingRepeat?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,
+  ));
+}
+/// Create a copy of Timing
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TimingRepeatCopyWith<$Res>? get repeat {
+    if (_self.repeat == null) {
+    return null;
   }
 
-  /// Create a copy of Timing
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $TimingRepeatCopyWith<$Res>? get repeat {
-    if (_value.repeat == null) {
-      return null;
-    }
-
-    return $TimingRepeatCopyWith<$Res>(_value.repeat!, (value) {
-      return _then(_value.copyWith(repeat: value) as $Val);
-    });
+  return $TimingRepeatCopyWith<$Res>(_self.repeat!, (value) {
+    return _then(_self.copyWith(repeat: value));
+  });
+}/// Create a copy of Timing
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get code {
+    if (_self.code == null) {
+    return null;
   }
 
-  /// Create a copy of Timing
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get code {
-    if (_value.code == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.code!, (value) {
-      return _then(_value.copyWith(code: value) as $Val);
-    });
-  }
+  return $CodeableConceptCopyWith<$Res>(_self.code!, (value) {
+    return _then(_self.copyWith(code: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$TimingImplCopyWith<$Res> implements $TimingCopyWith<$Res> {
-  factory _$$TimingImplCopyWith(
-          _$TimingImpl value, $Res Function(_$TimingImpl) then) =
-      __$$TimingImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {List<String>? event,
-      @JsonKey(name: '_event') List<Element?>? eventElement,
-      TimingRepeat? repeat,
-      CodeableConcept? code});
 
-  @override
-  $TimingRepeatCopyWith<$Res>? get repeat;
-  @override
-  $CodeableConceptCopyWith<$Res>? get code;
+/// Adds pattern-matching-related methods to [Timing].
+extension TimingPatterns on Timing {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Timing value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Timing() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Timing value)  $default,){
+final _that = this;
+switch (_that) {
+case _Timing():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Timing value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Timing() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( List<String>? event, @JsonKey(name: '_event')  List<Element?>? eventElement,  TimingRepeat? repeat,  CodeableConcept? code)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Timing() when $default != null:
+return $default(_that.event,_that.eventElement,_that.repeat,_that.code);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( List<String>? event, @JsonKey(name: '_event')  List<Element?>? eventElement,  TimingRepeat? repeat,  CodeableConcept? code)  $default,) {final _that = this;
+switch (_that) {
+case _Timing():
+return $default(_that.event,_that.eventElement,_that.repeat,_that.code);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( List<String>? event, @JsonKey(name: '_event')  List<Element?>? eventElement,  TimingRepeat? repeat,  CodeableConcept? code)?  $default,) {final _that = this;
+switch (_that) {
+case _Timing() when $default != null:
+return $default(_that.event,_that.eventElement,_that.repeat,_that.code);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$TimingImplCopyWithImpl<$Res>
-    extends _$TimingCopyWithImpl<$Res, _$TimingImpl>
-    implements _$$TimingImplCopyWith<$Res> {
-  __$$TimingImplCopyWithImpl(
-      _$TimingImpl _value, $Res Function(_$TimingImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Timing
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? event = freezed,
-    Object? eventElement = freezed,
-    Object? repeat = freezed,
-    Object? code = freezed,
-  }) {
-    return _then(_$TimingImpl(
-      event: freezed == event
-          ? _value._event
-          : event // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      eventElement: freezed == eventElement
-          ? _value._eventElement
-          : eventElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      repeat: freezed == repeat
-          ? _value.repeat
-          : repeat // ignore: cast_nullable_to_non_nullable
-              as TimingRepeat?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TimingImpl extends _Timing {
-  const _$TimingImpl(
-      {final List<String>? event,
-      @JsonKey(name: '_event') final List<Element?>? eventElement,
-      this.repeat,
-      this.code})
-      : _event = event,
-        _eventElement = eventElement,
-        super._();
 
-  factory _$TimingImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TimingImplFromJson(json);
+class _Timing extends Timing {
+  const _Timing({final  List<String>? event, @JsonKey(name: '_event') final  List<Element?>? eventElement, this.repeat, this.code}): _event = event,_eventElement = eventElement,super._();
+  factory _Timing.fromJson(Map<String, dynamic> json) => _$TimingFromJson(json);
 
-  final List<String>? _event;
-  @override
-  List<String>? get event {
-    final value = _event;
-    if (value == null) return null;
-    if (_event is EqualUnmodifiableListView) return _event;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<Element?>? _eventElement;
-  @override
-  @JsonKey(name: '_event')
-  List<Element?>? get eventElement {
-    final value = _eventElement;
-    if (value == null) return null;
-    if (_eventElement is EqualUnmodifiableListView) return _eventElement;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final TimingRepeat? repeat;
-  @override
-  final CodeableConcept? code;
-
-  @override
-  String toString() {
-    return 'Timing(event: $event, eventElement: $eventElement, repeat: $repeat, code: $code)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TimingImpl &&
-            const DeepCollectionEquality().equals(other._event, _event) &&
-            const DeepCollectionEquality()
-                .equals(other._eventElement, _eventElement) &&
-            (identical(other.repeat, repeat) || other.repeat == repeat) &&
-            (identical(other.code, code) || other.code == code));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      const DeepCollectionEquality().hash(_event),
-      const DeepCollectionEquality().hash(_eventElement),
-      repeat,
-      code);
-
-  /// Create a copy of Timing
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TimingImplCopyWith<_$TimingImpl> get copyWith =>
-      __$$TimingImplCopyWithImpl<_$TimingImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TimingImplToJson(
-      this,
-    );
-  }
+ final  List<String>? _event;
+@override List<String>? get event {
+  final value = _event;
+  if (value == null) return null;
+  if (_event is EqualUnmodifiableListView) return _event;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _Timing extends Timing {
-  const factory _Timing(
-      {final List<String>? event,
-      @JsonKey(name: '_event') final List<Element?>? eventElement,
-      final TimingRepeat? repeat,
-      final CodeableConcept? code}) = _$TimingImpl;
-  const _Timing._() : super._();
-
-  factory _Timing.fromJson(Map<String, dynamic> json) = _$TimingImpl.fromJson;
-
-  @override
-  List<String>? get event;
-  @override
-  @JsonKey(name: '_event')
-  List<Element?>? get eventElement;
-  @override
-  TimingRepeat? get repeat;
-  @override
-  CodeableConcept? get code;
-
-  /// Create a copy of Timing
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TimingImplCopyWith<_$TimingImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<Element?>? _eventElement;
+@override@JsonKey(name: '_event') List<Element?>? get eventElement {
+  final value = _eventElement;
+  if (value == null) return null;
+  if (_eventElement is EqualUnmodifiableListView) return _eventElement;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-TimingRepeat _$TimingRepeatFromJson(Map<String, dynamic> json) {
-  return _TimingRepeat.fromJson(json);
+@override final  TimingRepeat? repeat;
+@override final  CodeableConcept? code;
+
+/// Create a copy of Timing
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TimingCopyWith<_Timing> get copyWith => __$TimingCopyWithImpl<_Timing>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TimingToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Timing&&const DeepCollectionEquality().equals(other._event, _event)&&const DeepCollectionEquality().equals(other._eventElement, _eventElement)&&(identical(other.repeat, repeat) || other.repeat == repeat)&&(identical(other.code, code) || other.code == code));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_event),const DeepCollectionEquality().hash(_eventElement),repeat,code);
+
+@override
+String toString() {
+  return 'Timing(event: $event, eventElement: $eventElement, repeat: $repeat, code: $code)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TimingCopyWith<$Res> implements $TimingCopyWith<$Res> {
+  factory _$TimingCopyWith(_Timing value, $Res Function(_Timing) _then) = __$TimingCopyWithImpl;
+@override @useResult
+$Res call({
+ List<String>? event,@JsonKey(name: '_event') List<Element?>? eventElement, TimingRepeat? repeat, CodeableConcept? code
+});
+
+
+@override $TimingRepeatCopyWith<$Res>? get repeat;@override $CodeableConceptCopyWith<$Res>? get code;
+
+}
+/// @nodoc
+class __$TimingCopyWithImpl<$Res>
+    implements _$TimingCopyWith<$Res> {
+  __$TimingCopyWithImpl(this._self, this._then);
+
+  final _Timing _self;
+  final $Res Function(_Timing) _then;
+
+/// Create a copy of Timing
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? event = freezed,Object? eventElement = freezed,Object? repeat = freezed,Object? code = freezed,}) {
+  return _then(_Timing(
+event: freezed == event ? _self._event : event // ignore: cast_nullable_to_non_nullable
+as List<String>?,eventElement: freezed == eventElement ? _self._eventElement : eventElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,repeat: freezed == repeat ? _self.repeat : repeat // ignore: cast_nullable_to_non_nullable
+as TimingRepeat?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,
+  ));
+}
+
+/// Create a copy of Timing
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$TimingRepeatCopyWith<$Res>? get repeat {
+    if (_self.repeat == null) {
+    return null;
+  }
+
+  return $TimingRepeatCopyWith<$Res>(_self.repeat!, (value) {
+    return _then(_self.copyWith(repeat: value));
+  });
+}/// Create a copy of Timing
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get code {
+    if (_self.code == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.code!, (value) {
+    return _then(_self.copyWith(code: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$TimingRepeat {
-  FhirDuration? get boundsDuration => throw _privateConstructorUsedError;
-  Range? get boundsRange => throw _privateConstructorUsedError;
-  Period? get boundsPeriod => throw _privateConstructorUsedError;
-  FhirDecimal? get count => throw _privateConstructorUsedError;
-  @JsonKey(name: '_count')
-  Element? get countElement => throw _privateConstructorUsedError;
-  FhirDecimal? get countMax => throw _privateConstructorUsedError;
-  @JsonKey(name: '_countMax')
-  Element? get countMaxElement => throw _privateConstructorUsedError;
-  FhirDecimal? get duration => throw _privateConstructorUsedError;
-  @JsonKey(name: '_duration')
-  Element? get durationElement => throw _privateConstructorUsedError;
-  FhirDecimal? get durationMax => throw _privateConstructorUsedError;
-  @JsonKey(name: '_durationMax')
-  Element? get durationMaxElement => throw _privateConstructorUsedError;
-  TimingRepeatDurationUnit? get durationUnit =>
-      throw _privateConstructorUsedError;
-  @JsonKey(name: '_durationUnit')
-  Element? get durationUnitElement => throw _privateConstructorUsedError;
-  FhirDecimal? get frequency => throw _privateConstructorUsedError;
-  @JsonKey(name: '_frequency')
-  Element? get frequencyElement => throw _privateConstructorUsedError;
-  FhirDecimal? get frequencyMax => throw _privateConstructorUsedError;
-  @JsonKey(name: '_frequencyMax')
-  Element? get frequencyMaxElement => throw _privateConstructorUsedError;
-  FhirDecimal? get period => throw _privateConstructorUsedError;
-  @JsonKey(name: '_period')
-  Element? get periodElement => throw _privateConstructorUsedError;
-  FhirDecimal? get periodMax => throw _privateConstructorUsedError;
-  @JsonKey(name: '_periodMax')
-  Element? get periodMaxElement => throw _privateConstructorUsedError;
-  TimingRepeatPeriodUnit? get periodUnit => throw _privateConstructorUsedError;
-  @JsonKey(name: '_periodUnit')
-  Element? get periodUnitElement => throw _privateConstructorUsedError;
-  List<String>? get dayOfWeek => throw _privateConstructorUsedError;
-  @JsonKey(name: '_dayOfWeek')
-  List<Element?>? get dayOfWeekElement => throw _privateConstructorUsedError;
-  List<FhirTime>? get timeOfDay => throw _privateConstructorUsedError;
-  @JsonKey(name: '_timeOfDay')
-  List<Element?>? get timeOfDayElement => throw _privateConstructorUsedError;
-  List<TimingRepeatWhen>? get when => throw _privateConstructorUsedError;
-  @JsonKey(name: '_when')
-  List<Element?>? get whenElement => throw _privateConstructorUsedError;
-  FhirDecimal? get offset => throw _privateConstructorUsedError;
-  @JsonKey(name: '_offset')
-  Element? get offsetElement => throw _privateConstructorUsedError;
+
+ FhirDuration? get boundsDuration; Range? get boundsRange; Period? get boundsPeriod; FhirDecimal? get count;@JsonKey(name: '_count') Element? get countElement; FhirDecimal? get countMax;@JsonKey(name: '_countMax') Element? get countMaxElement; FhirDecimal? get duration;@JsonKey(name: '_duration') Element? get durationElement; FhirDecimal? get durationMax;@JsonKey(name: '_durationMax') Element? get durationMaxElement; TimingRepeatDurationUnit? get durationUnit;@JsonKey(name: '_durationUnit') Element? get durationUnitElement; FhirDecimal? get frequency;@JsonKey(name: '_frequency') Element? get frequencyElement; FhirDecimal? get frequencyMax;@JsonKey(name: '_frequencyMax') Element? get frequencyMaxElement; FhirDecimal? get period;@JsonKey(name: '_period') Element? get periodElement; FhirDecimal? get periodMax;@JsonKey(name: '_periodMax') Element? get periodMaxElement; TimingRepeatPeriodUnit? get periodUnit;@JsonKey(name: '_periodUnit') Element? get periodUnitElement; List<String>? get dayOfWeek;@JsonKey(name: '_dayOfWeek') List<Element?>? get dayOfWeekElement; List<FhirTime>? get timeOfDay;@JsonKey(name: '_timeOfDay') List<Element?>? get timeOfDayElement; List<TimingRepeatWhen>? get when;@JsonKey(name: '_when') List<Element?>? get whenElement; FhirDecimal? get offset;@JsonKey(name: '_offset') Element? get offsetElement;
+/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$TimingRepeatCopyWith<TimingRepeat> get copyWith => _$TimingRepeatCopyWithImpl<TimingRepeat>(this as TimingRepeat, _$identity);
 
   /// Serializes this TimingRepeat to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $TimingRepeatCopyWith<TimingRepeat> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is TimingRepeat&&(identical(other.boundsDuration, boundsDuration) || other.boundsDuration == boundsDuration)&&(identical(other.boundsRange, boundsRange) || other.boundsRange == boundsRange)&&(identical(other.boundsPeriod, boundsPeriod) || other.boundsPeriod == boundsPeriod)&&(identical(other.count, count) || other.count == count)&&(identical(other.countElement, countElement) || other.countElement == countElement)&&(identical(other.countMax, countMax) || other.countMax == countMax)&&(identical(other.countMaxElement, countMaxElement) || other.countMaxElement == countMaxElement)&&(identical(other.duration, duration) || other.duration == duration)&&(identical(other.durationElement, durationElement) || other.durationElement == durationElement)&&(identical(other.durationMax, durationMax) || other.durationMax == durationMax)&&(identical(other.durationMaxElement, durationMaxElement) || other.durationMaxElement == durationMaxElement)&&(identical(other.durationUnit, durationUnit) || other.durationUnit == durationUnit)&&(identical(other.durationUnitElement, durationUnitElement) || other.durationUnitElement == durationUnitElement)&&(identical(other.frequency, frequency) || other.frequency == frequency)&&(identical(other.frequencyElement, frequencyElement) || other.frequencyElement == frequencyElement)&&(identical(other.frequencyMax, frequencyMax) || other.frequencyMax == frequencyMax)&&(identical(other.frequencyMaxElement, frequencyMaxElement) || other.frequencyMaxElement == frequencyMaxElement)&&(identical(other.period, period) || other.period == period)&&(identical(other.periodElement, periodElement) || other.periodElement == periodElement)&&(identical(other.periodMax, periodMax) || other.periodMax == periodMax)&&(identical(other.periodMaxElement, periodMaxElement) || other.periodMaxElement == periodMaxElement)&&(identical(other.periodUnit, periodUnit) || other.periodUnit == periodUnit)&&(identical(other.periodUnitElement, periodUnitElement) || other.periodUnitElement == periodUnitElement)&&const DeepCollectionEquality().equals(other.dayOfWeek, dayOfWeek)&&const DeepCollectionEquality().equals(other.dayOfWeekElement, dayOfWeekElement)&&const DeepCollectionEquality().equals(other.timeOfDay, timeOfDay)&&const DeepCollectionEquality().equals(other.timeOfDayElement, timeOfDayElement)&&const DeepCollectionEquality().equals(other.when, when)&&const DeepCollectionEquality().equals(other.whenElement, whenElement)&&(identical(other.offset, offset) || other.offset == offset)&&(identical(other.offsetElement, offsetElement) || other.offsetElement == offsetElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,boundsDuration,boundsRange,boundsPeriod,count,countElement,countMax,countMaxElement,duration,durationElement,durationMax,durationMaxElement,durationUnit,durationUnitElement,frequency,frequencyElement,frequencyMax,frequencyMaxElement,period,periodElement,periodMax,periodMaxElement,periodUnit,periodUnitElement,const DeepCollectionEquality().hash(dayOfWeek),const DeepCollectionEquality().hash(dayOfWeekElement),const DeepCollectionEquality().hash(timeOfDay),const DeepCollectionEquality().hash(timeOfDayElement),const DeepCollectionEquality().hash(when),const DeepCollectionEquality().hash(whenElement),offset,offsetElement]);
+
+@override
+String toString() {
+  return 'TimingRepeat(boundsDuration: $boundsDuration, boundsRange: $boundsRange, boundsPeriod: $boundsPeriod, count: $count, countElement: $countElement, countMax: $countMax, countMaxElement: $countMaxElement, duration: $duration, durationElement: $durationElement, durationMax: $durationMax, durationMaxElement: $durationMaxElement, durationUnit: $durationUnit, durationUnitElement: $durationUnitElement, frequency: $frequency, frequencyElement: $frequencyElement, frequencyMax: $frequencyMax, frequencyMaxElement: $frequencyMaxElement, period: $period, periodElement: $periodElement, periodMax: $periodMax, periodMaxElement: $periodMaxElement, periodUnit: $periodUnit, periodUnitElement: $periodUnitElement, dayOfWeek: $dayOfWeek, dayOfWeekElement: $dayOfWeekElement, timeOfDay: $timeOfDay, timeOfDayElement: $timeOfDayElement, when: $when, whenElement: $whenElement, offset: $offset, offsetElement: $offsetElement)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $TimingRepeatCopyWith<$Res> {
-  factory $TimingRepeatCopyWith(
-          TimingRepeat value, $Res Function(TimingRepeat) then) =
-      _$TimingRepeatCopyWithImpl<$Res, TimingRepeat>;
-  @useResult
-  $Res call(
-      {FhirDuration? boundsDuration,
-      Range? boundsRange,
-      Period? boundsPeriod,
-      FhirDecimal? count,
-      @JsonKey(name: '_count') Element? countElement,
-      FhirDecimal? countMax,
-      @JsonKey(name: '_countMax') Element? countMaxElement,
-      FhirDecimal? duration,
-      @JsonKey(name: '_duration') Element? durationElement,
-      FhirDecimal? durationMax,
-      @JsonKey(name: '_durationMax') Element? durationMaxElement,
-      TimingRepeatDurationUnit? durationUnit,
-      @JsonKey(name: '_durationUnit') Element? durationUnitElement,
-      FhirDecimal? frequency,
-      @JsonKey(name: '_frequency') Element? frequencyElement,
-      FhirDecimal? frequencyMax,
-      @JsonKey(name: '_frequencyMax') Element? frequencyMaxElement,
-      FhirDecimal? period,
-      @JsonKey(name: '_period') Element? periodElement,
-      FhirDecimal? periodMax,
-      @JsonKey(name: '_periodMax') Element? periodMaxElement,
-      TimingRepeatPeriodUnit? periodUnit,
-      @JsonKey(name: '_periodUnit') Element? periodUnitElement,
-      List<String>? dayOfWeek,
-      @JsonKey(name: '_dayOfWeek') List<Element?>? dayOfWeekElement,
-      List<FhirTime>? timeOfDay,
-      @JsonKey(name: '_timeOfDay') List<Element?>? timeOfDayElement,
-      List<TimingRepeatWhen>? when,
-      @JsonKey(name: '_when') List<Element?>? whenElement,
-      FhirDecimal? offset,
-      @JsonKey(name: '_offset') Element? offsetElement});
+abstract mixin class $TimingRepeatCopyWith<$Res>  {
+  factory $TimingRepeatCopyWith(TimingRepeat value, $Res Function(TimingRepeat) _then) = _$TimingRepeatCopyWithImpl;
+@useResult
+$Res call({
+ FhirDuration? boundsDuration, Range? boundsRange, Period? boundsPeriod, FhirDecimal? count,@JsonKey(name: '_count') Element? countElement, FhirDecimal? countMax,@JsonKey(name: '_countMax') Element? countMaxElement, FhirDecimal? duration,@JsonKey(name: '_duration') Element? durationElement, FhirDecimal? durationMax,@JsonKey(name: '_durationMax') Element? durationMaxElement, TimingRepeatDurationUnit? durationUnit,@JsonKey(name: '_durationUnit') Element? durationUnitElement, FhirDecimal? frequency,@JsonKey(name: '_frequency') Element? frequencyElement, FhirDecimal? frequencyMax,@JsonKey(name: '_frequencyMax') Element? frequencyMaxElement, FhirDecimal? period,@JsonKey(name: '_period') Element? periodElement, FhirDecimal? periodMax,@JsonKey(name: '_periodMax') Element? periodMaxElement, TimingRepeatPeriodUnit? periodUnit,@JsonKey(name: '_periodUnit') Element? periodUnitElement, List<String>? dayOfWeek,@JsonKey(name: '_dayOfWeek') List<Element?>? dayOfWeekElement, List<FhirTime>? timeOfDay,@JsonKey(name: '_timeOfDay') List<Element?>? timeOfDayElement, List<TimingRepeatWhen>? when,@JsonKey(name: '_when') List<Element?>? whenElement, FhirDecimal? offset,@JsonKey(name: '_offset') Element? offsetElement
+});
 
-  $FhirDurationCopyWith<$Res>? get boundsDuration;
-  $RangeCopyWith<$Res>? get boundsRange;
-  $PeriodCopyWith<$Res>? get boundsPeriod;
-  $ElementCopyWith<$Res>? get countElement;
-  $ElementCopyWith<$Res>? get countMaxElement;
-  $ElementCopyWith<$Res>? get durationElement;
-  $ElementCopyWith<$Res>? get durationMaxElement;
-  $ElementCopyWith<$Res>? get durationUnitElement;
-  $ElementCopyWith<$Res>? get frequencyElement;
-  $ElementCopyWith<$Res>? get frequencyMaxElement;
-  $ElementCopyWith<$Res>? get periodElement;
-  $ElementCopyWith<$Res>? get periodMaxElement;
-  $ElementCopyWith<$Res>? get periodUnitElement;
-  $ElementCopyWith<$Res>? get offsetElement;
+
+$FhirDurationCopyWith<$Res>? get boundsDuration;$RangeCopyWith<$Res>? get boundsRange;$PeriodCopyWith<$Res>? get boundsPeriod;$ElementCopyWith<$Res>? get countElement;$ElementCopyWith<$Res>? get countMaxElement;$ElementCopyWith<$Res>? get durationElement;$ElementCopyWith<$Res>? get durationMaxElement;$ElementCopyWith<$Res>? get durationUnitElement;$ElementCopyWith<$Res>? get frequencyElement;$ElementCopyWith<$Res>? get frequencyMaxElement;$ElementCopyWith<$Res>? get periodElement;$ElementCopyWith<$Res>? get periodMaxElement;$ElementCopyWith<$Res>? get periodUnitElement;$ElementCopyWith<$Res>? get offsetElement;
+
 }
-
 /// @nodoc
-class _$TimingRepeatCopyWithImpl<$Res, $Val extends TimingRepeat>
+class _$TimingRepeatCopyWithImpl<$Res>
     implements $TimingRepeatCopyWith<$Res> {
-  _$TimingRepeatCopyWithImpl(this._value, this._then);
+  _$TimingRepeatCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final TimingRepeat _self;
+  final $Res Function(TimingRepeat) _then;
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? boundsDuration = freezed,
-    Object? boundsRange = freezed,
-    Object? boundsPeriod = freezed,
-    Object? count = freezed,
-    Object? countElement = freezed,
-    Object? countMax = freezed,
-    Object? countMaxElement = freezed,
-    Object? duration = freezed,
-    Object? durationElement = freezed,
-    Object? durationMax = freezed,
-    Object? durationMaxElement = freezed,
-    Object? durationUnit = freezed,
-    Object? durationUnitElement = freezed,
-    Object? frequency = freezed,
-    Object? frequencyElement = freezed,
-    Object? frequencyMax = freezed,
-    Object? frequencyMaxElement = freezed,
-    Object? period = freezed,
-    Object? periodElement = freezed,
-    Object? periodMax = freezed,
-    Object? periodMaxElement = freezed,
-    Object? periodUnit = freezed,
-    Object? periodUnitElement = freezed,
-    Object? dayOfWeek = freezed,
-    Object? dayOfWeekElement = freezed,
-    Object? timeOfDay = freezed,
-    Object? timeOfDayElement = freezed,
-    Object? when = freezed,
-    Object? whenElement = freezed,
-    Object? offset = freezed,
-    Object? offsetElement = freezed,
-  }) {
-    return _then(_value.copyWith(
-      boundsDuration: freezed == boundsDuration
-          ? _value.boundsDuration
-          : boundsDuration // ignore: cast_nullable_to_non_nullable
-              as FhirDuration?,
-      boundsRange: freezed == boundsRange
-          ? _value.boundsRange
-          : boundsRange // ignore: cast_nullable_to_non_nullable
-              as Range?,
-      boundsPeriod: freezed == boundsPeriod
-          ? _value.boundsPeriod
-          : boundsPeriod // ignore: cast_nullable_to_non_nullable
-              as Period?,
-      count: freezed == count
-          ? _value.count
-          : count // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      countElement: freezed == countElement
-          ? _value.countElement
-          : countElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      countMax: freezed == countMax
-          ? _value.countMax
-          : countMax // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      countMaxElement: freezed == countMaxElement
-          ? _value.countMaxElement
-          : countMaxElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      duration: freezed == duration
-          ? _value.duration
-          : duration // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      durationElement: freezed == durationElement
-          ? _value.durationElement
-          : durationElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      durationMax: freezed == durationMax
-          ? _value.durationMax
-          : durationMax // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      durationMaxElement: freezed == durationMaxElement
-          ? _value.durationMaxElement
-          : durationMaxElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      durationUnit: freezed == durationUnit
-          ? _value.durationUnit
-          : durationUnit // ignore: cast_nullable_to_non_nullable
-              as TimingRepeatDurationUnit?,
-      durationUnitElement: freezed == durationUnitElement
-          ? _value.durationUnitElement
-          : durationUnitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      frequency: freezed == frequency
-          ? _value.frequency
-          : frequency // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      frequencyElement: freezed == frequencyElement
-          ? _value.frequencyElement
-          : frequencyElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      frequencyMax: freezed == frequencyMax
-          ? _value.frequencyMax
-          : frequencyMax // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      frequencyMaxElement: freezed == frequencyMaxElement
-          ? _value.frequencyMaxElement
-          : frequencyMaxElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      periodElement: freezed == periodElement
-          ? _value.periodElement
-          : periodElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      periodMax: freezed == periodMax
-          ? _value.periodMax
-          : periodMax // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      periodMaxElement: freezed == periodMaxElement
-          ? _value.periodMaxElement
-          : periodMaxElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      periodUnit: freezed == periodUnit
-          ? _value.periodUnit
-          : periodUnit // ignore: cast_nullable_to_non_nullable
-              as TimingRepeatPeriodUnit?,
-      periodUnitElement: freezed == periodUnitElement
-          ? _value.periodUnitElement
-          : periodUnitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      dayOfWeek: freezed == dayOfWeek
-          ? _value.dayOfWeek
-          : dayOfWeek // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      dayOfWeekElement: freezed == dayOfWeekElement
-          ? _value.dayOfWeekElement
-          : dayOfWeekElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      timeOfDay: freezed == timeOfDay
-          ? _value.timeOfDay
-          : timeOfDay // ignore: cast_nullable_to_non_nullable
-              as List<FhirTime>?,
-      timeOfDayElement: freezed == timeOfDayElement
-          ? _value.timeOfDayElement
-          : timeOfDayElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      when: freezed == when
-          ? _value.when
-          : when // ignore: cast_nullable_to_non_nullable
-              as List<TimingRepeatWhen>?,
-      whenElement: freezed == whenElement
-          ? _value.whenElement
-          : whenElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      offset: freezed == offset
-          ? _value.offset
-          : offset // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      offsetElement: freezed == offsetElement
-          ? _value.offsetElement
-          : offsetElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ) as $Val);
+/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? boundsDuration = freezed,Object? boundsRange = freezed,Object? boundsPeriod = freezed,Object? count = freezed,Object? countElement = freezed,Object? countMax = freezed,Object? countMaxElement = freezed,Object? duration = freezed,Object? durationElement = freezed,Object? durationMax = freezed,Object? durationMaxElement = freezed,Object? durationUnit = freezed,Object? durationUnitElement = freezed,Object? frequency = freezed,Object? frequencyElement = freezed,Object? frequencyMax = freezed,Object? frequencyMaxElement = freezed,Object? period = freezed,Object? periodElement = freezed,Object? periodMax = freezed,Object? periodMaxElement = freezed,Object? periodUnit = freezed,Object? periodUnitElement = freezed,Object? dayOfWeek = freezed,Object? dayOfWeekElement = freezed,Object? timeOfDay = freezed,Object? timeOfDayElement = freezed,Object? when = freezed,Object? whenElement = freezed,Object? offset = freezed,Object? offsetElement = freezed,}) {
+  return _then(_self.copyWith(
+boundsDuration: freezed == boundsDuration ? _self.boundsDuration : boundsDuration // ignore: cast_nullable_to_non_nullable
+as FhirDuration?,boundsRange: freezed == boundsRange ? _self.boundsRange : boundsRange // ignore: cast_nullable_to_non_nullable
+as Range?,boundsPeriod: freezed == boundsPeriod ? _self.boundsPeriod : boundsPeriod // ignore: cast_nullable_to_non_nullable
+as Period?,count: freezed == count ? _self.count : count // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,countElement: freezed == countElement ? _self.countElement : countElement // ignore: cast_nullable_to_non_nullable
+as Element?,countMax: freezed == countMax ? _self.countMax : countMax // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,countMaxElement: freezed == countMaxElement ? _self.countMaxElement : countMaxElement // ignore: cast_nullable_to_non_nullable
+as Element?,duration: freezed == duration ? _self.duration : duration // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,durationElement: freezed == durationElement ? _self.durationElement : durationElement // ignore: cast_nullable_to_non_nullable
+as Element?,durationMax: freezed == durationMax ? _self.durationMax : durationMax // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,durationMaxElement: freezed == durationMaxElement ? _self.durationMaxElement : durationMaxElement // ignore: cast_nullable_to_non_nullable
+as Element?,durationUnit: freezed == durationUnit ? _self.durationUnit : durationUnit // ignore: cast_nullable_to_non_nullable
+as TimingRepeatDurationUnit?,durationUnitElement: freezed == durationUnitElement ? _self.durationUnitElement : durationUnitElement // ignore: cast_nullable_to_non_nullable
+as Element?,frequency: freezed == frequency ? _self.frequency : frequency // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,frequencyElement: freezed == frequencyElement ? _self.frequencyElement : frequencyElement // ignore: cast_nullable_to_non_nullable
+as Element?,frequencyMax: freezed == frequencyMax ? _self.frequencyMax : frequencyMax // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,frequencyMaxElement: freezed == frequencyMaxElement ? _self.frequencyMaxElement : frequencyMaxElement // ignore: cast_nullable_to_non_nullable
+as Element?,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,periodElement: freezed == periodElement ? _self.periodElement : periodElement // ignore: cast_nullable_to_non_nullable
+as Element?,periodMax: freezed == periodMax ? _self.periodMax : periodMax // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,periodMaxElement: freezed == periodMaxElement ? _self.periodMaxElement : periodMaxElement // ignore: cast_nullable_to_non_nullable
+as Element?,periodUnit: freezed == periodUnit ? _self.periodUnit : periodUnit // ignore: cast_nullable_to_non_nullable
+as TimingRepeatPeriodUnit?,periodUnitElement: freezed == periodUnitElement ? _self.periodUnitElement : periodUnitElement // ignore: cast_nullable_to_non_nullable
+as Element?,dayOfWeek: freezed == dayOfWeek ? _self.dayOfWeek : dayOfWeek // ignore: cast_nullable_to_non_nullable
+as List<String>?,dayOfWeekElement: freezed == dayOfWeekElement ? _self.dayOfWeekElement : dayOfWeekElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,timeOfDay: freezed == timeOfDay ? _self.timeOfDay : timeOfDay // ignore: cast_nullable_to_non_nullable
+as List<FhirTime>?,timeOfDayElement: freezed == timeOfDayElement ? _self.timeOfDayElement : timeOfDayElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,when: freezed == when ? _self.when : when // ignore: cast_nullable_to_non_nullable
+as List<TimingRepeatWhen>?,whenElement: freezed == whenElement ? _self.whenElement : whenElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,offset: freezed == offset ? _self.offset : offset // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,offsetElement: freezed == offsetElement ? _self.offsetElement : offsetElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirDurationCopyWith<$Res>? get boundsDuration {
+    if (_self.boundsDuration == null) {
+    return null;
   }
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $FhirDurationCopyWith<$Res>? get boundsDuration {
-    if (_value.boundsDuration == null) {
-      return null;
-    }
-
-    return $FhirDurationCopyWith<$Res>(_value.boundsDuration!, (value) {
-      return _then(_value.copyWith(boundsDuration: value) as $Val);
-    });
+  return $FhirDurationCopyWith<$Res>(_self.boundsDuration!, (value) {
+    return _then(_self.copyWith(boundsDuration: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$RangeCopyWith<$Res>? get boundsRange {
+    if (_self.boundsRange == null) {
+    return null;
   }
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $RangeCopyWith<$Res>? get boundsRange {
-    if (_value.boundsRange == null) {
-      return null;
-    }
-
-    return $RangeCopyWith<$Res>(_value.boundsRange!, (value) {
-      return _then(_value.copyWith(boundsRange: value) as $Val);
-    });
+  return $RangeCopyWith<$Res>(_self.boundsRange!, (value) {
+    return _then(_self.copyWith(boundsRange: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<$Res>? get boundsPeriod {
+    if (_self.boundsPeriod == null) {
+    return null;
   }
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $PeriodCopyWith<$Res>? get boundsPeriod {
-    if (_value.boundsPeriod == null) {
-      return null;
-    }
-
-    return $PeriodCopyWith<$Res>(_value.boundsPeriod!, (value) {
-      return _then(_value.copyWith(boundsPeriod: value) as $Val);
-    });
+  return $PeriodCopyWith<$Res>(_self.boundsPeriod!, (value) {
+    return _then(_self.copyWith(boundsPeriod: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get countElement {
+    if (_self.countElement == null) {
+    return null;
   }
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get countElement {
-    if (_value.countElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.countElement!, (value) {
-      return _then(_value.copyWith(countElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.countElement!, (value) {
+    return _then(_self.copyWith(countElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get countMaxElement {
+    if (_self.countMaxElement == null) {
+    return null;
   }
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get countMaxElement {
-    if (_value.countMaxElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.countMaxElement!, (value) {
-      return _then(_value.copyWith(countMaxElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.countMaxElement!, (value) {
+    return _then(_self.copyWith(countMaxElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get durationElement {
+    if (_self.durationElement == null) {
+    return null;
   }
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get durationElement {
-    if (_value.durationElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.durationElement!, (value) {
-      return _then(_value.copyWith(durationElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.durationElement!, (value) {
+    return _then(_self.copyWith(durationElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get durationMaxElement {
+    if (_self.durationMaxElement == null) {
+    return null;
   }
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get durationMaxElement {
-    if (_value.durationMaxElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.durationMaxElement!, (value) {
-      return _then(_value.copyWith(durationMaxElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.durationMaxElement!, (value) {
+    return _then(_self.copyWith(durationMaxElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get durationUnitElement {
+    if (_self.durationUnitElement == null) {
+    return null;
   }
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get durationUnitElement {
-    if (_value.durationUnitElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.durationUnitElement!, (value) {
-      return _then(_value.copyWith(durationUnitElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.durationUnitElement!, (value) {
+    return _then(_self.copyWith(durationUnitElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get frequencyElement {
+    if (_self.frequencyElement == null) {
+    return null;
   }
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get frequencyElement {
-    if (_value.frequencyElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.frequencyElement!, (value) {
-      return _then(_value.copyWith(frequencyElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.frequencyElement!, (value) {
+    return _then(_self.copyWith(frequencyElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get frequencyMaxElement {
+    if (_self.frequencyMaxElement == null) {
+    return null;
   }
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get frequencyMaxElement {
-    if (_value.frequencyMaxElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.frequencyMaxElement!, (value) {
-      return _then(_value.copyWith(frequencyMaxElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.frequencyMaxElement!, (value) {
+    return _then(_self.copyWith(frequencyMaxElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get periodElement {
+    if (_self.periodElement == null) {
+    return null;
   }
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get periodElement {
-    if (_value.periodElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.periodElement!, (value) {
-      return _then(_value.copyWith(periodElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.periodElement!, (value) {
+    return _then(_self.copyWith(periodElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get periodMaxElement {
+    if (_self.periodMaxElement == null) {
+    return null;
   }
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get periodMaxElement {
-    if (_value.periodMaxElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.periodMaxElement!, (value) {
-      return _then(_value.copyWith(periodMaxElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.periodMaxElement!, (value) {
+    return _then(_self.copyWith(periodMaxElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get periodUnitElement {
+    if (_self.periodUnitElement == null) {
+    return null;
   }
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get periodUnitElement {
-    if (_value.periodUnitElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.periodUnitElement!, (value) {
-      return _then(_value.copyWith(periodUnitElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.periodUnitElement!, (value) {
+    return _then(_self.copyWith(periodUnitElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get offsetElement {
+    if (_self.offsetElement == null) {
+    return null;
   }
 
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get offsetElement {
-    if (_value.offsetElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.offsetElement!, (value) {
-      return _then(_value.copyWith(offsetElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.offsetElement!, (value) {
+    return _then(_self.copyWith(offsetElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$TimingRepeatImplCopyWith<$Res>
-    implements $TimingRepeatCopyWith<$Res> {
-  factory _$$TimingRepeatImplCopyWith(
-          _$TimingRepeatImpl value, $Res Function(_$TimingRepeatImpl) then) =
-      __$$TimingRepeatImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {FhirDuration? boundsDuration,
-      Range? boundsRange,
-      Period? boundsPeriod,
-      FhirDecimal? count,
-      @JsonKey(name: '_count') Element? countElement,
-      FhirDecimal? countMax,
-      @JsonKey(name: '_countMax') Element? countMaxElement,
-      FhirDecimal? duration,
-      @JsonKey(name: '_duration') Element? durationElement,
-      FhirDecimal? durationMax,
-      @JsonKey(name: '_durationMax') Element? durationMaxElement,
-      TimingRepeatDurationUnit? durationUnit,
-      @JsonKey(name: '_durationUnit') Element? durationUnitElement,
-      FhirDecimal? frequency,
-      @JsonKey(name: '_frequency') Element? frequencyElement,
-      FhirDecimal? frequencyMax,
-      @JsonKey(name: '_frequencyMax') Element? frequencyMaxElement,
-      FhirDecimal? period,
-      @JsonKey(name: '_period') Element? periodElement,
-      FhirDecimal? periodMax,
-      @JsonKey(name: '_periodMax') Element? periodMaxElement,
-      TimingRepeatPeriodUnit? periodUnit,
-      @JsonKey(name: '_periodUnit') Element? periodUnitElement,
-      List<String>? dayOfWeek,
-      @JsonKey(name: '_dayOfWeek') List<Element?>? dayOfWeekElement,
-      List<FhirTime>? timeOfDay,
-      @JsonKey(name: '_timeOfDay') List<Element?>? timeOfDayElement,
-      List<TimingRepeatWhen>? when,
-      @JsonKey(name: '_when') List<Element?>? whenElement,
-      FhirDecimal? offset,
-      @JsonKey(name: '_offset') Element? offsetElement});
 
-  @override
-  $FhirDurationCopyWith<$Res>? get boundsDuration;
-  @override
-  $RangeCopyWith<$Res>? get boundsRange;
-  @override
-  $PeriodCopyWith<$Res>? get boundsPeriod;
-  @override
-  $ElementCopyWith<$Res>? get countElement;
-  @override
-  $ElementCopyWith<$Res>? get countMaxElement;
-  @override
-  $ElementCopyWith<$Res>? get durationElement;
-  @override
-  $ElementCopyWith<$Res>? get durationMaxElement;
-  @override
-  $ElementCopyWith<$Res>? get durationUnitElement;
-  @override
-  $ElementCopyWith<$Res>? get frequencyElement;
-  @override
-  $ElementCopyWith<$Res>? get frequencyMaxElement;
-  @override
-  $ElementCopyWith<$Res>? get periodElement;
-  @override
-  $ElementCopyWith<$Res>? get periodMaxElement;
-  @override
-  $ElementCopyWith<$Res>? get periodUnitElement;
-  @override
-  $ElementCopyWith<$Res>? get offsetElement;
+/// Adds pattern-matching-related methods to [TimingRepeat].
+extension TimingRepeatPatterns on TimingRepeat {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _TimingRepeat value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _TimingRepeat() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _TimingRepeat value)  $default,){
+final _that = this;
+switch (_that) {
+case _TimingRepeat():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _TimingRepeat value)?  $default,){
+final _that = this;
+switch (_that) {
+case _TimingRepeat() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( FhirDuration? boundsDuration,  Range? boundsRange,  Period? boundsPeriod,  FhirDecimal? count, @JsonKey(name: '_count')  Element? countElement,  FhirDecimal? countMax, @JsonKey(name: '_countMax')  Element? countMaxElement,  FhirDecimal? duration, @JsonKey(name: '_duration')  Element? durationElement,  FhirDecimal? durationMax, @JsonKey(name: '_durationMax')  Element? durationMaxElement,  TimingRepeatDurationUnit? durationUnit, @JsonKey(name: '_durationUnit')  Element? durationUnitElement,  FhirDecimal? frequency, @JsonKey(name: '_frequency')  Element? frequencyElement,  FhirDecimal? frequencyMax, @JsonKey(name: '_frequencyMax')  Element? frequencyMaxElement,  FhirDecimal? period, @JsonKey(name: '_period')  Element? periodElement,  FhirDecimal? periodMax, @JsonKey(name: '_periodMax')  Element? periodMaxElement,  TimingRepeatPeriodUnit? periodUnit, @JsonKey(name: '_periodUnit')  Element? periodUnitElement,  List<String>? dayOfWeek, @JsonKey(name: '_dayOfWeek')  List<Element?>? dayOfWeekElement,  List<FhirTime>? timeOfDay, @JsonKey(name: '_timeOfDay')  List<Element?>? timeOfDayElement,  List<TimingRepeatWhen>? when, @JsonKey(name: '_when')  List<Element?>? whenElement,  FhirDecimal? offset, @JsonKey(name: '_offset')  Element? offsetElement)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _TimingRepeat() when $default != null:
+return $default(_that.boundsDuration,_that.boundsRange,_that.boundsPeriod,_that.count,_that.countElement,_that.countMax,_that.countMaxElement,_that.duration,_that.durationElement,_that.durationMax,_that.durationMaxElement,_that.durationUnit,_that.durationUnitElement,_that.frequency,_that.frequencyElement,_that.frequencyMax,_that.frequencyMaxElement,_that.period,_that.periodElement,_that.periodMax,_that.periodMaxElement,_that.periodUnit,_that.periodUnitElement,_that.dayOfWeek,_that.dayOfWeekElement,_that.timeOfDay,_that.timeOfDayElement,_that.when,_that.whenElement,_that.offset,_that.offsetElement);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( FhirDuration? boundsDuration,  Range? boundsRange,  Period? boundsPeriod,  FhirDecimal? count, @JsonKey(name: '_count')  Element? countElement,  FhirDecimal? countMax, @JsonKey(name: '_countMax')  Element? countMaxElement,  FhirDecimal? duration, @JsonKey(name: '_duration')  Element? durationElement,  FhirDecimal? durationMax, @JsonKey(name: '_durationMax')  Element? durationMaxElement,  TimingRepeatDurationUnit? durationUnit, @JsonKey(name: '_durationUnit')  Element? durationUnitElement,  FhirDecimal? frequency, @JsonKey(name: '_frequency')  Element? frequencyElement,  FhirDecimal? frequencyMax, @JsonKey(name: '_frequencyMax')  Element? frequencyMaxElement,  FhirDecimal? period, @JsonKey(name: '_period')  Element? periodElement,  FhirDecimal? periodMax, @JsonKey(name: '_periodMax')  Element? periodMaxElement,  TimingRepeatPeriodUnit? periodUnit, @JsonKey(name: '_periodUnit')  Element? periodUnitElement,  List<String>? dayOfWeek, @JsonKey(name: '_dayOfWeek')  List<Element?>? dayOfWeekElement,  List<FhirTime>? timeOfDay, @JsonKey(name: '_timeOfDay')  List<Element?>? timeOfDayElement,  List<TimingRepeatWhen>? when, @JsonKey(name: '_when')  List<Element?>? whenElement,  FhirDecimal? offset, @JsonKey(name: '_offset')  Element? offsetElement)  $default,) {final _that = this;
+switch (_that) {
+case _TimingRepeat():
+return $default(_that.boundsDuration,_that.boundsRange,_that.boundsPeriod,_that.count,_that.countElement,_that.countMax,_that.countMaxElement,_that.duration,_that.durationElement,_that.durationMax,_that.durationMaxElement,_that.durationUnit,_that.durationUnitElement,_that.frequency,_that.frequencyElement,_that.frequencyMax,_that.frequencyMaxElement,_that.period,_that.periodElement,_that.periodMax,_that.periodMaxElement,_that.periodUnit,_that.periodUnitElement,_that.dayOfWeek,_that.dayOfWeekElement,_that.timeOfDay,_that.timeOfDayElement,_that.when,_that.whenElement,_that.offset,_that.offsetElement);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( FhirDuration? boundsDuration,  Range? boundsRange,  Period? boundsPeriod,  FhirDecimal? count, @JsonKey(name: '_count')  Element? countElement,  FhirDecimal? countMax, @JsonKey(name: '_countMax')  Element? countMaxElement,  FhirDecimal? duration, @JsonKey(name: '_duration')  Element? durationElement,  FhirDecimal? durationMax, @JsonKey(name: '_durationMax')  Element? durationMaxElement,  TimingRepeatDurationUnit? durationUnit, @JsonKey(name: '_durationUnit')  Element? durationUnitElement,  FhirDecimal? frequency, @JsonKey(name: '_frequency')  Element? frequencyElement,  FhirDecimal? frequencyMax, @JsonKey(name: '_frequencyMax')  Element? frequencyMaxElement,  FhirDecimal? period, @JsonKey(name: '_period')  Element? periodElement,  FhirDecimal? periodMax, @JsonKey(name: '_periodMax')  Element? periodMaxElement,  TimingRepeatPeriodUnit? periodUnit, @JsonKey(name: '_periodUnit')  Element? periodUnitElement,  List<String>? dayOfWeek, @JsonKey(name: '_dayOfWeek')  List<Element?>? dayOfWeekElement,  List<FhirTime>? timeOfDay, @JsonKey(name: '_timeOfDay')  List<Element?>? timeOfDayElement,  List<TimingRepeatWhen>? when, @JsonKey(name: '_when')  List<Element?>? whenElement,  FhirDecimal? offset, @JsonKey(name: '_offset')  Element? offsetElement)?  $default,) {final _that = this;
+switch (_that) {
+case _TimingRepeat() when $default != null:
+return $default(_that.boundsDuration,_that.boundsRange,_that.boundsPeriod,_that.count,_that.countElement,_that.countMax,_that.countMaxElement,_that.duration,_that.durationElement,_that.durationMax,_that.durationMaxElement,_that.durationUnit,_that.durationUnitElement,_that.frequency,_that.frequencyElement,_that.frequencyMax,_that.frequencyMaxElement,_that.period,_that.periodElement,_that.periodMax,_that.periodMaxElement,_that.periodUnit,_that.periodUnitElement,_that.dayOfWeek,_that.dayOfWeekElement,_that.timeOfDay,_that.timeOfDayElement,_that.when,_that.whenElement,_that.offset,_that.offsetElement);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$TimingRepeatImplCopyWithImpl<$Res>
-    extends _$TimingRepeatCopyWithImpl<$Res, _$TimingRepeatImpl>
-    implements _$$TimingRepeatImplCopyWith<$Res> {
-  __$$TimingRepeatImplCopyWithImpl(
-      _$TimingRepeatImpl _value, $Res Function(_$TimingRepeatImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? boundsDuration = freezed,
-    Object? boundsRange = freezed,
-    Object? boundsPeriod = freezed,
-    Object? count = freezed,
-    Object? countElement = freezed,
-    Object? countMax = freezed,
-    Object? countMaxElement = freezed,
-    Object? duration = freezed,
-    Object? durationElement = freezed,
-    Object? durationMax = freezed,
-    Object? durationMaxElement = freezed,
-    Object? durationUnit = freezed,
-    Object? durationUnitElement = freezed,
-    Object? frequency = freezed,
-    Object? frequencyElement = freezed,
-    Object? frequencyMax = freezed,
-    Object? frequencyMaxElement = freezed,
-    Object? period = freezed,
-    Object? periodElement = freezed,
-    Object? periodMax = freezed,
-    Object? periodMaxElement = freezed,
-    Object? periodUnit = freezed,
-    Object? periodUnitElement = freezed,
-    Object? dayOfWeek = freezed,
-    Object? dayOfWeekElement = freezed,
-    Object? timeOfDay = freezed,
-    Object? timeOfDayElement = freezed,
-    Object? when = freezed,
-    Object? whenElement = freezed,
-    Object? offset = freezed,
-    Object? offsetElement = freezed,
-  }) {
-    return _then(_$TimingRepeatImpl(
-      boundsDuration: freezed == boundsDuration
-          ? _value.boundsDuration
-          : boundsDuration // ignore: cast_nullable_to_non_nullable
-              as FhirDuration?,
-      boundsRange: freezed == boundsRange
-          ? _value.boundsRange
-          : boundsRange // ignore: cast_nullable_to_non_nullable
-              as Range?,
-      boundsPeriod: freezed == boundsPeriod
-          ? _value.boundsPeriod
-          : boundsPeriod // ignore: cast_nullable_to_non_nullable
-              as Period?,
-      count: freezed == count
-          ? _value.count
-          : count // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      countElement: freezed == countElement
-          ? _value.countElement
-          : countElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      countMax: freezed == countMax
-          ? _value.countMax
-          : countMax // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      countMaxElement: freezed == countMaxElement
-          ? _value.countMaxElement
-          : countMaxElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      duration: freezed == duration
-          ? _value.duration
-          : duration // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      durationElement: freezed == durationElement
-          ? _value.durationElement
-          : durationElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      durationMax: freezed == durationMax
-          ? _value.durationMax
-          : durationMax // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      durationMaxElement: freezed == durationMaxElement
-          ? _value.durationMaxElement
-          : durationMaxElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      durationUnit: freezed == durationUnit
-          ? _value.durationUnit
-          : durationUnit // ignore: cast_nullable_to_non_nullable
-              as TimingRepeatDurationUnit?,
-      durationUnitElement: freezed == durationUnitElement
-          ? _value.durationUnitElement
-          : durationUnitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      frequency: freezed == frequency
-          ? _value.frequency
-          : frequency // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      frequencyElement: freezed == frequencyElement
-          ? _value.frequencyElement
-          : frequencyElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      frequencyMax: freezed == frequencyMax
-          ? _value.frequencyMax
-          : frequencyMax // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      frequencyMaxElement: freezed == frequencyMaxElement
-          ? _value.frequencyMaxElement
-          : frequencyMaxElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      periodElement: freezed == periodElement
-          ? _value.periodElement
-          : periodElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      periodMax: freezed == periodMax
-          ? _value.periodMax
-          : periodMax // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      periodMaxElement: freezed == periodMaxElement
-          ? _value.periodMaxElement
-          : periodMaxElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      periodUnit: freezed == periodUnit
-          ? _value.periodUnit
-          : periodUnit // ignore: cast_nullable_to_non_nullable
-              as TimingRepeatPeriodUnit?,
-      periodUnitElement: freezed == periodUnitElement
-          ? _value.periodUnitElement
-          : periodUnitElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      dayOfWeek: freezed == dayOfWeek
-          ? _value._dayOfWeek
-          : dayOfWeek // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      dayOfWeekElement: freezed == dayOfWeekElement
-          ? _value._dayOfWeekElement
-          : dayOfWeekElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      timeOfDay: freezed == timeOfDay
-          ? _value._timeOfDay
-          : timeOfDay // ignore: cast_nullable_to_non_nullable
-              as List<FhirTime>?,
-      timeOfDayElement: freezed == timeOfDayElement
-          ? _value._timeOfDayElement
-          : timeOfDayElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      when: freezed == when
-          ? _value._when
-          : when // ignore: cast_nullable_to_non_nullable
-              as List<TimingRepeatWhen>?,
-      whenElement: freezed == whenElement
-          ? _value._whenElement
-          : whenElement // ignore: cast_nullable_to_non_nullable
-              as List<Element?>?,
-      offset: freezed == offset
-          ? _value.offset
-          : offset // ignore: cast_nullable_to_non_nullable
-              as FhirDecimal?,
-      offsetElement: freezed == offsetElement
-          ? _value.offsetElement
-          : offsetElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$TimingRepeatImpl extends _TimingRepeat {
-  const _$TimingRepeatImpl(
-      {this.boundsDuration,
-      this.boundsRange,
-      this.boundsPeriod,
-      this.count,
-      @JsonKey(name: '_count') this.countElement,
-      this.countMax,
-      @JsonKey(name: '_countMax') this.countMaxElement,
-      this.duration,
-      @JsonKey(name: '_duration') this.durationElement,
-      this.durationMax,
-      @JsonKey(name: '_durationMax') this.durationMaxElement,
-      this.durationUnit,
-      @JsonKey(name: '_durationUnit') this.durationUnitElement,
-      this.frequency,
-      @JsonKey(name: '_frequency') this.frequencyElement,
-      this.frequencyMax,
-      @JsonKey(name: '_frequencyMax') this.frequencyMaxElement,
-      this.period,
-      @JsonKey(name: '_period') this.periodElement,
-      this.periodMax,
-      @JsonKey(name: '_periodMax') this.periodMaxElement,
-      this.periodUnit,
-      @JsonKey(name: '_periodUnit') this.periodUnitElement,
-      final List<String>? dayOfWeek,
-      @JsonKey(name: '_dayOfWeek') final List<Element?>? dayOfWeekElement,
-      final List<FhirTime>? timeOfDay,
-      @JsonKey(name: '_timeOfDay') final List<Element?>? timeOfDayElement,
-      final List<TimingRepeatWhen>? when,
-      @JsonKey(name: '_when') final List<Element?>? whenElement,
-      this.offset,
-      @JsonKey(name: '_offset') this.offsetElement})
-      : _dayOfWeek = dayOfWeek,
-        _dayOfWeekElement = dayOfWeekElement,
-        _timeOfDay = timeOfDay,
-        _timeOfDayElement = timeOfDayElement,
-        _when = when,
-        _whenElement = whenElement,
-        super._();
 
-  factory _$TimingRepeatImpl.fromJson(Map<String, dynamic> json) =>
-      _$$TimingRepeatImplFromJson(json);
+class _TimingRepeat extends TimingRepeat {
+  const _TimingRepeat({this.boundsDuration, this.boundsRange, this.boundsPeriod, this.count, @JsonKey(name: '_count') this.countElement, this.countMax, @JsonKey(name: '_countMax') this.countMaxElement, this.duration, @JsonKey(name: '_duration') this.durationElement, this.durationMax, @JsonKey(name: '_durationMax') this.durationMaxElement, this.durationUnit, @JsonKey(name: '_durationUnit') this.durationUnitElement, this.frequency, @JsonKey(name: '_frequency') this.frequencyElement, this.frequencyMax, @JsonKey(name: '_frequencyMax') this.frequencyMaxElement, this.period, @JsonKey(name: '_period') this.periodElement, this.periodMax, @JsonKey(name: '_periodMax') this.periodMaxElement, this.periodUnit, @JsonKey(name: '_periodUnit') this.periodUnitElement, final  List<String>? dayOfWeek, @JsonKey(name: '_dayOfWeek') final  List<Element?>? dayOfWeekElement, final  List<FhirTime>? timeOfDay, @JsonKey(name: '_timeOfDay') final  List<Element?>? timeOfDayElement, final  List<TimingRepeatWhen>? when, @JsonKey(name: '_when') final  List<Element?>? whenElement, this.offset, @JsonKey(name: '_offset') this.offsetElement}): _dayOfWeek = dayOfWeek,_dayOfWeekElement = dayOfWeekElement,_timeOfDay = timeOfDay,_timeOfDayElement = timeOfDayElement,_when = when,_whenElement = whenElement,super._();
+  factory _TimingRepeat.fromJson(Map<String, dynamic> json) => _$TimingRepeatFromJson(json);
 
-  @override
-  final FhirDuration? boundsDuration;
-  @override
-  final Range? boundsRange;
-  @override
-  final Period? boundsPeriod;
-  @override
-  final FhirDecimal? count;
-  @override
-  @JsonKey(name: '_count')
-  final Element? countElement;
-  @override
-  final FhirDecimal? countMax;
-  @override
-  @JsonKey(name: '_countMax')
-  final Element? countMaxElement;
-  @override
-  final FhirDecimal? duration;
-  @override
-  @JsonKey(name: '_duration')
-  final Element? durationElement;
-  @override
-  final FhirDecimal? durationMax;
-  @override
-  @JsonKey(name: '_durationMax')
-  final Element? durationMaxElement;
-  @override
-  final TimingRepeatDurationUnit? durationUnit;
-  @override
-  @JsonKey(name: '_durationUnit')
-  final Element? durationUnitElement;
-  @override
-  final FhirDecimal? frequency;
-  @override
-  @JsonKey(name: '_frequency')
-  final Element? frequencyElement;
-  @override
-  final FhirDecimal? frequencyMax;
-  @override
-  @JsonKey(name: '_frequencyMax')
-  final Element? frequencyMaxElement;
-  @override
-  final FhirDecimal? period;
-  @override
-  @JsonKey(name: '_period')
-  final Element? periodElement;
-  @override
-  final FhirDecimal? periodMax;
-  @override
-  @JsonKey(name: '_periodMax')
-  final Element? periodMaxElement;
-  @override
-  final TimingRepeatPeriodUnit? periodUnit;
-  @override
-  @JsonKey(name: '_periodUnit')
-  final Element? periodUnitElement;
-  final List<String>? _dayOfWeek;
-  @override
-  List<String>? get dayOfWeek {
-    final value = _dayOfWeek;
-    if (value == null) return null;
-    if (_dayOfWeek is EqualUnmodifiableListView) return _dayOfWeek;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<Element?>? _dayOfWeekElement;
-  @override
-  @JsonKey(name: '_dayOfWeek')
-  List<Element?>? get dayOfWeekElement {
-    final value = _dayOfWeekElement;
-    if (value == null) return null;
-    if (_dayOfWeekElement is EqualUnmodifiableListView)
-      return _dayOfWeekElement;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirTime>? _timeOfDay;
-  @override
-  List<FhirTime>? get timeOfDay {
-    final value = _timeOfDay;
-    if (value == null) return null;
-    if (_timeOfDay is EqualUnmodifiableListView) return _timeOfDay;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<Element?>? _timeOfDayElement;
-  @override
-  @JsonKey(name: '_timeOfDay')
-  List<Element?>? get timeOfDayElement {
-    final value = _timeOfDayElement;
-    if (value == null) return null;
-    if (_timeOfDayElement is EqualUnmodifiableListView)
-      return _timeOfDayElement;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<TimingRepeatWhen>? _when;
-  @override
-  List<TimingRepeatWhen>? get when {
-    final value = _when;
-    if (value == null) return null;
-    if (_when is EqualUnmodifiableListView) return _when;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<Element?>? _whenElement;
-  @override
-  @JsonKey(name: '_when')
-  List<Element?>? get whenElement {
-    final value = _whenElement;
-    if (value == null) return null;
-    if (_whenElement is EqualUnmodifiableListView) return _whenElement;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final FhirDecimal? offset;
-  @override
-  @JsonKey(name: '_offset')
-  final Element? offsetElement;
-
-  @override
-  String toString() {
-    return 'TimingRepeat(boundsDuration: $boundsDuration, boundsRange: $boundsRange, boundsPeriod: $boundsPeriod, count: $count, countElement: $countElement, countMax: $countMax, countMaxElement: $countMaxElement, duration: $duration, durationElement: $durationElement, durationMax: $durationMax, durationMaxElement: $durationMaxElement, durationUnit: $durationUnit, durationUnitElement: $durationUnitElement, frequency: $frequency, frequencyElement: $frequencyElement, frequencyMax: $frequencyMax, frequencyMaxElement: $frequencyMaxElement, period: $period, periodElement: $periodElement, periodMax: $periodMax, periodMaxElement: $periodMaxElement, periodUnit: $periodUnit, periodUnitElement: $periodUnitElement, dayOfWeek: $dayOfWeek, dayOfWeekElement: $dayOfWeekElement, timeOfDay: $timeOfDay, timeOfDayElement: $timeOfDayElement, when: $when, whenElement: $whenElement, offset: $offset, offsetElement: $offsetElement)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$TimingRepeatImpl &&
-            (identical(other.boundsDuration, boundsDuration) ||
-                other.boundsDuration == boundsDuration) &&
-            (identical(other.boundsRange, boundsRange) ||
-                other.boundsRange == boundsRange) &&
-            (identical(other.boundsPeriod, boundsPeriod) ||
-                other.boundsPeriod == boundsPeriod) &&
-            (identical(other.count, count) || other.count == count) &&
-            (identical(other.countElement, countElement) ||
-                other.countElement == countElement) &&
-            (identical(other.countMax, countMax) ||
-                other.countMax == countMax) &&
-            (identical(other.countMaxElement, countMaxElement) ||
-                other.countMaxElement == countMaxElement) &&
-            (identical(other.duration, duration) ||
-                other.duration == duration) &&
-            (identical(other.durationElement, durationElement) ||
-                other.durationElement == durationElement) &&
-            (identical(other.durationMax, durationMax) ||
-                other.durationMax == durationMax) &&
-            (identical(other.durationMaxElement, durationMaxElement) ||
-                other.durationMaxElement == durationMaxElement) &&
-            (identical(other.durationUnit, durationUnit) ||
-                other.durationUnit == durationUnit) &&
-            (identical(other.durationUnitElement, durationUnitElement) ||
-                other.durationUnitElement == durationUnitElement) &&
-            (identical(other.frequency, frequency) ||
-                other.frequency == frequency) &&
-            (identical(other.frequencyElement, frequencyElement) ||
-                other.frequencyElement == frequencyElement) &&
-            (identical(other.frequencyMax, frequencyMax) ||
-                other.frequencyMax == frequencyMax) &&
-            (identical(other.frequencyMaxElement, frequencyMaxElement) ||
-                other.frequencyMaxElement == frequencyMaxElement) &&
-            (identical(other.period, period) || other.period == period) &&
-            (identical(other.periodElement, periodElement) ||
-                other.periodElement == periodElement) &&
-            (identical(other.periodMax, periodMax) ||
-                other.periodMax == periodMax) &&
-            (identical(other.periodMaxElement, periodMaxElement) ||
-                other.periodMaxElement == periodMaxElement) &&
-            (identical(other.periodUnit, periodUnit) ||
-                other.periodUnit == periodUnit) &&
-            (identical(other.periodUnitElement, periodUnitElement) ||
-                other.periodUnitElement == periodUnitElement) &&
-            const DeepCollectionEquality()
-                .equals(other._dayOfWeek, _dayOfWeek) &&
-            const DeepCollectionEquality()
-                .equals(other._dayOfWeekElement, _dayOfWeekElement) &&
-            const DeepCollectionEquality()
-                .equals(other._timeOfDay, _timeOfDay) &&
-            const DeepCollectionEquality()
-                .equals(other._timeOfDayElement, _timeOfDayElement) &&
-            const DeepCollectionEquality().equals(other._when, _when) &&
-            const DeepCollectionEquality()
-                .equals(other._whenElement, _whenElement) &&
-            (identical(other.offset, offset) || other.offset == offset) &&
-            (identical(other.offsetElement, offsetElement) ||
-                other.offsetElement == offsetElement));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hashAll([
-        runtimeType,
-        boundsDuration,
-        boundsRange,
-        boundsPeriod,
-        count,
-        countElement,
-        countMax,
-        countMaxElement,
-        duration,
-        durationElement,
-        durationMax,
-        durationMaxElement,
-        durationUnit,
-        durationUnitElement,
-        frequency,
-        frequencyElement,
-        frequencyMax,
-        frequencyMaxElement,
-        period,
-        periodElement,
-        periodMax,
-        periodMaxElement,
-        periodUnit,
-        periodUnitElement,
-        const DeepCollectionEquality().hash(_dayOfWeek),
-        const DeepCollectionEquality().hash(_dayOfWeekElement),
-        const DeepCollectionEquality().hash(_timeOfDay),
-        const DeepCollectionEquality().hash(_timeOfDayElement),
-        const DeepCollectionEquality().hash(_when),
-        const DeepCollectionEquality().hash(_whenElement),
-        offset,
-        offsetElement
-      ]);
-
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$TimingRepeatImplCopyWith<_$TimingRepeatImpl> get copyWith =>
-      __$$TimingRepeatImplCopyWithImpl<_$TimingRepeatImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$TimingRepeatImplToJson(
-      this,
-    );
-  }
+@override final  FhirDuration? boundsDuration;
+@override final  Range? boundsRange;
+@override final  Period? boundsPeriod;
+@override final  FhirDecimal? count;
+@override@JsonKey(name: '_count') final  Element? countElement;
+@override final  FhirDecimal? countMax;
+@override@JsonKey(name: '_countMax') final  Element? countMaxElement;
+@override final  FhirDecimal? duration;
+@override@JsonKey(name: '_duration') final  Element? durationElement;
+@override final  FhirDecimal? durationMax;
+@override@JsonKey(name: '_durationMax') final  Element? durationMaxElement;
+@override final  TimingRepeatDurationUnit? durationUnit;
+@override@JsonKey(name: '_durationUnit') final  Element? durationUnitElement;
+@override final  FhirDecimal? frequency;
+@override@JsonKey(name: '_frequency') final  Element? frequencyElement;
+@override final  FhirDecimal? frequencyMax;
+@override@JsonKey(name: '_frequencyMax') final  Element? frequencyMaxElement;
+@override final  FhirDecimal? period;
+@override@JsonKey(name: '_period') final  Element? periodElement;
+@override final  FhirDecimal? periodMax;
+@override@JsonKey(name: '_periodMax') final  Element? periodMaxElement;
+@override final  TimingRepeatPeriodUnit? periodUnit;
+@override@JsonKey(name: '_periodUnit') final  Element? periodUnitElement;
+ final  List<String>? _dayOfWeek;
+@override List<String>? get dayOfWeek {
+  final value = _dayOfWeek;
+  if (value == null) return null;
+  if (_dayOfWeek is EqualUnmodifiableListView) return _dayOfWeek;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _TimingRepeat extends TimingRepeat {
-  const factory _TimingRepeat(
-          {final FhirDuration? boundsDuration,
-          final Range? boundsRange,
-          final Period? boundsPeriod,
-          final FhirDecimal? count,
-          @JsonKey(name: '_count') final Element? countElement,
-          final FhirDecimal? countMax,
-          @JsonKey(name: '_countMax') final Element? countMaxElement,
-          final FhirDecimal? duration,
-          @JsonKey(name: '_duration') final Element? durationElement,
-          final FhirDecimal? durationMax,
-          @JsonKey(name: '_durationMax') final Element? durationMaxElement,
-          final TimingRepeatDurationUnit? durationUnit,
-          @JsonKey(name: '_durationUnit') final Element? durationUnitElement,
-          final FhirDecimal? frequency,
-          @JsonKey(name: '_frequency') final Element? frequencyElement,
-          final FhirDecimal? frequencyMax,
-          @JsonKey(name: '_frequencyMax') final Element? frequencyMaxElement,
-          final FhirDecimal? period,
-          @JsonKey(name: '_period') final Element? periodElement,
-          final FhirDecimal? periodMax,
-          @JsonKey(name: '_periodMax') final Element? periodMaxElement,
-          final TimingRepeatPeriodUnit? periodUnit,
-          @JsonKey(name: '_periodUnit') final Element? periodUnitElement,
-          final List<String>? dayOfWeek,
-          @JsonKey(name: '_dayOfWeek') final List<Element?>? dayOfWeekElement,
-          final List<FhirTime>? timeOfDay,
-          @JsonKey(name: '_timeOfDay') final List<Element?>? timeOfDayElement,
-          final List<TimingRepeatWhen>? when,
-          @JsonKey(name: '_when') final List<Element?>? whenElement,
-          final FhirDecimal? offset,
-          @JsonKey(name: '_offset') final Element? offsetElement}) =
-      _$TimingRepeatImpl;
-  const _TimingRepeat._() : super._();
-
-  factory _TimingRepeat.fromJson(Map<String, dynamic> json) =
-      _$TimingRepeatImpl.fromJson;
-
-  @override
-  FhirDuration? get boundsDuration;
-  @override
-  Range? get boundsRange;
-  @override
-  Period? get boundsPeriod;
-  @override
-  FhirDecimal? get count;
-  @override
-  @JsonKey(name: '_count')
-  Element? get countElement;
-  @override
-  FhirDecimal? get countMax;
-  @override
-  @JsonKey(name: '_countMax')
-  Element? get countMaxElement;
-  @override
-  FhirDecimal? get duration;
-  @override
-  @JsonKey(name: '_duration')
-  Element? get durationElement;
-  @override
-  FhirDecimal? get durationMax;
-  @override
-  @JsonKey(name: '_durationMax')
-  Element? get durationMaxElement;
-  @override
-  TimingRepeatDurationUnit? get durationUnit;
-  @override
-  @JsonKey(name: '_durationUnit')
-  Element? get durationUnitElement;
-  @override
-  FhirDecimal? get frequency;
-  @override
-  @JsonKey(name: '_frequency')
-  Element? get frequencyElement;
-  @override
-  FhirDecimal? get frequencyMax;
-  @override
-  @JsonKey(name: '_frequencyMax')
-  Element? get frequencyMaxElement;
-  @override
-  FhirDecimal? get period;
-  @override
-  @JsonKey(name: '_period')
-  Element? get periodElement;
-  @override
-  FhirDecimal? get periodMax;
-  @override
-  @JsonKey(name: '_periodMax')
-  Element? get periodMaxElement;
-  @override
-  TimingRepeatPeriodUnit? get periodUnit;
-  @override
-  @JsonKey(name: '_periodUnit')
-  Element? get periodUnitElement;
-  @override
-  List<String>? get dayOfWeek;
-  @override
-  @JsonKey(name: '_dayOfWeek')
-  List<Element?>? get dayOfWeekElement;
-  @override
-  List<FhirTime>? get timeOfDay;
-  @override
-  @JsonKey(name: '_timeOfDay')
-  List<Element?>? get timeOfDayElement;
-  @override
-  List<TimingRepeatWhen>? get when;
-  @override
-  @JsonKey(name: '_when')
-  List<Element?>? get whenElement;
-  @override
-  FhirDecimal? get offset;
-  @override
-  @JsonKey(name: '_offset')
-  Element? get offsetElement;
-
-  /// Create a copy of TimingRepeat
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$TimingRepeatImplCopyWith<_$TimingRepeatImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<Element?>? _dayOfWeekElement;
+@override@JsonKey(name: '_dayOfWeek') List<Element?>? get dayOfWeekElement {
+  final value = _dayOfWeekElement;
+  if (value == null) return null;
+  if (_dayOfWeekElement is EqualUnmodifiableListView) return _dayOfWeekElement;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+ final  List<FhirTime>? _timeOfDay;
+@override List<FhirTime>? get timeOfDay {
+  final value = _timeOfDay;
+  if (value == null) return null;
+  if (_timeOfDay is EqualUnmodifiableListView) return _timeOfDay;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+ final  List<Element?>? _timeOfDayElement;
+@override@JsonKey(name: '_timeOfDay') List<Element?>? get timeOfDayElement {
+  final value = _timeOfDayElement;
+  if (value == null) return null;
+  if (_timeOfDayElement is EqualUnmodifiableListView) return _timeOfDayElement;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+ final  List<TimingRepeatWhen>? _when;
+@override List<TimingRepeatWhen>? get when {
+  final value = _when;
+  if (value == null) return null;
+  if (_when is EqualUnmodifiableListView) return _when;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+ final  List<Element?>? _whenElement;
+@override@JsonKey(name: '_when') List<Element?>? get whenElement {
+  final value = _whenElement;
+  if (value == null) return null;
+  if (_whenElement is EqualUnmodifiableListView) return _whenElement;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  FhirDecimal? offset;
+@override@JsonKey(name: '_offset') final  Element? offsetElement;
+
+/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$TimingRepeatCopyWith<_TimingRepeat> get copyWith => __$TimingRepeatCopyWithImpl<_TimingRepeat>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$TimingRepeatToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _TimingRepeat&&(identical(other.boundsDuration, boundsDuration) || other.boundsDuration == boundsDuration)&&(identical(other.boundsRange, boundsRange) || other.boundsRange == boundsRange)&&(identical(other.boundsPeriod, boundsPeriod) || other.boundsPeriod == boundsPeriod)&&(identical(other.count, count) || other.count == count)&&(identical(other.countElement, countElement) || other.countElement == countElement)&&(identical(other.countMax, countMax) || other.countMax == countMax)&&(identical(other.countMaxElement, countMaxElement) || other.countMaxElement == countMaxElement)&&(identical(other.duration, duration) || other.duration == duration)&&(identical(other.durationElement, durationElement) || other.durationElement == durationElement)&&(identical(other.durationMax, durationMax) || other.durationMax == durationMax)&&(identical(other.durationMaxElement, durationMaxElement) || other.durationMaxElement == durationMaxElement)&&(identical(other.durationUnit, durationUnit) || other.durationUnit == durationUnit)&&(identical(other.durationUnitElement, durationUnitElement) || other.durationUnitElement == durationUnitElement)&&(identical(other.frequency, frequency) || other.frequency == frequency)&&(identical(other.frequencyElement, frequencyElement) || other.frequencyElement == frequencyElement)&&(identical(other.frequencyMax, frequencyMax) || other.frequencyMax == frequencyMax)&&(identical(other.frequencyMaxElement, frequencyMaxElement) || other.frequencyMaxElement == frequencyMaxElement)&&(identical(other.period, period) || other.period == period)&&(identical(other.periodElement, periodElement) || other.periodElement == periodElement)&&(identical(other.periodMax, periodMax) || other.periodMax == periodMax)&&(identical(other.periodMaxElement, periodMaxElement) || other.periodMaxElement == periodMaxElement)&&(identical(other.periodUnit, periodUnit) || other.periodUnit == periodUnit)&&(identical(other.periodUnitElement, periodUnitElement) || other.periodUnitElement == periodUnitElement)&&const DeepCollectionEquality().equals(other._dayOfWeek, _dayOfWeek)&&const DeepCollectionEquality().equals(other._dayOfWeekElement, _dayOfWeekElement)&&const DeepCollectionEquality().equals(other._timeOfDay, _timeOfDay)&&const DeepCollectionEquality().equals(other._timeOfDayElement, _timeOfDayElement)&&const DeepCollectionEquality().equals(other._when, _when)&&const DeepCollectionEquality().equals(other._whenElement, _whenElement)&&(identical(other.offset, offset) || other.offset == offset)&&(identical(other.offsetElement, offsetElement) || other.offsetElement == offsetElement));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,boundsDuration,boundsRange,boundsPeriod,count,countElement,countMax,countMaxElement,duration,durationElement,durationMax,durationMaxElement,durationUnit,durationUnitElement,frequency,frequencyElement,frequencyMax,frequencyMaxElement,period,periodElement,periodMax,periodMaxElement,periodUnit,periodUnitElement,const DeepCollectionEquality().hash(_dayOfWeek),const DeepCollectionEquality().hash(_dayOfWeekElement),const DeepCollectionEquality().hash(_timeOfDay),const DeepCollectionEquality().hash(_timeOfDayElement),const DeepCollectionEquality().hash(_when),const DeepCollectionEquality().hash(_whenElement),offset,offsetElement]);
+
+@override
+String toString() {
+  return 'TimingRepeat(boundsDuration: $boundsDuration, boundsRange: $boundsRange, boundsPeriod: $boundsPeriod, count: $count, countElement: $countElement, countMax: $countMax, countMaxElement: $countMaxElement, duration: $duration, durationElement: $durationElement, durationMax: $durationMax, durationMaxElement: $durationMaxElement, durationUnit: $durationUnit, durationUnitElement: $durationUnitElement, frequency: $frequency, frequencyElement: $frequencyElement, frequencyMax: $frequencyMax, frequencyMaxElement: $frequencyMaxElement, period: $period, periodElement: $periodElement, periodMax: $periodMax, periodMaxElement: $periodMaxElement, periodUnit: $periodUnit, periodUnitElement: $periodUnitElement, dayOfWeek: $dayOfWeek, dayOfWeekElement: $dayOfWeekElement, timeOfDay: $timeOfDay, timeOfDayElement: $timeOfDayElement, when: $when, whenElement: $whenElement, offset: $offset, offsetElement: $offsetElement)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$TimingRepeatCopyWith<$Res> implements $TimingRepeatCopyWith<$Res> {
+  factory _$TimingRepeatCopyWith(_TimingRepeat value, $Res Function(_TimingRepeat) _then) = __$TimingRepeatCopyWithImpl;
+@override @useResult
+$Res call({
+ FhirDuration? boundsDuration, Range? boundsRange, Period? boundsPeriod, FhirDecimal? count,@JsonKey(name: '_count') Element? countElement, FhirDecimal? countMax,@JsonKey(name: '_countMax') Element? countMaxElement, FhirDecimal? duration,@JsonKey(name: '_duration') Element? durationElement, FhirDecimal? durationMax,@JsonKey(name: '_durationMax') Element? durationMaxElement, TimingRepeatDurationUnit? durationUnit,@JsonKey(name: '_durationUnit') Element? durationUnitElement, FhirDecimal? frequency,@JsonKey(name: '_frequency') Element? frequencyElement, FhirDecimal? frequencyMax,@JsonKey(name: '_frequencyMax') Element? frequencyMaxElement, FhirDecimal? period,@JsonKey(name: '_period') Element? periodElement, FhirDecimal? periodMax,@JsonKey(name: '_periodMax') Element? periodMaxElement, TimingRepeatPeriodUnit? periodUnit,@JsonKey(name: '_periodUnit') Element? periodUnitElement, List<String>? dayOfWeek,@JsonKey(name: '_dayOfWeek') List<Element?>? dayOfWeekElement, List<FhirTime>? timeOfDay,@JsonKey(name: '_timeOfDay') List<Element?>? timeOfDayElement, List<TimingRepeatWhen>? when,@JsonKey(name: '_when') List<Element?>? whenElement, FhirDecimal? offset,@JsonKey(name: '_offset') Element? offsetElement
+});
+
+
+@override $FhirDurationCopyWith<$Res>? get boundsDuration;@override $RangeCopyWith<$Res>? get boundsRange;@override $PeriodCopyWith<$Res>? get boundsPeriod;@override $ElementCopyWith<$Res>? get countElement;@override $ElementCopyWith<$Res>? get countMaxElement;@override $ElementCopyWith<$Res>? get durationElement;@override $ElementCopyWith<$Res>? get durationMaxElement;@override $ElementCopyWith<$Res>? get durationUnitElement;@override $ElementCopyWith<$Res>? get frequencyElement;@override $ElementCopyWith<$Res>? get frequencyMaxElement;@override $ElementCopyWith<$Res>? get periodElement;@override $ElementCopyWith<$Res>? get periodMaxElement;@override $ElementCopyWith<$Res>? get periodUnitElement;@override $ElementCopyWith<$Res>? get offsetElement;
+
+}
+/// @nodoc
+class __$TimingRepeatCopyWithImpl<$Res>
+    implements _$TimingRepeatCopyWith<$Res> {
+  __$TimingRepeatCopyWithImpl(this._self, this._then);
+
+  final _TimingRepeat _self;
+  final $Res Function(_TimingRepeat) _then;
+
+/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? boundsDuration = freezed,Object? boundsRange = freezed,Object? boundsPeriod = freezed,Object? count = freezed,Object? countElement = freezed,Object? countMax = freezed,Object? countMaxElement = freezed,Object? duration = freezed,Object? durationElement = freezed,Object? durationMax = freezed,Object? durationMaxElement = freezed,Object? durationUnit = freezed,Object? durationUnitElement = freezed,Object? frequency = freezed,Object? frequencyElement = freezed,Object? frequencyMax = freezed,Object? frequencyMaxElement = freezed,Object? period = freezed,Object? periodElement = freezed,Object? periodMax = freezed,Object? periodMaxElement = freezed,Object? periodUnit = freezed,Object? periodUnitElement = freezed,Object? dayOfWeek = freezed,Object? dayOfWeekElement = freezed,Object? timeOfDay = freezed,Object? timeOfDayElement = freezed,Object? when = freezed,Object? whenElement = freezed,Object? offset = freezed,Object? offsetElement = freezed,}) {
+  return _then(_TimingRepeat(
+boundsDuration: freezed == boundsDuration ? _self.boundsDuration : boundsDuration // ignore: cast_nullable_to_non_nullable
+as FhirDuration?,boundsRange: freezed == boundsRange ? _self.boundsRange : boundsRange // ignore: cast_nullable_to_non_nullable
+as Range?,boundsPeriod: freezed == boundsPeriod ? _self.boundsPeriod : boundsPeriod // ignore: cast_nullable_to_non_nullable
+as Period?,count: freezed == count ? _self.count : count // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,countElement: freezed == countElement ? _self.countElement : countElement // ignore: cast_nullable_to_non_nullable
+as Element?,countMax: freezed == countMax ? _self.countMax : countMax // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,countMaxElement: freezed == countMaxElement ? _self.countMaxElement : countMaxElement // ignore: cast_nullable_to_non_nullable
+as Element?,duration: freezed == duration ? _self.duration : duration // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,durationElement: freezed == durationElement ? _self.durationElement : durationElement // ignore: cast_nullable_to_non_nullable
+as Element?,durationMax: freezed == durationMax ? _self.durationMax : durationMax // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,durationMaxElement: freezed == durationMaxElement ? _self.durationMaxElement : durationMaxElement // ignore: cast_nullable_to_non_nullable
+as Element?,durationUnit: freezed == durationUnit ? _self.durationUnit : durationUnit // ignore: cast_nullable_to_non_nullable
+as TimingRepeatDurationUnit?,durationUnitElement: freezed == durationUnitElement ? _self.durationUnitElement : durationUnitElement // ignore: cast_nullable_to_non_nullable
+as Element?,frequency: freezed == frequency ? _self.frequency : frequency // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,frequencyElement: freezed == frequencyElement ? _self.frequencyElement : frequencyElement // ignore: cast_nullable_to_non_nullable
+as Element?,frequencyMax: freezed == frequencyMax ? _self.frequencyMax : frequencyMax // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,frequencyMaxElement: freezed == frequencyMaxElement ? _self.frequencyMaxElement : frequencyMaxElement // ignore: cast_nullable_to_non_nullable
+as Element?,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,periodElement: freezed == periodElement ? _self.periodElement : periodElement // ignore: cast_nullable_to_non_nullable
+as Element?,periodMax: freezed == periodMax ? _self.periodMax : periodMax // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,periodMaxElement: freezed == periodMaxElement ? _self.periodMaxElement : periodMaxElement // ignore: cast_nullable_to_non_nullable
+as Element?,periodUnit: freezed == periodUnit ? _self.periodUnit : periodUnit // ignore: cast_nullable_to_non_nullable
+as TimingRepeatPeriodUnit?,periodUnitElement: freezed == periodUnitElement ? _self.periodUnitElement : periodUnitElement // ignore: cast_nullable_to_non_nullable
+as Element?,dayOfWeek: freezed == dayOfWeek ? _self._dayOfWeek : dayOfWeek // ignore: cast_nullable_to_non_nullable
+as List<String>?,dayOfWeekElement: freezed == dayOfWeekElement ? _self._dayOfWeekElement : dayOfWeekElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,timeOfDay: freezed == timeOfDay ? _self._timeOfDay : timeOfDay // ignore: cast_nullable_to_non_nullable
+as List<FhirTime>?,timeOfDayElement: freezed == timeOfDayElement ? _self._timeOfDayElement : timeOfDayElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,when: freezed == when ? _self._when : when // ignore: cast_nullable_to_non_nullable
+as List<TimingRepeatWhen>?,whenElement: freezed == whenElement ? _self._whenElement : whenElement // ignore: cast_nullable_to_non_nullable
+as List<Element?>?,offset: freezed == offset ? _self.offset : offset // ignore: cast_nullable_to_non_nullable
+as FhirDecimal?,offsetElement: freezed == offsetElement ? _self.offsetElement : offsetElement // ignore: cast_nullable_to_non_nullable
+as Element?,
+  ));
+}
+
+/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirDurationCopyWith<$Res>? get boundsDuration {
+    if (_self.boundsDuration == null) {
+    return null;
+  }
+
+  return $FhirDurationCopyWith<$Res>(_self.boundsDuration!, (value) {
+    return _then(_self.copyWith(boundsDuration: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$RangeCopyWith<$Res>? get boundsRange {
+    if (_self.boundsRange == null) {
+    return null;
+  }
+
+  return $RangeCopyWith<$Res>(_self.boundsRange!, (value) {
+    return _then(_self.copyWith(boundsRange: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<$Res>? get boundsPeriod {
+    if (_self.boundsPeriod == null) {
+    return null;
+  }
+
+  return $PeriodCopyWith<$Res>(_self.boundsPeriod!, (value) {
+    return _then(_self.copyWith(boundsPeriod: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get countElement {
+    if (_self.countElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.countElement!, (value) {
+    return _then(_self.copyWith(countElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get countMaxElement {
+    if (_self.countMaxElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.countMaxElement!, (value) {
+    return _then(_self.copyWith(countMaxElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get durationElement {
+    if (_self.durationElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.durationElement!, (value) {
+    return _then(_self.copyWith(durationElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get durationMaxElement {
+    if (_self.durationMaxElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.durationMaxElement!, (value) {
+    return _then(_self.copyWith(durationMaxElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get durationUnitElement {
+    if (_self.durationUnitElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.durationUnitElement!, (value) {
+    return _then(_self.copyWith(durationUnitElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get frequencyElement {
+    if (_self.frequencyElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.frequencyElement!, (value) {
+    return _then(_self.copyWith(frequencyElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get frequencyMaxElement {
+    if (_self.frequencyMaxElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.frequencyMaxElement!, (value) {
+    return _then(_self.copyWith(frequencyMaxElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get periodElement {
+    if (_self.periodElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.periodElement!, (value) {
+    return _then(_self.copyWith(periodElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get periodMaxElement {
+    if (_self.periodMaxElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.periodMaxElement!, (value) {
+    return _then(_self.copyWith(periodMaxElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get periodUnitElement {
+    if (_self.periodUnitElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.periodUnitElement!, (value) {
+    return _then(_self.copyWith(periodUnitElement: value));
+  });
+}/// Create a copy of TimingRepeat
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get offsetElement {
+    if (_self.offsetElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.offsetElement!, (value) {
+    return _then(_self.copyWith(offsetElement: value));
+  });
+}
+}
+
+// dart format on

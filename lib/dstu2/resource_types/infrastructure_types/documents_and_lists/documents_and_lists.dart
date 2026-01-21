@@ -89,7 +89,7 @@ class Composition with Resource, _$Composition {
 }
 
 @freezed
-class CompositionAttester with _$CompositionAttester {
+sealed class CompositionAttester with _$CompositionAttester {
   const CompositionAttester._();
   const factory CompositionAttester({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -138,7 +138,7 @@ class CompositionAttester with _$CompositionAttester {
 }
 
 @freezed
-class CompositionEvent with _$CompositionEvent {
+sealed class CompositionEvent with _$CompositionEvent {
   const CompositionEvent._();
   const factory CompositionEvent({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -185,7 +185,7 @@ class CompositionEvent with _$CompositionEvent {
 }
 
 @freezed
-class CompositionSection with _$CompositionSection {
+sealed class CompositionSection with _$CompositionSection {
   const CompositionSection._();
   const factory CompositionSection({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -310,7 +310,7 @@ class DocumentManifest with Resource, _$DocumentManifest {
 }
 
 @freezed
-class DocumentManifestContent with _$DocumentManifestContent {
+sealed class DocumentManifestContent with _$DocumentManifestContent {
   const DocumentManifestContent._();
   const factory DocumentManifestContent({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -356,7 +356,7 @@ class DocumentManifestContent with _$DocumentManifestContent {
 }
 
 @freezed
-class DocumentManifestRelated with _$DocumentManifestRelated {
+sealed class DocumentManifestRelated with _$DocumentManifestRelated {
   const DocumentManifestRelated._();
   const factory DocumentManifestRelated({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -476,7 +476,7 @@ class DocumentReference with Resource, _$DocumentReference {
 }
 
 @freezed
-class DocumentReferenceRelatesTo with _$DocumentReferenceRelatesTo {
+sealed class DocumentReferenceRelatesTo with _$DocumentReferenceRelatesTo {
   const DocumentReferenceRelatesTo._();
   const factory DocumentReferenceRelatesTo({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -524,7 +524,7 @@ class DocumentReferenceRelatesTo with _$DocumentReferenceRelatesTo {
 }
 
 @freezed
-class DocumentReferenceContent with _$DocumentReferenceContent {
+sealed class DocumentReferenceContent with _$DocumentReferenceContent {
   const DocumentReferenceContent._();
   const factory DocumentReferenceContent({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -570,7 +570,7 @@ class DocumentReferenceContent with _$DocumentReferenceContent {
 }
 
 @freezed
-class DocumentReferenceContext with _$DocumentReferenceContext {
+sealed class DocumentReferenceContext with _$DocumentReferenceContext {
   const DocumentReferenceContext._();
   const factory DocumentReferenceContext({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -621,7 +621,7 @@ class DocumentReferenceContext with _$DocumentReferenceContext {
 }
 
 @freezed
-class DocumentReferenceContextRelated with _$DocumentReferenceContextRelated {
+sealed class DocumentReferenceContextRelated with _$DocumentReferenceContextRelated {
   const DocumentReferenceContextRelated._();
   const factory DocumentReferenceContextRelated({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -738,7 +738,7 @@ class FhirList with Resource, _$FhirList {
 }
 
 @freezed
-class FhirListEntry with _$FhirListEntry {
+sealed class FhirListEntry with _$FhirListEntry {
   const FhirListEntry._();
   const factory FhirListEntry({
     @JsonKey(name: 'id') FhirId? fhirId,

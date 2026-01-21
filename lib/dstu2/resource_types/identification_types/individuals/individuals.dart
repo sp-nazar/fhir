@@ -418,7 +418,7 @@ class Patient with Resource, _$Patient {
 }
 
 @freezed
-class PatientContact with _$PatientContact {
+sealed class PatientContact with _$PatientContact {
   const PatientContact._();
   const factory PatientContact({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -615,7 +615,7 @@ class PatientContact with _$PatientContact {
 }
 
 @freezed
-class PatientAnimal with _$PatientAnimal {
+sealed class PatientAnimal with _$PatientAnimal {
   const PatientAnimal._();
   const factory PatientAnimal({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -662,7 +662,7 @@ class PatientAnimal with _$PatientAnimal {
 }
 
 @freezed
-class PatientCommunication with _$PatientCommunication {
+sealed class PatientCommunication with _$PatientCommunication {
   const PatientCommunication._();
   const factory PatientCommunication({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -709,7 +709,7 @@ class PatientCommunication with _$PatientCommunication {
 }
 
 @freezed
-class PatientLink with _$PatientLink {
+sealed class PatientLink with _$PatientLink {
   const PatientLink._();
   const factory PatientLink({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1072,7 +1072,7 @@ class Practitioner with Resource, _$Practitioner {
 }
 
 @freezed
-class PractitionerPractitionerRole with _$PractitionerPractitionerRole {
+sealed class PractitionerPractitionerRole with _$PractitionerPractitionerRole {
   const PractitionerPractitionerRole._();
   const factory PractitionerPractitionerRole({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1123,7 +1123,7 @@ class PractitionerPractitionerRole with _$PractitionerPractitionerRole {
 }
 
 @freezed
-class PractitionerQualification with _$PractitionerQualification {
+sealed class PractitionerQualification with _$PractitionerQualification {
   const PractitionerQualification._();
   const factory PractitionerQualification({
     @JsonKey(name: 'id') FhirId? fhirId,

@@ -268,7 +268,7 @@ class Account with Resource, _$Account {
 
 /// [AccountCoverage] A financial tool for tracking value accrued for a
 @freezed
-class AccountCoverage with _$AccountCoverage {
+sealed class AccountCoverage with _$AccountCoverage {
   /// [AccountCoverage] A financial tool for tracking value accrued for a
   const AccountCoverage._();
 
@@ -388,7 +388,7 @@ class AccountCoverage with _$AccountCoverage {
 
 /// [AccountGuarantor] A financial tool for tracking value accrued for a
 @freezed
-class AccountGuarantor with _$AccountGuarantor {
+sealed class AccountGuarantor with _$AccountGuarantor {
   /// [AccountGuarantor] A financial tool for tracking value accrued for a
   const AccountGuarantor._();
 
@@ -890,7 +890,7 @@ class ChargeItem with Resource, _$ChargeItem {
 
 /// [ChargeItemPerformer] The resource ChargeItem describes the provision of
 @freezed
-class ChargeItemPerformer with _$ChargeItemPerformer {
+sealed class ChargeItemPerformer with _$ChargeItemPerformer {
   /// [ChargeItemPerformer] The resource ChargeItem describes the provision of
   const ChargeItemPerformer._();
 
@@ -2301,7 +2301,7 @@ class Contract with Resource, _$Contract {
 
 /// [ContractContentDefinition] Legally enforceable, formally recorded
 @freezed
-class ContractContentDefinition with _$ContractContentDefinition {
+sealed class ContractContentDefinition with _$ContractContentDefinition {
   /// [ContractContentDefinition] Legally enforceable, formally recorded
   const ContractContentDefinition._();
 
@@ -2462,7 +2462,7 @@ class ContractContentDefinition with _$ContractContentDefinition {
 
 /// [ContractTerm] Legally enforceable, formally recorded unilateral or
 @freezed
-class ContractTerm with _$ContractTerm {
+sealed class ContractTerm with _$ContractTerm {
   /// [ContractTerm] Legally enforceable, formally recorded unilateral or
   const ContractTerm._();
 
@@ -2649,7 +2649,7 @@ class ContractTerm with _$ContractTerm {
 
 /// [ContractSecurityLabel] Legally enforceable, formally recorded
 @freezed
-class ContractSecurityLabel with _$ContractSecurityLabel {
+sealed class ContractSecurityLabel with _$ContractSecurityLabel {
   /// [ContractSecurityLabel] Legally enforceable, formally recorded
   const ContractSecurityLabel._();
 
@@ -2778,7 +2778,7 @@ class ContractSecurityLabel with _$ContractSecurityLabel {
 
 /// [ContractOffer] Legally enforceable, formally recorded unilateral or
 @freezed
-class ContractOffer with _$ContractOffer {
+sealed class ContractOffer with _$ContractOffer {
   /// [ContractOffer] Legally enforceable, formally recorded unilateral or
   const ContractOffer._();
 
@@ -2950,7 +2950,7 @@ class ContractOffer with _$ContractOffer {
 
 /// [ContractParty] Legally enforceable, formally recorded unilateral or
 @freezed
-class ContractParty with _$ContractParty {
+sealed class ContractParty with _$ContractParty {
   /// [ContractParty] Legally enforceable, formally recorded unilateral or
   const ContractParty._();
 
@@ -3056,7 +3056,7 @@ class ContractParty with _$ContractParty {
 
 /// [ContractAnswer] Legally enforceable, formally recorded unilateral or
 @freezed
-class ContractAnswer with _$ContractAnswer {
+sealed class ContractAnswer with _$ContractAnswer {
   /// [ContractAnswer] Legally enforceable, formally recorded unilateral or
   const ContractAnswer._();
 
@@ -3324,7 +3324,7 @@ class ContractAnswer with _$ContractAnswer {
 
 /// [ContractAsset] Legally enforceable, formally recorded unilateral or
 @freezed
-class ContractAsset with _$ContractAsset {
+sealed class ContractAsset with _$ContractAsset {
   /// [ContractAsset] Legally enforceable, formally recorded unilateral or
   const ContractAsset._();
 
@@ -3528,7 +3528,7 @@ class ContractAsset with _$ContractAsset {
 
 /// [ContractContext] Legally enforceable, formally recorded unilateral or
 @freezed
-class ContractContext with _$ContractContext {
+sealed class ContractContext with _$ContractContext {
   /// [ContractContext] Legally enforceable, formally recorded unilateral or
   const ContractContext._();
 
@@ -3650,7 +3650,7 @@ class ContractContext with _$ContractContext {
 
 /// [ContractValuedItem] Legally enforceable, formally recorded unilateral
 @freezed
-class ContractValuedItem with _$ContractValuedItem {
+sealed class ContractValuedItem with _$ContractValuedItem {
   /// [ContractValuedItem] Legally enforceable, formally recorded unilateral
   const ContractValuedItem._();
 
@@ -3891,7 +3891,7 @@ class ContractValuedItem with _$ContractValuedItem {
 
 /// [ContractAction] Legally enforceable, formally recorded unilateral or
 @freezed
-class ContractAction with _$ContractAction {
+sealed class ContractAction with _$ContractAction {
   /// [ContractAction] Legally enforceable, formally recorded unilateral or
   const ContractAction._();
 
@@ -4188,7 +4188,7 @@ class ContractAction with _$ContractAction {
 
 /// [ContractSubject] Legally enforceable, formally recorded unilateral or
 @freezed
-class ContractSubject with _$ContractSubject {
+sealed class ContractSubject with _$ContractSubject {
   /// [ContractSubject] Legally enforceable, formally recorded unilateral or
   const ContractSubject._();
 
@@ -4296,7 +4296,7 @@ class ContractSubject with _$ContractSubject {
 
 /// [ContractSigner] Legally enforceable, formally recorded unilateral or
 @freezed
-class ContractSigner with _$ContractSigner {
+sealed class ContractSigner with _$ContractSigner {
   /// [ContractSigner] Legally enforceable, formally recorded unilateral or
   const ContractSigner._();
 
@@ -4407,7 +4407,7 @@ class ContractSigner with _$ContractSigner {
 
 /// [ContractFriendly] Legally enforceable, formally recorded unilateral or
 @freezed
-class ContractFriendly with _$ContractFriendly {
+sealed class ContractFriendly with _$ContractFriendly {
   /// [ContractFriendly] Legally enforceable, formally recorded unilateral or
   const ContractFriendly._();
 
@@ -4521,7 +4521,7 @@ class ContractFriendly with _$ContractFriendly {
 
 /// [ContractLegal] Legally enforceable, formally recorded unilateral or
 @freezed
-class ContractLegal with _$ContractLegal {
+sealed class ContractLegal with _$ContractLegal {
   /// [ContractLegal] Legally enforceable, formally recorded unilateral or
   const ContractLegal._();
 
@@ -4627,7 +4627,7 @@ class ContractLegal with _$ContractLegal {
 
 /// [ContractRule] Legally enforceable, formally recorded unilateral or
 @freezed
-class ContractRule with _$ContractRule {
+sealed class ContractRule with _$ContractRule {
   /// [ContractRule] Legally enforceable, formally recorded unilateral or
   const ContractRule._();
 
@@ -5233,7 +5233,7 @@ class ExplanationOfBenefit with Resource, _$ExplanationOfBenefit {
 
 /// [ExplanationOfBenefitRelated] This resource provides: the claim details;
 @freezed
-class ExplanationOfBenefitRelated with _$ExplanationOfBenefitRelated {
+sealed class ExplanationOfBenefitRelated with _$ExplanationOfBenefitRelated {
   /// [ExplanationOfBenefitRelated] This resource provides: the claim details;
   const ExplanationOfBenefitRelated._();
 
@@ -5348,7 +5348,7 @@ class ExplanationOfBenefitRelated with _$ExplanationOfBenefitRelated {
 
 /// [ExplanationOfBenefitPayee] This resource provides: the claim details;
 @freezed
-class ExplanationOfBenefitPayee with _$ExplanationOfBenefitPayee {
+sealed class ExplanationOfBenefitPayee with _$ExplanationOfBenefitPayee {
   /// [ExplanationOfBenefitPayee] This resource provides: the claim details;
   const ExplanationOfBenefitPayee._();
 
@@ -5458,7 +5458,7 @@ class ExplanationOfBenefitPayee with _$ExplanationOfBenefitPayee {
 
 /// [ExplanationOfBenefitCareTeam] This resource provides: the claim
 @freezed
-class ExplanationOfBenefitCareTeam with _$ExplanationOfBenefitCareTeam {
+sealed class ExplanationOfBenefitCareTeam with _$ExplanationOfBenefitCareTeam {
   /// [ExplanationOfBenefitCareTeam] This resource provides: the claim
   const ExplanationOfBenefitCareTeam._();
 
@@ -5782,7 +5782,7 @@ class ExplanationOfBenefitSupportingInfo
 
 /// [ExplanationOfBenefitDiagnosis] This resource provides: the claim
 @freezed
-class ExplanationOfBenefitDiagnosis with _$ExplanationOfBenefitDiagnosis {
+sealed class ExplanationOfBenefitDiagnosis with _$ExplanationOfBenefitDiagnosis {
   /// [ExplanationOfBenefitDiagnosis] This resource provides: the claim
   const ExplanationOfBenefitDiagnosis._();
 
@@ -5925,7 +5925,7 @@ class ExplanationOfBenefitDiagnosis with _$ExplanationOfBenefitDiagnosis {
 
 /// [ExplanationOfBenefitProcedure] This resource provides: the claim
 @freezed
-class ExplanationOfBenefitProcedure with _$ExplanationOfBenefitProcedure {
+sealed class ExplanationOfBenefitProcedure with _$ExplanationOfBenefitProcedure {
   /// [ExplanationOfBenefitProcedure] This resource provides: the claim
   const ExplanationOfBenefitProcedure._();
 
@@ -6067,7 +6067,7 @@ class ExplanationOfBenefitProcedure with _$ExplanationOfBenefitProcedure {
 
 /// [ExplanationOfBenefitInsurance] This resource provides: the claim
 @freezed
-class ExplanationOfBenefitInsurance with _$ExplanationOfBenefitInsurance {
+sealed class ExplanationOfBenefitInsurance with _$ExplanationOfBenefitInsurance {
   /// [ExplanationOfBenefitInsurance] This resource provides: the claim
   const ExplanationOfBenefitInsurance._();
 
@@ -6202,7 +6202,7 @@ class ExplanationOfBenefitInsurance with _$ExplanationOfBenefitInsurance {
 
 /// [ExplanationOfBenefitAccident] This resource provides: the claim
 @freezed
-class ExplanationOfBenefitAccident with _$ExplanationOfBenefitAccident {
+sealed class ExplanationOfBenefitAccident with _$ExplanationOfBenefitAccident {
   /// [ExplanationOfBenefitAccident] This resource provides: the claim
   const ExplanationOfBenefitAccident._();
 
@@ -6331,7 +6331,7 @@ class ExplanationOfBenefitAccident with _$ExplanationOfBenefitAccident {
 
 /// [ExplanationOfBenefitItem] This resource provides: the claim details;
 @freezed
-class ExplanationOfBenefitItem with _$ExplanationOfBenefitItem {
+sealed class ExplanationOfBenefitItem with _$ExplanationOfBenefitItem {
   /// [ExplanationOfBenefitItem] This resource provides: the claim details;
   const ExplanationOfBenefitItem._();
 
@@ -6640,7 +6640,7 @@ class ExplanationOfBenefitItem with _$ExplanationOfBenefitItem {
 
 /// [ExplanationOfBenefitAdjudication] This resource provides: the claim
 @freezed
-class ExplanationOfBenefitAdjudication with _$ExplanationOfBenefitAdjudication {
+sealed class ExplanationOfBenefitAdjudication with _$ExplanationOfBenefitAdjudication {
   /// [ExplanationOfBenefitAdjudication] This resource provides: the claim
   const ExplanationOfBenefitAdjudication._();
 
@@ -6760,7 +6760,7 @@ class ExplanationOfBenefitAdjudication with _$ExplanationOfBenefitAdjudication {
 
 /// [ExplanationOfBenefitDetail] This resource provides: the claim details;
 @freezed
-class ExplanationOfBenefitDetail with _$ExplanationOfBenefitDetail {
+sealed class ExplanationOfBenefitDetail with _$ExplanationOfBenefitDetail {
   /// [ExplanationOfBenefitDetail] This resource provides: the claim details;
   const ExplanationOfBenefitDetail._();
 
@@ -6969,7 +6969,7 @@ class ExplanationOfBenefitDetail with _$ExplanationOfBenefitDetail {
 
 /// [ExplanationOfBenefitSubDetail] This resource provides: the claim
 @freezed
-class ExplanationOfBenefitSubDetail with _$ExplanationOfBenefitSubDetail {
+sealed class ExplanationOfBenefitSubDetail with _$ExplanationOfBenefitSubDetail {
   /// [ExplanationOfBenefitSubDetail] This resource provides: the claim
   const ExplanationOfBenefitSubDetail._();
 
@@ -7173,7 +7173,7 @@ class ExplanationOfBenefitSubDetail with _$ExplanationOfBenefitSubDetail {
 
 /// [ExplanationOfBenefitAddItem] This resource provides: the claim details;
 @freezed
-class ExplanationOfBenefitAddItem with _$ExplanationOfBenefitAddItem {
+sealed class ExplanationOfBenefitAddItem with _$ExplanationOfBenefitAddItem {
   /// [ExplanationOfBenefitAddItem] This resource provides: the claim details;
   const ExplanationOfBenefitAddItem._();
 
@@ -7441,7 +7441,7 @@ class ExplanationOfBenefitAddItem with _$ExplanationOfBenefitAddItem {
 
 /// [ExplanationOfBenefitDetail1] This resource provides: the claim details;
 @freezed
-class ExplanationOfBenefitDetail1 with _$ExplanationOfBenefitDetail1 {
+sealed class ExplanationOfBenefitDetail1 with _$ExplanationOfBenefitDetail1 {
   /// [ExplanationOfBenefitDetail1] This resource provides: the claim details;
   const ExplanationOfBenefitDetail1._();
 
@@ -7616,7 +7616,7 @@ class ExplanationOfBenefitDetail1 with _$ExplanationOfBenefitDetail1 {
 
 /// [ExplanationOfBenefitSubDetail1] This resource provides: the claim
 @freezed
-class ExplanationOfBenefitSubDetail1 with _$ExplanationOfBenefitSubDetail1 {
+sealed class ExplanationOfBenefitSubDetail1 with _$ExplanationOfBenefitSubDetail1 {
   /// [ExplanationOfBenefitSubDetail1] This resource provides: the claim
   const ExplanationOfBenefitSubDetail1._();
 
@@ -7785,7 +7785,7 @@ class ExplanationOfBenefitSubDetail1 with _$ExplanationOfBenefitSubDetail1 {
 
 /// [ExplanationOfBenefitTotal] This resource provides: the claim details;
 @freezed
-class ExplanationOfBenefitTotal with _$ExplanationOfBenefitTotal {
+sealed class ExplanationOfBenefitTotal with _$ExplanationOfBenefitTotal {
   /// [ExplanationOfBenefitTotal] This resource provides: the claim details;
   const ExplanationOfBenefitTotal._();
 
@@ -7901,7 +7901,7 @@ class ExplanationOfBenefitTotal with _$ExplanationOfBenefitTotal {
 
 /// [ExplanationOfBenefitPayment] This resource provides: the claim details;
 @freezed
-class ExplanationOfBenefitPayment with _$ExplanationOfBenefitPayment {
+sealed class ExplanationOfBenefitPayment with _$ExplanationOfBenefitPayment {
   /// [ExplanationOfBenefitPayment] This resource provides: the claim details;
   const ExplanationOfBenefitPayment._();
 
@@ -8040,7 +8040,7 @@ class ExplanationOfBenefitPayment with _$ExplanationOfBenefitPayment {
 
 /// [ExplanationOfBenefitProcessNote] This resource provides: the claim
 @freezed
-class ExplanationOfBenefitProcessNote with _$ExplanationOfBenefitProcessNote {
+sealed class ExplanationOfBenefitProcessNote with _$ExplanationOfBenefitProcessNote {
   /// [ExplanationOfBenefitProcessNote] This resource provides: the claim
   const ExplanationOfBenefitProcessNote._();
 
@@ -8321,7 +8321,7 @@ class ExplanationOfBenefitBenefitBalance
 
 /// [ExplanationOfBenefitFinancial] This resource provides: the claim
 @freezed
-class ExplanationOfBenefitFinancial with _$ExplanationOfBenefitFinancial {
+sealed class ExplanationOfBenefitFinancial with _$ExplanationOfBenefitFinancial {
   /// [ExplanationOfBenefitFinancial] This resource provides: the claim
   const ExplanationOfBenefitFinancial._();
 
@@ -8749,7 +8749,7 @@ class InsurancePlan with Resource, _$InsurancePlan {
 
 /// [InsurancePlanContact] Details of a Health Insurance product/plan
 @freezed
-class InsurancePlanContact with _$InsurancePlanContact {
+sealed class InsurancePlanContact with _$InsurancePlanContact {
   /// [InsurancePlanContact] Details of a Health Insurance product/plan
   const InsurancePlanContact._();
 
@@ -9016,7 +9016,7 @@ class InsurancePlanContact with _$InsurancePlanContact {
 
 /// [InsurancePlanCoverage] Details of a Health Insurance product/plan
 @freezed
-class InsurancePlanCoverage with _$InsurancePlanCoverage {
+sealed class InsurancePlanCoverage with _$InsurancePlanCoverage {
   /// [InsurancePlanCoverage] Details of a Health Insurance product/plan
   const InsurancePlanCoverage._();
 
@@ -9129,7 +9129,7 @@ class InsurancePlanCoverage with _$InsurancePlanCoverage {
 
 /// [InsurancePlanBenefit] Details of a Health Insurance product/plan
 @freezed
-class InsurancePlanBenefit with _$InsurancePlanBenefit {
+sealed class InsurancePlanBenefit with _$InsurancePlanBenefit {
   /// [InsurancePlanBenefit] Details of a Health Insurance product/plan
   const InsurancePlanBenefit._();
 
@@ -9249,7 +9249,7 @@ class InsurancePlanBenefit with _$InsurancePlanBenefit {
 
 /// [InsurancePlanLimit] Details of a Health Insurance product/plan provided
 @freezed
-class InsurancePlanLimit with _$InsurancePlanLimit {
+sealed class InsurancePlanLimit with _$InsurancePlanLimit {
   /// [InsurancePlanLimit] Details of a Health Insurance product/plan provided
   const InsurancePlanLimit._();
 
@@ -9357,7 +9357,7 @@ class InsurancePlanLimit with _$InsurancePlanLimit {
 
 /// [InsurancePlanPlan] Details of a Health Insurance product/plan provided
 @freezed
-class InsurancePlanPlan with _$InsurancePlanPlan {
+sealed class InsurancePlanPlan with _$InsurancePlanPlan {
   /// [InsurancePlanPlan] Details of a Health Insurance product/plan provided
   const InsurancePlanPlan._();
 
@@ -9491,7 +9491,7 @@ class InsurancePlanPlan with _$InsurancePlanPlan {
 
 /// [InsurancePlanGeneralCost] Details of a Health Insurance product/plan
 @freezed
-class InsurancePlanGeneralCost with _$InsurancePlanGeneralCost {
+sealed class InsurancePlanGeneralCost with _$InsurancePlanGeneralCost {
   /// [InsurancePlanGeneralCost] Details of a Health Insurance product/plan
   const InsurancePlanGeneralCost._();
 
@@ -9619,7 +9619,7 @@ class InsurancePlanGeneralCost with _$InsurancePlanGeneralCost {
 
 /// [InsurancePlanSpecificCost] Details of a Health Insurance product/plan
 @freezed
-class InsurancePlanSpecificCost with _$InsurancePlanSpecificCost {
+sealed class InsurancePlanSpecificCost with _$InsurancePlanSpecificCost {
   /// [InsurancePlanSpecificCost] Details of a Health Insurance product/plan
   const InsurancePlanSpecificCost._();
 
@@ -9727,7 +9727,7 @@ class InsurancePlanSpecificCost with _$InsurancePlanSpecificCost {
 
 /// [InsurancePlanBenefit1] Details of a Health Insurance product/plan
 @freezed
-class InsurancePlanBenefit1 with _$InsurancePlanBenefit1 {
+sealed class InsurancePlanBenefit1 with _$InsurancePlanBenefit1 {
   /// [InsurancePlanBenefit1] Details of a Health Insurance product/plan
   const InsurancePlanBenefit1._();
 
@@ -9835,7 +9835,7 @@ class InsurancePlanBenefit1 with _$InsurancePlanBenefit1 {
 
 /// [InsurancePlanCost] Details of a Health Insurance product/plan provided
 @freezed
-class InsurancePlanCost with _$InsurancePlanCost {
+sealed class InsurancePlanCost with _$InsurancePlanCost {
   /// [InsurancePlanCost] Details of a Health Insurance product/plan provided
   const InsurancePlanCost._();
 

@@ -99,7 +99,7 @@ class Claim with Resource, _$Claim {
 }
 
 @freezed
-class ClaimRelated with _$ClaimRelated {
+sealed class ClaimRelated with _$ClaimRelated {
   const ClaimRelated._();
   const factory ClaimRelated({
     Reference? claim,
@@ -143,7 +143,7 @@ class ClaimRelated with _$ClaimRelated {
 }
 
 @freezed
-class ClaimPayee with _$ClaimPayee {
+sealed class ClaimPayee with _$ClaimPayee {
   const ClaimPayee._();
   const factory ClaimPayee({
     required CodeableConcept type,
@@ -186,7 +186,7 @@ class ClaimPayee with _$ClaimPayee {
 }
 
 @freezed
-class ClaimCareTeam with _$ClaimCareTeam {
+sealed class ClaimCareTeam with _$ClaimCareTeam {
   const ClaimCareTeam._();
   const factory ClaimCareTeam({
     FhirDecimal? sequence,
@@ -234,7 +234,7 @@ class ClaimCareTeam with _$ClaimCareTeam {
 }
 
 @freezed
-class ClaimInformation with _$ClaimInformation {
+sealed class ClaimInformation with _$ClaimInformation {
   const ClaimInformation._();
   const factory ClaimInformation({
     FhirDecimal? sequence,
@@ -288,7 +288,7 @@ class ClaimInformation with _$ClaimInformation {
 }
 
 @freezed
-class ClaimDiagnosis with _$ClaimDiagnosis {
+sealed class ClaimDiagnosis with _$ClaimDiagnosis {
   const ClaimDiagnosis._();
   const factory ClaimDiagnosis({
     FhirDecimal? sequence,
@@ -335,7 +335,7 @@ class ClaimDiagnosis with _$ClaimDiagnosis {
 }
 
 @freezed
-class ClaimProcedure with _$ClaimProcedure {
+sealed class ClaimProcedure with _$ClaimProcedure {
   const ClaimProcedure._();
   const factory ClaimProcedure({
     FhirDecimal? sequence,
@@ -382,7 +382,7 @@ class ClaimProcedure with _$ClaimProcedure {
 }
 
 @freezed
-class ClaimInsurance with _$ClaimInsurance {
+sealed class ClaimInsurance with _$ClaimInsurance {
   const ClaimInsurance._();
   const factory ClaimInsurance({
     FhirDecimal? sequence,
@@ -433,7 +433,7 @@ class ClaimInsurance with _$ClaimInsurance {
 }
 
 @freezed
-class ClaimAccident with _$ClaimAccident {
+sealed class ClaimAccident with _$ClaimAccident {
   const ClaimAccident._();
   const factory ClaimAccident({
     FhirDate? date,
@@ -479,7 +479,7 @@ class ClaimAccident with _$ClaimAccident {
 }
 
 @freezed
-class ClaimItem with _$ClaimItem {
+sealed class ClaimItem with _$ClaimItem {
   const ClaimItem._();
   const factory ClaimItem({
     FhirDecimal? sequence,
@@ -552,7 +552,7 @@ class ClaimItem with _$ClaimItem {
 }
 
 @freezed
-class ClaimDetail with _$ClaimDetail {
+sealed class ClaimDetail with _$ClaimDetail {
   const ClaimDetail._();
   const factory ClaimDetail({
     FhirDecimal? sequence,
@@ -607,7 +607,7 @@ class ClaimDetail with _$ClaimDetail {
 }
 
 @freezed
-class ClaimSubDetail with _$ClaimSubDetail {
+sealed class ClaimSubDetail with _$ClaimSubDetail {
   const ClaimSubDetail._();
   const factory ClaimSubDetail({
     FhirDecimal? sequence,
@@ -740,7 +740,7 @@ class ClaimResponse with Resource, _$ClaimResponse {
 }
 
 @freezed
-class ClaimResponseItem with _$ClaimResponseItem {
+sealed class ClaimResponseItem with _$ClaimResponseItem {
   const ClaimResponseItem._();
   const factory ClaimResponseItem({
     FhirId? sequenceLinkId,
@@ -787,7 +787,7 @@ class ClaimResponseItem with _$ClaimResponseItem {
 }
 
 @freezed
-class ClaimResponseAdjudication with _$ClaimResponseAdjudication {
+sealed class ClaimResponseAdjudication with _$ClaimResponseAdjudication {
   const ClaimResponseAdjudication._();
   const factory ClaimResponseAdjudication({
     required CodeableConcept category,
@@ -833,7 +833,7 @@ class ClaimResponseAdjudication with _$ClaimResponseAdjudication {
 }
 
 @freezed
-class ClaimResponseDetail with _$ClaimResponseDetail {
+sealed class ClaimResponseDetail with _$ClaimResponseDetail {
   const ClaimResponseDetail._();
   const factory ClaimResponseDetail({
     FhirId? sequenceLinkId,
@@ -880,7 +880,7 @@ class ClaimResponseDetail with _$ClaimResponseDetail {
 }
 
 @freezed
-class ClaimResponseSubDetail with _$ClaimResponseSubDetail {
+sealed class ClaimResponseSubDetail with _$ClaimResponseSubDetail {
   const ClaimResponseSubDetail._();
   const factory ClaimResponseSubDetail({
     FhirId? sequenceLinkId,
@@ -926,7 +926,7 @@ class ClaimResponseSubDetail with _$ClaimResponseSubDetail {
 }
 
 @freezed
-class ClaimResponseAddItem with _$ClaimResponseAddItem {
+sealed class ClaimResponseAddItem with _$ClaimResponseAddItem {
   const ClaimResponseAddItem._();
   const factory ClaimResponseAddItem({
     List<FhirId>? sequenceLinkId,
@@ -978,7 +978,7 @@ class ClaimResponseAddItem with _$ClaimResponseAddItem {
 }
 
 @freezed
-class ClaimResponseDetail1 with _$ClaimResponseDetail1 {
+sealed class ClaimResponseDetail1 with _$ClaimResponseDetail1 {
   const ClaimResponseDetail1._();
   const factory ClaimResponseDetail1({
     CodeableConcept? revenue,
@@ -1027,7 +1027,7 @@ class ClaimResponseDetail1 with _$ClaimResponseDetail1 {
 }
 
 @freezed
-class ClaimResponseError with _$ClaimResponseError {
+sealed class ClaimResponseError with _$ClaimResponseError {
   const ClaimResponseError._();
   const factory ClaimResponseError({
     FhirId? sequenceLinkId,
@@ -1077,7 +1077,7 @@ class ClaimResponseError with _$ClaimResponseError {
 }
 
 @freezed
-class ClaimResponsePayment with _$ClaimResponsePayment {
+sealed class ClaimResponsePayment with _$ClaimResponsePayment {
   const ClaimResponsePayment._();
   const factory ClaimResponsePayment({
     CodeableConcept? type,
@@ -1125,7 +1125,7 @@ class ClaimResponsePayment with _$ClaimResponsePayment {
 }
 
 @freezed
-class ClaimResponseProcessNote with _$ClaimResponseProcessNote {
+sealed class ClaimResponseProcessNote with _$ClaimResponseProcessNote {
   const ClaimResponseProcessNote._();
   const factory ClaimResponseProcessNote({
     FhirDecimal? number,
@@ -1172,7 +1172,7 @@ class ClaimResponseProcessNote with _$ClaimResponseProcessNote {
 }
 
 @freezed
-class ClaimResponseInsurance with _$ClaimResponseInsurance {
+sealed class ClaimResponseInsurance with _$ClaimResponseInsurance {
   const ClaimResponseInsurance._();
   const factory ClaimResponseInsurance({
     FhirDecimal? sequence,

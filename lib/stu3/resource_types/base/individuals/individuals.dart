@@ -82,7 +82,7 @@ class FhirGroup with Resource, _$FhirGroup {
 }
 
 @freezed
-class GroupCharacteristic with _$GroupCharacteristic {
+sealed class GroupCharacteristic with _$GroupCharacteristic {
   const GroupCharacteristic._();
   const factory GroupCharacteristic({
     required CodeableConcept code,
@@ -132,7 +132,7 @@ class GroupCharacteristic with _$GroupCharacteristic {
 }
 
 @freezed
-class GroupMember with _$GroupMember {
+sealed class GroupMember with _$GroupMember {
   const GroupMember._();
   const factory GroupMember({
     required Reference entity,
@@ -579,7 +579,7 @@ class Patient with Resource, _$Patient {
 }
 
 @freezed
-class PatientContact with _$PatientContact {
+sealed class PatientContact with _$PatientContact {
   const PatientContact._();
   const factory PatientContact({
     List<CodeableConcept>? relationship,
@@ -773,7 +773,7 @@ class PatientContact with _$PatientContact {
 }
 
 @freezed
-class PatientAnimal with _$PatientAnimal {
+sealed class PatientAnimal with _$PatientAnimal {
   const PatientAnimal._();
   const factory PatientAnimal({
     required CodeableConcept species,
@@ -817,7 +817,7 @@ class PatientAnimal with _$PatientAnimal {
 }
 
 @freezed
-class PatientCommunication with _$PatientCommunication {
+sealed class PatientCommunication with _$PatientCommunication {
   const PatientCommunication._();
   const factory PatientCommunication({
     required CodeableConcept language,
@@ -861,7 +861,7 @@ class PatientCommunication with _$PatientCommunication {
 }
 
 @freezed
-class PatientLink with _$PatientLink {
+sealed class PatientLink with _$PatientLink {
   const PatientLink._();
   const factory PatientLink({
     required Reference other,
@@ -1286,7 +1286,7 @@ class Person with Resource, _$Person {
 }
 
 @freezed
-class PersonLink with _$PersonLink {
+sealed class PersonLink with _$PersonLink {
   const PersonLink._();
   const factory PersonLink({
     required Reference target,
@@ -1713,7 +1713,7 @@ class Practitioner with Resource, _$Practitioner {
 }
 
 @freezed
-class PractitionerQualification with _$PractitionerQualification {
+sealed class PractitionerQualification with _$PractitionerQualification {
   const PractitionerQualification._();
   const factory PractitionerQualification({
     List<Identifier>? identifier,
@@ -1904,7 +1904,7 @@ class PractitionerRole with Resource, _$PractitionerRole {
 }
 
 @freezed
-class PractitionerRoleAvailableTime with _$PractitionerRoleAvailableTime {
+sealed class PractitionerRoleAvailableTime with _$PractitionerRoleAvailableTime {
   const PractitionerRoleAvailableTime._();
   const factory PractitionerRoleAvailableTime({
     List<String>? daysOfWeek,
@@ -1953,7 +1953,7 @@ class PractitionerRoleAvailableTime with _$PractitionerRoleAvailableTime {
 }
 
 @freezed
-class PractitionerRoleNotAvailable with _$PractitionerRoleNotAvailable {
+sealed class PractitionerRoleNotAvailable with _$PractitionerRoleNotAvailable {
   const PractitionerRoleNotAvailable._();
   const factory PractitionerRoleNotAvailable({
     String? description,

@@ -280,7 +280,7 @@ class CatalogEntry with Resource, _$CatalogEntry {
 
 /// [CatalogEntryRelatedEntry] Catalog entries are wrappers that
 @freezed
-class CatalogEntryRelatedEntry with _$CatalogEntryRelatedEntry {
+sealed class CatalogEntryRelatedEntry with _$CatalogEntryRelatedEntry {
   /// [CatalogEntryRelatedEntry] Catalog entries are wrappers that
   const CatalogEntryRelatedEntry._();
 
@@ -696,7 +696,7 @@ class Composition with Resource, _$Composition {
 
 /// [CompositionAttester] A set of healthcare-related information that is
 @freezed
-class CompositionAttester with _$CompositionAttester {
+sealed class CompositionAttester with _$CompositionAttester {
   /// [CompositionAttester] A set of healthcare-related information that is
   const CompositionAttester._();
 
@@ -825,7 +825,7 @@ class CompositionAttester with _$CompositionAttester {
 
 /// [CompositionRelatesTo] A set of healthcare-related information that is
 @freezed
-class CompositionRelatesTo with _$CompositionRelatesTo {
+sealed class CompositionRelatesTo with _$CompositionRelatesTo {
   /// [CompositionRelatesTo] A set of healthcare-related information that is
   const CompositionRelatesTo._();
 
@@ -951,7 +951,7 @@ class CompositionRelatesTo with _$CompositionRelatesTo {
 
 /// [CompositionEvent] A set of healthcare-related information that is
 @freezed
-class CompositionEvent with _$CompositionEvent {
+sealed class CompositionEvent with _$CompositionEvent {
   /// [CompositionEvent] A set of healthcare-related information that is
   const CompositionEvent._();
 
@@ -1086,7 +1086,7 @@ class CompositionEvent with _$CompositionEvent {
 
 /// [CompositionSection] A set of healthcare-related information that is
 @freezed
-class CompositionSection with _$CompositionSection {
+sealed class CompositionSection with _$CompositionSection {
   /// [CompositionSection] A set of healthcare-related information that is
   const CompositionSection._();
 
@@ -1570,7 +1570,7 @@ class DocumentManifest with Resource, _$DocumentManifest {
 
 /// [DocumentManifestRelated] A collection of documents compiled for a
 @freezed
-class DocumentManifestRelated with _$DocumentManifestRelated {
+sealed class DocumentManifestRelated with _$DocumentManifestRelated {
   /// [DocumentManifestRelated] A collection of documents compiled for a
   const DocumentManifestRelated._();
 
@@ -1990,7 +1990,7 @@ class DocumentReference with Resource, _$DocumentReference {
 
 /// [DocumentReferenceRelatesTo] A reference to a document of any kind for
 @freezed
-class DocumentReferenceRelatesTo with _$DocumentReferenceRelatesTo {
+sealed class DocumentReferenceRelatesTo with _$DocumentReferenceRelatesTo {
   /// [DocumentReferenceRelatesTo] A reference to a document of any kind for
   const DocumentReferenceRelatesTo._();
 
@@ -2107,7 +2107,7 @@ class DocumentReferenceRelatesTo with _$DocumentReferenceRelatesTo {
 
 /// [DocumentReferenceContent] A reference to a document of any kind for any
 @freezed
-class DocumentReferenceContent with _$DocumentReferenceContent {
+sealed class DocumentReferenceContent with _$DocumentReferenceContent {
   /// [DocumentReferenceContent] A reference to a document of any kind for any
   const DocumentReferenceContent._();
 
@@ -2223,7 +2223,7 @@ class DocumentReferenceContent with _$DocumentReferenceContent {
 
 /// [DocumentReferenceContext] A reference to a document of any kind for any
 @freezed
-class DocumentReferenceContext with _$DocumentReferenceContext {
+sealed class DocumentReferenceContext with _$DocumentReferenceContext {
   /// [DocumentReferenceContext] A reference to a document of any kind for any
   const DocumentReferenceContext._();
 

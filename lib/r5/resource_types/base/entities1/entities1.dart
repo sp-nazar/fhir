@@ -386,7 +386,7 @@ class FhirEndpoint with Resource, _$FhirEndpoint {
 ///  endpoint for another FHIR server, or a s/Mime email address. This may
 ///  include any security context information.
 @freezed
-class FhirEndpointPayload with _$FhirEndpointPayload {
+sealed class FhirEndpointPayload with _$FhirEndpointPayload {
   /// [FhirEndpointPayload] The technical details of an endpoint that can be used
   ///  for electronic services, such as for web services providing XDS.b, a
   ///  REST endpoint for another FHIR server, or a s/Mime email address. This
@@ -884,7 +884,7 @@ class HealthcareService with Resource, _$HealthcareService {
 /// [HealthcareServiceEligibility] The details of a healthcare service
 ///  available at a location.
 @freezed
-class HealthcareServiceEligibility with _$HealthcareServiceEligibility {
+sealed class HealthcareServiceEligibility with _$HealthcareServiceEligibility {
   /// [HealthcareServiceEligibility] The details of a healthcare service
   ///  available at a location.
   const HealthcareServiceEligibility._();
@@ -1373,7 +1373,7 @@ class Location with Resource, _$Location {
 ///  services are provided and resources and participants may be stored, found,
 ///  contained, or accommodated.
 @freezed
-class LocationPosition with _$LocationPosition {
+sealed class LocationPosition with _$LocationPosition {
   /// [LocationPosition] Details and position information for a place where
   ///  services are provided and resources and participants may be stored,
   ///  found, contained, or accommodated.
@@ -1796,7 +1796,7 @@ class Organization with Resource, _$Organization {
 ///  departments, community groups, healthcare practice groups, payer/insurer,
 ///  etc.
 @freezed
-class OrganizationQualification with _$OrganizationQualification {
+sealed class OrganizationQualification with _$OrganizationQualification {
   /// [OrganizationQualification] A formally or informally recognized grouping
   ///  of people or organizations formed for the purpose of achieving some form
   ///  of collective action.  Includes companies, institutions, corporations,

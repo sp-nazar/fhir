@@ -6,11 +6,14 @@ part of 'workflow2.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$ProcessRequestImpl _$$ProcessRequestImplFromJson(Map<String, dynamic> json) =>
-    _$ProcessRequestImpl(
-      resourceType: $enumDecodeNullable(
-              _$Dstu2ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Dstu2ResourceType.ProcessRequest) ??
+_ProcessRequest _$ProcessRequestFromJson(Map<String, dynamic> json) =>
+    _ProcessRequest(
+      resourceType:
+          $enumDecodeNullable(
+            _$Dstu2ResourceTypeEnumMap,
+            json['resourceType'],
+            unknownValue: Dstu2ResourceType.ProcessRequest,
+          ) ??
           Dstu2ResourceType.ProcessRequest,
       dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
@@ -23,8 +26,9 @@ _$ProcessRequestImpl _$$ProcessRequestImplFromJson(Map<String, dynamic> json) =>
       implicitRulesElement: json['_implicitRules'] == null
           ? null
           : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
+      language: json['language'] == null
+          ? null
+          : FhirCode.fromJson(json['language']),
       languageElement: json['_language'] == null
           ? null
           : Element.fromJson(json['_language'] as Map<String, dynamic>),
@@ -40,8 +44,11 @@ _$ProcessRequestImpl _$$ProcessRequestImplFromJson(Map<String, dynamic> json) =>
       modifierExtension: (json['modifierExtension'] as List<dynamic>?)
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
           .toList(),
-      action: $enumDecode(_$ProcessRequestActionEnumMap, json['action'],
-          unknownValue: ProcessRequestAction.unknown),
+      action: $enumDecode(
+        _$ProcessRequestActionEnumMap,
+        json['action'],
+        unknownValue: ProcessRequestAction.unknown,
+      ),
       identifier: (json['identifier'] as List<dynamic>?)
           ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
           .toList(),
@@ -76,58 +83,48 @@ _$ProcessRequestImpl _$$ProcessRequestImplFromJson(Map<String, dynamic> json) =>
       item: (json['item'] as List<dynamic>?)
           ?.map((e) => ProcessRequestItem.fromJson(e as Map<String, dynamic>))
           .toList(),
-      include:
-          (json['include'] as List<dynamic>?)?.map((e) => e as String).toList(),
-      exclude:
-          (json['exclude'] as List<dynamic>?)?.map((e) => e as String).toList(),
+      include: (json['include'] as List<dynamic>?)
+          ?.map((e) => e as String)
+          .toList(),
+      exclude: (json['exclude'] as List<dynamic>?)
+          ?.map((e) => e as String)
+          .toList(),
       period: json['period'] == null
           ? null
           : Period.fromJson(json['period'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$ProcessRequestImplToJson(
-        _$ProcessRequestImpl instance) =>
+Map<String, dynamic> _$ProcessRequestToJson(_ProcessRequest instance) =>
     <String, dynamic>{
       'resourceType': _$Dstu2ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
+      'id': ?instance.fhirId?.toJson(),
+      'meta': ?instance.meta?.toJson(),
+      'implicitRules': ?instance.implicitRules?.toJson(),
+      '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+      'language': ?instance.language?.toJson(),
+      '_language': ?instance.languageElement?.toJson(),
+      'text': ?instance.text?.toJson(),
+      'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
       'action': _$ProcessRequestActionEnumMap[instance.action]!,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (instance.ruleset?.toJson() case final value?) 'ruleset': value,
-      if (instance.originalRuleset?.toJson() case final value?)
-        'originalRuleset': value,
-      if (instance.created?.toJson() case final value?) 'created': value,
-      if (instance.target?.toJson() case final value?) 'target': value,
-      if (instance.provider?.toJson() case final value?) 'provider': value,
-      if (instance.organization?.toJson() case final value?)
-        'organization': value,
-      if (instance.request?.toJson() case final value?) 'request': value,
-      if (instance.response?.toJson() case final value?) 'response': value,
-      if (instance.nullify?.toJson() case final value?) 'nullify': value,
-      if (instance.reference case final value?) 'reference': value,
-      if (instance.item?.map((e) => e.toJson()).toList() case final value?)
-        'item': value,
-      if (instance.include case final value?) 'include': value,
-      if (instance.exclude case final value?) 'exclude': value,
-      if (instance.period?.toJson() case final value?) 'period': value,
+      'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+      'ruleset': ?instance.ruleset?.toJson(),
+      'originalRuleset': ?instance.originalRuleset?.toJson(),
+      'created': ?instance.created?.toJson(),
+      'target': ?instance.target?.toJson(),
+      'provider': ?instance.provider?.toJson(),
+      'organization': ?instance.organization?.toJson(),
+      'request': ?instance.request?.toJson(),
+      'response': ?instance.response?.toJson(),
+      'nullify': ?instance.nullify?.toJson(),
+      'reference': ?instance.reference,
+      'item': ?instance.item?.map((e) => e.toJson()).toList(),
+      'include': ?instance.include,
+      'exclude': ?instance.exclude,
+      'period': ?instance.period?.toJson(),
     };
 
 const _$Dstu2ResourceTypeEnumMap = {
@@ -236,9 +233,8 @@ const _$ProcessRequestActionEnumMap = {
   ProcessRequestAction.unknown: 'unknown',
 };
 
-_$ProcessRequestItemImpl _$$ProcessRequestItemImplFromJson(
-        Map<String, dynamic> json) =>
-    _$ProcessRequestItemImpl(
+_ProcessRequestItem _$ProcessRequestItemFromJson(Map<String, dynamic> json) =>
+    _ProcessRequestItem(
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       extension_: (json['extension'] as List<dynamic>?)
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -249,25 +245,24 @@ _$ProcessRequestItemImpl _$$ProcessRequestItemImplFromJson(
       sequenceLinkId: FhirInteger.fromJson(json['sequenceLinkId']),
     );
 
-Map<String, dynamic> _$$ProcessRequestItemImplToJson(
-        _$ProcessRequestItemImpl instance) =>
+Map<String, dynamic> _$ProcessRequestItemToJson(_ProcessRequestItem instance) =>
     <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
+      'id': ?instance.fhirId?.toJson(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
       'sequenceLinkId': instance.sequenceLinkId.toJson(),
     };
 
-_$ProcessResponseImpl _$$ProcessResponseImplFromJson(
-        Map<String, dynamic> json) =>
-    _$ProcessResponseImpl(
-      resourceType: $enumDecodeNullable(
-              _$Dstu2ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Dstu2ResourceType.ProcessResponse) ??
+_ProcessResponse _$ProcessResponseFromJson(Map<String, dynamic> json) =>
+    _ProcessResponse(
+      resourceType:
+          $enumDecodeNullable(
+            _$Dstu2ResourceTypeEnumMap,
+            json['resourceType'],
+            unknownValue: Dstu2ResourceType.ProcessResponse,
+          ) ??
           Dstu2ResourceType.ProcessResponse,
       dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
@@ -280,8 +275,9 @@ _$ProcessResponseImpl _$$ProcessResponseImplFromJson(
       implicitRulesElement: json['_implicitRules'] == null
           ? null
           : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
+      language: json['language'] == null
+          ? null
+          : FhirCode.fromJson(json['language']),
       languageElement: json['_language'] == null
           ? null
           : Element.fromJson(json['_language'] as Map<String, dynamic>),
@@ -325,7 +321,8 @@ _$ProcessResponseImpl _$$ProcessResponseImplFromJson(
       requestOrganization: json['requestOrganization'] == null
           ? null
           : Reference.fromJson(
-              json['requestOrganization'] as Map<String, dynamic>),
+              json['requestOrganization'] as Map<String, dynamic>,
+            ),
       form: json['form'] == null
           ? null
           : Coding.fromJson(json['form'] as Map<String, dynamic>),
@@ -337,86 +334,72 @@ _$ProcessResponseImpl _$$ProcessResponseImplFromJson(
           .toList(),
     );
 
-Map<String, dynamic> _$$ProcessResponseImplToJson(
-        _$ProcessResponseImpl instance) =>
+Map<String, dynamic> _$ProcessResponseToJson(_ProcessResponse instance) =>
     <String, dynamic>{
       'resourceType': _$Dstu2ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (instance.request?.toJson() case final value?) 'request': value,
-      if (instance.outcome?.toJson() case final value?) 'outcome': value,
-      if (instance.disposition case final value?) 'disposition': value,
-      if (instance.ruleset?.toJson() case final value?) 'ruleset': value,
-      if (instance.originalRuleset?.toJson() case final value?)
-        'originalRuleset': value,
-      if (instance.created?.toJson() case final value?) 'created': value,
-      if (instance.organization?.toJson() case final value?)
-        'organization': value,
-      if (instance.requestProvider?.toJson() case final value?)
-        'requestProvider': value,
-      if (instance.requestOrganization?.toJson() case final value?)
-        'requestOrganization': value,
-      if (instance.form?.toJson() case final value?) 'form': value,
-      if (instance.notes?.map((e) => e.toJson()).toList() case final value?)
-        'notes': value,
-      if (instance.error?.map((e) => e.toJson()).toList() case final value?)
-        'error': value,
+      'id': ?instance.fhirId?.toJson(),
+      'meta': ?instance.meta?.toJson(),
+      'implicitRules': ?instance.implicitRules?.toJson(),
+      '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+      'language': ?instance.language?.toJson(),
+      '_language': ?instance.languageElement?.toJson(),
+      'text': ?instance.text?.toJson(),
+      'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+      'request': ?instance.request?.toJson(),
+      'outcome': ?instance.outcome?.toJson(),
+      'disposition': ?instance.disposition,
+      'ruleset': ?instance.ruleset?.toJson(),
+      'originalRuleset': ?instance.originalRuleset?.toJson(),
+      'created': ?instance.created?.toJson(),
+      'organization': ?instance.organization?.toJson(),
+      'requestProvider': ?instance.requestProvider?.toJson(),
+      'requestOrganization': ?instance.requestOrganization?.toJson(),
+      'form': ?instance.form?.toJson(),
+      'notes': ?instance.notes?.map((e) => e.toJson()).toList(),
+      'error': ?instance.error?.map((e) => e.toJson()).toList(),
     };
 
-_$ProcessResponseNotesImpl _$$ProcessResponseNotesImplFromJson(
-        Map<String, dynamic> json) =>
-    _$ProcessResponseNotesImpl(
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      type: json['type'] == null
-          ? null
-          : Coding.fromJson(json['type'] as Map<String, dynamic>),
-      text: json['text'] as String?,
-    );
+_ProcessResponseNotes _$ProcessResponseNotesFromJson(
+  Map<String, dynamic> json,
+) => _ProcessResponseNotes(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  type: json['type'] == null
+      ? null
+      : Coding.fromJson(json['type'] as Map<String, dynamic>),
+  text: json['text'] as String?,
+);
 
-Map<String, dynamic> _$$ProcessResponseNotesImplToJson(
-        _$ProcessResponseNotesImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.type?.toJson() case final value?) 'type': value,
-      if (instance.text case final value?) 'text': value,
-    };
+Map<String, dynamic> _$ProcessResponseNotesToJson(
+  _ProcessResponseNotes instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'type': ?instance.type?.toJson(),
+  'text': ?instance.text,
+};
 
-_$SupplyRequestImpl _$$SupplyRequestImplFromJson(Map<String, dynamic> json) =>
-    _$SupplyRequestImpl(
-      resourceType: $enumDecodeNullable(
-              _$Dstu2ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Dstu2ResourceType.SupplyRequest) ??
+_SupplyRequest _$SupplyRequestFromJson(Map<String, dynamic> json) =>
+    _SupplyRequest(
+      resourceType:
+          $enumDecodeNullable(
+            _$Dstu2ResourceTypeEnumMap,
+            json['resourceType'],
+            unknownValue: Dstu2ResourceType.SupplyRequest,
+          ) ??
           Dstu2ResourceType.SupplyRequest,
       dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
@@ -429,8 +412,9 @@ _$SupplyRequestImpl _$$SupplyRequestImplFromJson(Map<String, dynamic> json) =>
       implicitRulesElement: json['_implicitRules'] == null
           ? null
           : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
+      language: json['language'] == null
+          ? null
+          : FhirCode.fromJson(json['language']),
       languageElement: json['_language'] == null
           ? null
           : Element.fromJson(json['_language'] as Map<String, dynamic>),
@@ -458,8 +442,11 @@ _$SupplyRequestImpl _$$SupplyRequestImplFromJson(Map<String, dynamic> json) =>
       identifier: json['identifier'] == null
           ? null
           : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
-      status: $enumDecodeNullable(_$SupplyRequestStatusEnumMap, json['status'],
-          unknownValue: SupplyRequestStatus.unknown),
+      status: $enumDecodeNullable(
+        _$SupplyRequestStatusEnumMap,
+        json['status'],
+        unknownValue: SupplyRequestStatus.unknown,
+      ),
       statusElement: json['_status'] == null
           ? null
           : Element.fromJson(json['_status'] as Map<String, dynamic>),
@@ -475,7 +462,8 @@ _$SupplyRequestImpl _$$SupplyRequestImplFromJson(Map<String, dynamic> json) =>
       reasonCodeableConcept: json['reasonCodeableConcept'] == null
           ? null
           : CodeableConcept.fromJson(
-              json['reasonCodeableConcept'] as Map<String, dynamic>),
+              json['reasonCodeableConcept'] as Map<String, dynamic>,
+            ),
       reasonReference: json['reasonReference'] == null
           ? null
           : Reference.fromJson(json['reasonReference'] as Map<String, dynamic>),
@@ -484,44 +472,33 @@ _$SupplyRequestImpl _$$SupplyRequestImplFromJson(Map<String, dynamic> json) =>
           : SupplyRequestWhen.fromJson(json['when'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$SupplyRequestImplToJson(_$SupplyRequestImpl instance) =>
+Map<String, dynamic> _$SupplyRequestToJson(_SupplyRequest instance) =>
     <String, dynamic>{
       'resourceType': _$Dstu2ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.patient?.toJson() case final value?) 'patient': value,
-      if (instance.source?.toJson() case final value?) 'source': value,
-      if (instance.date?.toJson() case final value?) 'date': value,
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      if (_$SupplyRequestStatusEnumMap[instance.status] case final value?)
-        'status': value,
-      if (instance.statusElement?.toJson() case final value?) '_status': value,
-      if (instance.kind?.toJson() case final value?) 'kind': value,
-      if (instance.orderedItem?.toJson() case final value?)
-        'orderedItem': value,
-      if (instance.supplier?.map((e) => e.toJson()).toList() case final value?)
-        'supplier': value,
-      if (instance.reasonCodeableConcept?.toJson() case final value?)
-        'reasonCodeableConcept': value,
-      if (instance.reasonReference?.toJson() case final value?)
-        'reasonReference': value,
-      if (instance.when?.toJson() case final value?) 'when': value,
+      'id': ?instance.fhirId?.toJson(),
+      'meta': ?instance.meta?.toJson(),
+      'implicitRules': ?instance.implicitRules?.toJson(),
+      '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+      'language': ?instance.language?.toJson(),
+      '_language': ?instance.languageElement?.toJson(),
+      'text': ?instance.text?.toJson(),
+      'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'patient': ?instance.patient?.toJson(),
+      'source': ?instance.source?.toJson(),
+      'date': ?instance.date?.toJson(),
+      'identifier': ?instance.identifier?.toJson(),
+      'status': ?_$SupplyRequestStatusEnumMap[instance.status],
+      '_status': ?instance.statusElement?.toJson(),
+      'kind': ?instance.kind?.toJson(),
+      'orderedItem': ?instance.orderedItem?.toJson(),
+      'supplier': ?instance.supplier?.map((e) => e.toJson()).toList(),
+      'reasonCodeableConcept': ?instance.reasonCodeableConcept?.toJson(),
+      'reasonReference': ?instance.reasonReference?.toJson(),
+      'when': ?instance.when?.toJson(),
     };
 
 const _$SupplyRequestStatusEnumMap = {
@@ -532,9 +509,8 @@ const _$SupplyRequestStatusEnumMap = {
   SupplyRequestStatus.unknown: 'unknown',
 };
 
-_$SupplyRequestWhenImpl _$$SupplyRequestWhenImplFromJson(
-        Map<String, dynamic> json) =>
-    _$SupplyRequestWhenImpl(
+_SupplyRequestWhen _$SupplyRequestWhenFromJson(Map<String, dynamic> json) =>
+    _SupplyRequestWhen(
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       extension_: (json['extension'] as List<dynamic>?)
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -550,25 +526,25 @@ _$SupplyRequestWhenImpl _$$SupplyRequestWhenImplFromJson(
           : Timing.fromJson(json['schedule'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$SupplyRequestWhenImplToJson(
-        _$SupplyRequestWhenImpl instance) =>
+Map<String, dynamic> _$SupplyRequestWhenToJson(_SupplyRequestWhen instance) =>
     <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.code?.toJson() case final value?) 'code': value,
-      if (instance.schedule?.toJson() case final value?) 'schedule': value,
+      'id': ?instance.fhirId?.toJson(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'code': ?instance.code?.toJson(),
+      'schedule': ?instance.schedule?.toJson(),
     };
 
-_$SupplyDeliveryImpl _$$SupplyDeliveryImplFromJson(Map<String, dynamic> json) =>
-    _$SupplyDeliveryImpl(
-      resourceType: $enumDecodeNullable(
-              _$Dstu2ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Dstu2ResourceType.SupplyDelivery) ??
+_SupplyDelivery _$SupplyDeliveryFromJson(Map<String, dynamic> json) =>
+    _SupplyDelivery(
+      resourceType:
+          $enumDecodeNullable(
+            _$Dstu2ResourceTypeEnumMap,
+            json['resourceType'],
+            unknownValue: Dstu2ResourceType.SupplyDelivery,
+          ) ??
           Dstu2ResourceType.SupplyDelivery,
       dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
@@ -581,8 +557,9 @@ _$SupplyDeliveryImpl _$$SupplyDeliveryImplFromJson(Map<String, dynamic> json) =>
       implicitRulesElement: json['_implicitRules'] == null
           ? null
           : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
+      language: json['language'] == null
+          ? null
+          : FhirCode.fromJson(json['language']),
       languageElement: json['_language'] == null
           ? null
           : Element.fromJson(json['_language'] as Map<String, dynamic>),
@@ -601,8 +578,11 @@ _$SupplyDeliveryImpl _$$SupplyDeliveryImplFromJson(Map<String, dynamic> json) =>
       identifier: json['identifier'] == null
           ? null
           : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
-      status: $enumDecodeNullable(_$SupplyDeliveryStatusEnumMap, json['status'],
-          unknownValue: SupplyDeliveryStatus.unknown),
+      status: $enumDecodeNullable(
+        _$SupplyDeliveryStatusEnumMap,
+        json['status'],
+        unknownValue: SupplyDeliveryStatus.unknown,
+      ),
       statusElement: json['_status'] == null
           ? null
           : Element.fromJson(json['_status'] as Map<String, dynamic>),
@@ -635,45 +615,33 @@ _$SupplyDeliveryImpl _$$SupplyDeliveryImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$SupplyDeliveryImplToJson(
-        _$SupplyDeliveryImpl instance) =>
+Map<String, dynamic> _$SupplyDeliveryToJson(_SupplyDelivery instance) =>
     <String, dynamic>{
       'resourceType': _$Dstu2ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      if (_$SupplyDeliveryStatusEnumMap[instance.status] case final value?)
-        'status': value,
-      if (instance.statusElement?.toJson() case final value?) '_status': value,
-      if (instance.patient?.toJson() case final value?) 'patient': value,
-      if (instance.type?.toJson() case final value?) 'type': value,
-      if (instance.quantity?.toJson() case final value?) 'quantity': value,
-      if (instance.suppliedItem?.toJson() case final value?)
-        'suppliedItem': value,
-      if (instance.supplier?.toJson() case final value?) 'supplier': value,
-      if (instance.whenPrepared?.toJson() case final value?)
-        'whenPrepared': value,
-      if (instance.time?.toJson() case final value?) 'time': value,
-      if (instance.destination?.toJson() case final value?)
-        'destination': value,
-      if (instance.receiver?.map((e) => e.toJson()).toList() case final value?)
-        'receiver': value,
+      'id': ?instance.fhirId?.toJson(),
+      'meta': ?instance.meta?.toJson(),
+      'implicitRules': ?instance.implicitRules?.toJson(),
+      '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+      'language': ?instance.language?.toJson(),
+      '_language': ?instance.languageElement?.toJson(),
+      'text': ?instance.text?.toJson(),
+      'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'identifier': ?instance.identifier?.toJson(),
+      'status': ?_$SupplyDeliveryStatusEnumMap[instance.status],
+      '_status': ?instance.statusElement?.toJson(),
+      'patient': ?instance.patient?.toJson(),
+      'type': ?instance.type?.toJson(),
+      'quantity': ?instance.quantity?.toJson(),
+      'suppliedItem': ?instance.suppliedItem?.toJson(),
+      'supplier': ?instance.supplier?.toJson(),
+      'whenPrepared': ?instance.whenPrepared?.toJson(),
+      'time': ?instance.time?.toJson(),
+      'destination': ?instance.destination?.toJson(),
+      'receiver': ?instance.receiver?.map((e) => e.toJson()).toList(),
     };
 
 const _$SupplyDeliveryStatusEnumMap = {

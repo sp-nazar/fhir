@@ -311,7 +311,7 @@ class AuditEvent with Resource, _$AuditEvent {
 /// [AuditEventOutcome] A record of an event relevant for purposes such as
 ///  operations, privacy, security, maintenance, and performance analysis.
 @freezed
-class AuditEventOutcome with _$AuditEventOutcome {
+sealed class AuditEventOutcome with _$AuditEventOutcome {
   /// [AuditEventOutcome] A record of an event relevant for purposes such as
   ///  operations, privacy, security, maintenance, and performance analysis.
   const AuditEventOutcome._();
@@ -423,7 +423,7 @@ class AuditEventOutcome with _$AuditEventOutcome {
 /// [AuditEventAgent] A record of an event relevant for purposes such as
 ///  operations, privacy, security, maintenance, and performance analysis.
 @freezed
-class AuditEventAgent with _$AuditEventAgent {
+sealed class AuditEventAgent with _$AuditEventAgent {
   /// [AuditEventAgent] A record of an event relevant for purposes such as
   ///  operations, privacy, security, maintenance, and performance analysis.
   const AuditEventAgent._();
@@ -621,7 +621,7 @@ class AuditEventAgent with _$AuditEventAgent {
 /// [AuditEventSource] A record of an event relevant for purposes such as
 ///  operations, privacy, security, maintenance, and performance analysis.
 @freezed
-class AuditEventSource with _$AuditEventSource {
+sealed class AuditEventSource with _$AuditEventSource {
   /// [AuditEventSource] A record of an event relevant for purposes such as
   ///  operations, privacy, security, maintenance, and performance analysis.
   const AuditEventSource._();
@@ -740,7 +740,7 @@ class AuditEventSource with _$AuditEventSource {
 /// [AuditEventEntity] A record of an event relevant for purposes such as
 ///  operations, privacy, security, maintenance, and performance analysis.
 @freezed
-class AuditEventEntity with _$AuditEventEntity {
+sealed class AuditEventEntity with _$AuditEventEntity {
   /// [AuditEventEntity] A record of an event relevant for purposes such as
   ///  operations, privacy, security, maintenance, and performance analysis.
   const AuditEventEntity._();
@@ -892,7 +892,7 @@ class AuditEventEntity with _$AuditEventEntity {
 /// [AuditEventDetail] A record of an event relevant for purposes such as
 ///  operations, privacy, security, maintenance, and performance analysis.
 @freezed
-class AuditEventDetail with _$AuditEventDetail {
+sealed class AuditEventDetail with _$AuditEventDetail {
   /// [AuditEventDetail] A record of an event relevant for purposes such as
   ///  operations, privacy, security, maintenance, and performance analysis.
   const AuditEventDetail._();
@@ -1411,7 +1411,7 @@ class Consent with Resource, _$Consent {
 ///  actions within a given policy context, for specific purposes and periods
 ///  of time.
 @freezed
-class ConsentPolicyBasis with _$ConsentPolicyBasis {
+sealed class ConsentPolicyBasis with _$ConsentPolicyBasis {
   /// [ConsentPolicyBasis] A record of a healthcare consumer’s  choices  or
   ///  choices made on their behalf by a third party, which permits or denies
   ///  identified recipient(s) or recipient role(s) to perform one or more
@@ -1539,7 +1539,7 @@ class ConsentPolicyBasis with _$ConsentPolicyBasis {
 ///  actions within a given policy context, for specific purposes and periods
 ///  of time.
 @freezed
-class ConsentVerification with _$ConsentVerification {
+sealed class ConsentVerification with _$ConsentVerification {
   /// [ConsentVerification] A record of a healthcare consumer’s  choices  or
   ///  choices made on their behalf by a third party, which permits or denies
   ///  identified recipient(s) or recipient role(s) to perform one or more
@@ -1690,7 +1690,7 @@ class ConsentVerification with _$ConsentVerification {
 ///  recipient(s) or recipient role(s) to perform one or more actions within a
 ///  given policy context, for specific purposes and periods of time.
 @freezed
-class ConsentProvision with _$ConsentProvision {
+sealed class ConsentProvision with _$ConsentProvision {
   /// [ConsentProvision] A record of a healthcare consumer’s  choices  or
   ///  choices made on their behalf by a third party, which permits or denies
   ///  identified recipient(s) or recipient role(s) to perform one or more
@@ -1884,7 +1884,7 @@ class ConsentProvision with _$ConsentProvision {
 ///  recipient(s) or recipient role(s) to perform one or more actions within a
 ///  given policy context, for specific purposes and periods of time.
 @freezed
-class ConsentActor with _$ConsentActor {
+sealed class ConsentActor with _$ConsentActor {
   /// [ConsentActor] A record of a healthcare consumer’s  choices  or choices
   ///  made on their behalf by a third party, which permits or denies
   ///  identified recipient(s) or recipient role(s) to perform one or more
@@ -2008,7 +2008,7 @@ class ConsentActor with _$ConsentActor {
 ///  recipient(s) or recipient role(s) to perform one or more actions within a
 ///  given policy context, for specific purposes and periods of time.
 @freezed
-class ConsentData with _$ConsentData {
+sealed class ConsentData with _$ConsentData {
   /// [ConsentData] A record of a healthcare consumer’s  choices  or choices
   ///  made on their behalf by a third party, which permits or denies
   ///  identified recipient(s) or recipient role(s) to perform one or more
@@ -2360,7 +2360,7 @@ class Permission with Resource, _$Permission {
 /// [PermissionJustification] Permission resource holds access rules for a
 ///  given data and context.
 @freezed
-class PermissionJustification with _$PermissionJustification {
+sealed class PermissionJustification with _$PermissionJustification {
   /// [PermissionJustification] Permission resource holds access rules for a
   ///  given data and context.
   const PermissionJustification._();
@@ -2472,7 +2472,7 @@ class PermissionJustification with _$PermissionJustification {
 /// [PermissionRule] Permission resource holds access rules for a given data
 ///  and context.
 @freezed
-class PermissionRule with _$PermissionRule {
+sealed class PermissionRule with _$PermissionRule {
   /// [PermissionRule] Permission resource holds access rules for a given data
   ///  and context.
   const PermissionRule._();
@@ -2601,7 +2601,7 @@ class PermissionRule with _$PermissionRule {
 /// [PermissionData] Permission resource holds access rules for a given data
 ///  and context.
 @freezed
-class PermissionData with _$PermissionData {
+sealed class PermissionData with _$PermissionData {
   /// [PermissionData] Permission resource holds access rules for a given data
   ///  and context.
   const PermissionData._();
@@ -2725,7 +2725,7 @@ class PermissionData with _$PermissionData {
 /// [PermissionResource] Permission resource holds access rules for a given
 ///  data and context.
 @freezed
-class PermissionResource with _$PermissionResource {
+sealed class PermissionResource with _$PermissionResource {
   /// [PermissionResource] Permission resource holds access rules for a given
   ///  data and context.
   const PermissionResource._();
@@ -2844,7 +2844,7 @@ class PermissionResource with _$PermissionResource {
 /// [PermissionActivity] Permission resource holds access rules for a given
 ///  data and context.
 @freezed
-class PermissionActivity with _$PermissionActivity {
+sealed class PermissionActivity with _$PermissionActivity {
   /// [PermissionActivity] Permission resource holds access rules for a given
   ///  data and context.
   const PermissionActivity._();
@@ -3288,7 +3288,7 @@ class Provenance with Resource, _$Provenance {
 ///  Document Completion - has the artifact been legally authenticated), all of
 ///  which may impact security, privacy, and trust policies.
 @freezed
-class ProvenanceAgent with _$ProvenanceAgent {
+sealed class ProvenanceAgent with _$ProvenanceAgent {
   /// [ProvenanceAgent] Provenance of a resource is a record that describes
   ///  entities and processes involved in producing and delivering or otherwise
   ///  influencing that resource. Provenance provides a critical foundation for
@@ -3440,7 +3440,7 @@ class ProvenanceAgent with _$ProvenanceAgent {
 ///  Document Completion - has the artifact been legally authenticated), all of
 ///  which may impact security, privacy, and trust policies.
 @freezed
-class ProvenanceEntity with _$ProvenanceEntity {
+sealed class ProvenanceEntity with _$ProvenanceEntity {
   /// [ProvenanceEntity] Provenance of a resource is a record that describes
   ///  entities and processes involved in producing and delivering or otherwise
   ///  influencing that resource. Provenance provides a critical foundation for

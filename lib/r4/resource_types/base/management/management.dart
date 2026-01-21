@@ -366,7 +366,7 @@ class Encounter with Resource, _$Encounter {
 
 /// [EncounterStatusHistory] An interaction between a patient and healthcare
 @freezed
-class EncounterStatusHistory with _$EncounterStatusHistory {
+sealed class EncounterStatusHistory with _$EncounterStatusHistory {
   /// [EncounterStatusHistory] An interaction between a patient and healthcare
   const EncounterStatusHistory._();
 
@@ -480,7 +480,7 @@ class EncounterStatusHistory with _$EncounterStatusHistory {
 
 /// [EncounterClassHistory] An interaction between a patient and healthcare
 @freezed
-class EncounterClassHistory with _$EncounterClassHistory {
+sealed class EncounterClassHistory with _$EncounterClassHistory {
   /// [EncounterClassHistory] An interaction between a patient and healthcare
   const EncounterClassHistory._();
 
@@ -587,7 +587,7 @@ class EncounterClassHistory with _$EncounterClassHistory {
 
 /// [EncounterParticipant] An interaction between a patient and healthcare
 @freezed
-class EncounterParticipant with _$EncounterParticipant {
+sealed class EncounterParticipant with _$EncounterParticipant {
   /// [EncounterParticipant] An interaction between a patient and healthcare
   const EncounterParticipant._();
 
@@ -703,7 +703,7 @@ class EncounterParticipant with _$EncounterParticipant {
 
 /// [EncounterDiagnosis] An interaction between a patient and healthcare
 @freezed
-class EncounterDiagnosis with _$EncounterDiagnosis {
+sealed class EncounterDiagnosis with _$EncounterDiagnosis {
   /// [EncounterDiagnosis] An interaction between a patient and healthcare
   const EncounterDiagnosis._();
 
@@ -828,7 +828,7 @@ class EncounterDiagnosis with _$EncounterDiagnosis {
 
 /// [EncounterHospitalization] An interaction between a patient and
 @freezed
-class EncounterHospitalization with _$EncounterHospitalization {
+sealed class EncounterHospitalization with _$EncounterHospitalization {
   /// [EncounterHospitalization] An interaction between a patient and
   const EncounterHospitalization._();
 
@@ -980,7 +980,7 @@ class EncounterHospitalization with _$EncounterHospitalization {
 
 /// [EncounterLocation] An interaction between a patient and healthcare
 @freezed
-class EncounterLocation with _$EncounterLocation {
+sealed class EncounterLocation with _$EncounterLocation {
   /// [EncounterLocation] An interaction between a patient and healthcare
   const EncounterLocation._();
 
@@ -1363,7 +1363,7 @@ class EpisodeOfCare with Resource, _$EpisodeOfCare {
 
 /// [EpisodeOfCareStatusHistory] An association between a patient and an
 @freezed
-class EpisodeOfCareStatusHistory with _$EpisodeOfCareStatusHistory {
+sealed class EpisodeOfCareStatusHistory with _$EpisodeOfCareStatusHistory {
   /// [EpisodeOfCareStatusHistory] An association between a patient and an
   const EpisodeOfCareStatusHistory._();
 
@@ -1478,7 +1478,7 @@ class EpisodeOfCareStatusHistory with _$EpisodeOfCareStatusHistory {
 
 /// [EpisodeOfCareDiagnosis] An association between a patient and an
 @freezed
-class EpisodeOfCareDiagnosis with _$EpisodeOfCareDiagnosis {
+sealed class EpisodeOfCareDiagnosis with _$EpisodeOfCareDiagnosis {
   /// [EpisodeOfCareDiagnosis] An association between a patient and an
   const EpisodeOfCareDiagnosis._();
 
@@ -2610,7 +2610,7 @@ class FhirList with Resource, _$FhirList {
 
 /// [FhirListEntry] A list is a curated collection of resources.
 @freezed
-class FhirListEntry with _$FhirListEntry {
+sealed class FhirListEntry with _$FhirListEntry {
   /// [FhirListEntry] A list is a curated collection of resources.
   const FhirListEntry._();
 

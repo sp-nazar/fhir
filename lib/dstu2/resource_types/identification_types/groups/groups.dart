@@ -299,7 +299,7 @@ class Organization with Resource, _$Organization {
 }
 
 @freezed
-class OrganizationContact with _$OrganizationContact {
+sealed class OrganizationContact with _$OrganizationContact {
   const OrganizationContact._();
   const factory OrganizationContact({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -654,7 +654,7 @@ class HealthcareService with Resource, _$HealthcareService {
 }
 
 @freezed
-class HealthcareServiceServiceType with _$HealthcareServiceServiceType {
+sealed class HealthcareServiceServiceType with _$HealthcareServiceServiceType {
   const HealthcareServiceServiceType._();
   const factory HealthcareServiceServiceType({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -700,7 +700,7 @@ class HealthcareServiceServiceType with _$HealthcareServiceServiceType {
 }
 
 @freezed
-class HealthcareServiceAvailableTime with _$HealthcareServiceAvailableTime {
+sealed class HealthcareServiceAvailableTime with _$HealthcareServiceAvailableTime {
   const HealthcareServiceAvailableTime._();
   const factory HealthcareServiceAvailableTime({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -753,7 +753,7 @@ class HealthcareServiceAvailableTime with _$HealthcareServiceAvailableTime {
 }
 
 @freezed
-class HealthcareServiceNotAvailable with _$HealthcareServiceNotAvailable {
+sealed class HealthcareServiceNotAvailable with _$HealthcareServiceNotAvailable {
   const HealthcareServiceNotAvailable._();
   const factory HealthcareServiceNotAvailable({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -865,7 +865,7 @@ class FhirGroup with Resource, _$FhirGroup {
 }
 
 @freezed
-class GroupCharacteristic with _$GroupCharacteristic {
+sealed class GroupCharacteristic with _$GroupCharacteristic {
   const GroupCharacteristic._();
   const factory GroupCharacteristic({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -917,7 +917,7 @@ class GroupCharacteristic with _$GroupCharacteristic {
 }
 
 @freezed
-class GroupMember with _$GroupMember {
+sealed class GroupMember with _$GroupMember {
   const GroupMember._();
   const factory GroupMember({
     @JsonKey(name: 'id') FhirId? fhirId,

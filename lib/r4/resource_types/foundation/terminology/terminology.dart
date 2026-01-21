@@ -491,7 +491,7 @@ class CodeSystem with Resource, _$CodeSystem {
 
 /// [CodeSystemFilter] The CodeSystem resource is used to declare the
 @freezed
-class CodeSystemFilter with _$CodeSystemFilter {
+sealed class CodeSystemFilter with _$CodeSystemFilter {
   /// [CodeSystemFilter] The CodeSystem resource is used to declare the
   const CodeSystemFilter._();
 
@@ -630,7 +630,7 @@ class CodeSystemFilter with _$CodeSystemFilter {
 
 /// [CodeSystemProperty] The CodeSystem resource is used to declare the
 @freezed
-class CodeSystemProperty with _$CodeSystemProperty {
+sealed class CodeSystemProperty with _$CodeSystemProperty {
   /// [CodeSystemProperty] The CodeSystem resource is used to declare the
   const CodeSystemProperty._();
 
@@ -781,7 +781,7 @@ class CodeSystemProperty with _$CodeSystemProperty {
 
 /// [CodeSystemConcept] The CodeSystem resource is used to declare the
 @freezed
-class CodeSystemConcept with _$CodeSystemConcept {
+sealed class CodeSystemConcept with _$CodeSystemConcept {
   /// [CodeSystemConcept] The CodeSystem resource is used to declare the
   const CodeSystemConcept._();
 
@@ -941,7 +941,7 @@ class CodeSystemConcept with _$CodeSystemConcept {
 
 /// [CodeSystemDesignation] The CodeSystem resource is used to declare the
 @freezed
-class CodeSystemDesignation with _$CodeSystemDesignation {
+sealed class CodeSystemDesignation with _$CodeSystemDesignation {
   /// [CodeSystemDesignation] The CodeSystem resource is used to declare the
   const CodeSystemDesignation._();
 
@@ -1063,7 +1063,7 @@ class CodeSystemDesignation with _$CodeSystemDesignation {
 
 /// [CodeSystemProperty1] The CodeSystem resource is used to declare the
 @freezed
-class CodeSystemProperty1 with _$CodeSystemProperty1 {
+sealed class CodeSystemProperty1 with _$CodeSystemProperty1 {
   /// [CodeSystemProperty1] The CodeSystem resource is used to declare the
   const CodeSystemProperty1._();
 
@@ -1659,7 +1659,7 @@ class ConceptMap with Resource, _$ConceptMap {
 
 /// [ConceptMapGroup] A statement of relationships from one set of concepts
 @freezed
-class ConceptMapGroup with _$ConceptMapGroup {
+sealed class ConceptMapGroup with _$ConceptMapGroup {
   /// [ConceptMapGroup] A statement of relationships from one set of concepts
   const ConceptMapGroup._();
 
@@ -1822,7 +1822,7 @@ class ConceptMapGroup with _$ConceptMapGroup {
 
 /// [ConceptMapElement] A statement of relationships from one set of
 @freezed
-class ConceptMapElement with _$ConceptMapElement {
+sealed class ConceptMapElement with _$ConceptMapElement {
   /// [ConceptMapElement] A statement of relationships from one set of
   const ConceptMapElement._();
 
@@ -1946,7 +1946,7 @@ class ConceptMapElement with _$ConceptMapElement {
 
 /// [ConceptMapTarget] A statement of relationships from one set of concepts
 @freezed
-class ConceptMapTarget with _$ConceptMapTarget {
+sealed class ConceptMapTarget with _$ConceptMapTarget {
   /// [ConceptMapTarget] A statement of relationships from one set of concepts
   const ConceptMapTarget._();
 
@@ -2115,7 +2115,7 @@ class ConceptMapTarget with _$ConceptMapTarget {
 
 /// [ConceptMapDependsOn] A statement of relationships from one set of
 @freezed
-class ConceptMapDependsOn with _$ConceptMapDependsOn {
+sealed class ConceptMapDependsOn with _$ConceptMapDependsOn {
   /// [ConceptMapDependsOn] A statement of relationships from one set of
   const ConceptMapDependsOn._();
 
@@ -2261,7 +2261,7 @@ class ConceptMapDependsOn with _$ConceptMapDependsOn {
 
 /// [ConceptMapUnmapped] A statement of relationships from one set of
 @freezed
-class ConceptMapUnmapped with _$ConceptMapUnmapped {
+sealed class ConceptMapUnmapped with _$ConceptMapUnmapped {
   /// [ConceptMapUnmapped] A statement of relationships from one set of
   const ConceptMapUnmapped._();
 
@@ -2723,7 +2723,7 @@ class NamingSystem with Resource, _$NamingSystem {
 
 /// [NamingSystemUniqueId] A curated namespace that issues unique symbols
 @freezed
-class NamingSystemUniqueId with _$NamingSystemUniqueId {
+sealed class NamingSystemUniqueId with _$NamingSystemUniqueId {
   /// [NamingSystemUniqueId] A curated namespace that issues unique symbols
   const NamingSystemUniqueId._();
 
@@ -3318,7 +3318,7 @@ class TerminologyCapabilities with Resource, _$TerminologyCapabilities {
 
 /// [TerminologyCapabilitiesSoftware] A TerminologyCapabilities resource
 @freezed
-class TerminologyCapabilitiesSoftware with _$TerminologyCapabilitiesSoftware {
+sealed class TerminologyCapabilitiesSoftware with _$TerminologyCapabilitiesSoftware {
   /// [TerminologyCapabilitiesSoftware] A TerminologyCapabilities resource
   const TerminologyCapabilitiesSoftware._();
 
@@ -3650,7 +3650,7 @@ class TerminologyCapabilitiesCodeSystem
 
 /// [TerminologyCapabilitiesVersion] A TerminologyCapabilities resource
 @freezed
-class TerminologyCapabilitiesVersion with _$TerminologyCapabilitiesVersion {
+sealed class TerminologyCapabilitiesVersion with _$TerminologyCapabilitiesVersion {
   /// [TerminologyCapabilitiesVersion] A TerminologyCapabilities resource
   const TerminologyCapabilitiesVersion._();
 
@@ -3808,7 +3808,7 @@ class TerminologyCapabilitiesVersion with _$TerminologyCapabilitiesVersion {
 
 /// [TerminologyCapabilitiesFilter] A TerminologyCapabilities resource
 @freezed
-class TerminologyCapabilitiesFilter with _$TerminologyCapabilitiesFilter {
+sealed class TerminologyCapabilitiesFilter with _$TerminologyCapabilitiesFilter {
   /// [TerminologyCapabilitiesFilter] A TerminologyCapabilities resource
   const TerminologyCapabilitiesFilter._();
 
@@ -3926,7 +3926,7 @@ class TerminologyCapabilitiesFilter with _$TerminologyCapabilitiesFilter {
 
 /// [TerminologyCapabilitiesExpansion] A TerminologyCapabilities resource
 @freezed
-class TerminologyCapabilitiesExpansion with _$TerminologyCapabilitiesExpansion {
+sealed class TerminologyCapabilitiesExpansion with _$TerminologyCapabilitiesExpansion {
   /// [TerminologyCapabilitiesExpansion] A TerminologyCapabilities resource
   const TerminologyCapabilitiesExpansion._();
 
@@ -4054,7 +4054,7 @@ class TerminologyCapabilitiesExpansion with _$TerminologyCapabilitiesExpansion {
 
 /// [TerminologyCapabilitiesParameter] A TerminologyCapabilities resource
 @freezed
-class TerminologyCapabilitiesParameter with _$TerminologyCapabilitiesParameter {
+sealed class TerminologyCapabilitiesParameter with _$TerminologyCapabilitiesParameter {
   /// [TerminologyCapabilitiesParameter] A TerminologyCapabilities resource
   const TerminologyCapabilitiesParameter._();
 
@@ -4341,7 +4341,7 @@ class TerminologyCapabilitiesTranslation
 
 /// [TerminologyCapabilitiesClosure] A TerminologyCapabilities resource
 @freezed
-class TerminologyCapabilitiesClosure with _$TerminologyCapabilitiesClosure {
+sealed class TerminologyCapabilitiesClosure with _$TerminologyCapabilitiesClosure {
   /// [TerminologyCapabilitiesClosure] A TerminologyCapabilities resource
   const TerminologyCapabilitiesClosure._();
 
@@ -4850,7 +4850,7 @@ class ValueSet with Resource, _$ValueSet {
 
 /// [ValueSetCompose] A ValueSet resource instance specifies a set of codes
 @freezed
-class ValueSetCompose with _$ValueSetCompose {
+sealed class ValueSetCompose with _$ValueSetCompose {
   /// [ValueSetCompose] A ValueSet resource instance specifies a set of codes
   const ValueSetCompose._();
 
@@ -4998,7 +4998,7 @@ class ValueSetCompose with _$ValueSetCompose {
 
 /// [ValueSetInclude] A ValueSet resource instance specifies a set of codes
 @freezed
-class ValueSetInclude with _$ValueSetInclude {
+sealed class ValueSetInclude with _$ValueSetInclude {
   /// [ValueSetInclude] A ValueSet resource instance specifies a set of codes
   const ValueSetInclude._();
 
@@ -5147,7 +5147,7 @@ class ValueSetInclude with _$ValueSetInclude {
 
 /// [ValueSetConcept] A ValueSet resource instance specifies a set of codes
 @freezed
-class ValueSetConcept with _$ValueSetConcept {
+sealed class ValueSetConcept with _$ValueSetConcept {
   /// [ValueSetConcept] A ValueSet resource instance specifies a set of codes
   const ValueSetConcept._();
 
@@ -5278,7 +5278,7 @@ class ValueSetConcept with _$ValueSetConcept {
 
 /// [ValueSetDesignation] A ValueSet resource instance specifies a set of
 @freezed
-class ValueSetDesignation with _$ValueSetDesignation {
+sealed class ValueSetDesignation with _$ValueSetDesignation {
   /// [ValueSetDesignation] A ValueSet resource instance specifies a set of
   const ValueSetDesignation._();
 
@@ -5401,7 +5401,7 @@ class ValueSetDesignation with _$ValueSetDesignation {
 
 /// [ValueSetFilter] A ValueSet resource instance specifies a set of codes
 @freezed
-class ValueSetFilter with _$ValueSetFilter {
+sealed class ValueSetFilter with _$ValueSetFilter {
   /// [ValueSetFilter] A ValueSet resource instance specifies a set of codes
   const ValueSetFilter._();
 
@@ -5541,7 +5541,7 @@ class ValueSetFilter with _$ValueSetFilter {
 
 /// [ValueSetExpansion] A ValueSet resource instance specifies a set of
 @freezed
-class ValueSetExpansion with _$ValueSetExpansion {
+sealed class ValueSetExpansion with _$ValueSetExpansion {
   /// [ValueSetExpansion] A ValueSet resource instance specifies a set of
   const ValueSetExpansion._();
 
@@ -5715,7 +5715,7 @@ class ValueSetExpansion with _$ValueSetExpansion {
 
 /// [ValueSetParameter] A ValueSet resource instance specifies a set of
 @freezed
-class ValueSetParameter with _$ValueSetParameter {
+sealed class ValueSetParameter with _$ValueSetParameter {
   /// [ValueSetParameter] A ValueSet resource instance specifies a set of
   const ValueSetParameter._();
 
@@ -5897,7 +5897,7 @@ class ValueSetParameter with _$ValueSetParameter {
 
 /// [ValueSetContains] A ValueSet resource instance specifies a set of codes
 @freezed
-class ValueSetContains with _$ValueSetContains {
+sealed class ValueSetContains with _$ValueSetContains {
   /// [ValueSetContains] A ValueSet resource instance specifies a set of codes
   const ValueSetContains._();
 

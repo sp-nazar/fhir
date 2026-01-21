@@ -97,7 +97,7 @@ class ImplementationGuide with Resource, _$ImplementationGuide {
 }
 
 @freezed
-class ImplementationGuideContact with _$ImplementationGuideContact {
+sealed class ImplementationGuideContact with _$ImplementationGuideContact {
   const ImplementationGuideContact._();
   const factory ImplementationGuideContact({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -223,7 +223,7 @@ class ImplementationGuideContact with _$ImplementationGuideContact {
 }
 
 @freezed
-class ImplementationGuideDependency with _$ImplementationGuideDependency {
+sealed class ImplementationGuideDependency with _$ImplementationGuideDependency {
   const ImplementationGuideDependency._();
   const factory ImplementationGuideDependency({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -271,7 +271,7 @@ class ImplementationGuideDependency with _$ImplementationGuideDependency {
 }
 
 @freezed
-class ImplementationGuidePackage with _$ImplementationGuidePackage {
+sealed class ImplementationGuidePackage with _$ImplementationGuidePackage {
   const ImplementationGuidePackage._();
   const factory ImplementationGuidePackage({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -319,7 +319,7 @@ class ImplementationGuidePackage with _$ImplementationGuidePackage {
 }
 
 @freezed
-class ImplementationGuideGlobal with _$ImplementationGuideGlobal {
+sealed class ImplementationGuideGlobal with _$ImplementationGuideGlobal {
   const ImplementationGuideGlobal._();
   const factory ImplementationGuideGlobal({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -366,7 +366,7 @@ class ImplementationGuideGlobal with _$ImplementationGuideGlobal {
 }
 
 @freezed
-class ImplementationGuidePage with _$ImplementationGuidePage {
+sealed class ImplementationGuidePage with _$ImplementationGuidePage {
   const ImplementationGuidePage._();
   const factory ImplementationGuidePage({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -539,7 +539,7 @@ class TestScript with Resource, _$TestScript {
 }
 
 @freezed
-class TestScriptContact with _$TestScriptContact {
+sealed class TestScriptContact with _$TestScriptContact {
   const TestScriptContact._();
   const factory TestScriptContact({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -663,7 +663,7 @@ class TestScriptContact with _$TestScriptContact {
 }
 
 @freezed
-class TestScriptMetadata with _$TestScriptMetadata {
+sealed class TestScriptMetadata with _$TestScriptMetadata {
   const TestScriptMetadata._();
   const factory TestScriptMetadata({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -710,7 +710,7 @@ class TestScriptMetadata with _$TestScriptMetadata {
 }
 
 @freezed
-class TestScriptMetadataLink with _$TestScriptMetadataLink {
+sealed class TestScriptMetadataLink with _$TestScriptMetadataLink {
   const TestScriptMetadataLink._();
   const factory TestScriptMetadataLink({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -758,7 +758,7 @@ class TestScriptMetadataLink with _$TestScriptMetadataLink {
 }
 
 @freezed
-class TestScriptMetadataCapability with _$TestScriptMetadataCapability {
+sealed class TestScriptMetadataCapability with _$TestScriptMetadataCapability {
   const TestScriptMetadataCapability._();
   const factory TestScriptMetadataCapability({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -813,7 +813,7 @@ class TestScriptMetadataCapability with _$TestScriptMetadataCapability {
 }
 
 @freezed
-class TestScriptFixture with _$TestScriptFixture {
+sealed class TestScriptFixture with _$TestScriptFixture {
   const TestScriptFixture._();
   const factory TestScriptFixture({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -862,7 +862,7 @@ class TestScriptFixture with _$TestScriptFixture {
 }
 
 @freezed
-class TestScriptVariable with _$TestScriptVariable {
+sealed class TestScriptVariable with _$TestScriptVariable {
   const TestScriptVariable._();
   const factory TestScriptVariable({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -914,7 +914,7 @@ class TestScriptVariable with _$TestScriptVariable {
 }
 
 @freezed
-class TestScriptSetup with _$TestScriptSetup {
+sealed class TestScriptSetup with _$TestScriptSetup {
   const TestScriptSetup._();
   const factory TestScriptSetup({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -960,7 +960,7 @@ class TestScriptSetup with _$TestScriptSetup {
 }
 
 @freezed
-class TestScriptSetupAction with _$TestScriptSetupAction {
+sealed class TestScriptSetupAction with _$TestScriptSetupAction {
   const TestScriptSetupAction._();
   const factory TestScriptSetupAction({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1007,7 +1007,7 @@ class TestScriptSetupAction with _$TestScriptSetupAction {
 }
 
 @freezed
-class TestScriptActionOperation with _$TestScriptActionOperation {
+sealed class TestScriptActionOperation with _$TestScriptActionOperation {
   const TestScriptActionOperation._();
   const factory TestScriptActionOperation({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1079,7 +1079,7 @@ class TestScriptActionOperation with _$TestScriptActionOperation {
 }
 
 @freezed
-class TestScriptOperationRequestHeader with _$TestScriptOperationRequestHeader {
+sealed class TestScriptOperationRequestHeader with _$TestScriptOperationRequestHeader {
   const TestScriptOperationRequestHeader._();
   const factory TestScriptOperationRequestHeader({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1112,7 +1112,7 @@ class TestScriptOperationRequestHeader with _$TestScriptOperationRequestHeader {
 }
 
 @freezed
-class TestScriptActionAssert with _$TestScriptActionAssert {
+sealed class TestScriptActionAssert with _$TestScriptActionAssert {
   const TestScriptActionAssert._();
   const factory TestScriptActionAssert({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1194,7 +1194,7 @@ class TestScriptActionAssert with _$TestScriptActionAssert {
 }
 
 @freezed
-class TestScriptTest with _$TestScriptTest {
+sealed class TestScriptTest with _$TestScriptTest {
   const TestScriptTest._();
   const factory TestScriptTest({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1244,7 +1244,7 @@ class TestScriptTest with _$TestScriptTest {
 }
 
 @freezed
-class TestScriptTeardown with _$TestScriptTeardown {
+sealed class TestScriptTeardown with _$TestScriptTeardown {
   const TestScriptTeardown._();
   const factory TestScriptTeardown({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1289,7 +1289,7 @@ class TestScriptTeardown with _$TestScriptTeardown {
 }
 
 @freezed
-class TestScriptTeardownAction with _$TestScriptTeardownAction {
+sealed class TestScriptTeardownAction with _$TestScriptTeardownAction {
   const TestScriptTeardownAction._();
   const factory TestScriptTeardownAction({
     @JsonKey(name: 'id') FhirId? fhirId,

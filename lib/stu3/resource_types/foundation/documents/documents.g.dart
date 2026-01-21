@@ -6,138 +6,126 @@ part of 'documents.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$CompositionImpl _$$CompositionImplFromJson(Map<String, dynamic> json) =>
-    _$CompositionImpl(
-      resourceType: $enumDecodeNullable(
-              _$Stu3ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Stu3ResourceType.Composition) ??
-          Stu3ResourceType.Composition,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      identifier: json['identifier'] == null
-          ? null
-          : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
-      status: $enumDecodeNullable(_$CompositionStatusEnumMap, json['status']),
-      statusElement: json['_status'] == null
-          ? null
-          : Element.fromJson(json['_status'] as Map<String, dynamic>),
-      type: CodeableConcept.fromJson(json['type'] as Map<String, dynamic>),
-      class_: json['class'] == null
-          ? null
-          : CodeableConcept.fromJson(json['class'] as Map<String, dynamic>),
-      subject: Reference.fromJson(json['subject'] as Map<String, dynamic>),
-      encounter: json['encounter'] == null
-          ? null
-          : Reference.fromJson(json['encounter'] as Map<String, dynamic>),
-      date: json['date'] == null
-          ? null
-          : FhirDate.fromJson(json['date'] as String),
-      dateElement: json['_date'] == null
-          ? null
-          : Element.fromJson(json['_date'] as Map<String, dynamic>),
-      author: (json['author'] as List<dynamic>)
-          .map((e) => Reference.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      title: json['title'] as String?,
-      titleElement: json['_title'] == null
-          ? null
-          : Element.fromJson(json['_title'] as Map<String, dynamic>),
-      confidentiality: json['confidentiality'] == null
-          ? null
-          : FhirId.fromJson(json['confidentiality']),
-      confidentialityElement: json['_confidentiality'] == null
-          ? null
-          : Element.fromJson(json['_confidentiality'] as Map<String, dynamic>),
-      attester: (json['attester'] as List<dynamic>?)
-          ?.map((e) => CompositionAttester.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      custodian: json['custodian'] == null
-          ? null
-          : Reference.fromJson(json['custodian'] as Map<String, dynamic>),
-      relatesTo: (json['relatesTo'] as List<dynamic>?)
-          ?.map((e) => CompositionRelatesTo.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      event: (json['event'] as List<dynamic>?)
-          ?.map((e) => CompositionEvent.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      section: (json['section'] as List<dynamic>?)
-          ?.map((e) => CompositionSection.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_Composition _$CompositionFromJson(Map<String, dynamic> json) => _Composition(
+  resourceType:
+      $enumDecodeNullable(
+        _$Stu3ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: Stu3ResourceType.Composition,
+      ) ??
+      Stu3ResourceType.Composition,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  identifier: json['identifier'] == null
+      ? null
+      : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
+  status: $enumDecodeNullable(_$CompositionStatusEnumMap, json['status']),
+  statusElement: json['_status'] == null
+      ? null
+      : Element.fromJson(json['_status'] as Map<String, dynamic>),
+  type: CodeableConcept.fromJson(json['type'] as Map<String, dynamic>),
+  class_: json['class'] == null
+      ? null
+      : CodeableConcept.fromJson(json['class'] as Map<String, dynamic>),
+  subject: Reference.fromJson(json['subject'] as Map<String, dynamic>),
+  encounter: json['encounter'] == null
+      ? null
+      : Reference.fromJson(json['encounter'] as Map<String, dynamic>),
+  date: json['date'] == null ? null : FhirDate.fromJson(json['date'] as String),
+  dateElement: json['_date'] == null
+      ? null
+      : Element.fromJson(json['_date'] as Map<String, dynamic>),
+  author: (json['author'] as List<dynamic>)
+      .map((e) => Reference.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  title: json['title'] as String?,
+  titleElement: json['_title'] == null
+      ? null
+      : Element.fromJson(json['_title'] as Map<String, dynamic>),
+  confidentiality: json['confidentiality'] == null
+      ? null
+      : FhirId.fromJson(json['confidentiality']),
+  confidentialityElement: json['_confidentiality'] == null
+      ? null
+      : Element.fromJson(json['_confidentiality'] as Map<String, dynamic>),
+  attester: (json['attester'] as List<dynamic>?)
+      ?.map((e) => CompositionAttester.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  custodian: json['custodian'] == null
+      ? null
+      : Reference.fromJson(json['custodian'] as Map<String, dynamic>),
+  relatesTo: (json['relatesTo'] as List<dynamic>?)
+      ?.map((e) => CompositionRelatesTo.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  event: (json['event'] as List<dynamic>?)
+      ?.map((e) => CompositionEvent.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  section: (json['section'] as List<dynamic>?)
+      ?.map((e) => CompositionSection.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$CompositionImplToJson(_$CompositionImpl instance) =>
+Map<String, dynamic> _$CompositionToJson(_Composition instance) =>
     <String, dynamic>{
       'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      if (_$CompositionStatusEnumMap[instance.status] case final value?)
-        'status': value,
-      if (instance.statusElement?.toJson() case final value?) '_status': value,
+      'id': ?instance.fhirId?.toJson(),
+      'meta': ?instance.meta?.toJson(),
+      'implicitRules': ?instance.implicitRules?.toJson(),
+      '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+      'language': ?instance.language?.toJson(),
+      '_language': ?instance.languageElement?.toJson(),
+      'text': ?instance.text?.toJson(),
+      'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'identifier': ?instance.identifier?.toJson(),
+      'status': ?_$CompositionStatusEnumMap[instance.status],
+      '_status': ?instance.statusElement?.toJson(),
       'type': instance.type.toJson(),
-      if (instance.class_?.toJson() case final value?) 'class': value,
+      'class': ?instance.class_?.toJson(),
       'subject': instance.subject.toJson(),
-      if (instance.encounter?.toJson() case final value?) 'encounter': value,
-      if (instance.date?.toJson() case final value?) 'date': value,
-      if (instance.dateElement?.toJson() case final value?) '_date': value,
+      'encounter': ?instance.encounter?.toJson(),
+      'date': ?instance.date?.toJson(),
+      '_date': ?instance.dateElement?.toJson(),
       'author': instance.author.map((e) => e.toJson()).toList(),
-      if (instance.title case final value?) 'title': value,
-      if (instance.titleElement?.toJson() case final value?) '_title': value,
-      if (instance.confidentiality?.toJson() case final value?)
-        'confidentiality': value,
-      if (instance.confidentialityElement?.toJson() case final value?)
-        '_confidentiality': value,
-      if (instance.attester?.map((e) => e.toJson()).toList() case final value?)
-        'attester': value,
-      if (instance.custodian?.toJson() case final value?) 'custodian': value,
-      if (instance.relatesTo?.map((e) => e.toJson()).toList() case final value?)
-        'relatesTo': value,
-      if (instance.event?.map((e) => e.toJson()).toList() case final value?)
-        'event': value,
-      if (instance.section?.map((e) => e.toJson()).toList() case final value?)
-        'section': value,
+      'title': ?instance.title,
+      '_title': ?instance.titleElement?.toJson(),
+      'confidentiality': ?instance.confidentiality?.toJson(),
+      '_confidentiality': ?instance.confidentialityElement?.toJson(),
+      'attester': ?instance.attester?.map((e) => e.toJson()).toList(),
+      'custodian': ?instance.custodian?.toJson(),
+      'relatesTo': ?instance.relatesTo?.map((e) => e.toJson()).toList(),
+      'event': ?instance.event?.map((e) => e.toJson()).toList(),
+      'section': ?instance.section?.map((e) => e.toJson()).toList(),
     };
 
 const _$Stu3ResourceTypeEnumMap = {
@@ -268,15 +256,16 @@ const _$CompositionStatusEnumMap = {
   CompositionStatus.unknown: 'unknown',
 };
 
-_$CompositionAttesterImpl _$$CompositionAttesterImplFromJson(
-        Map<String, dynamic> json) =>
-    _$CompositionAttesterImpl(
+_CompositionAttester _$CompositionAttesterFromJson(Map<String, dynamic> json) =>
+    _CompositionAttester(
       mode: (json['mode'] as List<dynamic>?)
           ?.map((e) => $enumDecode(_$CompositionAttesterModeEnumMap, e))
           .toList(),
       modeElement: (json['_mode'] as List<dynamic>?)
-          ?.map((e) =>
-              e == null ? null : Element.fromJson(e as Map<String, dynamic>))
+          ?.map(
+            (e) =>
+                e == null ? null : Element.fromJson(e as Map<String, dynamic>),
+          )
           .toList(),
       time: json['time'] == null ? null : FhirTime.fromJson(json['time']),
       timeElement: json['_time'] == null
@@ -287,21 +276,17 @@ _$CompositionAttesterImpl _$$CompositionAttesterImplFromJson(
           : Reference.fromJson(json['party'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$CompositionAttesterImplToJson(
-        _$CompositionAttesterImpl instance) =>
-    <String, dynamic>{
-      if (instance.mode
-              ?.map((e) => _$CompositionAttesterModeEnumMap[e]!)
-              .toList()
-          case final value?)
-        'mode': value,
-      if (instance.modeElement?.map((e) => e?.toJson()).toList()
-          case final value?)
-        '_mode': value,
-      if (instance.time?.toJson() case final value?) 'time': value,
-      if (instance.timeElement?.toJson() case final value?) '_time': value,
-      if (instance.party?.toJson() case final value?) 'party': value,
-    };
+Map<String, dynamic> _$CompositionAttesterToJson(
+  _CompositionAttester instance,
+) => <String, dynamic>{
+  'mode': ?instance.mode
+      ?.map((e) => _$CompositionAttesterModeEnumMap[e]!)
+      .toList(),
+  '_mode': ?instance.modeElement?.map((e) => e?.toJson()).toList(),
+  'time': ?instance.time?.toJson(),
+  '_time': ?instance.timeElement?.toJson(),
+  'party': ?instance.party?.toJson(),
+};
 
 const _$CompositionAttesterModeEnumMap = {
   CompositionAttesterMode.personal: 'personal',
@@ -311,36 +296,32 @@ const _$CompositionAttesterModeEnumMap = {
   CompositionAttesterMode.unknown: 'unknown',
 };
 
-_$CompositionRelatesToImpl _$$CompositionRelatesToImplFromJson(
-        Map<String, dynamic> json) =>
-    _$CompositionRelatesToImpl(
-      code: json['code'] == null ? null : FhirCode.fromJson(json['code']),
-      codeElement: json['_code'] == null
-          ? null
-          : Element.fromJson(json['_code'] as Map<String, dynamic>),
-      targetIdentifier: json['targetIdentifier'] == null
-          ? null
-          : Identifier.fromJson(
-              json['targetIdentifier'] as Map<String, dynamic>),
-      targetReference: json['targetReference'] == null
-          ? null
-          : Reference.fromJson(json['targetReference'] as Map<String, dynamic>),
-    );
+_CompositionRelatesTo _$CompositionRelatesToFromJson(
+  Map<String, dynamic> json,
+) => _CompositionRelatesTo(
+  code: json['code'] == null ? null : FhirCode.fromJson(json['code']),
+  codeElement: json['_code'] == null
+      ? null
+      : Element.fromJson(json['_code'] as Map<String, dynamic>),
+  targetIdentifier: json['targetIdentifier'] == null
+      ? null
+      : Identifier.fromJson(json['targetIdentifier'] as Map<String, dynamic>),
+  targetReference: json['targetReference'] == null
+      ? null
+      : Reference.fromJson(json['targetReference'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$CompositionRelatesToImplToJson(
-        _$CompositionRelatesToImpl instance) =>
-    <String, dynamic>{
-      if (instance.code?.toJson() case final value?) 'code': value,
-      if (instance.codeElement?.toJson() case final value?) '_code': value,
-      if (instance.targetIdentifier?.toJson() case final value?)
-        'targetIdentifier': value,
-      if (instance.targetReference?.toJson() case final value?)
-        'targetReference': value,
-    };
+Map<String, dynamic> _$CompositionRelatesToToJson(
+  _CompositionRelatesTo instance,
+) => <String, dynamic>{
+  'code': ?instance.code?.toJson(),
+  '_code': ?instance.codeElement?.toJson(),
+  'targetIdentifier': ?instance.targetIdentifier?.toJson(),
+  'targetReference': ?instance.targetReference?.toJson(),
+};
 
-_$CompositionEventImpl _$$CompositionEventImplFromJson(
-        Map<String, dynamic> json) =>
-    _$CompositionEventImpl(
+_CompositionEvent _$CompositionEventFromJson(Map<String, dynamic> json) =>
+    _CompositionEvent(
       code: (json['code'] as List<dynamic>?)
           ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
           .toList(),
@@ -352,19 +333,15 @@ _$CompositionEventImpl _$$CompositionEventImplFromJson(
           .toList(),
     );
 
-Map<String, dynamic> _$$CompositionEventImplToJson(
-        _$CompositionEventImpl instance) =>
+Map<String, dynamic> _$CompositionEventToJson(_CompositionEvent instance) =>
     <String, dynamic>{
-      if (instance.code?.map((e) => e.toJson()).toList() case final value?)
-        'code': value,
-      if (instance.period?.toJson() case final value?) 'period': value,
-      if (instance.detail?.map((e) => e.toJson()).toList() case final value?)
-        'detail': value,
+      'code': ?instance.code?.map((e) => e.toJson()).toList(),
+      'period': ?instance.period?.toJson(),
+      'detail': ?instance.detail?.map((e) => e.toJson()).toList(),
     };
 
-_$CompositionSectionImpl _$$CompositionSectionImplFromJson(
-        Map<String, dynamic> json) =>
-    _$CompositionSectionImpl(
+_CompositionSection _$CompositionSectionFromJson(Map<String, dynamic> json) =>
+    _CompositionSection(
       title: json['title'] as String?,
       titleElement: json['_title'] == null
           ? null
@@ -388,158 +365,139 @@ _$CompositionSectionImpl _$$CompositionSectionImplFromJson(
       emptyReason: json['emptyReason'] == null
           ? null
           : CodeableConcept.fromJson(
-              json['emptyReason'] as Map<String, dynamic>),
+              json['emptyReason'] as Map<String, dynamic>,
+            ),
       section: (json['section'] as List<dynamic>?)
           ?.map((e) => CompositionSection.fromJson(e as Map<String, dynamic>))
           .toList(),
     );
 
-Map<String, dynamic> _$$CompositionSectionImplToJson(
-        _$CompositionSectionImpl instance) =>
+Map<String, dynamic> _$CompositionSectionToJson(_CompositionSection instance) =>
     <String, dynamic>{
-      if (instance.title case final value?) 'title': value,
-      if (instance.titleElement?.toJson() case final value?) '_title': value,
-      if (instance.code?.toJson() case final value?) 'code': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.mode case final value?) 'mode': value,
-      if (instance.modeElement?.toJson() case final value?) '_mode': value,
-      if (instance.orderedBy?.toJson() case final value?) 'orderedBy': value,
-      if (instance.entry?.map((e) => e.toJson()).toList() case final value?)
-        'entry': value,
-      if (instance.emptyReason?.toJson() case final value?)
-        'emptyReason': value,
-      if (instance.section?.map((e) => e.toJson()).toList() case final value?)
-        'section': value,
+      'title': ?instance.title,
+      '_title': ?instance.titleElement?.toJson(),
+      'code': ?instance.code?.toJson(),
+      'text': ?instance.text?.toJson(),
+      'mode': ?instance.mode,
+      '_mode': ?instance.modeElement?.toJson(),
+      'orderedBy': ?instance.orderedBy?.toJson(),
+      'entry': ?instance.entry?.map((e) => e.toJson()).toList(),
+      'emptyReason': ?instance.emptyReason?.toJson(),
+      'section': ?instance.section?.map((e) => e.toJson()).toList(),
     };
 
-_$DocumentManifestImpl _$$DocumentManifestImplFromJson(
-        Map<String, dynamic> json) =>
-    _$DocumentManifestImpl(
-      resourceType: $enumDecodeNullable(
-              _$Stu3ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Stu3ResourceType.DocumentManifest) ??
-          Stu3ResourceType.DocumentManifest,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      masterIdentifier: json['masterIdentifier'] == null
-          ? null
-          : Identifier.fromJson(
-              json['masterIdentifier'] as Map<String, dynamic>),
-      identifier: (json['identifier'] as List<dynamic>?)
-          ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      status:
-          $enumDecodeNullable(_$DocumentManifestStatusEnumMap, json['status']),
-      statusElement: json['_status'] == null
-          ? null
-          : Element.fromJson(json['_status'] as Map<String, dynamic>),
-      type: json['type'] == null
-          ? null
-          : CodeableConcept.fromJson(json['type'] as Map<String, dynamic>),
-      subject: json['subject'] == null
-          ? null
-          : Reference.fromJson(json['subject'] as Map<String, dynamic>),
-      created: json['created'] as String?,
-      createdElement: json['_created'] == null
-          ? null
-          : Element.fromJson(json['_created'] as Map<String, dynamic>),
-      author: (json['author'] as List<dynamic>?)
-          ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      recipient: (json['recipient'] as List<dynamic>?)
-          ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      source: json['source'] as String?,
-      sourceElement: json['_source'] == null
-          ? null
-          : Element.fromJson(json['_source'] as Map<String, dynamic>),
-      description: json['description'] as String?,
-      descriptionElement: json['_description'] == null
-          ? null
-          : Element.fromJson(json['_description'] as Map<String, dynamic>),
-      content: (json['content'] as List<dynamic>)
-          .map((e) =>
-              DocumentManifestContent.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      related: (json['related'] as List<dynamic>?)
-          ?.map((e) =>
-              DocumentManifestRelated.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_DocumentManifest _$DocumentManifestFromJson(
+  Map<String, dynamic> json,
+) => _DocumentManifest(
+  resourceType:
+      $enumDecodeNullable(
+        _$Stu3ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: Stu3ResourceType.DocumentManifest,
+      ) ??
+      Stu3ResourceType.DocumentManifest,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  masterIdentifier: json['masterIdentifier'] == null
+      ? null
+      : Identifier.fromJson(json['masterIdentifier'] as Map<String, dynamic>),
+  identifier: (json['identifier'] as List<dynamic>?)
+      ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  status: $enumDecodeNullable(_$DocumentManifestStatusEnumMap, json['status']),
+  statusElement: json['_status'] == null
+      ? null
+      : Element.fromJson(json['_status'] as Map<String, dynamic>),
+  type: json['type'] == null
+      ? null
+      : CodeableConcept.fromJson(json['type'] as Map<String, dynamic>),
+  subject: json['subject'] == null
+      ? null
+      : Reference.fromJson(json['subject'] as Map<String, dynamic>),
+  created: json['created'] as String?,
+  createdElement: json['_created'] == null
+      ? null
+      : Element.fromJson(json['_created'] as Map<String, dynamic>),
+  author: (json['author'] as List<dynamic>?)
+      ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  recipient: (json['recipient'] as List<dynamic>?)
+      ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  source: json['source'] as String?,
+  sourceElement: json['_source'] == null
+      ? null
+      : Element.fromJson(json['_source'] as Map<String, dynamic>),
+  description: json['description'] as String?,
+  descriptionElement: json['_description'] == null
+      ? null
+      : Element.fromJson(json['_description'] as Map<String, dynamic>),
+  content: (json['content'] as List<dynamic>)
+      .map((e) => DocumentManifestContent.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  related: (json['related'] as List<dynamic>?)
+      ?.map((e) => DocumentManifestRelated.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$DocumentManifestImplToJson(
-        _$DocumentManifestImpl instance) =>
+Map<String, dynamic> _$DocumentManifestToJson(_DocumentManifest instance) =>
     <String, dynamic>{
       'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.masterIdentifier?.toJson() case final value?)
-        'masterIdentifier': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (_$DocumentManifestStatusEnumMap[instance.status] case final value?)
-        'status': value,
-      if (instance.statusElement?.toJson() case final value?) '_status': value,
-      if (instance.type?.toJson() case final value?) 'type': value,
-      if (instance.subject?.toJson() case final value?) 'subject': value,
-      if (instance.created case final value?) 'created': value,
-      if (instance.createdElement?.toJson() case final value?)
-        '_created': value,
-      if (instance.author?.map((e) => e.toJson()).toList() case final value?)
-        'author': value,
-      if (instance.recipient?.map((e) => e.toJson()).toList() case final value?)
-        'recipient': value,
-      if (instance.source case final value?) 'source': value,
-      if (instance.sourceElement?.toJson() case final value?) '_source': value,
-      if (instance.description case final value?) 'description': value,
-      if (instance.descriptionElement?.toJson() case final value?)
-        '_description': value,
+      'id': ?instance.fhirId?.toJson(),
+      'meta': ?instance.meta?.toJson(),
+      'implicitRules': ?instance.implicitRules?.toJson(),
+      '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+      'language': ?instance.language?.toJson(),
+      '_language': ?instance.languageElement?.toJson(),
+      'text': ?instance.text?.toJson(),
+      'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'masterIdentifier': ?instance.masterIdentifier?.toJson(),
+      'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+      'status': ?_$DocumentManifestStatusEnumMap[instance.status],
+      '_status': ?instance.statusElement?.toJson(),
+      'type': ?instance.type?.toJson(),
+      'subject': ?instance.subject?.toJson(),
+      'created': ?instance.created,
+      '_created': ?instance.createdElement?.toJson(),
+      'author': ?instance.author?.map((e) => e.toJson()).toList(),
+      'recipient': ?instance.recipient?.map((e) => e.toJson()).toList(),
+      'source': ?instance.source,
+      '_source': ?instance.sourceElement?.toJson(),
+      'description': ?instance.description,
+      '_description': ?instance.descriptionElement?.toJson(),
       'content': instance.content.map((e) => e.toJson()).toList(),
-      if (instance.related?.map((e) => e.toJson()).toList() case final value?)
-        'related': value,
+      'related': ?instance.related?.map((e) => e.toJson()).toList(),
     };
 
 const _$DocumentManifestStatusEnumMap = {
@@ -549,196 +507,178 @@ const _$DocumentManifestStatusEnumMap = {
   DocumentManifestStatus.unknown: 'unknown',
 };
 
-_$DocumentManifestContentImpl _$$DocumentManifestContentImplFromJson(
-        Map<String, dynamic> json) =>
-    _$DocumentManifestContentImpl(
-      pAttachment: json['pAttachment'] == null
-          ? null
-          : Attachment.fromJson(json['pAttachment'] as Map<String, dynamic>),
-      pReference: json['pReference'] == null
-          ? null
-          : Reference.fromJson(json['pReference'] as Map<String, dynamic>),
-    );
+_DocumentManifestContent _$DocumentManifestContentFromJson(
+  Map<String, dynamic> json,
+) => _DocumentManifestContent(
+  pAttachment: json['pAttachment'] == null
+      ? null
+      : Attachment.fromJson(json['pAttachment'] as Map<String, dynamic>),
+  pReference: json['pReference'] == null
+      ? null
+      : Reference.fromJson(json['pReference'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$DocumentManifestContentImplToJson(
-        _$DocumentManifestContentImpl instance) =>
-    <String, dynamic>{
-      if (instance.pAttachment?.toJson() case final value?)
-        'pAttachment': value,
-      if (instance.pReference?.toJson() case final value?) 'pReference': value,
-    };
+Map<String, dynamic> _$DocumentManifestContentToJson(
+  _DocumentManifestContent instance,
+) => <String, dynamic>{
+  'pAttachment': ?instance.pAttachment?.toJson(),
+  'pReference': ?instance.pReference?.toJson(),
+};
 
-_$DocumentManifestRelatedImpl _$$DocumentManifestRelatedImplFromJson(
-        Map<String, dynamic> json) =>
-    _$DocumentManifestRelatedImpl(
-      identifier: json['identifier'] == null
-          ? null
-          : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
-      ref: json['ref'] == null
-          ? null
-          : Reference.fromJson(json['ref'] as Map<String, dynamic>),
-    );
+_DocumentManifestRelated _$DocumentManifestRelatedFromJson(
+  Map<String, dynamic> json,
+) => _DocumentManifestRelated(
+  identifier: json['identifier'] == null
+      ? null
+      : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
+  ref: json['ref'] == null
+      ? null
+      : Reference.fromJson(json['ref'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$DocumentManifestRelatedImplToJson(
-        _$DocumentManifestRelatedImpl instance) =>
-    <String, dynamic>{
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      if (instance.ref?.toJson() case final value?) 'ref': value,
-    };
+Map<String, dynamic> _$DocumentManifestRelatedToJson(
+  _DocumentManifestRelated instance,
+) => <String, dynamic>{
+  'identifier': ?instance.identifier?.toJson(),
+  'ref': ?instance.ref?.toJson(),
+};
 
-_$DocumentReferenceImpl _$$DocumentReferenceImplFromJson(
-        Map<String, dynamic> json) =>
-    _$DocumentReferenceImpl(
-      resourceType: $enumDecodeNullable(
-              _$Stu3ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Stu3ResourceType.DocumentReference) ??
-          Stu3ResourceType.DocumentReference,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      masterIdentifier: json['masterIdentifier'] == null
-          ? null
-          : Identifier.fromJson(
-              json['masterIdentifier'] as Map<String, dynamic>),
-      identifier: (json['identifier'] as List<dynamic>?)
-          ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      status:
-          $enumDecodeNullable(_$DocumentReferenceStatusEnumMap, json['status']),
-      statusElement: json['_status'] == null
-          ? null
-          : Element.fromJson(json['_status'] as Map<String, dynamic>),
-      docStatus: json['docStatus'] as String?,
-      docStatusElement: json['_docStatus'] == null
-          ? null
-          : Element.fromJson(json['_docStatus'] as Map<String, dynamic>),
-      type: CodeableConcept.fromJson(json['type'] as Map<String, dynamic>),
-      class_: json['class'] == null
-          ? null
-          : CodeableConcept.fromJson(json['class'] as Map<String, dynamic>),
-      subject: json['subject'] == null
-          ? null
-          : Reference.fromJson(json['subject'] as Map<String, dynamic>),
-      created: json['created'] as String?,
-      createdElement: json['_created'] == null
-          ? null
-          : Element.fromJson(json['_created'] as Map<String, dynamic>),
-      indexed: json['indexed'] as String?,
-      indexedElement: json['_indexed'] == null
-          ? null
-          : Element.fromJson(json['_indexed'] as Map<String, dynamic>),
-      author: (json['author'] as List<dynamic>?)
-          ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      authenticator: json['authenticator'] == null
-          ? null
-          : Reference.fromJson(json['authenticator'] as Map<String, dynamic>),
-      custodian: json['custodian'] == null
-          ? null
-          : Reference.fromJson(json['custodian'] as Map<String, dynamic>),
-      relatesTo: (json['relatesTo'] as List<dynamic>?)
-          ?.map((e) =>
-              DocumentReferenceRelatesTo.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      description: json['description'] as String?,
-      descriptionElement: json['_description'] == null
-          ? null
-          : Element.fromJson(json['_description'] as Map<String, dynamic>),
-      securityLabel: (json['securityLabel'] as List<dynamic>?)
-          ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      content: (json['content'] as List<dynamic>)
-          .map((e) =>
-              DocumentReferenceContent.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      context: json['context'] == null
-          ? null
-          : DocumentReferenceContext.fromJson(
-              json['context'] as Map<String, dynamic>),
-    );
+_DocumentReference _$DocumentReferenceFromJson(
+  Map<String, dynamic> json,
+) => _DocumentReference(
+  resourceType:
+      $enumDecodeNullable(
+        _$Stu3ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: Stu3ResourceType.DocumentReference,
+      ) ??
+      Stu3ResourceType.DocumentReference,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  masterIdentifier: json['masterIdentifier'] == null
+      ? null
+      : Identifier.fromJson(json['masterIdentifier'] as Map<String, dynamic>),
+  identifier: (json['identifier'] as List<dynamic>?)
+      ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  status: $enumDecodeNullable(_$DocumentReferenceStatusEnumMap, json['status']),
+  statusElement: json['_status'] == null
+      ? null
+      : Element.fromJson(json['_status'] as Map<String, dynamic>),
+  docStatus: json['docStatus'] as String?,
+  docStatusElement: json['_docStatus'] == null
+      ? null
+      : Element.fromJson(json['_docStatus'] as Map<String, dynamic>),
+  type: CodeableConcept.fromJson(json['type'] as Map<String, dynamic>),
+  class_: json['class'] == null
+      ? null
+      : CodeableConcept.fromJson(json['class'] as Map<String, dynamic>),
+  subject: json['subject'] == null
+      ? null
+      : Reference.fromJson(json['subject'] as Map<String, dynamic>),
+  created: json['created'] as String?,
+  createdElement: json['_created'] == null
+      ? null
+      : Element.fromJson(json['_created'] as Map<String, dynamic>),
+  indexed: json['indexed'] as String?,
+  indexedElement: json['_indexed'] == null
+      ? null
+      : Element.fromJson(json['_indexed'] as Map<String, dynamic>),
+  author: (json['author'] as List<dynamic>?)
+      ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  authenticator: json['authenticator'] == null
+      ? null
+      : Reference.fromJson(json['authenticator'] as Map<String, dynamic>),
+  custodian: json['custodian'] == null
+      ? null
+      : Reference.fromJson(json['custodian'] as Map<String, dynamic>),
+  relatesTo: (json['relatesTo'] as List<dynamic>?)
+      ?.map(
+        (e) => DocumentReferenceRelatesTo.fromJson(e as Map<String, dynamic>),
+      )
+      .toList(),
+  description: json['description'] as String?,
+  descriptionElement: json['_description'] == null
+      ? null
+      : Element.fromJson(json['_description'] as Map<String, dynamic>),
+  securityLabel: (json['securityLabel'] as List<dynamic>?)
+      ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  content: (json['content'] as List<dynamic>)
+      .map((e) => DocumentReferenceContent.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  context: json['context'] == null
+      ? null
+      : DocumentReferenceContext.fromJson(
+          json['context'] as Map<String, dynamic>,
+        ),
+);
 
-Map<String, dynamic> _$$DocumentReferenceImplToJson(
-        _$DocumentReferenceImpl instance) =>
+Map<String, dynamic> _$DocumentReferenceToJson(_DocumentReference instance) =>
     <String, dynamic>{
       'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.masterIdentifier?.toJson() case final value?)
-        'masterIdentifier': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (_$DocumentReferenceStatusEnumMap[instance.status] case final value?)
-        'status': value,
-      if (instance.statusElement?.toJson() case final value?) '_status': value,
-      if (instance.docStatus case final value?) 'docStatus': value,
-      if (instance.docStatusElement?.toJson() case final value?)
-        '_docStatus': value,
+      'id': ?instance.fhirId?.toJson(),
+      'meta': ?instance.meta?.toJson(),
+      'implicitRules': ?instance.implicitRules?.toJson(),
+      '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+      'language': ?instance.language?.toJson(),
+      '_language': ?instance.languageElement?.toJson(),
+      'text': ?instance.text?.toJson(),
+      'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'masterIdentifier': ?instance.masterIdentifier?.toJson(),
+      'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+      'status': ?_$DocumentReferenceStatusEnumMap[instance.status],
+      '_status': ?instance.statusElement?.toJson(),
+      'docStatus': ?instance.docStatus,
+      '_docStatus': ?instance.docStatusElement?.toJson(),
       'type': instance.type.toJson(),
-      if (instance.class_?.toJson() case final value?) 'class': value,
-      if (instance.subject?.toJson() case final value?) 'subject': value,
-      if (instance.created case final value?) 'created': value,
-      if (instance.createdElement?.toJson() case final value?)
-        '_created': value,
-      if (instance.indexed case final value?) 'indexed': value,
-      if (instance.indexedElement?.toJson() case final value?)
-        '_indexed': value,
-      if (instance.author?.map((e) => e.toJson()).toList() case final value?)
-        'author': value,
-      if (instance.authenticator?.toJson() case final value?)
-        'authenticator': value,
-      if (instance.custodian?.toJson() case final value?) 'custodian': value,
-      if (instance.relatesTo?.map((e) => e.toJson()).toList() case final value?)
-        'relatesTo': value,
-      if (instance.description case final value?) 'description': value,
-      if (instance.descriptionElement?.toJson() case final value?)
-        '_description': value,
-      if (instance.securityLabel?.map((e) => e.toJson()).toList()
-          case final value?)
-        'securityLabel': value,
+      'class': ?instance.class_?.toJson(),
+      'subject': ?instance.subject?.toJson(),
+      'created': ?instance.created,
+      '_created': ?instance.createdElement?.toJson(),
+      'indexed': ?instance.indexed,
+      '_indexed': ?instance.indexedElement?.toJson(),
+      'author': ?instance.author?.map((e) => e.toJson()).toList(),
+      'authenticator': ?instance.authenticator?.toJson(),
+      'custodian': ?instance.custodian?.toJson(),
+      'relatesTo': ?instance.relatesTo?.map((e) => e.toJson()).toList(),
+      'description': ?instance.description,
+      '_description': ?instance.descriptionElement?.toJson(),
+      'securityLabel': ?instance.securityLabel?.map((e) => e.toJson()).toList(),
       'content': instance.content.map((e) => e.toJson()).toList(),
-      if (instance.context?.toJson() case final value?) 'context': value,
+      'context': ?instance.context?.toJson(),
     };
 
 const _$DocumentReferenceStatusEnumMap = {
@@ -748,26 +688,26 @@ const _$DocumentReferenceStatusEnumMap = {
   DocumentReferenceStatus.unknown: 'unknown',
 };
 
-_$DocumentReferenceRelatesToImpl _$$DocumentReferenceRelatesToImplFromJson(
-        Map<String, dynamic> json) =>
-    _$DocumentReferenceRelatesToImpl(
-      code: $enumDecodeNullable(
-          _$DocumentReferenceRelatesToCodeEnumMap, json['code']),
-      codeElement: json['_code'] == null
-          ? null
-          : Element.fromJson(json['_code'] as Map<String, dynamic>),
-      target: Reference.fromJson(json['target'] as Map<String, dynamic>),
-    );
+_DocumentReferenceRelatesTo _$DocumentReferenceRelatesToFromJson(
+  Map<String, dynamic> json,
+) => _DocumentReferenceRelatesTo(
+  code: $enumDecodeNullable(
+    _$DocumentReferenceRelatesToCodeEnumMap,
+    json['code'],
+  ),
+  codeElement: json['_code'] == null
+      ? null
+      : Element.fromJson(json['_code'] as Map<String, dynamic>),
+  target: Reference.fromJson(json['target'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$DocumentReferenceRelatesToImplToJson(
-        _$DocumentReferenceRelatesToImpl instance) =>
-    <String, dynamic>{
-      if (_$DocumentReferenceRelatesToCodeEnumMap[instance.code]
-          case final value?)
-        'code': value,
-      if (instance.codeElement?.toJson() case final value?) '_code': value,
-      'target': instance.target.toJson(),
-    };
+Map<String, dynamic> _$DocumentReferenceRelatesToToJson(
+  _DocumentReferenceRelatesTo instance,
+) => <String, dynamic>{
+  'code': ?_$DocumentReferenceRelatesToCodeEnumMap[instance.code],
+  '_code': ?instance.codeElement?.toJson(),
+  'target': instance.target.toJson(),
+};
 
 const _$DocumentReferenceRelatesToCodeEnumMap = {
   DocumentReferenceRelatesToCode.replaces: 'replaces',
@@ -777,84 +717,76 @@ const _$DocumentReferenceRelatesToCodeEnumMap = {
   DocumentReferenceRelatesToCode.unknown: 'unknown',
 };
 
-_$DocumentReferenceContentImpl _$$DocumentReferenceContentImplFromJson(
-        Map<String, dynamic> json) =>
-    _$DocumentReferenceContentImpl(
-      attachment:
-          Attachment.fromJson(json['attachment'] as Map<String, dynamic>),
-      format: json['format'] == null
-          ? null
-          : Coding.fromJson(json['format'] as Map<String, dynamic>),
-    );
+_DocumentReferenceContent _$DocumentReferenceContentFromJson(
+  Map<String, dynamic> json,
+) => _DocumentReferenceContent(
+  attachment: Attachment.fromJson(json['attachment'] as Map<String, dynamic>),
+  format: json['format'] == null
+      ? null
+      : Coding.fromJson(json['format'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$DocumentReferenceContentImplToJson(
-        _$DocumentReferenceContentImpl instance) =>
-    <String, dynamic>{
-      'attachment': instance.attachment.toJson(),
-      if (instance.format?.toJson() case final value?) 'format': value,
-    };
+Map<String, dynamic> _$DocumentReferenceContentToJson(
+  _DocumentReferenceContent instance,
+) => <String, dynamic>{
+  'attachment': instance.attachment.toJson(),
+  'format': ?instance.format?.toJson(),
+};
 
-_$DocumentReferenceContextImpl _$$DocumentReferenceContextImplFromJson(
-        Map<String, dynamic> json) =>
-    _$DocumentReferenceContextImpl(
-      encounter: json['encounter'] == null
-          ? null
-          : Reference.fromJson(json['encounter'] as Map<String, dynamic>),
-      event: (json['event'] as List<dynamic>?)
-          ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      period: json['period'] == null
-          ? null
-          : Period.fromJson(json['period'] as Map<String, dynamic>),
-      facilityType: json['facilityType'] == null
-          ? null
-          : CodeableConcept.fromJson(
-              json['facilityType'] as Map<String, dynamic>),
-      practiceSetting: json['practiceSetting'] == null
-          ? null
-          : CodeableConcept.fromJson(
-              json['practiceSetting'] as Map<String, dynamic>),
-      sourcePatientInfo: json['sourcePatientInfo'] == null
-          ? null
-          : Reference.fromJson(
-              json['sourcePatientInfo'] as Map<String, dynamic>),
-      related: (json['related'] as List<dynamic>?)
-          ?.map((e) =>
-              DocumentReferenceRelated.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_DocumentReferenceContext _$DocumentReferenceContextFromJson(
+  Map<String, dynamic> json,
+) => _DocumentReferenceContext(
+  encounter: json['encounter'] == null
+      ? null
+      : Reference.fromJson(json['encounter'] as Map<String, dynamic>),
+  event: (json['event'] as List<dynamic>?)
+      ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  period: json['period'] == null
+      ? null
+      : Period.fromJson(json['period'] as Map<String, dynamic>),
+  facilityType: json['facilityType'] == null
+      ? null
+      : CodeableConcept.fromJson(json['facilityType'] as Map<String, dynamic>),
+  practiceSetting: json['practiceSetting'] == null
+      ? null
+      : CodeableConcept.fromJson(
+          json['practiceSetting'] as Map<String, dynamic>,
+        ),
+  sourcePatientInfo: json['sourcePatientInfo'] == null
+      ? null
+      : Reference.fromJson(json['sourcePatientInfo'] as Map<String, dynamic>),
+  related: (json['related'] as List<dynamic>?)
+      ?.map((e) => DocumentReferenceRelated.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$DocumentReferenceContextImplToJson(
-        _$DocumentReferenceContextImpl instance) =>
-    <String, dynamic>{
-      if (instance.encounter?.toJson() case final value?) 'encounter': value,
-      if (instance.event?.map((e) => e.toJson()).toList() case final value?)
-        'event': value,
-      if (instance.period?.toJson() case final value?) 'period': value,
-      if (instance.facilityType?.toJson() case final value?)
-        'facilityType': value,
-      if (instance.practiceSetting?.toJson() case final value?)
-        'practiceSetting': value,
-      if (instance.sourcePatientInfo?.toJson() case final value?)
-        'sourcePatientInfo': value,
-      if (instance.related?.map((e) => e.toJson()).toList() case final value?)
-        'related': value,
-    };
+Map<String, dynamic> _$DocumentReferenceContextToJson(
+  _DocumentReferenceContext instance,
+) => <String, dynamic>{
+  'encounter': ?instance.encounter?.toJson(),
+  'event': ?instance.event?.map((e) => e.toJson()).toList(),
+  'period': ?instance.period?.toJson(),
+  'facilityType': ?instance.facilityType?.toJson(),
+  'practiceSetting': ?instance.practiceSetting?.toJson(),
+  'sourcePatientInfo': ?instance.sourcePatientInfo?.toJson(),
+  'related': ?instance.related?.map((e) => e.toJson()).toList(),
+};
 
-_$DocumentReferenceRelatedImpl _$$DocumentReferenceRelatedImplFromJson(
-        Map<String, dynamic> json) =>
-    _$DocumentReferenceRelatedImpl(
-      identifier: json['identifier'] == null
-          ? null
-          : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
-      ref: json['ref'] == null
-          ? null
-          : Reference.fromJson(json['ref'] as Map<String, dynamic>),
-    );
+_DocumentReferenceRelated _$DocumentReferenceRelatedFromJson(
+  Map<String, dynamic> json,
+) => _DocumentReferenceRelated(
+  identifier: json['identifier'] == null
+      ? null
+      : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
+  ref: json['ref'] == null
+      ? null
+      : Reference.fromJson(json['ref'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$DocumentReferenceRelatedImplToJson(
-        _$DocumentReferenceRelatedImpl instance) =>
-    <String, dynamic>{
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      if (instance.ref?.toJson() case final value?) 'ref': value,
-    };
+Map<String, dynamic> _$DocumentReferenceRelatedToJson(
+  _DocumentReferenceRelated instance,
+) => <String, dynamic>{
+  'identifier': ?instance.identifier?.toJson(),
+  'ref': ?instance.ref?.toJson(),
+};

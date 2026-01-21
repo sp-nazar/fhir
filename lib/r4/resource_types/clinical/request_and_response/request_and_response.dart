@@ -372,7 +372,7 @@ class Communication with Resource, _$Communication {
 
 /// [CommunicationPayload] An occurrence of information being transmitted;
 @freezed
-class CommunicationPayload with _$CommunicationPayload {
+sealed class CommunicationPayload with _$CommunicationPayload {
   /// [CommunicationPayload] An occurrence of information being transmitted;
   const CommunicationPayload._();
 
@@ -847,7 +847,7 @@ class CommunicationRequest with Resource, _$CommunicationRequest {
 
 /// [CommunicationRequestPayload] A request to convey information; e.g. the
 @freezed
-class CommunicationRequestPayload with _$CommunicationRequestPayload {
+sealed class CommunicationRequestPayload with _$CommunicationRequestPayload {
   /// [CommunicationRequestPayload] A request to convey information; e.g. the
   const CommunicationRequestPayload._();
 
@@ -1357,7 +1357,7 @@ class DeviceRequest with Resource, _$DeviceRequest {
 
 /// [DeviceRequestParameter] Represents a request for a patient to employ a
 @freezed
-class DeviceRequestParameter with _$DeviceRequestParameter {
+sealed class DeviceRequestParameter with _$DeviceRequestParameter {
   /// [DeviceRequestParameter] Represents a request for a patient to employ a
   const DeviceRequestParameter._();
 
@@ -2352,7 +2352,7 @@ class SupplyDelivery with Resource, _$SupplyDelivery {
 
 /// [SupplyDeliverySuppliedItem] Record of delivery of what is supplied.
 @freezed
-class SupplyDeliverySuppliedItem with _$SupplyDeliverySuppliedItem {
+sealed class SupplyDeliverySuppliedItem with _$SupplyDeliverySuppliedItem {
   /// [SupplyDeliverySuppliedItem] Record of delivery of what is supplied.
   const SupplyDeliverySuppliedItem._();
 
@@ -2764,7 +2764,7 @@ class SupplyRequest with Resource, _$SupplyRequest {
 
 /// [SupplyRequestParameter] A record of a request for a medication,
 @freezed
-class SupplyRequestParameter with _$SupplyRequestParameter {
+sealed class SupplyRequestParameter with _$SupplyRequestParameter {
   /// [SupplyRequestParameter] A record of a request for a medication,
   const SupplyRequestParameter._();
 

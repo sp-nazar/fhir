@@ -6,16 +6,15 @@ part of 'content.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$StructureDefinitionImpl _$$StructureDefinitionImplFromJson(
-    Map<String, dynamic> json) {
-  $checkKeys(
-    json,
-    requiredKeys: const ['status'],
-  );
-  return _$StructureDefinitionImpl(
-    resourceType: $enumDecodeNullable(
-            _$Dstu2ResourceTypeEnumMap, json['resourceType'],
-            unknownValue: Dstu2ResourceType.StructureDefinition) ??
+_StructureDefinition _$StructureDefinitionFromJson(Map<String, dynamic> json) {
+  $checkKeys(json, requiredKeys: const ['status']);
+  return _StructureDefinition(
+    resourceType:
+        $enumDecodeNullable(
+          _$Dstu2ResourceTypeEnumMap,
+          json['resourceType'],
+          unknownValue: Dstu2ResourceType.StructureDefinition,
+        ) ??
         Dstu2ResourceType.StructureDefinition,
     dbId: (json['dbId'] as num?)?.toInt(),
     fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
@@ -28,8 +27,9 @@ _$StructureDefinitionImpl _$$StructureDefinitionImplFromJson(
     implicitRulesElement: json['_implicitRules'] == null
         ? null
         : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-    language:
-        json['language'] == null ? null : FhirCode.fromJson(json['language']),
+    language: json['language'] == null
+        ? null
+        : FhirCode.fromJson(json['language']),
     languageElement: json['_language'] == null
         ? null
         : Element.fromJson(json['_language'] as Map<String, dynamic>),
@@ -64,8 +64,11 @@ _$StructureDefinitionImpl _$$StructureDefinitionImplFromJson(
     displayElement: json['_display'] == null
         ? null
         : Element.fromJson(json['_display'] as Map<String, dynamic>),
-    status: $enumDecode(_$StructureDefinitionStatusEnumMap, json['status'],
-        unknownValue: StructureDefinitionStatus.unknown),
+    status: $enumDecode(
+      _$StructureDefinitionStatusEnumMap,
+      json['status'],
+      unknownValue: StructureDefinitionStatus.unknown,
+    ),
     statusElement: json['_status'] == null
         ? null
         : Element.fromJson(json['_status'] as Map<String, dynamic>),
@@ -80,8 +83,9 @@ _$StructureDefinitionImpl _$$StructureDefinitionImplFromJson(
         ? null
         : Element.fromJson(json['_publisher'] as Map<String, dynamic>),
     contact: (json['contact'] as List<dynamic>?)
-        ?.map((e) =>
-            StructureDefinitionContact.fromJson(e as Map<String, dynamic>))
+        ?.map(
+          (e) => StructureDefinitionContact.fromJson(e as Map<String, dynamic>),
+        )
         .toList(),
     date: json['date'] == null
         ? null
@@ -111,11 +115,15 @@ _$StructureDefinitionImpl _$$StructureDefinitionImplFromJson(
         ? null
         : Element.fromJson(json['_fhirVersion'] as Map<String, dynamic>),
     mapping: (json['mapping'] as List<dynamic>?)
-        ?.map((e) =>
-            StructureDefinitionMapping.fromJson(e as Map<String, dynamic>))
+        ?.map(
+          (e) => StructureDefinitionMapping.fromJson(e as Map<String, dynamic>),
+        )
         .toList(),
-    kind: $enumDecode(_$StructureDefinitionKindEnumMap, json['kind'],
-        unknownValue: StructureDefinitionKind.unknown),
+    kind: $enumDecode(
+      _$StructureDefinitionKindEnumMap,
+      json['kind'],
+      unknownValue: StructureDefinitionKind.unknown,
+    ),
     kindElement: json['_kind'] == null
         ? null
         : Element.fromJson(json['_kind'] as Map<String, dynamic>),
@@ -127,104 +135,82 @@ _$StructureDefinitionImpl _$$StructureDefinitionImplFromJson(
         ? null
         : Element.fromJson(json['_abstract'] as Map<String, dynamic>),
     contextType: $enumDecodeNullable(
-        _$StructureDefinitionContextTypeEnumMap, json['contextType'],
-        unknownValue: StructureDefinitionContextType.unknown),
-    context:
-        (json['context'] as List<dynamic>?)?.map((e) => e as String).toList(),
+      _$StructureDefinitionContextTypeEnumMap,
+      json['contextType'],
+      unknownValue: StructureDefinitionContextType.unknown,
+    ),
+    context: (json['context'] as List<dynamic>?)
+        ?.map((e) => e as String)
+        .toList(),
     base: json['base'] == null ? null : FhirUri.fromJson(json['base']),
     snapshot: json['snapshot'] == null
         ? null
         : StructureDefinitionSnapshot.fromJson(
-            json['snapshot'] as Map<String, dynamic>),
+            json['snapshot'] as Map<String, dynamic>,
+          ),
     differential: json['differential'] == null
         ? null
         : StructureDefinitionDifferential.fromJson(
-            json['differential'] as Map<String, dynamic>),
+            json['differential'] as Map<String, dynamic>,
+          ),
   );
 }
 
-Map<String, dynamic> _$$StructureDefinitionImplToJson(
-        _$StructureDefinitionImpl instance) =>
-    <String, dynamic>{
-      'resourceType': _$Dstu2ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      'url': instance.url.toJson(),
-      if (instance.urlElement?.toJson() case final value?) '_url': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (instance.version case final value?) 'version': value,
-      if (instance.versionElement?.toJson() case final value?)
-        '_version': value,
-      'name': instance.name,
-      if (instance.nameElement?.toJson() case final value?) '_name': value,
-      if (instance.display case final value?) 'display': value,
-      if (instance.displayElement?.toJson() case final value?)
-        '_display': value,
-      'status': _$StructureDefinitionStatusEnumMap[instance.status]!,
-      if (instance.statusElement?.toJson() case final value?) '_status': value,
-      if (instance.experimental?.toJson() case final value?)
-        'experimental': value,
-      if (instance.experimentalElement?.toJson() case final value?)
-        '_experimental': value,
-      if (instance.publisher case final value?) 'publisher': value,
-      if (instance.publisherElement?.toJson() case final value?)
-        '_publisher': value,
-      if (instance.contact?.map((e) => e.toJson()).toList() case final value?)
-        'contact': value,
-      if (instance.date?.toJson() case final value?) 'date': value,
-      if (instance.dateElement?.toJson() case final value?) '_date': value,
-      if (instance.description case final value?) 'description': value,
-      if (instance.descriptionElement?.toJson() case final value?)
-        '_description': value,
-      if (instance.useContext?.map((e) => e.toJson()).toList()
-          case final value?)
-        'useContext': value,
-      if (instance.requirements case final value?) 'requirements': value,
-      if (instance.copyright case final value?) 'copyright': value,
-      if (instance.copyrightElement?.toJson() case final value?)
-        '_copyright': value,
-      if (instance.code?.map((e) => e.toJson()).toList() case final value?)
-        'code': value,
-      if (instance.fhirVersion?.toJson() case final value?)
-        'fhirVersion': value,
-      if (instance.fhirVersionElement?.toJson() case final value?)
-        '_fhirVersion': value,
-      if (instance.mapping?.map((e) => e.toJson()).toList() case final value?)
-        'mapping': value,
-      'kind': _$StructureDefinitionKindEnumMap[instance.kind]!,
-      if (instance.kindElement?.toJson() case final value?) '_kind': value,
-      if (instance.constrainedType?.toJson() case final value?)
-        'constrainedType': value,
-      'abstract': instance.abstract_.toJson(),
-      if (instance.abstractElement?.toJson() case final value?)
-        '_abstract': value,
-      if (_$StructureDefinitionContextTypeEnumMap[instance.contextType]
-          case final value?)
-        'contextType': value,
-      if (instance.context case final value?) 'context': value,
-      if (instance.base?.toJson() case final value?) 'base': value,
-      if (instance.snapshot?.toJson() case final value?) 'snapshot': value,
-      if (instance.differential?.toJson() case final value?)
-        'differential': value,
-    };
+Map<String, dynamic> _$StructureDefinitionToJson(
+  _StructureDefinition instance,
+) => <String, dynamic>{
+  'resourceType': _$Dstu2ResourceTypeEnumMap[instance.resourceType]!,
+  'id': ?instance.fhirId?.toJson(),
+  'meta': ?instance.meta?.toJson(),
+  'implicitRules': ?instance.implicitRules?.toJson(),
+  '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+  'language': ?instance.language?.toJson(),
+  '_language': ?instance.languageElement?.toJson(),
+  'text': ?instance.text?.toJson(),
+  'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'url': instance.url.toJson(),
+  '_url': ?instance.urlElement?.toJson(),
+  'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+  'version': ?instance.version,
+  '_version': ?instance.versionElement?.toJson(),
+  'name': instance.name,
+  '_name': ?instance.nameElement?.toJson(),
+  'display': ?instance.display,
+  '_display': ?instance.displayElement?.toJson(),
+  'status': _$StructureDefinitionStatusEnumMap[instance.status]!,
+  '_status': ?instance.statusElement?.toJson(),
+  'experimental': ?instance.experimental?.toJson(),
+  '_experimental': ?instance.experimentalElement?.toJson(),
+  'publisher': ?instance.publisher,
+  '_publisher': ?instance.publisherElement?.toJson(),
+  'contact': ?instance.contact?.map((e) => e.toJson()).toList(),
+  'date': ?instance.date?.toJson(),
+  '_date': ?instance.dateElement?.toJson(),
+  'description': ?instance.description,
+  '_description': ?instance.descriptionElement?.toJson(),
+  'useContext': ?instance.useContext?.map((e) => e.toJson()).toList(),
+  'requirements': ?instance.requirements,
+  'copyright': ?instance.copyright,
+  '_copyright': ?instance.copyrightElement?.toJson(),
+  'code': ?instance.code?.map((e) => e.toJson()).toList(),
+  'fhirVersion': ?instance.fhirVersion?.toJson(),
+  '_fhirVersion': ?instance.fhirVersionElement?.toJson(),
+  'mapping': ?instance.mapping?.map((e) => e.toJson()).toList(),
+  'kind': _$StructureDefinitionKindEnumMap[instance.kind]!,
+  '_kind': ?instance.kindElement?.toJson(),
+  'constrainedType': ?instance.constrainedType?.toJson(),
+  'abstract': instance.abstract_.toJson(),
+  '_abstract': ?instance.abstractElement?.toJson(),
+  'contextType': ?_$StructureDefinitionContextTypeEnumMap[instance.contextType],
+  'context': ?instance.context,
+  'base': ?instance.base?.toJson(),
+  'snapshot': ?instance.snapshot?.toJson(),
+  'differential': ?instance.differential?.toJson(),
+};
 
 const _$Dstu2ResourceTypeEnumMap = {
   Dstu2ResourceType.Account: 'Account',
@@ -346,256 +332,239 @@ const _$StructureDefinitionContextTypeEnumMap = {
   StructureDefinitionContextType.unknown: 'unknown',
 };
 
-_$StructureDefinitionContactImpl _$$StructureDefinitionContactImplFromJson(
-        Map<String, dynamic> json) =>
-    _$StructureDefinitionContactImpl(
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      name: json['name'] as String?,
-      telecom: (json['telecom'] as List<dynamic>?)
-          ?.map((e) => ContactPoint.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_StructureDefinitionContact _$StructureDefinitionContactFromJson(
+  Map<String, dynamic> json,
+) => _StructureDefinitionContact(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  name: json['name'] as String?,
+  telecom: (json['telecom'] as List<dynamic>?)
+      ?.map((e) => ContactPoint.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$StructureDefinitionContactImplToJson(
-        _$StructureDefinitionContactImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.name case final value?) 'name': value,
-      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
-        'telecom': value,
-    };
+Map<String, dynamic> _$StructureDefinitionContactToJson(
+  _StructureDefinitionContact instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'name': ?instance.name,
+  'telecom': ?instance.telecom?.map((e) => e.toJson()).toList(),
+};
 
-_$StructureDefinitionMappingImpl _$$StructureDefinitionMappingImplFromJson(
-        Map<String, dynamic> json) =>
-    _$StructureDefinitionMappingImpl(
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      fhirComments: (json['fhir_comments'] as List<dynamic>?)
-          ?.map((e) => e as String)
-          .toList(),
-      identity: FhirId.fromJson(json['identity']),
-      identityElement: json['_identity'] == null
-          ? null
-          : Element.fromJson(json['_identity'] as Map<String, dynamic>),
-      uri: json['uri'] == null ? null : FhirUri.fromJson(json['uri']),
-      uriElement: json['_uri'] == null
-          ? null
-          : Element.fromJson(json['_uri'] as Map<String, dynamic>),
-      name: json['name'] as String?,
-      nameElement: json['_name'] == null
-          ? null
-          : Element.fromJson(json['_name'] as Map<String, dynamic>),
-      comments: json['comments'] as String?,
-      commentElement: json['_comments'] == null
-          ? null
-          : Element.fromJson(json['_comments'] as Map<String, dynamic>),
-    );
+_StructureDefinitionMapping _$StructureDefinitionMappingFromJson(
+  Map<String, dynamic> json,
+) => _StructureDefinitionMapping(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  fhirComments: (json['fhir_comments'] as List<dynamic>?)
+      ?.map((e) => e as String)
+      .toList(),
+  identity: FhirId.fromJson(json['identity']),
+  identityElement: json['_identity'] == null
+      ? null
+      : Element.fromJson(json['_identity'] as Map<String, dynamic>),
+  uri: json['uri'] == null ? null : FhirUri.fromJson(json['uri']),
+  uriElement: json['_uri'] == null
+      ? null
+      : Element.fromJson(json['_uri'] as Map<String, dynamic>),
+  name: json['name'] as String?,
+  nameElement: json['_name'] == null
+      ? null
+      : Element.fromJson(json['_name'] as Map<String, dynamic>),
+  comments: json['comments'] as String?,
+  commentElement: json['_comments'] == null
+      ? null
+      : Element.fromJson(json['_comments'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$StructureDefinitionMappingImplToJson(
-        _$StructureDefinitionMappingImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.fhirComments case final value?) 'fhir_comments': value,
-      'identity': instance.identity.toJson(),
-      if (instance.identityElement?.toJson() case final value?)
-        '_identity': value,
-      if (instance.uri?.toJson() case final value?) 'uri': value,
-      if (instance.uriElement?.toJson() case final value?) '_uri': value,
-      if (instance.name case final value?) 'name': value,
-      if (instance.nameElement?.toJson() case final value?) '_name': value,
-      if (instance.comments case final value?) 'comments': value,
-      if (instance.commentElement?.toJson() case final value?)
-        '_comments': value,
-    };
+Map<String, dynamic> _$StructureDefinitionMappingToJson(
+  _StructureDefinitionMapping instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'fhir_comments': ?instance.fhirComments,
+  'identity': instance.identity.toJson(),
+  '_identity': ?instance.identityElement?.toJson(),
+  'uri': ?instance.uri?.toJson(),
+  '_uri': ?instance.uriElement?.toJson(),
+  'name': ?instance.name,
+  '_name': ?instance.nameElement?.toJson(),
+  'comments': ?instance.comments,
+  '_comments': ?instance.commentElement?.toJson(),
+};
 
-_$StructureDefinitionSnapshotImpl _$$StructureDefinitionSnapshotImplFromJson(
-        Map<String, dynamic> json) =>
-    _$StructureDefinitionSnapshotImpl(
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      element: (json['element'] as List<dynamic>)
-          .map((e) => ElementDefinition.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_StructureDefinitionSnapshot _$StructureDefinitionSnapshotFromJson(
+  Map<String, dynamic> json,
+) => _StructureDefinitionSnapshot(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  element: (json['element'] as List<dynamic>)
+      .map((e) => ElementDefinition.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$StructureDefinitionSnapshotImplToJson(
-        _$StructureDefinitionSnapshotImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      'element': instance.element.map((e) => e.toJson()).toList(),
-    };
+Map<String, dynamic> _$StructureDefinitionSnapshotToJson(
+  _StructureDefinitionSnapshot instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'element': instance.element.map((e) => e.toJson()).toList(),
+};
 
-_$StructureDefinitionDifferentialImpl
-    _$$StructureDefinitionDifferentialImplFromJson(Map<String, dynamic> json) =>
-        _$StructureDefinitionDifferentialImpl(
-          fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-          extension_: (json['extension'] as List<dynamic>?)
-              ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-              .toList(),
-          modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-              ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-              .toList(),
-          element: (json['element'] as List<dynamic>)
-              .map((e) => ElementDefinition.fromJson(e as Map<String, dynamic>))
-              .toList(),
-        );
+_StructureDefinitionDifferential _$StructureDefinitionDifferentialFromJson(
+  Map<String, dynamic> json,
+) => _StructureDefinitionDifferential(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  element: (json['element'] as List<dynamic>)
+      .map((e) => ElementDefinition.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$StructureDefinitionDifferentialImplToJson(
-        _$StructureDefinitionDifferentialImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      'element': instance.element.map((e) => e.toJson()).toList(),
-    };
+Map<String, dynamic> _$StructureDefinitionDifferentialToJson(
+  _StructureDefinitionDifferential instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'element': instance.element.map((e) => e.toJson()).toList(),
+};
 
-_$DataElementImpl _$$DataElementImplFromJson(Map<String, dynamic> json) =>
-    _$DataElementImpl(
-      resourceType: $enumDecodeNullable(
-              _$Dstu2ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Dstu2ResourceType.DataElement) ??
-          Dstu2ResourceType.DataElement,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      url: json['url'] == null ? null : FhirUri.fromJson(json['url']),
-      identifier: (json['identifier'] as List<dynamic>?)
-          ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      version: json['version'] as String?,
-      name: json['name'] as String?,
-      status: $enumDecode(_$DataElementStatusEnumMap, json['status'],
-          unknownValue: DataElementStatus.unknown),
-      experimental: json['experimental'] == null
-          ? null
-          : FhirBoolean.fromJson(json['experimental']),
-      publisher: json['publisher'] as String?,
-      contact: (json['contact'] as List<dynamic>?)
-          ?.map((e) => DataElementContact.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      date: json['date'] == null
-          ? null
-          : FhirDateTime.fromJson(json['date'] as String),
-      useContext: (json['useContext'] as List<dynamic>?)
-          ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      copyright: json['copyright'] as String?,
-      stringency: $enumDecodeNullable(
-          _$DataElementStringencyEnumMap, json['stringency'],
-          unknownValue: DataElementStringency.unknown),
-      mapping: (json['mapping'] as List<dynamic>?)
-          ?.map((e) => DataElementMapping.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      element: (json['element'] as List<dynamic>)
-          .map((e) => ElementDefinition.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_DataElement _$DataElementFromJson(Map<String, dynamic> json) => _DataElement(
+  resourceType:
+      $enumDecodeNullable(
+        _$Dstu2ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: Dstu2ResourceType.DataElement,
+      ) ??
+      Dstu2ResourceType.DataElement,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  url: json['url'] == null ? null : FhirUri.fromJson(json['url']),
+  identifier: (json['identifier'] as List<dynamic>?)
+      ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  version: json['version'] as String?,
+  name: json['name'] as String?,
+  status: $enumDecode(
+    _$DataElementStatusEnumMap,
+    json['status'],
+    unknownValue: DataElementStatus.unknown,
+  ),
+  experimental: json['experimental'] == null
+      ? null
+      : FhirBoolean.fromJson(json['experimental']),
+  publisher: json['publisher'] as String?,
+  contact: (json['contact'] as List<dynamic>?)
+      ?.map((e) => DataElementContact.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  date: json['date'] == null
+      ? null
+      : FhirDateTime.fromJson(json['date'] as String),
+  useContext: (json['useContext'] as List<dynamic>?)
+      ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  copyright: json['copyright'] as String?,
+  stringency: $enumDecodeNullable(
+    _$DataElementStringencyEnumMap,
+    json['stringency'],
+    unknownValue: DataElementStringency.unknown,
+  ),
+  mapping: (json['mapping'] as List<dynamic>?)
+      ?.map((e) => DataElementMapping.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  element: (json['element'] as List<dynamic>)
+      .map((e) => ElementDefinition.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$DataElementImplToJson(_$DataElementImpl instance) =>
+Map<String, dynamic> _$DataElementToJson(_DataElement instance) =>
     <String, dynamic>{
       'resourceType': _$Dstu2ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.url?.toJson() case final value?) 'url': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (instance.version case final value?) 'version': value,
-      if (instance.name case final value?) 'name': value,
+      'id': ?instance.fhirId?.toJson(),
+      'meta': ?instance.meta?.toJson(),
+      'implicitRules': ?instance.implicitRules?.toJson(),
+      '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+      'language': ?instance.language?.toJson(),
+      '_language': ?instance.languageElement?.toJson(),
+      'text': ?instance.text?.toJson(),
+      'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'url': ?instance.url?.toJson(),
+      'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+      'version': ?instance.version,
+      'name': ?instance.name,
       'status': _$DataElementStatusEnumMap[instance.status]!,
-      if (instance.experimental?.toJson() case final value?)
-        'experimental': value,
-      if (instance.publisher case final value?) 'publisher': value,
-      if (instance.contact?.map((e) => e.toJson()).toList() case final value?)
-        'contact': value,
-      if (instance.date?.toJson() case final value?) 'date': value,
-      if (instance.useContext?.map((e) => e.toJson()).toList()
-          case final value?)
-        'useContext': value,
-      if (instance.copyright case final value?) 'copyright': value,
-      if (_$DataElementStringencyEnumMap[instance.stringency] case final value?)
-        'stringency': value,
-      if (instance.mapping?.map((e) => e.toJson()).toList() case final value?)
-        'mapping': value,
+      'experimental': ?instance.experimental?.toJson(),
+      'publisher': ?instance.publisher,
+      'contact': ?instance.contact?.map((e) => e.toJson()).toList(),
+      'date': ?instance.date?.toJson(),
+      'useContext': ?instance.useContext?.map((e) => e.toJson()).toList(),
+      'copyright': ?instance.copyright,
+      'stringency': ?_$DataElementStringencyEnumMap[instance.stringency],
+      'mapping': ?instance.mapping?.map((e) => e.toJson()).toList(),
       'element': instance.element.map((e) => e.toJson()).toList(),
     };
 
@@ -616,9 +585,8 @@ const _$DataElementStringencyEnumMap = {
   DataElementStringency.unknown: 'unknown',
 };
 
-_$DataElementContactImpl _$$DataElementContactImplFromJson(
-        Map<String, dynamic> json) =>
-    _$DataElementContactImpl(
+_DataElementContact _$DataElementContactFromJson(Map<String, dynamic> json) =>
+    _DataElementContact(
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       extension_: (json['extension'] as List<dynamic>?)
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -632,24 +600,19 @@ _$DataElementContactImpl _$$DataElementContactImplFromJson(
           .toList(),
     );
 
-Map<String, dynamic> _$$DataElementContactImplToJson(
-        _$DataElementContactImpl instance) =>
+Map<String, dynamic> _$DataElementContactToJson(_DataElementContact instance) =>
     <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.name case final value?) 'name': value,
-      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
-        'telecom': value,
+      'id': ?instance.fhirId?.toJson(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'name': ?instance.name,
+      'telecom': ?instance.telecom?.map((e) => e.toJson()).toList(),
     };
 
-_$DataElementMappingImpl _$$DataElementMappingImplFromJson(
-        Map<String, dynamic> json) =>
-    _$DataElementMappingImpl(
+_DataElementMapping _$DataElementMappingFromJson(Map<String, dynamic> json) =>
+    _DataElementMapping(
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       extension_: (json['extension'] as List<dynamic>?)
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -678,25 +641,20 @@ _$DataElementMappingImpl _$$DataElementMappingImplFromJson(
           : Element.fromJson(json['_comment'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$DataElementMappingImplToJson(
-        _$DataElementMappingImpl instance) =>
+Map<String, dynamic> _$DataElementMappingToJson(_DataElementMapping instance) =>
     <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.fhirComments case final value?) 'fhir_comments': value,
+      'id': ?instance.fhirId?.toJson(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'fhir_comments': ?instance.fhirComments,
       'identity': instance.identity.toJson(),
-      if (instance.identityElement?.toJson() case final value?)
-        '_identity': value,
-      if (instance.uri?.toJson() case final value?) 'uri': value,
-      if (instance.uriElement?.toJson() case final value?) '_uri': value,
-      if (instance.name case final value?) 'name': value,
-      if (instance.nameElement?.toJson() case final value?) '_name': value,
-      if (instance.comments case final value?) 'comments': value,
-      if (instance.commentElement?.toJson() case final value?)
-        '_comment': value,
+      '_identity': ?instance.identityElement?.toJson(),
+      'uri': ?instance.uri?.toJson(),
+      '_uri': ?instance.uriElement?.toJson(),
+      'name': ?instance.name,
+      '_name': ?instance.nameElement?.toJson(),
+      'comments': ?instance.comments,
+      '_comment': ?instance.commentElement?.toJson(),
     };

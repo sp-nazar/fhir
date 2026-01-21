@@ -723,7 +723,7 @@ class ActivityDefinition with Resource, _$ActivityDefinition {
 
 /// [ActivityDefinitionParticipant] This resource allows for the definition
 @freezed
-class ActivityDefinitionParticipant with _$ActivityDefinitionParticipant {
+sealed class ActivityDefinitionParticipant with _$ActivityDefinitionParticipant {
   /// [ActivityDefinitionParticipant] This resource allows for the definition
   const ActivityDefinitionParticipant._();
 
@@ -837,7 +837,7 @@ class ActivityDefinitionParticipant with _$ActivityDefinitionParticipant {
 
 /// [ActivityDefinitionDynamicValue] This resource allows for the definition
 @freezed
-class ActivityDefinitionDynamicValue with _$ActivityDefinitionDynamicValue {
+sealed class ActivityDefinitionDynamicValue with _$ActivityDefinitionDynamicValue {
   /// [ActivityDefinitionDynamicValue] This resource allows for the definition
   const ActivityDefinitionDynamicValue._();
 
@@ -1492,7 +1492,7 @@ class DeviceDefinitionUdiDeviceIdentifier
 
 /// [DeviceDefinitionDeviceName] The characteristics, operational status and
 @freezed
-class DeviceDefinitionDeviceName with _$DeviceDefinitionDeviceName {
+sealed class DeviceDefinitionDeviceName with _$DeviceDefinitionDeviceName {
   /// [DeviceDefinitionDeviceName] The characteristics, operational status and
   const DeviceDefinitionDeviceName._();
 
@@ -1612,7 +1612,7 @@ class DeviceDefinitionDeviceName with _$DeviceDefinitionDeviceName {
 
 /// [DeviceDefinitionSpecialization] The characteristics, operational status
 @freezed
-class DeviceDefinitionSpecialization with _$DeviceDefinitionSpecialization {
+sealed class DeviceDefinitionSpecialization with _$DeviceDefinitionSpecialization {
   /// [DeviceDefinitionSpecialization] The characteristics, operational status
   const DeviceDefinitionSpecialization._();
 
@@ -1731,7 +1731,7 @@ class DeviceDefinitionSpecialization with _$DeviceDefinitionSpecialization {
 
 /// [DeviceDefinitionCapability] The characteristics, operational status and
 @freezed
-class DeviceDefinitionCapability with _$DeviceDefinitionCapability {
+sealed class DeviceDefinitionCapability with _$DeviceDefinitionCapability {
   /// [DeviceDefinitionCapability] The characteristics, operational status and
   const DeviceDefinitionCapability._();
 
@@ -1837,7 +1837,7 @@ class DeviceDefinitionCapability with _$DeviceDefinitionCapability {
 
 /// [DeviceDefinitionProperty] The characteristics, operational status and
 @freezed
-class DeviceDefinitionProperty with _$DeviceDefinitionProperty {
+sealed class DeviceDefinitionProperty with _$DeviceDefinitionProperty {
   /// [DeviceDefinitionProperty] The characteristics, operational status and
   const DeviceDefinitionProperty._();
 
@@ -1950,7 +1950,7 @@ class DeviceDefinitionProperty with _$DeviceDefinitionProperty {
 
 /// [DeviceDefinitionMaterial] The characteristics, operational status and
 @freezed
-class DeviceDefinitionMaterial with _$DeviceDefinitionMaterial {
+sealed class DeviceDefinitionMaterial with _$DeviceDefinitionMaterial {
   /// [DeviceDefinitionMaterial] The characteristics, operational status and
   const DeviceDefinitionMaterial._();
 
@@ -3621,7 +3621,7 @@ class PlanDefinition with Resource, _$PlanDefinition {
 
 /// [PlanDefinitionGoal] This resource allows for the definition of various
 @freezed
-class PlanDefinitionGoal with _$PlanDefinitionGoal {
+sealed class PlanDefinitionGoal with _$PlanDefinitionGoal {
   /// [PlanDefinitionGoal] This resource allows for the definition of various
   const PlanDefinitionGoal._();
 
@@ -3769,7 +3769,7 @@ class PlanDefinitionGoal with _$PlanDefinitionGoal {
 
 /// [PlanDefinitionTarget] This resource allows for the definition of
 @freezed
-class PlanDefinitionTarget with _$PlanDefinitionTarget {
+sealed class PlanDefinitionTarget with _$PlanDefinitionTarget {
   /// [PlanDefinitionTarget] This resource allows for the definition of
   const PlanDefinitionTarget._();
 
@@ -3927,7 +3927,7 @@ class PlanDefinitionTarget with _$PlanDefinitionTarget {
 
 /// [PlanDefinitionAction] This resource allows for the definition of
 @freezed
-class PlanDefinitionAction with _$PlanDefinitionAction {
+sealed class PlanDefinitionAction with _$PlanDefinitionAction {
   /// [PlanDefinitionAction] This resource allows for the definition of
   const PlanDefinitionAction._();
 
@@ -4346,7 +4346,7 @@ class PlanDefinitionAction with _$PlanDefinitionAction {
 
 /// [PlanDefinitionCondition] This resource allows for the definition of
 @freezed
-class PlanDefinitionCondition with _$PlanDefinitionCondition {
+sealed class PlanDefinitionCondition with _$PlanDefinitionCondition {
   /// [PlanDefinitionCondition] This resource allows for the definition of
   const PlanDefinitionCondition._();
 
@@ -4462,7 +4462,7 @@ class PlanDefinitionCondition with _$PlanDefinitionCondition {
 
 /// [PlanDefinitionRelatedAction] This resource allows for the definition of
 @freezed
-class PlanDefinitionRelatedAction with _$PlanDefinitionRelatedAction {
+sealed class PlanDefinitionRelatedAction with _$PlanDefinitionRelatedAction {
   /// [PlanDefinitionRelatedAction] This resource allows for the definition of
   const PlanDefinitionRelatedAction._();
 
@@ -4595,7 +4595,7 @@ class PlanDefinitionRelatedAction with _$PlanDefinitionRelatedAction {
 
 /// [PlanDefinitionParticipant] This resource allows for the definition of
 @freezed
-class PlanDefinitionParticipant with _$PlanDefinitionParticipant {
+sealed class PlanDefinitionParticipant with _$PlanDefinitionParticipant {
   /// [PlanDefinitionParticipant] This resource allows for the definition of
   const PlanDefinitionParticipant._();
 
@@ -4711,7 +4711,7 @@ class PlanDefinitionParticipant with _$PlanDefinitionParticipant {
 
 /// [PlanDefinitionDynamicValue] This resource allows for the definition of
 @freezed
-class PlanDefinitionDynamicValue with _$PlanDefinitionDynamicValue {
+sealed class PlanDefinitionDynamicValue with _$PlanDefinitionDynamicValue {
   /// [PlanDefinitionDynamicValue] This resource allows for the definition of
   const PlanDefinitionDynamicValue._();
 
@@ -5271,7 +5271,7 @@ class Questionnaire with Resource, _$Questionnaire {
 
 /// [QuestionnaireItem] A structured set of questions intended to guide the
 @freezed
-class QuestionnaireItem with _$QuestionnaireItem {
+sealed class QuestionnaireItem with _$QuestionnaireItem {
   /// [QuestionnaireItem] A structured set of questions intended to guide the
   const QuestionnaireItem._();
 
@@ -5554,7 +5554,7 @@ class QuestionnaireItem with _$QuestionnaireItem {
 
 /// [QuestionnaireEnableWhen] A structured set of questions intended to
 @freezed
-class QuestionnaireEnableWhen with _$QuestionnaireEnableWhen {
+sealed class QuestionnaireEnableWhen with _$QuestionnaireEnableWhen {
   /// [QuestionnaireEnableWhen] A structured set of questions intended to
   const QuestionnaireEnableWhen._();
 
@@ -5779,7 +5779,7 @@ class QuestionnaireEnableWhen with _$QuestionnaireEnableWhen {
 
 /// [QuestionnaireAnswerOption] A structured set of questions intended to
 @freezed
-class QuestionnaireAnswerOption with _$QuestionnaireAnswerOption {
+sealed class QuestionnaireAnswerOption with _$QuestionnaireAnswerOption {
   /// [QuestionnaireAnswerOption] A structured set of questions intended to
   const QuestionnaireAnswerOption._();
 
@@ -5951,7 +5951,7 @@ class QuestionnaireAnswerOption with _$QuestionnaireAnswerOption {
 
 /// [QuestionnaireInitial] A structured set of questions intended to guide
 @freezed
-class QuestionnaireInitial with _$QuestionnaireInitial {
+sealed class QuestionnaireInitial with _$QuestionnaireInitial {
   /// [QuestionnaireInitial] A structured set of questions intended to guide
   const QuestionnaireInitial._();
 
@@ -6350,7 +6350,7 @@ class SpecimenDefinition with Resource, _$SpecimenDefinition {
 
 /// [SpecimenDefinitionTypeTested] A kind of specimen with associated set of
 @freezed
-class SpecimenDefinitionTypeTested with _$SpecimenDefinitionTypeTested {
+sealed class SpecimenDefinitionTypeTested with _$SpecimenDefinitionTypeTested {
   /// [SpecimenDefinitionTypeTested] A kind of specimen with associated set of
   const SpecimenDefinitionTypeTested._();
 
@@ -6511,7 +6511,7 @@ class SpecimenDefinitionTypeTested with _$SpecimenDefinitionTypeTested {
 
 /// [SpecimenDefinitionContainer] A kind of specimen with associated set of
 @freezed
-class SpecimenDefinitionContainer with _$SpecimenDefinitionContainer {
+sealed class SpecimenDefinitionContainer with _$SpecimenDefinitionContainer {
   /// [SpecimenDefinitionContainer] A kind of specimen with associated set of
   const SpecimenDefinitionContainer._();
 
@@ -6677,7 +6677,7 @@ class SpecimenDefinitionContainer with _$SpecimenDefinitionContainer {
 
 /// [SpecimenDefinitionAdditive] A kind of specimen with associated set of
 @freezed
-class SpecimenDefinitionAdditive with _$SpecimenDefinitionAdditive {
+sealed class SpecimenDefinitionAdditive with _$SpecimenDefinitionAdditive {
   /// [SpecimenDefinitionAdditive] A kind of specimen with associated set of
   const SpecimenDefinitionAdditive._();
 
@@ -6791,7 +6791,7 @@ class SpecimenDefinitionAdditive with _$SpecimenDefinitionAdditive {
 
 /// [SpecimenDefinitionHandling] A kind of specimen with associated set of
 @freezed
-class SpecimenDefinitionHandling with _$SpecimenDefinitionHandling {
+sealed class SpecimenDefinitionHandling with _$SpecimenDefinitionHandling {
   /// [SpecimenDefinitionHandling] A kind of specimen with associated set of
   const SpecimenDefinitionHandling._();
 

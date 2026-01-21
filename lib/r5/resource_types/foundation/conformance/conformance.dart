@@ -585,7 +585,7 @@ class CapabilityStatement with Resource, _$CapabilityStatement {
 ///  version of FHIR that may be used as a statement of actual server
 ///  functionality or a statement of required or desired server implementation.
 @freezed
-class CapabilityStatementSoftware with _$CapabilityStatementSoftware {
+sealed class CapabilityStatementSoftware with _$CapabilityStatementSoftware {
   /// [CapabilityStatementSoftware] A Capability Statement documents a set of
   ///  capabilities (behaviors) of a FHIR Server or Client for a particular
   ///  version of FHIR that may be used as a statement of actual server
@@ -869,7 +869,7 @@ class CapabilityStatementImplementation
 ///  version of FHIR that may be used as a statement of actual server
 ///  functionality or a statement of required or desired server implementation.
 @freezed
-class CapabilityStatementRest with _$CapabilityStatementRest {
+sealed class CapabilityStatementRest with _$CapabilityStatementRest {
   /// [CapabilityStatementRest] A Capability Statement documents a set of
   ///  capabilities (behaviors) of a FHIR Server or Client for a particular
   ///  version of FHIR that may be used as a statement of actual server
@@ -1051,7 +1051,7 @@ class CapabilityStatementRest with _$CapabilityStatementRest {
 ///  version of FHIR that may be used as a statement of actual server
 ///  functionality or a statement of required or desired server implementation.
 @freezed
-class CapabilityStatementSecurity with _$CapabilityStatementSecurity {
+sealed class CapabilityStatementSecurity with _$CapabilityStatementSecurity {
   /// [CapabilityStatementSecurity] A Capability Statement documents a set of
   ///  capabilities (behaviors) of a FHIR Server or Client for a particular
   ///  version of FHIR that may be used as a statement of actual server
@@ -1189,7 +1189,7 @@ class CapabilityStatementSecurity with _$CapabilityStatementSecurity {
 ///  version of FHIR that may be used as a statement of actual server
 ///  functionality or a statement of required or desired server implementation.
 @freezed
-class CapabilityStatementResource with _$CapabilityStatementResource {
+sealed class CapabilityStatementResource with _$CapabilityStatementResource {
   /// [CapabilityStatementResource] A Capability Statement documents a set of
   ///  capabilities (behaviors) of a FHIR Server or Client for a particular
   ///  version of FHIR that may be used as a statement of actual server
@@ -1537,7 +1537,7 @@ class CapabilityStatementResource with _$CapabilityStatementResource {
 ///  version of FHIR that may be used as a statement of actual server
 ///  functionality or a statement of required or desired server implementation.
 @freezed
-class CapabilityStatementInteraction with _$CapabilityStatementInteraction {
+sealed class CapabilityStatementInteraction with _$CapabilityStatementInteraction {
   /// [CapabilityStatementInteraction] A Capability Statement documents a set
   ///  of capabilities (behaviors) of a FHIR Server or Client for a particular
   ///  version of FHIR that may be used as a statement of actual server
@@ -1675,7 +1675,7 @@ class CapabilityStatementInteraction with _$CapabilityStatementInteraction {
 ///  version of FHIR that may be used as a statement of actual server
 ///  functionality or a statement of required or desired server implementation.
 @freezed
-class CapabilityStatementSearchParam with _$CapabilityStatementSearchParam {
+sealed class CapabilityStatementSearchParam with _$CapabilityStatementSearchParam {
   /// [CapabilityStatementSearchParam] A Capability Statement documents a set
   ///  of capabilities (behaviors) of a FHIR Server or Client for a particular
   ///  version of FHIR that may be used as a statement of actual server
@@ -1843,7 +1843,7 @@ class CapabilityStatementSearchParam with _$CapabilityStatementSearchParam {
 ///  version of FHIR that may be used as a statement of actual server
 ///  functionality or a statement of required or desired server implementation.
 @freezed
-class CapabilityStatementOperation with _$CapabilityStatementOperation {
+sealed class CapabilityStatementOperation with _$CapabilityStatementOperation {
   /// [CapabilityStatementOperation] A Capability Statement documents a set of
   ///  capabilities (behaviors) of a FHIR Server or Client for a particular
   ///  version of FHIR that may be used as a statement of actual server
@@ -2009,7 +2009,7 @@ class CapabilityStatementOperation with _$CapabilityStatementOperation {
 ///  version of FHIR that may be used as a statement of actual server
 ///  functionality or a statement of required or desired server implementation.
 @freezed
-class CapabilityStatementInteraction1 with _$CapabilityStatementInteraction1 {
+sealed class CapabilityStatementInteraction1 with _$CapabilityStatementInteraction1 {
   /// [CapabilityStatementInteraction1] A Capability Statement documents a set
   ///  of capabilities (behaviors) of a FHIR Server or Client for a particular
   ///  version of FHIR that may be used as a statement of actual server
@@ -2143,7 +2143,7 @@ class CapabilityStatementInteraction1 with _$CapabilityStatementInteraction1 {
 ///  version of FHIR that may be used as a statement of actual server
 ///  functionality or a statement of required or desired server implementation.
 @freezed
-class CapabilityStatementMessaging with _$CapabilityStatementMessaging {
+sealed class CapabilityStatementMessaging with _$CapabilityStatementMessaging {
   /// [CapabilityStatementMessaging] A Capability Statement documents a set of
   ///  capabilities (behaviors) of a FHIR Server or Client for a particular
   ///  version of FHIR that may be used as a statement of actual server
@@ -2296,7 +2296,7 @@ class CapabilityStatementMessaging with _$CapabilityStatementMessaging {
 ///  version of FHIR that may be used as a statement of actual server
 ///  functionality or a statement of required or desired server implementation.
 @freezed
-class CapabilityStatementEndpoint with _$CapabilityStatementEndpoint {
+sealed class CapabilityStatementEndpoint with _$CapabilityStatementEndpoint {
   /// [CapabilityStatementEndpoint] A Capability Statement documents a set of
   ///  capabilities (behaviors) of a FHIR Server or Client for a particular
   ///  version of FHIR that may be used as a statement of actual server
@@ -2556,7 +2556,7 @@ class CapabilityStatementSupportedMessage
 ///  version of FHIR that may be used as a statement of actual server
 ///  functionality or a statement of required or desired server implementation.
 @freezed
-class CapabilityStatementDocument with _$CapabilityStatementDocument {
+sealed class CapabilityStatementDocument with _$CapabilityStatementDocument {
   /// [CapabilityStatementDocument] A Capability Statement documents a set of
   ///  capabilities (behaviors) of a FHIR Server or Client for a particular
   ///  version of FHIR that may be used as a statement of actual server
@@ -3140,7 +3140,7 @@ class CompartmentDefinition with Resource, _$CompartmentDefinition {
 /// [CompartmentDefinitionResource] A compartment definition that defines how
 ///  resources are accessed on a server.
 @freezed
-class CompartmentDefinitionResource with _$CompartmentDefinitionResource {
+sealed class CompartmentDefinitionResource with _$CompartmentDefinitionResource {
   /// [CompartmentDefinitionResource] A compartment definition that defines how
   ///  resources are accessed on a server.
   const CompartmentDefinitionResource._();
@@ -3750,7 +3750,7 @@ class GraphDefinition with Resource, _$GraphDefinition {
 ///  following references. The Graph Definition resource defines a set and
 ///  makes rules about the set.
 @freezed
-class GraphDefinitionNode with _$GraphDefinitionNode {
+sealed class GraphDefinitionNode with _$GraphDefinitionNode {
   /// [GraphDefinitionNode] A formal computable definition of a graph of
   ///  resources - that is, a coherent set of resources that form a graph by
   ///  following references. The Graph Definition resource defines a set and
@@ -3893,7 +3893,7 @@ class GraphDefinitionNode with _$GraphDefinitionNode {
 ///  following references. The Graph Definition resource defines a set and
 ///  makes rules about the set.
 @freezed
-class GraphDefinitionLink with _$GraphDefinitionLink {
+sealed class GraphDefinitionLink with _$GraphDefinitionLink {
   /// [GraphDefinitionLink] A formal computable definition of a graph of
   ///  resources - that is, a coherent set of resources that form a graph by
   ///  following references. The Graph Definition resource defines a set and
@@ -4088,7 +4088,7 @@ class GraphDefinitionLink with _$GraphDefinitionLink {
 ///  following references. The Graph Definition resource defines a set and
 ///  makes rules about the set.
 @freezed
-class GraphDefinitionCompartment with _$GraphDefinitionCompartment {
+sealed class GraphDefinitionCompartment with _$GraphDefinitionCompartment {
   /// [GraphDefinitionCompartment] A formal computable definition of a graph of
   ///  resources - that is, a coherent set of resources that form a graph by
   ///  following references. The Graph Definition resource defines a set and
@@ -4751,7 +4751,7 @@ class ImplementationGuide with Resource, _$ImplementationGuide {
 ///  implementation guide into a logical whole and to publish a computable
 ///  definition of all the parts.
 @freezed
-class ImplementationGuideDependsOn with _$ImplementationGuideDependsOn {
+sealed class ImplementationGuideDependsOn with _$ImplementationGuideDependsOn {
   /// [ImplementationGuideDependsOn] A set of rules of how a particular
   ///  interoperability or standards problem is solved - typically through the
   ///  use of FHIR resources. This resource is used to gather all the parts of
@@ -4904,7 +4904,7 @@ class ImplementationGuideDependsOn with _$ImplementationGuideDependsOn {
 ///  implementation guide into a logical whole and to publish a computable
 ///  definition of all the parts.
 @freezed
-class ImplementationGuideGlobal with _$ImplementationGuideGlobal {
+sealed class ImplementationGuideGlobal with _$ImplementationGuideGlobal {
   /// [ImplementationGuideGlobal] A set of rules of how a particular
   ///  interoperability or standards problem is solved - typically through the
   ///  use of FHIR resources. This resource is used to gather all the parts of
@@ -5028,7 +5028,7 @@ class ImplementationGuideGlobal with _$ImplementationGuideGlobal {
 ///  implementation guide into a logical whole and to publish a computable
 ///  definition of all the parts.
 @freezed
-class ImplementationGuideDefinition with _$ImplementationGuideDefinition {
+sealed class ImplementationGuideDefinition with _$ImplementationGuideDefinition {
   /// [ImplementationGuideDefinition] A set of rules of how a particular
   ///  interoperability or standards problem is solved - typically through the
   ///  use of FHIR resources. This resource is used to gather all the parts of
@@ -5177,7 +5177,7 @@ class ImplementationGuideDefinition with _$ImplementationGuideDefinition {
 ///  implementation guide into a logical whole and to publish a computable
 ///  definition of all the parts.
 @freezed
-class ImplementationGuideGrouping with _$ImplementationGuideGrouping {
+sealed class ImplementationGuideGrouping with _$ImplementationGuideGrouping {
   /// [ImplementationGuideGrouping] A set of rules of how a particular
   ///  interoperability or standards problem is solved - typically through the
   ///  use of FHIR resources. This resource is used to gather all the parts of
@@ -5309,7 +5309,7 @@ class ImplementationGuideGrouping with _$ImplementationGuideGrouping {
 ///  implementation guide into a logical whole and to publish a computable
 ///  definition of all the parts.
 @freezed
-class ImplementationGuideResource with _$ImplementationGuideResource {
+sealed class ImplementationGuideResource with _$ImplementationGuideResource {
   /// [ImplementationGuideResource] A set of rules of how a particular
   ///  interoperability or standards problem is solved - typically through the
   ///  use of FHIR resources. This resource is used to gather all the parts of
@@ -5491,7 +5491,7 @@ class ImplementationGuideResource with _$ImplementationGuideResource {
 ///  implementation guide into a logical whole and to publish a computable
 ///  definition of all the parts.
 @freezed
-class ImplementationGuidePage with _$ImplementationGuidePage {
+sealed class ImplementationGuidePage with _$ImplementationGuidePage {
   /// [ImplementationGuidePage] A set of rules of how a particular
   ///  interoperability or standards problem is solved - typically through the
   ///  use of FHIR resources. This resource is used to gather all the parts of
@@ -5674,7 +5674,7 @@ class ImplementationGuidePage with _$ImplementationGuidePage {
 ///  implementation guide into a logical whole and to publish a computable
 ///  definition of all the parts.
 @freezed
-class ImplementationGuideParameter with _$ImplementationGuideParameter {
+sealed class ImplementationGuideParameter with _$ImplementationGuideParameter {
   /// [ImplementationGuideParameter] A set of rules of how a particular
   ///  interoperability or standards problem is solved - typically through the
   ///  use of FHIR resources. This resource is used to gather all the parts of
@@ -5799,7 +5799,7 @@ class ImplementationGuideParameter with _$ImplementationGuideParameter {
 ///  implementation guide into a logical whole and to publish a computable
 ///  definition of all the parts.
 @freezed
-class ImplementationGuideTemplate with _$ImplementationGuideTemplate {
+sealed class ImplementationGuideTemplate with _$ImplementationGuideTemplate {
   /// [ImplementationGuideTemplate] A set of rules of how a particular
   ///  interoperability or standards problem is solved - typically through the
   ///  use of FHIR resources. This resource is used to gather all the parts of
@@ -5939,7 +5939,7 @@ class ImplementationGuideTemplate with _$ImplementationGuideTemplate {
 ///  implementation guide into a logical whole and to publish a computable
 ///  definition of all the parts.
 @freezed
-class ImplementationGuideManifest with _$ImplementationGuideManifest {
+sealed class ImplementationGuideManifest with _$ImplementationGuideManifest {
   /// [ImplementationGuideManifest] A set of rules of how a particular
   ///  interoperability or standards problem is solved - typically through the
   ///  use of FHIR resources. This resource is used to gather all the parts of
@@ -6101,7 +6101,7 @@ class ImplementationGuideManifest with _$ImplementationGuideManifest {
 ///  implementation guide into a logical whole and to publish a computable
 ///  definition of all the parts.
 @freezed
-class ImplementationGuideResource1 with _$ImplementationGuideResource1 {
+sealed class ImplementationGuideResource1 with _$ImplementationGuideResource1 {
   /// [ImplementationGuideResource1] A set of rules of how a particular
   ///  interoperability or standards problem is solved - typically through the
   ///  use of FHIR resources. This resource is used to gather all the parts of
@@ -6244,7 +6244,7 @@ class ImplementationGuideResource1 with _$ImplementationGuideResource1 {
 ///  implementation guide into a logical whole and to publish a computable
 ///  definition of all the parts.
 @freezed
-class ImplementationGuidePage1 with _$ImplementationGuidePage1 {
+sealed class ImplementationGuidePage1 with _$ImplementationGuidePage1 {
   /// [ImplementationGuidePage1] A set of rules of how a particular
   ///  interoperability or standards problem is solved - typically through the
   ///  use of FHIR resources. This resource is used to gather all the parts of
@@ -6882,7 +6882,7 @@ class MessageDefinition with Resource, _$MessageDefinition {
 ///  message, the content to be transmitted and what response(s), if any, are
 ///  permitted.
 @freezed
-class MessageDefinitionFocus with _$MessageDefinitionFocus {
+sealed class MessageDefinitionFocus with _$MessageDefinitionFocus {
   /// [MessageDefinitionFocus] Defines the characteristics of a message that
   ///  can be shared between systems, including the type of event that
   ///  initiates the message, the content to be transmitted and what
@@ -7033,7 +7033,7 @@ class MessageDefinitionFocus with _$MessageDefinitionFocus {
 ///  initiates the message, the content to be transmitted and what response(s),
 ///  if any, are permitted.
 @freezed
-class MessageDefinitionAllowedResponse with _$MessageDefinitionAllowedResponse {
+sealed class MessageDefinitionAllowedResponse with _$MessageDefinitionAllowedResponse {
   /// [MessageDefinitionAllowedResponse] Defines the characteristics of a
   ///  message that can be shared between systems, including the type of event
   ///  that initiates the message, the content to be transmitted and what
@@ -7713,7 +7713,7 @@ class OperationDefinition with Resource, _$OperationDefinition {
 ///  operation (on the RESTful interface) or a named query (using the search
 ///  interaction).
 @freezed
-class OperationDefinitionParameter with _$OperationDefinitionParameter {
+sealed class OperationDefinitionParameter with _$OperationDefinitionParameter {
   /// [OperationDefinitionParameter] A formal computable definition of an
   ///  operation (on the RESTful interface) or a named query (using the search
   ///  interaction).
@@ -7956,7 +7956,7 @@ class OperationDefinitionParameter with _$OperationDefinitionParameter {
 /// [OperationDefinitionBinding] A formal computable definition of an operation
 ///  (on the RESTful interface) or a named query (using the search interaction).
 @freezed
-class OperationDefinitionBinding with _$OperationDefinitionBinding {
+sealed class OperationDefinitionBinding with _$OperationDefinitionBinding {
   /// [OperationDefinitionBinding] A formal computable definition of an
   ///  operation (on the RESTful interface) or a named query (using the search
   ///  interaction).
@@ -8213,7 +8213,7 @@ class OperationDefinitionReferencedFrom
 ///  operation (on the RESTful interface) or a named query (using the search
 ///  interaction).
 @freezed
-class OperationDefinitionOverload with _$OperationDefinitionOverload {
+sealed class OperationDefinitionOverload with _$OperationDefinitionOverload {
   /// [OperationDefinitionOverload] A formal computable definition of an
   ///  operation (on the RESTful interface) or a named query (using the search
   ///  interaction).
@@ -8926,7 +8926,7 @@ class SearchParameter with Resource, _$SearchParameter {
 /// [SearchParameterComponent] A search parameter that defines a named search
 ///  item that can be used to search/filter on a resource.
 @freezed
-class SearchParameterComponent with _$SearchParameterComponent {
+sealed class SearchParameterComponent with _$SearchParameterComponent {
   /// [SearchParameterComponent] A search parameter that defines a named search
   ///  item that can be used to search/filter on a resource.
   const SearchParameterComponent._();
@@ -9620,7 +9620,7 @@ class StructureDefinition with Resource, _$StructureDefinition {
 ///  in FHIR, and also for describing extensions and constraints on resources
 ///  and data types.
 @freezed
-class StructureDefinitionMapping with _$StructureDefinitionMapping {
+sealed class StructureDefinitionMapping with _$StructureDefinitionMapping {
   /// [StructureDefinitionMapping] A definition of a FHIR structure. This
   ///  resource is used to describe the underlying resources, data types
   ///  defined in FHIR, and also for describing extensions and constraints on
@@ -9772,7 +9772,7 @@ class StructureDefinitionMapping with _$StructureDefinitionMapping {
 ///  in FHIR, and also for describing extensions and constraints on resources
 ///  and data types.
 @freezed
-class StructureDefinitionContext with _$StructureDefinitionContext {
+sealed class StructureDefinitionContext with _$StructureDefinitionContext {
   /// [StructureDefinitionContext] A definition of a FHIR structure. This
   ///  resource is used to describe the underlying resources, data types
   ///  defined in FHIR, and also for describing extensions and constraints on
@@ -9902,7 +9902,7 @@ class StructureDefinitionContext with _$StructureDefinitionContext {
 ///  in FHIR, and also for describing extensions and constraints on resources
 ///  and data types.
 @freezed
-class StructureDefinitionSnapshot with _$StructureDefinitionSnapshot {
+sealed class StructureDefinitionSnapshot with _$StructureDefinitionSnapshot {
   /// [StructureDefinitionSnapshot] A definition of a FHIR structure. This
   ///  resource is used to describe the underlying resources, data types
   ///  defined in FHIR, and also for describing extensions and constraints on
@@ -10014,7 +10014,7 @@ class StructureDefinitionSnapshot with _$StructureDefinitionSnapshot {
 ///  in FHIR, and also for describing extensions and constraints on resources
 ///  and data types.
 @freezed
-class StructureDefinitionDifferential with _$StructureDefinitionDifferential {
+sealed class StructureDefinitionDifferential with _$StructureDefinitionDifferential {
   /// [StructureDefinitionDifferential] A definition of a FHIR structure. This
   ///  resource is used to describe the underlying resources, data types
   ///  defined in FHIR, and also for describing extensions and constraints on
@@ -10562,7 +10562,7 @@ class StructureMap with Resource, _$StructureMap {
 /// [StructureMapStructure] A Map of relationships between 2 structures that
 ///  can be used to transform data.
 @freezed
-class StructureMapStructure with _$StructureMapStructure {
+sealed class StructureMapStructure with _$StructureMapStructure {
   /// [StructureMapStructure] A Map of relationships between 2 structures that
   ///  can be used to transform data.
   const StructureMapStructure._();
@@ -10699,7 +10699,7 @@ class StructureMapStructure with _$StructureMapStructure {
 /// [StructureMapConst] A Map of relationships between 2 structures that can be
 ///  used to transform data.
 @freezed
-class StructureMapConst with _$StructureMapConst {
+sealed class StructureMapConst with _$StructureMapConst {
   /// [StructureMapConst] A Map of relationships between 2 structures that can
   ///  be used to transform data.
   const StructureMapConst._();
@@ -10819,7 +10819,7 @@ class StructureMapConst with _$StructureMapConst {
 /// [StructureMapGroup] A Map of relationships between 2 structures that can be
 ///  used to transform data.
 @freezed
-class StructureMapGroup with _$StructureMapGroup {
+sealed class StructureMapGroup with _$StructureMapGroup {
   /// [StructureMapGroup] A Map of relationships between 2 structures that can
   ///  be used to transform data.
   const StructureMapGroup._();
@@ -10975,7 +10975,7 @@ class StructureMapGroup with _$StructureMapGroup {
 /// [StructureMapInput] A Map of relationships between 2 structures that can be
 ///  used to transform data.
 @freezed
-class StructureMapInput with _$StructureMapInput {
+sealed class StructureMapInput with _$StructureMapInput {
   /// [StructureMapInput] A Map of relationships between 2 structures that can
   ///  be used to transform data.
   const StructureMapInput._();
@@ -11115,7 +11115,7 @@ class StructureMapInput with _$StructureMapInput {
 /// [StructureMapRule] A Map of relationships between 2 structures that can be
 ///  used to transform data.
 @freezed
-class StructureMapRule with _$StructureMapRule {
+sealed class StructureMapRule with _$StructureMapRule {
   /// [StructureMapRule] A Map of relationships between 2 structures that can
   ///  be used to transform data.
   const StructureMapRule._();
@@ -11255,7 +11255,7 @@ class StructureMapRule with _$StructureMapRule {
 /// [StructureMapSource] A Map of relationships between 2 structures that can
 ///  be used to transform data.
 @freezed
-class StructureMapSource with _$StructureMapSource {
+sealed class StructureMapSource with _$StructureMapSource {
   /// [StructureMapSource] A Map of relationships between 2 structures that can
   ///  be used to transform data.
   const StructureMapSource._();
@@ -11481,7 +11481,7 @@ class StructureMapSource with _$StructureMapSource {
 /// [StructureMapTarget] A Map of relationships between 2 structures that can
 ///  be used to transform data.
 @freezed
-class StructureMapTarget with _$StructureMapTarget {
+sealed class StructureMapTarget with _$StructureMapTarget {
   /// [StructureMapTarget] A Map of relationships between 2 structures that can
   ///  be used to transform data.
   const StructureMapTarget._();
@@ -11647,7 +11647,7 @@ class StructureMapTarget with _$StructureMapTarget {
 /// [StructureMapParameter] A Map of relationships between 2 structures that
 ///  can be used to transform data.
 @freezed
-class StructureMapParameter with _$StructureMapParameter {
+sealed class StructureMapParameter with _$StructureMapParameter {
   /// [StructureMapParameter] A Map of relationships between 2 structures that
   ///  can be used to transform data.
   const StructureMapParameter._();
@@ -11827,7 +11827,7 @@ class StructureMapParameter with _$StructureMapParameter {
 /// [StructureMapDependent] A Map of relationships between 2 structures that
 ///  can be used to transform data.
 @freezed
-class StructureMapDependent with _$StructureMapDependent {
+sealed class StructureMapDependent with _$StructureMapDependent {
   /// [StructureMapDependent] A Map of relationships between 2 structures that
   ///  can be used to transform data.
   const StructureMapDependent._();

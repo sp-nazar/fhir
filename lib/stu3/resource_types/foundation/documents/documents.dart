@@ -87,7 +87,7 @@ class Composition with Resource, _$Composition {
 }
 
 @freezed
-class CompositionAttester with _$CompositionAttester {
+sealed class CompositionAttester with _$CompositionAttester {
   const CompositionAttester._();
   const factory CompositionAttester({
     List<CompositionAttesterMode>? mode,
@@ -133,7 +133,7 @@ class CompositionAttester with _$CompositionAttester {
 }
 
 @freezed
-class CompositionRelatesTo with _$CompositionRelatesTo {
+sealed class CompositionRelatesTo with _$CompositionRelatesTo {
   const CompositionRelatesTo._();
   const factory CompositionRelatesTo({
     FhirCode? code,
@@ -178,7 +178,7 @@ class CompositionRelatesTo with _$CompositionRelatesTo {
 }
 
 @freezed
-class CompositionEvent with _$CompositionEvent {
+sealed class CompositionEvent with _$CompositionEvent {
   const CompositionEvent._();
   const factory CompositionEvent({
     List<CodeableConcept>? code,
@@ -222,7 +222,7 @@ class CompositionEvent with _$CompositionEvent {
 }
 
 @freezed
-class CompositionSection with _$CompositionSection {
+sealed class CompositionSection with _$CompositionSection {
   const CompositionSection._();
   const factory CompositionSection({
     String? title,
@@ -342,7 +342,7 @@ class DocumentManifest with Resource, _$DocumentManifest {
 }
 
 @freezed
-class DocumentManifestContent with _$DocumentManifestContent {
+sealed class DocumentManifestContent with _$DocumentManifestContent {
   const DocumentManifestContent._();
   const factory DocumentManifestContent({
     Attachment? pAttachment,
@@ -385,7 +385,7 @@ class DocumentManifestContent with _$DocumentManifestContent {
 }
 
 @freezed
-class DocumentManifestRelated with _$DocumentManifestRelated {
+sealed class DocumentManifestRelated with _$DocumentManifestRelated {
   const DocumentManifestRelated._();
   const factory DocumentManifestRelated({
     Identifier? identifier,
@@ -503,7 +503,7 @@ class DocumentReference with Resource, _$DocumentReference {
 }
 
 @freezed
-class DocumentReferenceRelatesTo with _$DocumentReferenceRelatesTo {
+sealed class DocumentReferenceRelatesTo with _$DocumentReferenceRelatesTo {
   const DocumentReferenceRelatesTo._();
   const factory DocumentReferenceRelatesTo({
     DocumentReferenceRelatesToCode? code,
@@ -547,7 +547,7 @@ class DocumentReferenceRelatesTo with _$DocumentReferenceRelatesTo {
 }
 
 @freezed
-class DocumentReferenceContent with _$DocumentReferenceContent {
+sealed class DocumentReferenceContent with _$DocumentReferenceContent {
   const DocumentReferenceContent._();
   const factory DocumentReferenceContent({
     required Attachment attachment,
@@ -590,7 +590,7 @@ class DocumentReferenceContent with _$DocumentReferenceContent {
 }
 
 @freezed
-class DocumentReferenceContext with _$DocumentReferenceContext {
+sealed class DocumentReferenceContext with _$DocumentReferenceContext {
   const DocumentReferenceContext._();
   const factory DocumentReferenceContext({
     Reference? encounter,
@@ -638,7 +638,7 @@ class DocumentReferenceContext with _$DocumentReferenceContext {
 }
 
 @freezed
-class DocumentReferenceRelated with _$DocumentReferenceRelated {
+sealed class DocumentReferenceRelated with _$DocumentReferenceRelated {
   const DocumentReferenceRelated._();
   const factory DocumentReferenceRelated({
     Identifier? identifier,

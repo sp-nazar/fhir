@@ -87,7 +87,7 @@ class CarePlan with Resource, _$CarePlan {
 }
 
 @freezed
-class CarePlanRelatedPlan with _$CarePlanRelatedPlan {
+sealed class CarePlanRelatedPlan with _$CarePlanRelatedPlan {
   const CarePlanRelatedPlan._();
   const factory CarePlanRelatedPlan({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -133,7 +133,7 @@ class CarePlanRelatedPlan with _$CarePlanRelatedPlan {
 }
 
 @freezed
-class CarePlanParticipant with _$CarePlanParticipant {
+sealed class CarePlanParticipant with _$CarePlanParticipant {
   const CarePlanParticipant._();
   const factory CarePlanParticipant({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -179,7 +179,7 @@ class CarePlanParticipant with _$CarePlanParticipant {
 }
 
 @freezed
-class CarePlanActivity with _$CarePlanActivity {
+sealed class CarePlanActivity with _$CarePlanActivity {
   const CarePlanActivity._();
   const factory CarePlanActivity({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -228,7 +228,7 @@ class CarePlanActivity with _$CarePlanActivity {
 }
 
 @freezed
-class CarePlanActivityDetail with _$CarePlanActivityDetail {
+sealed class CarePlanActivityDetail with _$CarePlanActivityDetail {
   const CarePlanActivityDetail._();
   const factory CarePlanActivityDetail({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -364,7 +364,7 @@ class Goal with Resource, _$Goal {
 }
 
 @freezed
-class GoalOutcome with _$GoalOutcome {
+sealed class GoalOutcome with _$GoalOutcome {
   const GoalOutcome._();
   const factory GoalOutcome({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -621,7 +621,7 @@ class NutritionOrder with Resource, _$NutritionOrder {
 }
 
 @freezed
-class NutritionOrderOralDiet with _$NutritionOrderOralDiet {
+sealed class NutritionOrderOralDiet with _$NutritionOrderOralDiet {
   const NutritionOrderOralDiet._();
   const factory NutritionOrderOralDiet({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -673,7 +673,7 @@ class NutritionOrderOralDiet with _$NutritionOrderOralDiet {
 }
 
 @freezed
-class NutritionOrderSupplement with _$NutritionOrderSupplement {
+sealed class NutritionOrderSupplement with _$NutritionOrderSupplement {
   const NutritionOrderSupplement._();
   const factory NutritionOrderSupplement({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -725,7 +725,7 @@ class NutritionOrderSupplement with _$NutritionOrderSupplement {
 }
 
 @freezed
-class NutritionOrderEnteralFormula with _$NutritionOrderEnteralFormula {
+sealed class NutritionOrderEnteralFormula with _$NutritionOrderEnteralFormula {
   const NutritionOrderEnteralFormula._();
   const factory NutritionOrderEnteralFormula({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -784,7 +784,7 @@ class NutritionOrderEnteralFormula with _$NutritionOrderEnteralFormula {
 }
 
 @freezed
-class NutritionOrderOralDietNutrient with _$NutritionOrderOralDietNutrient {
+sealed class NutritionOrderOralDietNutrient with _$NutritionOrderOralDietNutrient {
   const NutritionOrderOralDietNutrient._();
   const factory NutritionOrderOralDietNutrient({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -832,7 +832,7 @@ class NutritionOrderOralDietNutrient with _$NutritionOrderOralDietNutrient {
 }
 
 @freezed
-class NutritionOrderOralDietTexture with _$NutritionOrderOralDietTexture {
+sealed class NutritionOrderOralDietTexture with _$NutritionOrderOralDietTexture {
   const NutritionOrderOralDietTexture._();
   const factory NutritionOrderOralDietTexture({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -913,7 +913,7 @@ class NutritionOrderEnteralFormulaAdministration
 }
 
 @freezed
-class VisionPrescriptionDispense with _$VisionPrescriptionDispense {
+sealed class VisionPrescriptionDispense with _$VisionPrescriptionDispense {
   const VisionPrescriptionDispense._();
   const factory VisionPrescriptionDispense({
     @JsonKey(name: 'id') FhirId? fhirId,

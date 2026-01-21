@@ -15,7 +15,7 @@ part 'care_provision.freezed.dart';
 part 'care_provision.g.dart';
 
 @freezed
-class VisionPrescriptionDispense with _$VisionPrescriptionDispense {
+sealed class VisionPrescriptionDispense with _$VisionPrescriptionDispense {
   const VisionPrescriptionDispense._();
   const factory VisionPrescriptionDispense({
     CodeableConcept? product,
@@ -160,7 +160,7 @@ class CarePlan with Resource, _$CarePlan {
 }
 
 @freezed
-class CarePlanActivity with _$CarePlanActivity {
+sealed class CarePlanActivity with _$CarePlanActivity {
   const CarePlanActivity._();
   const factory CarePlanActivity({
     List<CodeableConcept>? outcomeCodeableConcept,
@@ -206,7 +206,7 @@ class CarePlanActivity with _$CarePlanActivity {
 }
 
 @freezed
-class CarePlanDetail with _$CarePlanDetail {
+sealed class CarePlanDetail with _$CarePlanDetail {
   const CarePlanDetail._();
   const factory CarePlanDetail({
     CodeableConcept? category,
@@ -338,7 +338,7 @@ class CareTeam with Resource, _$CareTeam {
 }
 
 @freezed
-class CareTeamParticipant with _$CareTeamParticipant {
+sealed class CareTeamParticipant with _$CareTeamParticipant {
   const CareTeamParticipant._();
   const factory CareTeamParticipant({
     CodeableConcept? role,
@@ -454,7 +454,7 @@ class Goal with Resource, _$Goal {
 }
 
 @freezed
-class GoalTarget with _$GoalTarget {
+sealed class GoalTarget with _$GoalTarget {
   const GoalTarget._();
   const factory GoalTarget({
     CodeableConcept? measure,
@@ -569,7 +569,7 @@ class NutritionOrder with Resource, _$NutritionOrder {
 }
 
 @freezed
-class NutritionOrderOralDiet with _$NutritionOrderOralDiet {
+sealed class NutritionOrderOralDiet with _$NutritionOrderOralDiet {
   const NutritionOrderOralDiet._();
   const factory NutritionOrderOralDiet({
     List<CodeableConcept>? type,
@@ -617,7 +617,7 @@ class NutritionOrderOralDiet with _$NutritionOrderOralDiet {
 }
 
 @freezed
-class NutritionOrderNutrient with _$NutritionOrderNutrient {
+sealed class NutritionOrderNutrient with _$NutritionOrderNutrient {
   const NutritionOrderNutrient._();
   const factory NutritionOrderNutrient({
     CodeableConcept? modifier,
@@ -660,7 +660,7 @@ class NutritionOrderNutrient with _$NutritionOrderNutrient {
 }
 
 @freezed
-class NutritionOrderTexture with _$NutritionOrderTexture {
+sealed class NutritionOrderTexture with _$NutritionOrderTexture {
   const NutritionOrderTexture._();
   const factory NutritionOrderTexture({
     CodeableConcept? modifier,
@@ -703,7 +703,7 @@ class NutritionOrderTexture with _$NutritionOrderTexture {
 }
 
 @freezed
-class NutritionOrderSupplement with _$NutritionOrderSupplement {
+sealed class NutritionOrderSupplement with _$NutritionOrderSupplement {
   const NutritionOrderSupplement._();
   const factory NutritionOrderSupplement({
     CodeableConcept? type,
@@ -751,7 +751,7 @@ class NutritionOrderSupplement with _$NutritionOrderSupplement {
 }
 
 @freezed
-class NutritionOrderEnteralFormula with _$NutritionOrderEnteralFormula {
+sealed class NutritionOrderEnteralFormula with _$NutritionOrderEnteralFormula {
   const NutritionOrderEnteralFormula._();
   const factory NutritionOrderEnteralFormula({
     CodeableConcept? baseFormulaType,
@@ -806,7 +806,7 @@ class NutritionOrderEnteralFormula with _$NutritionOrderEnteralFormula {
 }
 
 @freezed
-class NutritionOrderAdministration with _$NutritionOrderAdministration {
+sealed class NutritionOrderAdministration with _$NutritionOrderAdministration {
   const NutritionOrderAdministration._();
   const factory NutritionOrderAdministration({
     Timing? schedule,
@@ -940,7 +940,7 @@ class ProcedureRequest with Resource, _$ProcedureRequest {
 }
 
 @freezed
-class ProcedureRequestRequester with _$ProcedureRequestRequester {
+sealed class ProcedureRequestRequester with _$ProcedureRequestRequester {
   const ProcedureRequestRequester._();
   const factory ProcedureRequestRequester({
     required Reference agent,
@@ -1066,7 +1066,7 @@ class ReferralRequest with Resource, _$ReferralRequest {
 }
 
 @freezed
-class ReferralRequestRequester with _$ReferralRequestRequester {
+sealed class ReferralRequestRequester with _$ReferralRequestRequester {
   const ReferralRequestRequester._();
   const factory ReferralRequestRequester({
     required Reference agent,
@@ -1184,7 +1184,7 @@ class RiskAssessment with Resource, _$RiskAssessment {
 }
 
 @freezed
-class RiskAssessmentPrediction with _$RiskAssessmentPrediction {
+sealed class RiskAssessmentPrediction with _$RiskAssessmentPrediction {
   const RiskAssessmentPrediction._();
   const factory RiskAssessmentPrediction({
     required CodeableConcept outcome,

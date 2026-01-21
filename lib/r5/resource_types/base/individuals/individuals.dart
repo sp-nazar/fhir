@@ -323,7 +323,7 @@ class FhirGroup with Resource, _$FhirGroup {
 ///  collectively, and are not formally or legally recognized; i.e. a
 ///  collection of entities that isn't an Organization.
 @freezed
-class GroupCharacteristic with _$GroupCharacteristic {
+sealed class GroupCharacteristic with _$GroupCharacteristic {
   /// [GroupCharacteristic] Represents a defined collection of entities that
   ///  may be discussed or acted upon collectively but which are not expected
   ///  to act collectively, and are not formally or legally recognized; i.e. a
@@ -493,7 +493,7 @@ class GroupCharacteristic with _$GroupCharacteristic {
 ///  collectively, and are not formally or legally recognized; i.e. a
 ///  collection of entities that isn't an Organization.
 @freezed
-class GroupMember with _$GroupMember {
+sealed class GroupMember with _$GroupMember {
   /// [GroupMember] Represents a defined collection of entities that may be
   ///  discussed or acted upon collectively but which are not expected to act
   ///  collectively, and are not formally or legally recognized; i.e. a
@@ -1288,7 +1288,7 @@ class Patient with Resource, _$Patient {
 /// [PatientContact] Demographics and other administrative information about an
 ///  individual or animal receiving care or other health-related services.
 @freezed
-class PatientContact with _$PatientContact {
+sealed class PatientContact with _$PatientContact {
   /// [PatientContact] Demographics and other administrative information about
   ///  an individual or animal receiving care or other health-related services.
   const PatientContact._();
@@ -1584,7 +1584,7 @@ class PatientContact with _$PatientContact {
 ///  about an individual or animal receiving care or other health-related
 ///  services.
 @freezed
-class PatientCommunication with _$PatientCommunication {
+sealed class PatientCommunication with _$PatientCommunication {
   /// [PatientCommunication] Demographics and other administrative information
   ///  about an individual or animal receiving care or other health-related
   ///  services.
@@ -1709,7 +1709,7 @@ class PatientCommunication with _$PatientCommunication {
 /// [PatientLink] Demographics and other administrative information about an
 ///  individual or animal receiving care or other health-related services.
 @freezed
-class PatientLink with _$PatientLink {
+sealed class PatientLink with _$PatientLink {
   /// [PatientLink] Demographics and other administrative information about an
   ///  individual or animal receiving care or other health-related services.
   const PatientLink._();
@@ -2427,7 +2427,7 @@ class Person with Resource, _$Person {
 /// [PersonCommunication] Demographics and administrative information about a
 ///  person independent of a specific health-related context.
 @freezed
-class PersonCommunication with _$PersonCommunication {
+sealed class PersonCommunication with _$PersonCommunication {
   /// [PersonCommunication] Demographics and administrative information about a
   ///  person independent of a specific health-related context.
   const PersonCommunication._();
@@ -2550,7 +2550,7 @@ class PersonCommunication with _$PersonCommunication {
 /// [PersonLink] Demographics and administrative information about a person
 ///  independent of a specific health-related context.
 @freezed
-class PersonLink with _$PersonLink {
+sealed class PersonLink with _$PersonLink {
   /// [PersonLink] Demographics and administrative information about a person
   ///  independent of a specific health-related context.
   const PersonLink._();
@@ -3274,7 +3274,7 @@ class Practitioner with Resource, _$Practitioner {
 /// [PractitionerQualification] A person who is directly or indirectly involved
 ///  in the provisioning of healthcare or related services.
 @freezed
-class PractitionerQualification with _$PractitionerQualification {
+sealed class PractitionerQualification with _$PractitionerQualification {
   /// [PractitionerQualification] A person who is directly or indirectly
   ///  involved in the provisioning of healthcare or related services.
   const PractitionerQualification._();
@@ -3394,7 +3394,7 @@ class PractitionerQualification with _$PractitionerQualification {
 /// [PractitionerCommunication] A person who is directly or indirectly involved
 ///  in the provisioning of healthcare or related services.
 @freezed
-class PractitionerCommunication with _$PractitionerCommunication {
+sealed class PractitionerCommunication with _$PractitionerCommunication {
   /// [PractitionerCommunication] A person who is directly or indirectly
   ///  involved in the provisioning of healthcare or related services.
   const PractitionerCommunication._();
@@ -4383,7 +4383,7 @@ class RelatedPerson with Resource, _$RelatedPerson {
 ///  a patient's health or the care for a patient, but who is not the target of
 ///  healthcare, nor has a formal responsibility in the care process.
 @freezed
-class RelatedPersonCommunication with _$RelatedPersonCommunication {
+sealed class RelatedPersonCommunication with _$RelatedPersonCommunication {
   /// [RelatedPersonCommunication] Information about a person that is involved
   ///  in a patient's health or the care for a patient, but who is not the
   ///  target of healthcare, nor has a formal responsibility in the care

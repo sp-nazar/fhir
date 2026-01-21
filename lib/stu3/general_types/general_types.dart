@@ -15,7 +15,7 @@ part 'general_types.freezed.dart';
 part 'general_types.g.dart';
 
 @freezed
-class BackboneElement with _$BackboneElement {
+sealed class BackboneElement with _$BackboneElement {
   const BackboneElement._();
   const factory BackboneElement({
     List<FhirExtension>? modifierExtension,
@@ -57,7 +57,7 @@ class BackboneElement with _$BackboneElement {
 }
 
 @freezed
-class Annotation with _$Annotation {
+sealed class Annotation with _$Annotation {
   const Annotation._();
   const factory Annotation({
     Reference? authorReference,
@@ -105,7 +105,7 @@ class Annotation with _$Annotation {
 }
 
 @freezed
-class Attachment with _$Attachment {
+sealed class Attachment with _$Attachment {
   const Attachment._();
   const factory Attachment({
     String? contentType,
@@ -162,7 +162,7 @@ class Attachment with _$Attachment {
 }
 
 @freezed
-class Identifier with _$Identifier {
+sealed class Identifier with _$Identifier {
   const Identifier._();
   const factory Identifier({
     IdentifierUse? use,
@@ -212,7 +212,7 @@ class Identifier with _$Identifier {
 }
 
 @freezed
-class CodeableConcept with _$CodeableConcept {
+sealed class CodeableConcept with _$CodeableConcept {
   const CodeableConcept._();
   const factory CodeableConcept({
     List<Coding>? coding,
@@ -256,7 +256,7 @@ class CodeableConcept with _$CodeableConcept {
 }
 
 @freezed
-class Coding with _$Coding {
+sealed class Coding with _$Coding {
   const Coding._();
   const factory Coding({
     String? system,
@@ -306,7 +306,7 @@ class Coding with _$Coding {
 }
 
 @freezed
-class Quantity with _$Quantity {
+sealed class Quantity with _$Quantity {
   const Quantity._();
   const factory Quantity({
     FhirDecimal? value,
@@ -357,7 +357,7 @@ class Quantity with _$Quantity {
 }
 
 @freezed
-class FhirDuration with _$FhirDuration {
+sealed class FhirDuration with _$FhirDuration {
   const FhirDuration._();
   const factory FhirDuration({
     FhirDecimal? value,
@@ -408,7 +408,7 @@ class FhirDuration with _$FhirDuration {
 }
 
 @freezed
-class Distance with _$Distance {
+sealed class Distance with _$Distance {
   const Distance._();
   const factory Distance({
     FhirDecimal? value,
@@ -459,7 +459,7 @@ class Distance with _$Distance {
 }
 
 @freezed
-class Count with _$Count {
+sealed class Count with _$Count {
   const Count._();
   const factory Count({
     FhirDecimal? value,
@@ -508,7 +508,7 @@ class Count with _$Count {
 }
 
 @freezed
-class Money with _$Money {
+sealed class Money with _$Money {
   const Money._();
   const factory Money({
     FhirDecimal? value,
@@ -557,7 +557,7 @@ class Money with _$Money {
 }
 
 @freezed
-class Age with _$Age {
+sealed class Age with _$Age {
   const Age._();
   const factory Age({
     FhirDecimal? value,
@@ -605,7 +605,7 @@ class Age with _$Age {
 }
 
 @freezed
-class Range with _$Range {
+sealed class Range with _$Range {
   const Range._();
   const factory Range({
     Quantity? low,
@@ -646,7 +646,7 @@ class Range with _$Range {
 }
 
 @freezed
-class Period with _$Period {
+sealed class Period with _$Period {
   const Period._();
   const factory Period({
     String? start,
@@ -690,7 +690,7 @@ class Period with _$Period {
 }
 
 @freezed
-class Ratio with _$Ratio {
+sealed class Ratio with _$Ratio {
   const Ratio._();
   const factory Ratio({
     Quantity? numerator,
@@ -731,7 +731,7 @@ class Ratio with _$Ratio {
 }
 
 @freezed
-class SampledData with _$SampledData {
+sealed class SampledData with _$SampledData {
   const SampledData._();
   const factory SampledData({
     required Quantity origin,
@@ -785,7 +785,7 @@ class SampledData with _$SampledData {
 }
 
 @freezed
-class Signature with _$Signature {
+sealed class Signature with _$Signature {
   const Signature._();
   const factory Signature({
     required List<Coding> type,
@@ -839,7 +839,7 @@ class Signature with _$Signature {
 }
 
 @freezed
-class HumanName with _$HumanName {
+sealed class HumanName with _$HumanName {
   const HumanName._();
   const factory HumanName({
     HumanNameUse? use,
@@ -907,7 +907,7 @@ class HumanName with _$HumanName {
 }
 
 @freezed
-class Address with _$Address {
+sealed class Address with _$Address {
   const Address._();
   const factory Address({
     AddressUse? use,
@@ -989,7 +989,7 @@ class Address with _$Address {
 }
 
 @freezed
-class ContactPoint with _$ContactPoint {
+sealed class ContactPoint with _$ContactPoint {
   const ContactPoint._();
   const factory ContactPoint({
     ContactPointSystem? system,
@@ -1050,7 +1050,7 @@ class ContactPoint with _$ContactPoint {
 }
 
 @freezed
-class Timing with _$Timing {
+sealed class Timing with _$Timing {
   const Timing._();
   const factory Timing({
     List<String>? event,
@@ -1094,7 +1094,7 @@ class Timing with _$Timing {
 }
 
 @freezed
-class TimingRepeat with _$TimingRepeat {
+sealed class TimingRepeat with _$TimingRepeat {
   const TimingRepeat._();
   const factory TimingRepeat({
     FhirDuration? boundsDuration,

@@ -6,318 +6,274 @@ part of 'quality_reporting.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$MeasureImpl _$$MeasureImplFromJson(Map<String, dynamic> json) =>
-    _$MeasureImpl(
-      resourceType: $enumDecodeNullable(
-              _$Stu3ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Stu3ResourceType.Measure) ??
-          Stu3ResourceType.Measure,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      url: json['url'] as String?,
-      urlElement: json['_url'] == null
-          ? null
-          : Element.fromJson(json['_url'] as Map<String, dynamic>),
-      identifier: (json['identifier'] as List<dynamic>?)
-          ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      version: json['version'] as String?,
-      versionElement: json['_version'] == null
-          ? null
-          : Element.fromJson(json['_version'] as Map<String, dynamic>),
-      name: json['name'] as String?,
-      nameElement: json['_name'] == null
-          ? null
-          : Element.fromJson(json['_name'] as Map<String, dynamic>),
-      title: json['title'] as String?,
-      titleElement: json['_title'] == null
-          ? null
-          : Element.fromJson(json['_title'] as Map<String, dynamic>),
-      status: $enumDecodeNullable(_$MeasureStatusEnumMap, json['status']),
-      statusElement: json['_status'] == null
-          ? null
-          : Element.fromJson(json['_status'] as Map<String, dynamic>),
-      experimental: json['experimental'] == null
-          ? null
-          : FhirBoolean.fromJson(json['experimental']),
-      experimentalElement: json['_experimental'] == null
-          ? null
-          : Element.fromJson(json['_experimental'] as Map<String, dynamic>),
-      date: json['date'] == null
-          ? null
-          : FhirDate.fromJson(json['date'] as String),
-      dateElement: json['_date'] == null
-          ? null
-          : Element.fromJson(json['_date'] as Map<String, dynamic>),
-      publisher: json['publisher'] as String?,
-      publisherElement: json['_publisher'] == null
-          ? null
-          : Element.fromJson(json['_publisher'] as Map<String, dynamic>),
-      description: json['description'] as String?,
-      descriptionElement: json['_description'] == null
-          ? null
-          : Element.fromJson(json['_description'] as Map<String, dynamic>),
-      purpose: json['purpose'] as String?,
-      purposeElement: json['_purpose'] == null
-          ? null
-          : Element.fromJson(json['_purpose'] as Map<String, dynamic>),
-      usage: json['usage'] as String?,
-      usageElement: json['_usage'] == null
-          ? null
-          : Element.fromJson(json['_usage'] as Map<String, dynamic>),
-      approvalDate: json['approvalDate'] == null
-          ? null
-          : FhirDate.fromJson(json['approvalDate'] as String),
-      approvalDateElement: json['_approvalDate'] == null
-          ? null
-          : Element.fromJson(json['_approvalDate'] as Map<String, dynamic>),
-      lastReviewDate: json['lastReviewDate'] == null
-          ? null
-          : FhirDate.fromJson(json['lastReviewDate'] as String),
-      lastReviewDateElement: json['_lastReviewDate'] == null
-          ? null
-          : Element.fromJson(json['_lastReviewDate'] as Map<String, dynamic>),
-      effectivePeriod: json['effectivePeriod'] == null
-          ? null
-          : Period.fromJson(json['effectivePeriod'] as Map<String, dynamic>),
-      useContext: (json['useContext'] as List<dynamic>?)
-          ?.map((e) => UsageContext.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      jurisdiction: (json['jurisdiction'] as List<dynamic>?)
-          ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      topic: (json['topic'] as List<dynamic>?)
-          ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      contributor: (json['contributor'] as List<dynamic>?)
-          ?.map((e) => Contributor.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      contact: (json['contact'] as List<dynamic>?)
-          ?.map((e) => ContactDetail.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      copyright: json['copyright'] as String?,
-      copyrightElement: json['_copyright'] == null
-          ? null
-          : Element.fromJson(json['_copyright'] as Map<String, dynamic>),
-      relatedArtifact: (json['relatedArtifact'] as List<dynamic>?)
-          ?.map((e) => RelatedArtifact.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      library_: (json['library'] as List<dynamic>?)
-          ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      disclaimer: json['disclaimer'] as String?,
-      disclaimerElement: json['_disclaimer'] == null
-          ? null
-          : Element.fromJson(json['_disclaimer'] as Map<String, dynamic>),
-      scoring: json['scoring'] == null
-          ? null
-          : CodeableConcept.fromJson(json['scoring'] as Map<String, dynamic>),
-      compositeScoring: json['compositeScoring'] == null
-          ? null
-          : CodeableConcept.fromJson(
-              json['compositeScoring'] as Map<String, dynamic>),
-      type: (json['type'] as List<dynamic>?)
-          ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      riskAdjustment: json['riskAdjustment'] as String?,
-      riskAdjustmentElement: json['_riskAdjustment'] == null
-          ? null
-          : Element.fromJson(json['_riskAdjustment'] as Map<String, dynamic>),
-      rateAggregation: json['rateAggregation'] as String?,
-      rateAggregationElement: json['_rateAggregation'] == null
-          ? null
-          : Element.fromJson(json['_rateAggregation'] as Map<String, dynamic>),
-      rationale: json['rationale'] as String?,
-      rationaleElement: json['_rationale'] == null
-          ? null
-          : Element.fromJson(json['_rationale'] as Map<String, dynamic>),
-      clinicalRecommendationStatement:
-          json['clinicalRecommendationStatement'] as String?,
-      clinicalRecommendationStatementElement:
-          json['_clinicalRecommendationStatement'] == null
-              ? null
-              : Element.fromJson(json['_clinicalRecommendationStatement']
-                  as Map<String, dynamic>),
-      improvementNotation: json['improvementNotation'] as String?,
-      improvementNotationElement: json['_improvementNotation'] == null
-          ? null
-          : Element.fromJson(
-              json['_improvementNotation'] as Map<String, dynamic>),
-      definition: (json['definition'] as List<dynamic>?)
-          ?.map((e) => e as String)
-          .toList(),
-      definitionElement: (json['_definition'] as List<dynamic>?)
-          ?.map((e) =>
-              e == null ? null : Element.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      guidance: json['guidance'] as String?,
-      guidanceElement: json['_guidance'] == null
-          ? null
-          : Element.fromJson(json['_guidance'] as Map<String, dynamic>),
-      set_: json['set'] as String?,
-      setElement: json['_set'] == null
-          ? null
-          : Element.fromJson(json['_set'] as Map<String, dynamic>),
-      group: (json['group'] as List<dynamic>?)
-          ?.map((e) => MeasureGroup.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      supplementalData: (json['supplementalData'] as List<dynamic>?)
-          ?.map((e) =>
-              MeasureSupplementalData.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_Measure _$MeasureFromJson(Map<String, dynamic> json) => _Measure(
+  resourceType:
+      $enumDecodeNullable(
+        _$Stu3ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: Stu3ResourceType.Measure,
+      ) ??
+      Stu3ResourceType.Measure,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  url: json['url'] as String?,
+  urlElement: json['_url'] == null
+      ? null
+      : Element.fromJson(json['_url'] as Map<String, dynamic>),
+  identifier: (json['identifier'] as List<dynamic>?)
+      ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  version: json['version'] as String?,
+  versionElement: json['_version'] == null
+      ? null
+      : Element.fromJson(json['_version'] as Map<String, dynamic>),
+  name: json['name'] as String?,
+  nameElement: json['_name'] == null
+      ? null
+      : Element.fromJson(json['_name'] as Map<String, dynamic>),
+  title: json['title'] as String?,
+  titleElement: json['_title'] == null
+      ? null
+      : Element.fromJson(json['_title'] as Map<String, dynamic>),
+  status: $enumDecodeNullable(_$MeasureStatusEnumMap, json['status']),
+  statusElement: json['_status'] == null
+      ? null
+      : Element.fromJson(json['_status'] as Map<String, dynamic>),
+  experimental: json['experimental'] == null
+      ? null
+      : FhirBoolean.fromJson(json['experimental']),
+  experimentalElement: json['_experimental'] == null
+      ? null
+      : Element.fromJson(json['_experimental'] as Map<String, dynamic>),
+  date: json['date'] == null ? null : FhirDate.fromJson(json['date'] as String),
+  dateElement: json['_date'] == null
+      ? null
+      : Element.fromJson(json['_date'] as Map<String, dynamic>),
+  publisher: json['publisher'] as String?,
+  publisherElement: json['_publisher'] == null
+      ? null
+      : Element.fromJson(json['_publisher'] as Map<String, dynamic>),
+  description: json['description'] as String?,
+  descriptionElement: json['_description'] == null
+      ? null
+      : Element.fromJson(json['_description'] as Map<String, dynamic>),
+  purpose: json['purpose'] as String?,
+  purposeElement: json['_purpose'] == null
+      ? null
+      : Element.fromJson(json['_purpose'] as Map<String, dynamic>),
+  usage: json['usage'] as String?,
+  usageElement: json['_usage'] == null
+      ? null
+      : Element.fromJson(json['_usage'] as Map<String, dynamic>),
+  approvalDate: json['approvalDate'] == null
+      ? null
+      : FhirDate.fromJson(json['approvalDate'] as String),
+  approvalDateElement: json['_approvalDate'] == null
+      ? null
+      : Element.fromJson(json['_approvalDate'] as Map<String, dynamic>),
+  lastReviewDate: json['lastReviewDate'] == null
+      ? null
+      : FhirDate.fromJson(json['lastReviewDate'] as String),
+  lastReviewDateElement: json['_lastReviewDate'] == null
+      ? null
+      : Element.fromJson(json['_lastReviewDate'] as Map<String, dynamic>),
+  effectivePeriod: json['effectivePeriod'] == null
+      ? null
+      : Period.fromJson(json['effectivePeriod'] as Map<String, dynamic>),
+  useContext: (json['useContext'] as List<dynamic>?)
+      ?.map((e) => UsageContext.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  jurisdiction: (json['jurisdiction'] as List<dynamic>?)
+      ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  topic: (json['topic'] as List<dynamic>?)
+      ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  contributor: (json['contributor'] as List<dynamic>?)
+      ?.map((e) => Contributor.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  contact: (json['contact'] as List<dynamic>?)
+      ?.map((e) => ContactDetail.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  copyright: json['copyright'] as String?,
+  copyrightElement: json['_copyright'] == null
+      ? null
+      : Element.fromJson(json['_copyright'] as Map<String, dynamic>),
+  relatedArtifact: (json['relatedArtifact'] as List<dynamic>?)
+      ?.map((e) => RelatedArtifact.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  library_: (json['library'] as List<dynamic>?)
+      ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  disclaimer: json['disclaimer'] as String?,
+  disclaimerElement: json['_disclaimer'] == null
+      ? null
+      : Element.fromJson(json['_disclaimer'] as Map<String, dynamic>),
+  scoring: json['scoring'] == null
+      ? null
+      : CodeableConcept.fromJson(json['scoring'] as Map<String, dynamic>),
+  compositeScoring: json['compositeScoring'] == null
+      ? null
+      : CodeableConcept.fromJson(
+          json['compositeScoring'] as Map<String, dynamic>,
+        ),
+  type: (json['type'] as List<dynamic>?)
+      ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  riskAdjustment: json['riskAdjustment'] as String?,
+  riskAdjustmentElement: json['_riskAdjustment'] == null
+      ? null
+      : Element.fromJson(json['_riskAdjustment'] as Map<String, dynamic>),
+  rateAggregation: json['rateAggregation'] as String?,
+  rateAggregationElement: json['_rateAggregation'] == null
+      ? null
+      : Element.fromJson(json['_rateAggregation'] as Map<String, dynamic>),
+  rationale: json['rationale'] as String?,
+  rationaleElement: json['_rationale'] == null
+      ? null
+      : Element.fromJson(json['_rationale'] as Map<String, dynamic>),
+  clinicalRecommendationStatement:
+      json['clinicalRecommendationStatement'] as String?,
+  clinicalRecommendationStatementElement:
+      json['_clinicalRecommendationStatement'] == null
+      ? null
+      : Element.fromJson(
+          json['_clinicalRecommendationStatement'] as Map<String, dynamic>,
+        ),
+  improvementNotation: json['improvementNotation'] as String?,
+  improvementNotationElement: json['_improvementNotation'] == null
+      ? null
+      : Element.fromJson(json['_improvementNotation'] as Map<String, dynamic>),
+  definition: (json['definition'] as List<dynamic>?)
+      ?.map((e) => e as String)
+      .toList(),
+  definitionElement: (json['_definition'] as List<dynamic>?)
+      ?.map(
+        (e) => e == null ? null : Element.fromJson(e as Map<String, dynamic>),
+      )
+      .toList(),
+  guidance: json['guidance'] as String?,
+  guidanceElement: json['_guidance'] == null
+      ? null
+      : Element.fromJson(json['_guidance'] as Map<String, dynamic>),
+  set_: json['set'] as String?,
+  setElement: json['_set'] == null
+      ? null
+      : Element.fromJson(json['_set'] as Map<String, dynamic>),
+  group: (json['group'] as List<dynamic>?)
+      ?.map((e) => MeasureGroup.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  supplementalData: (json['supplementalData'] as List<dynamic>?)
+      ?.map((e) => MeasureSupplementalData.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$MeasureImplToJson(_$MeasureImpl instance) =>
-    <String, dynamic>{
-      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.url case final value?) 'url': value,
-      if (instance.urlElement?.toJson() case final value?) '_url': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (instance.version case final value?) 'version': value,
-      if (instance.versionElement?.toJson() case final value?)
-        '_version': value,
-      if (instance.name case final value?) 'name': value,
-      if (instance.nameElement?.toJson() case final value?) '_name': value,
-      if (instance.title case final value?) 'title': value,
-      if (instance.titleElement?.toJson() case final value?) '_title': value,
-      if (_$MeasureStatusEnumMap[instance.status] case final value?)
-        'status': value,
-      if (instance.statusElement?.toJson() case final value?) '_status': value,
-      if (instance.experimental?.toJson() case final value?)
-        'experimental': value,
-      if (instance.experimentalElement?.toJson() case final value?)
-        '_experimental': value,
-      if (instance.date?.toJson() case final value?) 'date': value,
-      if (instance.dateElement?.toJson() case final value?) '_date': value,
-      if (instance.publisher case final value?) 'publisher': value,
-      if (instance.publisherElement?.toJson() case final value?)
-        '_publisher': value,
-      if (instance.description case final value?) 'description': value,
-      if (instance.descriptionElement?.toJson() case final value?)
-        '_description': value,
-      if (instance.purpose case final value?) 'purpose': value,
-      if (instance.purposeElement?.toJson() case final value?)
-        '_purpose': value,
-      if (instance.usage case final value?) 'usage': value,
-      if (instance.usageElement?.toJson() case final value?) '_usage': value,
-      if (instance.approvalDate?.toJson() case final value?)
-        'approvalDate': value,
-      if (instance.approvalDateElement?.toJson() case final value?)
-        '_approvalDate': value,
-      if (instance.lastReviewDate?.toJson() case final value?)
-        'lastReviewDate': value,
-      if (instance.lastReviewDateElement?.toJson() case final value?)
-        '_lastReviewDate': value,
-      if (instance.effectivePeriod?.toJson() case final value?)
-        'effectivePeriod': value,
-      if (instance.useContext?.map((e) => e.toJson()).toList()
-          case final value?)
-        'useContext': value,
-      if (instance.jurisdiction?.map((e) => e.toJson()).toList()
-          case final value?)
-        'jurisdiction': value,
-      if (instance.topic?.map((e) => e.toJson()).toList() case final value?)
-        'topic': value,
-      if (instance.contributor?.map((e) => e.toJson()).toList()
-          case final value?)
-        'contributor': value,
-      if (instance.contact?.map((e) => e.toJson()).toList() case final value?)
-        'contact': value,
-      if (instance.copyright case final value?) 'copyright': value,
-      if (instance.copyrightElement?.toJson() case final value?)
-        '_copyright': value,
-      if (instance.relatedArtifact?.map((e) => e.toJson()).toList()
-          case final value?)
-        'relatedArtifact': value,
-      if (instance.library_?.map((e) => e.toJson()).toList() case final value?)
-        'library': value,
-      if (instance.disclaimer case final value?) 'disclaimer': value,
-      if (instance.disclaimerElement?.toJson() case final value?)
-        '_disclaimer': value,
-      if (instance.scoring?.toJson() case final value?) 'scoring': value,
-      if (instance.compositeScoring?.toJson() case final value?)
-        'compositeScoring': value,
-      if (instance.type?.map((e) => e.toJson()).toList() case final value?)
-        'type': value,
-      if (instance.riskAdjustment case final value?) 'riskAdjustment': value,
-      if (instance.riskAdjustmentElement?.toJson() case final value?)
-        '_riskAdjustment': value,
-      if (instance.rateAggregation case final value?) 'rateAggregation': value,
-      if (instance.rateAggregationElement?.toJson() case final value?)
-        '_rateAggregation': value,
-      if (instance.rationale case final value?) 'rationale': value,
-      if (instance.rationaleElement?.toJson() case final value?)
-        '_rationale': value,
-      if (instance.clinicalRecommendationStatement case final value?)
-        'clinicalRecommendationStatement': value,
-      if (instance.clinicalRecommendationStatementElement?.toJson()
-          case final value?)
-        '_clinicalRecommendationStatement': value,
-      if (instance.improvementNotation case final value?)
-        'improvementNotation': value,
-      if (instance.improvementNotationElement?.toJson() case final value?)
-        '_improvementNotation': value,
-      if (instance.definition case final value?) 'definition': value,
-      if (instance.definitionElement?.map((e) => e?.toJson()).toList()
-          case final value?)
-        '_definition': value,
-      if (instance.guidance case final value?) 'guidance': value,
-      if (instance.guidanceElement?.toJson() case final value?)
-        '_guidance': value,
-      if (instance.set_ case final value?) 'set': value,
-      if (instance.setElement?.toJson() case final value?) '_set': value,
-      if (instance.group?.map((e) => e.toJson()).toList() case final value?)
-        'group': value,
-      if (instance.supplementalData?.map((e) => e.toJson()).toList()
-          case final value?)
-        'supplementalData': value,
-    };
+Map<String, dynamic> _$MeasureToJson(_Measure instance) => <String, dynamic>{
+  'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+  'id': ?instance.fhirId?.toJson(),
+  'meta': ?instance.meta?.toJson(),
+  'implicitRules': ?instance.implicitRules?.toJson(),
+  '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+  'language': ?instance.language?.toJson(),
+  '_language': ?instance.languageElement?.toJson(),
+  'text': ?instance.text?.toJson(),
+  'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'url': ?instance.url,
+  '_url': ?instance.urlElement?.toJson(),
+  'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+  'version': ?instance.version,
+  '_version': ?instance.versionElement?.toJson(),
+  'name': ?instance.name,
+  '_name': ?instance.nameElement?.toJson(),
+  'title': ?instance.title,
+  '_title': ?instance.titleElement?.toJson(),
+  'status': ?_$MeasureStatusEnumMap[instance.status],
+  '_status': ?instance.statusElement?.toJson(),
+  'experimental': ?instance.experimental?.toJson(),
+  '_experimental': ?instance.experimentalElement?.toJson(),
+  'date': ?instance.date?.toJson(),
+  '_date': ?instance.dateElement?.toJson(),
+  'publisher': ?instance.publisher,
+  '_publisher': ?instance.publisherElement?.toJson(),
+  'description': ?instance.description,
+  '_description': ?instance.descriptionElement?.toJson(),
+  'purpose': ?instance.purpose,
+  '_purpose': ?instance.purposeElement?.toJson(),
+  'usage': ?instance.usage,
+  '_usage': ?instance.usageElement?.toJson(),
+  'approvalDate': ?instance.approvalDate?.toJson(),
+  '_approvalDate': ?instance.approvalDateElement?.toJson(),
+  'lastReviewDate': ?instance.lastReviewDate?.toJson(),
+  '_lastReviewDate': ?instance.lastReviewDateElement?.toJson(),
+  'effectivePeriod': ?instance.effectivePeriod?.toJson(),
+  'useContext': ?instance.useContext?.map((e) => e.toJson()).toList(),
+  'jurisdiction': ?instance.jurisdiction?.map((e) => e.toJson()).toList(),
+  'topic': ?instance.topic?.map((e) => e.toJson()).toList(),
+  'contributor': ?instance.contributor?.map((e) => e.toJson()).toList(),
+  'contact': ?instance.contact?.map((e) => e.toJson()).toList(),
+  'copyright': ?instance.copyright,
+  '_copyright': ?instance.copyrightElement?.toJson(),
+  'relatedArtifact': ?instance.relatedArtifact?.map((e) => e.toJson()).toList(),
+  'library': ?instance.library_?.map((e) => e.toJson()).toList(),
+  'disclaimer': ?instance.disclaimer,
+  '_disclaimer': ?instance.disclaimerElement?.toJson(),
+  'scoring': ?instance.scoring?.toJson(),
+  'compositeScoring': ?instance.compositeScoring?.toJson(),
+  'type': ?instance.type?.map((e) => e.toJson()).toList(),
+  'riskAdjustment': ?instance.riskAdjustment,
+  '_riskAdjustment': ?instance.riskAdjustmentElement?.toJson(),
+  'rateAggregation': ?instance.rateAggregation,
+  '_rateAggregation': ?instance.rateAggregationElement?.toJson(),
+  'rationale': ?instance.rationale,
+  '_rationale': ?instance.rationaleElement?.toJson(),
+  'clinicalRecommendationStatement': ?instance.clinicalRecommendationStatement,
+  '_clinicalRecommendationStatement': ?instance
+      .clinicalRecommendationStatementElement
+      ?.toJson(),
+  'improvementNotation': ?instance.improvementNotation,
+  '_improvementNotation': ?instance.improvementNotationElement?.toJson(),
+  'definition': ?instance.definition,
+  '_definition': ?instance.definitionElement?.map((e) => e?.toJson()).toList(),
+  'guidance': ?instance.guidance,
+  '_guidance': ?instance.guidanceElement?.toJson(),
+  'set': ?instance.set_,
+  '_set': ?instance.setElement?.toJson(),
+  'group': ?instance.group?.map((e) => e.toJson()).toList(),
+  'supplementalData': ?instance.supplementalData
+      ?.map((e) => e.toJson())
+      .toList(),
+};
 
 const _$Stu3ResourceTypeEnumMap = {
   Stu3ResourceType.Account: 'Account',
@@ -446,10 +402,11 @@ const _$MeasureStatusEnumMap = {
   MeasureStatus.unknown: 'unknown',
 };
 
-_$MeasureGroupImpl _$$MeasureGroupImplFromJson(Map<String, dynamic> json) =>
-    _$MeasureGroupImpl(
-      identifier:
-          Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
+_MeasureGroup _$MeasureGroupFromJson(Map<String, dynamic> json) =>
+    _MeasureGroup(
+      identifier: Identifier.fromJson(
+        json['identifier'] as Map<String, dynamic>,
+      ),
       name: json['name'] as String?,
       nameElement: json['_name'] == null
           ? null
@@ -466,25 +423,19 @@ _$MeasureGroupImpl _$$MeasureGroupImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$MeasureGroupImplToJson(_$MeasureGroupImpl instance) =>
+Map<String, dynamic> _$MeasureGroupToJson(_MeasureGroup instance) =>
     <String, dynamic>{
       'identifier': instance.identifier.toJson(),
-      if (instance.name case final value?) 'name': value,
-      if (instance.nameElement?.toJson() case final value?) '_name': value,
-      if (instance.description case final value?) 'description': value,
-      if (instance.descriptionElement?.toJson() case final value?)
-        '_description': value,
-      if (instance.population?.map((e) => e.toJson()).toList()
-          case final value?)
-        'population': value,
-      if (instance.stratifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'stratifier': value,
+      'name': ?instance.name,
+      '_name': ?instance.nameElement?.toJson(),
+      'description': ?instance.description,
+      '_description': ?instance.descriptionElement?.toJson(),
+      'population': ?instance.population?.map((e) => e.toJson()).toList(),
+      'stratifier': ?instance.stratifier?.map((e) => e.toJson()).toList(),
     };
 
-_$MeasurePopulationImpl _$$MeasurePopulationImplFromJson(
-        Map<String, dynamic> json) =>
-    _$MeasurePopulationImpl(
+_MeasurePopulation _$MeasurePopulationFromJson(Map<String, dynamic> json) =>
+    _MeasurePopulation(
       identifier: json['identifier'] == null
           ? null
           : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
@@ -505,24 +456,20 @@ _$MeasurePopulationImpl _$$MeasurePopulationImplFromJson(
           : Element.fromJson(json['_criteria'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$MeasurePopulationImplToJson(
-        _$MeasurePopulationImpl instance) =>
+Map<String, dynamic> _$MeasurePopulationToJson(_MeasurePopulation instance) =>
     <String, dynamic>{
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      if (instance.code?.toJson() case final value?) 'code': value,
-      if (instance.name case final value?) 'name': value,
-      if (instance.nameElement?.toJson() case final value?) '_name': value,
-      if (instance.description case final value?) 'description': value,
-      if (instance.descriptionElement?.toJson() case final value?)
-        '_description': value,
-      if (instance.criteria case final value?) 'criteria': value,
-      if (instance.criteriaElement?.toJson() case final value?)
-        '_criteria': value,
+      'identifier': ?instance.identifier?.toJson(),
+      'code': ?instance.code?.toJson(),
+      'name': ?instance.name,
+      '_name': ?instance.nameElement?.toJson(),
+      'description': ?instance.description,
+      '_description': ?instance.descriptionElement?.toJson(),
+      'criteria': ?instance.criteria,
+      '_criteria': ?instance.criteriaElement?.toJson(),
     };
 
-_$MeasureStratifierImpl _$$MeasureStratifierImplFromJson(
-        Map<String, dynamic> json) =>
-    _$MeasureStratifierImpl(
+_MeasureStratifier _$MeasureStratifierFromJson(Map<String, dynamic> json) =>
+    _MeasureStratifier(
       identifier: json['identifier'] == null
           ? null
           : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
@@ -536,157 +483,145 @@ _$MeasureStratifierImpl _$$MeasureStratifierImplFromJson(
           : Element.fromJson(json['_path'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$MeasureStratifierImplToJson(
-        _$MeasureStratifierImpl instance) =>
+Map<String, dynamic> _$MeasureStratifierToJson(_MeasureStratifier instance) =>
     <String, dynamic>{
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      if (instance.criteria case final value?) 'criteria': value,
-      if (instance.criteriaElement?.toJson() case final value?)
-        '_criteria': value,
-      if (instance.path case final value?) 'path': value,
-      if (instance.pathElement?.toJson() case final value?) '_path': value,
+      'identifier': ?instance.identifier?.toJson(),
+      'criteria': ?instance.criteria,
+      '_criteria': ?instance.criteriaElement?.toJson(),
+      'path': ?instance.path,
+      '_path': ?instance.pathElement?.toJson(),
     };
 
-_$MeasureSupplementalDataImpl _$$MeasureSupplementalDataImplFromJson(
-        Map<String, dynamic> json) =>
-    _$MeasureSupplementalDataImpl(
-      identifier: json['identifier'] == null
-          ? null
-          : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
-      usage: (json['usage'] as List<dynamic>?)
-          ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      criteria: json['criteria'] as String?,
-      criteriaElement: json['_criteria'] == null
-          ? null
-          : Element.fromJson(json['_criteria'] as Map<String, dynamic>),
-      path: json['path'] as String?,
-      pathElement: json['_path'] == null
-          ? null
-          : Element.fromJson(json['_path'] as Map<String, dynamic>),
-    );
+_MeasureSupplementalData _$MeasureSupplementalDataFromJson(
+  Map<String, dynamic> json,
+) => _MeasureSupplementalData(
+  identifier: json['identifier'] == null
+      ? null
+      : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
+  usage: (json['usage'] as List<dynamic>?)
+      ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  criteria: json['criteria'] as String?,
+  criteriaElement: json['_criteria'] == null
+      ? null
+      : Element.fromJson(json['_criteria'] as Map<String, dynamic>),
+  path: json['path'] as String?,
+  pathElement: json['_path'] == null
+      ? null
+      : Element.fromJson(json['_path'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$MeasureSupplementalDataImplToJson(
-        _$MeasureSupplementalDataImpl instance) =>
-    <String, dynamic>{
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      if (instance.usage?.map((e) => e.toJson()).toList() case final value?)
-        'usage': value,
-      if (instance.criteria case final value?) 'criteria': value,
-      if (instance.criteriaElement?.toJson() case final value?)
-        '_criteria': value,
-      if (instance.path case final value?) 'path': value,
-      if (instance.pathElement?.toJson() case final value?) '_path': value,
-    };
+Map<String, dynamic> _$MeasureSupplementalDataToJson(
+  _MeasureSupplementalData instance,
+) => <String, dynamic>{
+  'identifier': ?instance.identifier?.toJson(),
+  'usage': ?instance.usage?.map((e) => e.toJson()).toList(),
+  'criteria': ?instance.criteria,
+  '_criteria': ?instance.criteriaElement?.toJson(),
+  'path': ?instance.path,
+  '_path': ?instance.pathElement?.toJson(),
+};
 
-_$MeasureReportImpl _$$MeasureReportImplFromJson(Map<String, dynamic> json) =>
-    _$MeasureReportImpl(
-      resourceType: $enumDecodeNullable(
-              _$Stu3ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Stu3ResourceType.MeasureReport) ??
-          Stu3ResourceType.MeasureReport,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      identifier: json['identifier'] == null
-          ? null
-          : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
-      status: $enumDecodeNullable(_$MeasureReportStatusEnumMap, json['status']),
-      statusElement: json['_status'] == null
-          ? null
-          : Element.fromJson(json['_status'] as Map<String, dynamic>),
-      type: $enumDecodeNullable(_$MeasureReportTypeEnumMap, json['type']),
-      typeElement: json['_type'] == null
-          ? null
-          : Element.fromJson(json['_type'] as Map<String, dynamic>),
-      measure: Reference.fromJson(json['measure'] as Map<String, dynamic>),
-      patient: json['patient'] == null
-          ? null
-          : Reference.fromJson(json['patient'] as Map<String, dynamic>),
-      date: json['date'] == null
-          ? null
-          : FhirDate.fromJson(json['date'] as String),
-      dateElement: json['_date'] == null
-          ? null
-          : Element.fromJson(json['_date'] as Map<String, dynamic>),
-      reportingOrganization: json['reportingOrganization'] == null
-          ? null
-          : Reference.fromJson(
-              json['reportingOrganization'] as Map<String, dynamic>),
-      period: Period.fromJson(json['period'] as Map<String, dynamic>),
-      group: (json['group'] as List<dynamic>?)
-          ?.map((e) => MeasureReportGroup.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      evaluatedResources: json['evaluatedResources'] == null
-          ? null
-          : Reference.fromJson(
-              json['evaluatedResources'] as Map<String, dynamic>),
-    );
+_MeasureReport _$MeasureReportFromJson(
+  Map<String, dynamic> json,
+) => _MeasureReport(
+  resourceType:
+      $enumDecodeNullable(
+        _$Stu3ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: Stu3ResourceType.MeasureReport,
+      ) ??
+      Stu3ResourceType.MeasureReport,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  identifier: json['identifier'] == null
+      ? null
+      : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
+  status: $enumDecodeNullable(_$MeasureReportStatusEnumMap, json['status']),
+  statusElement: json['_status'] == null
+      ? null
+      : Element.fromJson(json['_status'] as Map<String, dynamic>),
+  type: $enumDecodeNullable(_$MeasureReportTypeEnumMap, json['type']),
+  typeElement: json['_type'] == null
+      ? null
+      : Element.fromJson(json['_type'] as Map<String, dynamic>),
+  measure: Reference.fromJson(json['measure'] as Map<String, dynamic>),
+  patient: json['patient'] == null
+      ? null
+      : Reference.fromJson(json['patient'] as Map<String, dynamic>),
+  date: json['date'] == null ? null : FhirDate.fromJson(json['date'] as String),
+  dateElement: json['_date'] == null
+      ? null
+      : Element.fromJson(json['_date'] as Map<String, dynamic>),
+  reportingOrganization: json['reportingOrganization'] == null
+      ? null
+      : Reference.fromJson(
+          json['reportingOrganization'] as Map<String, dynamic>,
+        ),
+  period: Period.fromJson(json['period'] as Map<String, dynamic>),
+  group: (json['group'] as List<dynamic>?)
+      ?.map((e) => MeasureReportGroup.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  evaluatedResources: json['evaluatedResources'] == null
+      ? null
+      : Reference.fromJson(json['evaluatedResources'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$MeasureReportImplToJson(_$MeasureReportImpl instance) =>
+Map<String, dynamic> _$MeasureReportToJson(_MeasureReport instance) =>
     <String, dynamic>{
       'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      if (_$MeasureReportStatusEnumMap[instance.status] case final value?)
-        'status': value,
-      if (instance.statusElement?.toJson() case final value?) '_status': value,
-      if (_$MeasureReportTypeEnumMap[instance.type] case final value?)
-        'type': value,
-      if (instance.typeElement?.toJson() case final value?) '_type': value,
+      'id': ?instance.fhirId?.toJson(),
+      'meta': ?instance.meta?.toJson(),
+      'implicitRules': ?instance.implicitRules?.toJson(),
+      '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+      'language': ?instance.language?.toJson(),
+      '_language': ?instance.languageElement?.toJson(),
+      'text': ?instance.text?.toJson(),
+      'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'identifier': ?instance.identifier?.toJson(),
+      'status': ?_$MeasureReportStatusEnumMap[instance.status],
+      '_status': ?instance.statusElement?.toJson(),
+      'type': ?_$MeasureReportTypeEnumMap[instance.type],
+      '_type': ?instance.typeElement?.toJson(),
       'measure': instance.measure.toJson(),
-      if (instance.patient?.toJson() case final value?) 'patient': value,
-      if (instance.date?.toJson() case final value?) 'date': value,
-      if (instance.dateElement?.toJson() case final value?) '_date': value,
-      if (instance.reportingOrganization?.toJson() case final value?)
-        'reportingOrganization': value,
+      'patient': ?instance.patient?.toJson(),
+      'date': ?instance.date?.toJson(),
+      '_date': ?instance.dateElement?.toJson(),
+      'reportingOrganization': ?instance.reportingOrganization?.toJson(),
       'period': instance.period.toJson(),
-      if (instance.group?.map((e) => e.toJson()).toList() case final value?)
-        'group': value,
-      if (instance.evaluatedResources?.toJson() case final value?)
-        'evaluatedResources': value,
+      'group': ?instance.group?.map((e) => e.toJson()).toList(),
+      'evaluatedResources': ?instance.evaluatedResources?.toJson(),
     };
 
 const _$MeasureReportStatusEnumMap = {
@@ -703,147 +638,131 @@ const _$MeasureReportTypeEnumMap = {
   MeasureReportType.unknown: 'unknown',
 };
 
-_$MeasureReportGroupImpl _$$MeasureReportGroupImplFromJson(
-        Map<String, dynamic> json) =>
-    _$MeasureReportGroupImpl(
-      identifier:
-          Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
-      population: (json['population'] as List<dynamic>?)
-          ?.map((e) =>
-              MeasureReportPopulation.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      measureScore: json['measureScore'] == null
-          ? null
-          : FhirDecimal.fromJson(json['measureScore']),
-      measureScoreElement: json['_measureScore'] == null
-          ? null
-          : Element.fromJson(json['_measureScore'] as Map<String, dynamic>),
-      stratifier: (json['stratifier'] as List<dynamic>?)
-          ?.map((e) =>
-              MeasureReportStratifier.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_MeasureReportGroup _$MeasureReportGroupFromJson(
+  Map<String, dynamic> json,
+) => _MeasureReportGroup(
+  identifier: Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
+  population: (json['population'] as List<dynamic>?)
+      ?.map((e) => MeasureReportPopulation.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  measureScore: json['measureScore'] == null
+      ? null
+      : FhirDecimal.fromJson(json['measureScore']),
+  measureScoreElement: json['_measureScore'] == null
+      ? null
+      : Element.fromJson(json['_measureScore'] as Map<String, dynamic>),
+  stratifier: (json['stratifier'] as List<dynamic>?)
+      ?.map((e) => MeasureReportStratifier.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$MeasureReportGroupImplToJson(
-        _$MeasureReportGroupImpl instance) =>
+Map<String, dynamic> _$MeasureReportGroupToJson(_MeasureReportGroup instance) =>
     <String, dynamic>{
       'identifier': instance.identifier.toJson(),
-      if (instance.population?.map((e) => e.toJson()).toList()
-          case final value?)
-        'population': value,
-      if (instance.measureScore?.toJson() case final value?)
-        'measureScore': value,
-      if (instance.measureScoreElement?.toJson() case final value?)
-        '_measureScore': value,
-      if (instance.stratifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'stratifier': value,
+      'population': ?instance.population?.map((e) => e.toJson()).toList(),
+      'measureScore': ?instance.measureScore?.toJson(),
+      '_measureScore': ?instance.measureScoreElement?.toJson(),
+      'stratifier': ?instance.stratifier?.map((e) => e.toJson()).toList(),
     };
 
-_$MeasureReportPopulationImpl _$$MeasureReportPopulationImplFromJson(
-        Map<String, dynamic> json) =>
-    _$MeasureReportPopulationImpl(
-      identifier: json['identifier'] == null
-          ? null
-          : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
-      code: json['code'] == null
-          ? null
-          : CodeableConcept.fromJson(json['code'] as Map<String, dynamic>),
-      count: json['count'] == null ? null : FhirDecimal.fromJson(json['count']),
-      countElement: json['_count'] == null
-          ? null
-          : Element.fromJson(json['_count'] as Map<String, dynamic>),
-      patients: json['patients'] == null
-          ? null
-          : Reference.fromJson(json['patients'] as Map<String, dynamic>),
-    );
+_MeasureReportPopulation _$MeasureReportPopulationFromJson(
+  Map<String, dynamic> json,
+) => _MeasureReportPopulation(
+  identifier: json['identifier'] == null
+      ? null
+      : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
+  code: json['code'] == null
+      ? null
+      : CodeableConcept.fromJson(json['code'] as Map<String, dynamic>),
+  count: json['count'] == null ? null : FhirDecimal.fromJson(json['count']),
+  countElement: json['_count'] == null
+      ? null
+      : Element.fromJson(json['_count'] as Map<String, dynamic>),
+  patients: json['patients'] == null
+      ? null
+      : Reference.fromJson(json['patients'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$MeasureReportPopulationImplToJson(
-        _$MeasureReportPopulationImpl instance) =>
-    <String, dynamic>{
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      if (instance.code?.toJson() case final value?) 'code': value,
-      if (instance.count?.toJson() case final value?) 'count': value,
-      if (instance.countElement?.toJson() case final value?) '_count': value,
-      if (instance.patients?.toJson() case final value?) 'patients': value,
-    };
+Map<String, dynamic> _$MeasureReportPopulationToJson(
+  _MeasureReportPopulation instance,
+) => <String, dynamic>{
+  'identifier': ?instance.identifier?.toJson(),
+  'code': ?instance.code?.toJson(),
+  'count': ?instance.count?.toJson(),
+  '_count': ?instance.countElement?.toJson(),
+  'patients': ?instance.patients?.toJson(),
+};
 
-_$MeasureReportStratifierImpl _$$MeasureReportStratifierImplFromJson(
-        Map<String, dynamic> json) =>
-    _$MeasureReportStratifierImpl(
-      identifier: json['identifier'] == null
-          ? null
-          : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
-      stratum: (json['stratum'] as List<dynamic>?)
-          ?.map((e) => MeasureReportStratum.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_MeasureReportStratifier _$MeasureReportStratifierFromJson(
+  Map<String, dynamic> json,
+) => _MeasureReportStratifier(
+  identifier: json['identifier'] == null
+      ? null
+      : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
+  stratum: (json['stratum'] as List<dynamic>?)
+      ?.map((e) => MeasureReportStratum.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$MeasureReportStratifierImplToJson(
-        _$MeasureReportStratifierImpl instance) =>
-    <String, dynamic>{
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      if (instance.stratum?.map((e) => e.toJson()).toList() case final value?)
-        'stratum': value,
-    };
+Map<String, dynamic> _$MeasureReportStratifierToJson(
+  _MeasureReportStratifier instance,
+) => <String, dynamic>{
+  'identifier': ?instance.identifier?.toJson(),
+  'stratum': ?instance.stratum?.map((e) => e.toJson()).toList(),
+};
 
-_$MeasureReportStratumImpl _$$MeasureReportStratumImplFromJson(
-        Map<String, dynamic> json) =>
-    _$MeasureReportStratumImpl(
-      value: json['value'] as String?,
-      valueElement: json['_value'] == null
-          ? null
-          : Element.fromJson(json['_value'] as Map<String, dynamic>),
-      population: (json['population'] as List<dynamic>?)
-          ?.map((e) =>
-              MeasureReportPopulation1.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      measureScore: json['measureScore'] == null
-          ? null
-          : FhirDecimal.fromJson(json['measureScore']),
-      measureScoreElement: json['_measureScore'] == null
-          ? null
-          : Element.fromJson(json['_measureScore'] as Map<String, dynamic>),
-    );
+_MeasureReportStratum _$MeasureReportStratumFromJson(
+  Map<String, dynamic> json,
+) => _MeasureReportStratum(
+  value: json['value'] as String?,
+  valueElement: json['_value'] == null
+      ? null
+      : Element.fromJson(json['_value'] as Map<String, dynamic>),
+  population: (json['population'] as List<dynamic>?)
+      ?.map((e) => MeasureReportPopulation1.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  measureScore: json['measureScore'] == null
+      ? null
+      : FhirDecimal.fromJson(json['measureScore']),
+  measureScoreElement: json['_measureScore'] == null
+      ? null
+      : Element.fromJson(json['_measureScore'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$MeasureReportStratumImplToJson(
-        _$MeasureReportStratumImpl instance) =>
-    <String, dynamic>{
-      if (instance.value case final value?) 'value': value,
-      if (instance.valueElement?.toJson() case final value?) '_value': value,
-      if (instance.population?.map((e) => e.toJson()).toList()
-          case final value?)
-        'population': value,
-      if (instance.measureScore?.toJson() case final value?)
-        'measureScore': value,
-      if (instance.measureScoreElement?.toJson() case final value?)
-        '_measureScore': value,
-    };
+Map<String, dynamic> _$MeasureReportStratumToJson(
+  _MeasureReportStratum instance,
+) => <String, dynamic>{
+  'value': ?instance.value,
+  '_value': ?instance.valueElement?.toJson(),
+  'population': ?instance.population?.map((e) => e.toJson()).toList(),
+  'measureScore': ?instance.measureScore?.toJson(),
+  '_measureScore': ?instance.measureScoreElement?.toJson(),
+};
 
-_$MeasureReportPopulation1Impl _$$MeasureReportPopulation1ImplFromJson(
-        Map<String, dynamic> json) =>
-    _$MeasureReportPopulation1Impl(
-      identifier: json['identifier'] == null
-          ? null
-          : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
-      code: json['code'] == null
-          ? null
-          : CodeableConcept.fromJson(json['code'] as Map<String, dynamic>),
-      count: json['count'] == null ? null : FhirDecimal.fromJson(json['count']),
-      countElement: json['_count'] == null
-          ? null
-          : Element.fromJson(json['_count'] as Map<String, dynamic>),
-      patients: json['patients'] == null
-          ? null
-          : Reference.fromJson(json['patients'] as Map<String, dynamic>),
-    );
+_MeasureReportPopulation1 _$MeasureReportPopulation1FromJson(
+  Map<String, dynamic> json,
+) => _MeasureReportPopulation1(
+  identifier: json['identifier'] == null
+      ? null
+      : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
+  code: json['code'] == null
+      ? null
+      : CodeableConcept.fromJson(json['code'] as Map<String, dynamic>),
+  count: json['count'] == null ? null : FhirDecimal.fromJson(json['count']),
+  countElement: json['_count'] == null
+      ? null
+      : Element.fromJson(json['_count'] as Map<String, dynamic>),
+  patients: json['patients'] == null
+      ? null
+      : Reference.fromJson(json['patients'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$MeasureReportPopulation1ImplToJson(
-        _$MeasureReportPopulation1Impl instance) =>
-    <String, dynamic>{
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      if (instance.code?.toJson() case final value?) 'code': value,
-      if (instance.count?.toJson() case final value?) 'count': value,
-      if (instance.countElement?.toJson() case final value?) '_count': value,
-      if (instance.patients?.toJson() case final value?) 'patients': value,
-    };
+Map<String, dynamic> _$MeasureReportPopulation1ToJson(
+  _MeasureReportPopulation1 instance,
+) => <String, dynamic>{
+  'identifier': ?instance.identifier?.toJson(),
+  'code': ?instance.code?.toJson(),
+  'count': ?instance.count?.toJson(),
+  '_count': ?instance.countElement?.toJson(),
+  'patients': ?instance.patients?.toJson(),
+};

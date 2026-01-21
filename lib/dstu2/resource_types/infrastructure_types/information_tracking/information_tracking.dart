@@ -159,7 +159,7 @@ class Questionnaire with Resource, _$Questionnaire {
 }
 
 @freezed
-class QuestionnaireGroup with _$QuestionnaireGroup {
+sealed class QuestionnaireGroup with _$QuestionnaireGroup {
   const QuestionnaireGroup._();
   const factory QuestionnaireGroup({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -214,7 +214,7 @@ class QuestionnaireGroup with _$QuestionnaireGroup {
 }
 
 @freezed
-class QuestionnaireGroupQuestion with _$QuestionnaireGroupQuestion {
+sealed class QuestionnaireGroupQuestion with _$QuestionnaireGroupQuestion {
   const QuestionnaireGroupQuestion._();
   const factory QuestionnaireGroupQuestion({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -336,7 +336,7 @@ class QuestionnaireResponse with Resource, _$QuestionnaireResponse {
 }
 
 @freezed
-class QuestionnaireResponseGroup with _$QuestionnaireResponseGroup {
+sealed class QuestionnaireResponseGroup with _$QuestionnaireResponseGroup {
   const QuestionnaireResponseGroup._();
   const factory QuestionnaireResponseGroup({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -543,7 +543,7 @@ class Provenance with Resource, _$Provenance {
 }
 
 @freezed
-class ProvenanceAgent with _$ProvenanceAgent {
+sealed class ProvenanceAgent with _$ProvenanceAgent {
   const ProvenanceAgent._();
   const factory ProvenanceAgent({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -592,7 +592,7 @@ class ProvenanceAgent with _$ProvenanceAgent {
 }
 
 @freezed
-class ProvenanceEntity with _$ProvenanceEntity {
+sealed class ProvenanceEntity with _$ProvenanceEntity {
   const ProvenanceEntity._();
   const factory ProvenanceEntity({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -644,7 +644,7 @@ class ProvenanceEntity with _$ProvenanceEntity {
 }
 
 @freezed
-class ProvenanceAgentRelatedAgent with _$ProvenanceAgentRelatedAgent {
+sealed class ProvenanceAgentRelatedAgent with _$ProvenanceAgentRelatedAgent {
   const ProvenanceAgentRelatedAgent._();
   const factory ProvenanceAgentRelatedAgent({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -747,7 +747,7 @@ class AuditEvent with Resource, _$AuditEvent {
 }
 
 @freezed
-class AuditEventEvent with _$AuditEventEvent {
+sealed class AuditEventEvent with _$AuditEventEvent {
   const AuditEventEvent._();
   const factory AuditEventEvent({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -798,7 +798,7 @@ class AuditEventEvent with _$AuditEventEvent {
 }
 
 @freezed
-class AuditEventParticipant with _$AuditEventParticipant {
+sealed class AuditEventParticipant with _$AuditEventParticipant {
   const AuditEventParticipant._();
   const factory AuditEventParticipant({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -854,7 +854,7 @@ class AuditEventParticipant with _$AuditEventParticipant {
 }
 
 @freezed
-class AuditEventSource with _$AuditEventSource {
+sealed class AuditEventSource with _$AuditEventSource {
   const AuditEventSource._();
   const factory AuditEventSource({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -902,7 +902,7 @@ class AuditEventSource with _$AuditEventSource {
 }
 
 @freezed
-class AuditEventObject with _$AuditEventObject {
+sealed class AuditEventObject with _$AuditEventObject {
   const AuditEventObject._();
   const factory AuditEventObject({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -957,7 +957,7 @@ class AuditEventObject with _$AuditEventObject {
 }
 
 @freezed
-class AuditEventParticipantNetwork with _$AuditEventParticipantNetwork {
+sealed class AuditEventParticipantNetwork with _$AuditEventParticipantNetwork {
   const AuditEventParticipantNetwork._();
   const factory AuditEventParticipantNetwork({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1005,7 +1005,7 @@ class AuditEventParticipantNetwork with _$AuditEventParticipantNetwork {
 }
 
 @freezed
-class AuditEventObjectDetail with _$AuditEventObjectDetail {
+sealed class AuditEventObjectDetail with _$AuditEventObjectDetail {
   const AuditEventObjectDetail._();
   const factory AuditEventObjectDetail({
     @JsonKey(name: 'id') FhirId? fhirId,

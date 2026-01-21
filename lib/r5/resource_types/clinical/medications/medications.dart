@@ -655,7 +655,7 @@ class Immunization with Resource, _$Immunization {
 ///  a vaccine or a record of an immunization as reported by a patient, a
 ///  clinician or another party.
 @freezed
-class ImmunizationPerformer with _$ImmunizationPerformer {
+sealed class ImmunizationPerformer with _$ImmunizationPerformer {
   /// [ImmunizationPerformer] Describes the event of a patient being
   ///  administered a vaccine or a record of an immunization as reported by a
   ///  patient, a clinician or another party.
@@ -770,7 +770,7 @@ class ImmunizationPerformer with _$ImmunizationPerformer {
 ///  administered a vaccine or a record of an immunization as reported by a
 ///  patient, a clinician or another party.
 @freezed
-class ImmunizationProgramEligibility with _$ImmunizationProgramEligibility {
+sealed class ImmunizationProgramEligibility with _$ImmunizationProgramEligibility {
   /// [ImmunizationProgramEligibility] Describes the event of a patient being
   ///  administered a vaccine or a record of an immunization as reported by a
   ///  patient, a clinician or another party.
@@ -889,7 +889,7 @@ class ImmunizationProgramEligibility with _$ImmunizationProgramEligibility {
 ///  a vaccine or a record of an immunization as reported by a patient, a
 ///  clinician or another party.
 @freezed
-class ImmunizationReaction with _$ImmunizationReaction {
+sealed class ImmunizationReaction with _$ImmunizationReaction {
   /// [ImmunizationReaction] Describes the event of a patient being
   ///  administered a vaccine or a record of an immunization as reported by a
   ///  patient, a clinician or another party.
@@ -1017,7 +1017,7 @@ class ImmunizationReaction with _$ImmunizationReaction {
 ///  administered a vaccine or a record of an immunization as reported by a
 ///  patient, a clinician or another party.
 @freezed
-class ImmunizationProtocolApplied with _$ImmunizationProtocolApplied {
+sealed class ImmunizationProtocolApplied with _$ImmunizationProtocolApplied {
   /// [ImmunizationProtocolApplied] Describes the event of a patient being
   ///  administered a vaccine or a record of an immunization as reported by a
   ///  patient, a clinician or another party.
@@ -2278,7 +2278,7 @@ class Medication with Resource, _$Medication {
 ///  the purposes of prescribing, dispensing, and administering a medication as
 ///  well as for making statements about medication use.
 @freezed
-class MedicationIngredient with _$MedicationIngredient {
+sealed class MedicationIngredient with _$MedicationIngredient {
   /// [MedicationIngredient] This resource is primarily used for the
   ///  identification and definition of a medication, including ingredients,
   ///  for the purposes of prescribing, dispensing, and administering a
@@ -2445,7 +2445,7 @@ class MedicationIngredient with _$MedicationIngredient {
 ///  prescribing, dispensing, and administering a medication as well as for
 ///  making statements about medication use.
 @freezed
-class MedicationBatch with _$MedicationBatch {
+sealed class MedicationBatch with _$MedicationBatch {
   /// [MedicationBatch] This resource is primarily used for the identification
   ///  and definition of a medication, including ingredients, for the purposes
   ///  of prescribing, dispensing, and administering a medication as well as
@@ -3108,7 +3108,7 @@ class MedicationAdministrationPerformer
 ///  resources tie this event to the authorizing prescription, and the specific
 ///  encounter between patient and health care practitioner.
 @freezed
-class MedicationAdministrationDosage with _$MedicationAdministrationDosage {
+sealed class MedicationAdministrationDosage with _$MedicationAdministrationDosage {
   /// [MedicationAdministrationDosage] Describes the event of a patient
   ///  consuming or otherwise being administered a medication.  This may be as
   ///  simple as swallowing a tablet or it may be a long running infusion.
@@ -3733,7 +3733,7 @@ class MedicationDispense with Resource, _$MedicationDispense {
 ///  instructions for administering the medication.  The medication dispense is
 ///  the result of a pharmacy system responding to a medication order.
 @freezed
-class MedicationDispensePerformer with _$MedicationDispensePerformer {
+sealed class MedicationDispensePerformer with _$MedicationDispensePerformer {
   /// [MedicationDispensePerformer] Indicates that a medication product is to
   ///  be or has been dispensed for a named person/patient.  This includes a
   ///  description of the medication product (supply) provided and the
@@ -3857,7 +3857,7 @@ class MedicationDispensePerformer with _$MedicationDispensePerformer {
 ///  instructions for administering the medication.  The medication dispense is
 ///  the result of a pharmacy system responding to a medication order.
 @freezed
-class MedicationDispenseSubstitution with _$MedicationDispenseSubstitution {
+sealed class MedicationDispenseSubstitution with _$MedicationDispenseSubstitution {
   /// [MedicationDispenseSubstitution] Indicates that a medication product is
   ///  to be or has been dispensed for a named person/patient.  This includes a
   ///  description of the medication product (supply) provided and the
@@ -4741,7 +4741,7 @@ class MedicationKnowledgeRelatedMedicationKnowledge
 /// [MedicationKnowledgeMonograph] Information about a medication that is used
 ///  to support knowledge.
 @freezed
-class MedicationKnowledgeMonograph with _$MedicationKnowledgeMonograph {
+sealed class MedicationKnowledgeMonograph with _$MedicationKnowledgeMonograph {
   /// [MedicationKnowledgeMonograph] Information about a medication that is
   ///  used to support knowledge.
   const MedicationKnowledgeMonograph._();
@@ -4854,7 +4854,7 @@ class MedicationKnowledgeMonograph with _$MedicationKnowledgeMonograph {
 /// [MedicationKnowledgeCost] Information about a medication that is used to
 ///  support knowledge.
 @freezed
-class MedicationKnowledgeCost with _$MedicationKnowledgeCost {
+sealed class MedicationKnowledgeCost with _$MedicationKnowledgeCost {
   /// [MedicationKnowledgeCost] Information about a medication that is used to
   ///  support knowledge.
   const MedicationKnowledgeCost._();
@@ -5362,7 +5362,7 @@ class MedicationKnowledgeDosingGuideline
 /// [MedicationKnowledgeDosage] Information about a medication that is used to
 ///  support knowledge.
 @freezed
-class MedicationKnowledgeDosage with _$MedicationKnowledgeDosage {
+sealed class MedicationKnowledgeDosage with _$MedicationKnowledgeDosage {
   /// [MedicationKnowledgeDosage] Information about a medication that is used
   ///  to support knowledge.
   const MedicationKnowledgeDosage._();
@@ -5750,7 +5750,7 @@ class MedicationKnowledgeMedicineClassification
 /// [MedicationKnowledgePackaging] Information about a medication that is used
 ///  to support knowledge.
 @freezed
-class MedicationKnowledgePackaging with _$MedicationKnowledgePackaging {
+sealed class MedicationKnowledgePackaging with _$MedicationKnowledgePackaging {
   /// [MedicationKnowledgePackaging] Information about a medication that is
   ///  used to support knowledge.
   const MedicationKnowledgePackaging._();
@@ -6137,7 +6137,7 @@ class MedicationKnowledgeEnvironmentalSetting
 /// [MedicationKnowledgeRegulatory] Information about a medication that is used
 ///  to support knowledge.
 @freezed
-class MedicationKnowledgeRegulatory with _$MedicationKnowledgeRegulatory {
+sealed class MedicationKnowledgeRegulatory with _$MedicationKnowledgeRegulatory {
   /// [MedicationKnowledgeRegulatory] Information about a medication that is
   ///  used to support knowledge.
   const MedicationKnowledgeRegulatory._();
@@ -6262,7 +6262,7 @@ class MedicationKnowledgeRegulatory with _$MedicationKnowledgeRegulatory {
 /// [MedicationKnowledgeSubstitution] Information about a medication that is
 ///  used to support knowledge.
 @freezed
-class MedicationKnowledgeSubstitution with _$MedicationKnowledgeSubstitution {
+sealed class MedicationKnowledgeSubstitution with _$MedicationKnowledgeSubstitution {
   /// [MedicationKnowledgeSubstitution] Information about a medication that is
   ///  used to support knowledge.
   const MedicationKnowledgeSubstitution._();
@@ -6381,7 +6381,7 @@ class MedicationKnowledgeSubstitution with _$MedicationKnowledgeSubstitution {
 /// [MedicationKnowledgeMaxDispense] Information about a medication that is
 ///  used to support knowledge.
 @freezed
-class MedicationKnowledgeMaxDispense with _$MedicationKnowledgeMaxDispense {
+sealed class MedicationKnowledgeMaxDispense with _$MedicationKnowledgeMaxDispense {
   /// [MedicationKnowledgeMaxDispense] Information about a medication that is
   ///  used to support knowledge.
   const MedicationKnowledgeMaxDispense._();
@@ -6495,7 +6495,7 @@ class MedicationKnowledgeMaxDispense with _$MedicationKnowledgeMaxDispense {
 /// [MedicationKnowledgeDefinitional] Information about a medication that is
 ///  used to support knowledge.
 @freezed
-class MedicationKnowledgeDefinitional with _$MedicationKnowledgeDefinitional {
+sealed class MedicationKnowledgeDefinitional with _$MedicationKnowledgeDefinitional {
   /// [MedicationKnowledgeDefinitional] Information about a medication that is
   ///  used to support knowledge.
   const MedicationKnowledgeDefinitional._();
@@ -6626,7 +6626,7 @@ class MedicationKnowledgeDefinitional with _$MedicationKnowledgeDefinitional {
 /// [MedicationKnowledgeIngredient] Information about a medication that is used
 ///  to support knowledge.
 @freezed
-class MedicationKnowledgeIngredient with _$MedicationKnowledgeIngredient {
+sealed class MedicationKnowledgeIngredient with _$MedicationKnowledgeIngredient {
   /// [MedicationKnowledgeIngredient] Information about a medication that is
   ///  used to support knowledge.
   const MedicationKnowledgeIngredient._();
@@ -7466,7 +7466,7 @@ class MedicationRequest with Resource, _$MedicationRequest {
 ///  inpatient and outpatient settings, including care plans, etc., and to
 ///  harmonize with workflow patterns.
 @freezed
-class MedicationRequestDispenseRequest with _$MedicationRequestDispenseRequest {
+sealed class MedicationRequestDispenseRequest with _$MedicationRequestDispenseRequest {
   /// [MedicationRequestDispenseRequest] An order or request for both supply of
   ///  the medication and the instructions for administration of the medication
   ///  to a patient. The resource is called "MedicationRequest" rather than
@@ -7664,7 +7664,7 @@ class MedicationRequestDispenseRequest with _$MedicationRequestDispenseRequest {
 ///  inpatient and outpatient settings, including care plans, etc., and to
 ///  harmonize with workflow patterns.
 @freezed
-class MedicationRequestInitialFill with _$MedicationRequestInitialFill {
+sealed class MedicationRequestInitialFill with _$MedicationRequestInitialFill {
   /// [MedicationRequestInitialFill] An order or request for both supply of the
   ///  medication and the instructions for administration of the medication to
   ///  a patient. The resource is called "MedicationRequest" rather than
@@ -7790,7 +7790,7 @@ class MedicationRequestInitialFill with _$MedicationRequestInitialFill {
 ///  inpatient and outpatient settings, including care plans, etc., and to
 ///  harmonize with workflow patterns.
 @freezed
-class MedicationRequestSubstitution with _$MedicationRequestSubstitution {
+sealed class MedicationRequestSubstitution with _$MedicationRequestSubstitution {
   /// [MedicationRequestSubstitution] An order or request for both supply of
   ///  the medication and the instructions for administration of the medication
   ///  to a patient. The resource is called "MedicationRequest" rather than
@@ -8382,7 +8382,7 @@ class MedicationStatement with Resource, _$MedicationStatement {
 ///  not missing detailed information. The MedicationStatement resource was
 ///  previously called MedicationStatement.
 @freezed
-class MedicationStatementAdherence with _$MedicationStatementAdherence {
+sealed class MedicationStatementAdherence with _$MedicationStatementAdherence {
   /// [MedicationStatementAdherence] A record of a medication that is being
   ///  consumed by a patient.   A MedicationStatement may indicate that the
   ///  patient may be taking the medication now or has taken the medication in

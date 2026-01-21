@@ -833,7 +833,7 @@ class ActivityDefinition with Resource, _$ActivityDefinition {
 ///  some activity to be performed, independent of a particular patient,
 ///  practitioner, or other performance context.
 @freezed
-class ActivityDefinitionParticipant with _$ActivityDefinitionParticipant {
+sealed class ActivityDefinitionParticipant with _$ActivityDefinitionParticipant {
   /// [ActivityDefinitionParticipant] This resource allows for the definition
   ///  of some activity to be performed, independent of a particular patient,
   ///  practitioner, or other performance context.
@@ -971,7 +971,7 @@ class ActivityDefinitionParticipant with _$ActivityDefinitionParticipant {
 ///  some activity to be performed, independent of a particular patient,
 ///  practitioner, or other performance context.
 @freezed
-class ActivityDefinitionDynamicValue with _$ActivityDefinitionDynamicValue {
+sealed class ActivityDefinitionDynamicValue with _$ActivityDefinitionDynamicValue {
   /// [ActivityDefinitionDynamicValue] This resource allows for the definition
   ///  of some activity to be performed, independent of a particular patient,
   ///  practitioner, or other performance context.
@@ -2186,7 +2186,7 @@ class ConditionDefinition with Resource, _$ConditionDefinition {
 /// [ConditionDefinitionObservation] A definition of a condition and
 ///  information relevant to managing it.
 @freezed
-class ConditionDefinitionObservation with _$ConditionDefinitionObservation {
+sealed class ConditionDefinitionObservation with _$ConditionDefinitionObservation {
   /// [ConditionDefinitionObservation] A definition of a condition and
   ///  information relevant to managing it.
   const ConditionDefinitionObservation._();
@@ -2298,7 +2298,7 @@ class ConditionDefinitionObservation with _$ConditionDefinitionObservation {
 /// [ConditionDefinitionMedication] A definition of a condition and information
 ///  relevant to managing it.
 @freezed
-class ConditionDefinitionMedication with _$ConditionDefinitionMedication {
+sealed class ConditionDefinitionMedication with _$ConditionDefinitionMedication {
   /// [ConditionDefinitionMedication] A definition of a condition and
   ///  information relevant to managing it.
   const ConditionDefinitionMedication._();
@@ -2409,7 +2409,7 @@ class ConditionDefinitionMedication with _$ConditionDefinitionMedication {
 /// [ConditionDefinitionPrecondition] A definition of a condition and
 ///  information relevant to managing it.
 @freezed
-class ConditionDefinitionPrecondition with _$ConditionDefinitionPrecondition {
+sealed class ConditionDefinitionPrecondition with _$ConditionDefinitionPrecondition {
   /// [ConditionDefinitionPrecondition] A definition of a condition and
   ///  information relevant to managing it.
   const ConditionDefinitionPrecondition._();
@@ -2536,7 +2536,7 @@ class ConditionDefinitionPrecondition with _$ConditionDefinitionPrecondition {
 /// [ConditionDefinitionQuestionnaire] A definition of a condition and
 ///  information relevant to managing it.
 @freezed
-class ConditionDefinitionQuestionnaire with _$ConditionDefinitionQuestionnaire {
+sealed class ConditionDefinitionQuestionnaire with _$ConditionDefinitionQuestionnaire {
   /// [ConditionDefinitionQuestionnaire] A definition of a condition and
   ///  information relevant to managing it.
   const ConditionDefinitionQuestionnaire._();
@@ -2654,7 +2654,7 @@ class ConditionDefinitionQuestionnaire with _$ConditionDefinitionQuestionnaire {
 /// [ConditionDefinitionPlan] A definition of a condition and information
 ///  relevant to managing it.
 @freezed
-class ConditionDefinitionPlan with _$ConditionDefinitionPlan {
+sealed class ConditionDefinitionPlan with _$ConditionDefinitionPlan {
   /// [ConditionDefinitionPlan] A definition of a condition and information
   ///  relevant to managing it.
   const ConditionDefinitionPlan._();
@@ -3662,7 +3662,7 @@ class DeviceDefinitionRegulatoryIdentifier
 /// [DeviceDefinitionDeviceName] The characteristics, operational status and
 ///  capabilities of a medical-related component of a medical device.
 @freezed
-class DeviceDefinitionDeviceName with _$DeviceDefinitionDeviceName {
+sealed class DeviceDefinitionDeviceName with _$DeviceDefinitionDeviceName {
   /// [DeviceDefinitionDeviceName] The characteristics, operational status and
   ///  capabilities of a medical-related component of a medical device.
   const DeviceDefinitionDeviceName._();
@@ -3788,7 +3788,7 @@ class DeviceDefinitionDeviceName with _$DeviceDefinitionDeviceName {
 /// [DeviceDefinitionClassification] The characteristics, operational status
 ///  and capabilities of a medical-related component of a medical device.
 @freezed
-class DeviceDefinitionClassification with _$DeviceDefinitionClassification {
+sealed class DeviceDefinitionClassification with _$DeviceDefinitionClassification {
   /// [DeviceDefinitionClassification] The characteristics, operational status
   ///  and capabilities of a medical-related component of a medical device.
   const DeviceDefinitionClassification._();
@@ -3902,7 +3902,7 @@ class DeviceDefinitionClassification with _$DeviceDefinitionClassification {
 /// [DeviceDefinitionConformsTo] The characteristics, operational status and
 ///  capabilities of a medical-related component of a medical device.
 @freezed
-class DeviceDefinitionConformsTo with _$DeviceDefinitionConformsTo {
+sealed class DeviceDefinitionConformsTo with _$DeviceDefinitionConformsTo {
   /// [DeviceDefinitionConformsTo] The characteristics, operational status and
   ///  capabilities of a medical-related component of a medical device.
   const DeviceDefinitionConformsTo._();
@@ -4039,7 +4039,7 @@ class DeviceDefinitionConformsTo with _$DeviceDefinitionConformsTo {
 /// [DeviceDefinitionHasPart] The characteristics, operational status and
 ///  capabilities of a medical-related component of a medical device.
 @freezed
-class DeviceDefinitionHasPart with _$DeviceDefinitionHasPart {
+sealed class DeviceDefinitionHasPart with _$DeviceDefinitionHasPart {
   /// [DeviceDefinitionHasPart] The characteristics, operational status and
   ///  capabilities of a medical-related component of a medical device.
   const DeviceDefinitionHasPart._();
@@ -4155,7 +4155,7 @@ class DeviceDefinitionHasPart with _$DeviceDefinitionHasPart {
 /// [DeviceDefinitionPackaging] The characteristics, operational status and
 ///  capabilities of a medical-related component of a medical device.
 @freezed
-class DeviceDefinitionPackaging with _$DeviceDefinitionPackaging {
+sealed class DeviceDefinitionPackaging with _$DeviceDefinitionPackaging {
   /// [DeviceDefinitionPackaging] The characteristics, operational status and
   ///  capabilities of a medical-related component of a medical device.
   const DeviceDefinitionPackaging._();
@@ -4294,7 +4294,7 @@ class DeviceDefinitionPackaging with _$DeviceDefinitionPackaging {
 /// [DeviceDefinitionDistributor] The characteristics, operational status and
 ///  capabilities of a medical-related component of a medical device.
 @freezed
-class DeviceDefinitionDistributor with _$DeviceDefinitionDistributor {
+sealed class DeviceDefinitionDistributor with _$DeviceDefinitionDistributor {
   /// [DeviceDefinitionDistributor] The characteristics, operational status and
   ///  capabilities of a medical-related component of a medical device.
   const DeviceDefinitionDistributor._();
@@ -4410,7 +4410,7 @@ class DeviceDefinitionDistributor with _$DeviceDefinitionDistributor {
 /// [DeviceDefinitionVersion] The characteristics, operational status and
 ///  capabilities of a medical-related component of a medical device.
 @freezed
-class DeviceDefinitionVersion with _$DeviceDefinitionVersion {
+sealed class DeviceDefinitionVersion with _$DeviceDefinitionVersion {
   /// [DeviceDefinitionVersion] The characteristics, operational status and
   ///  capabilities of a medical-related component of a medical device.
   const DeviceDefinitionVersion._();
@@ -4534,7 +4534,7 @@ class DeviceDefinitionVersion with _$DeviceDefinitionVersion {
 /// [DeviceDefinitionProperty] The characteristics, operational status and
 ///  capabilities of a medical-related component of a medical device.
 @freezed
-class DeviceDefinitionProperty with _$DeviceDefinitionProperty {
+sealed class DeviceDefinitionProperty with _$DeviceDefinitionProperty {
   /// [DeviceDefinitionProperty] The characteristics, operational status and
   ///  capabilities of a medical-related component of a medical device.
   const DeviceDefinitionProperty._();
@@ -4705,7 +4705,7 @@ class DeviceDefinitionProperty with _$DeviceDefinitionProperty {
 /// [DeviceDefinitionLink] The characteristics, operational status and
 ///  capabilities of a medical-related component of a medical device.
 @freezed
-class DeviceDefinitionLink with _$DeviceDefinitionLink {
+sealed class DeviceDefinitionLink with _$DeviceDefinitionLink {
   /// [DeviceDefinitionLink] The characteristics, operational status and
   ///  capabilities of a medical-related component of a medical device.
   const DeviceDefinitionLink._();
@@ -4817,7 +4817,7 @@ class DeviceDefinitionLink with _$DeviceDefinitionLink {
 /// [DeviceDefinitionMaterial] The characteristics, operational status and
 ///  capabilities of a medical-related component of a medical device.
 @freezed
-class DeviceDefinitionMaterial with _$DeviceDefinitionMaterial {
+sealed class DeviceDefinitionMaterial with _$DeviceDefinitionMaterial {
   /// [DeviceDefinitionMaterial] The characteristics, operational status and
   ///  capabilities of a medical-related component of a medical device.
   const DeviceDefinitionMaterial._();
@@ -4952,7 +4952,7 @@ class DeviceDefinitionMaterial with _$DeviceDefinitionMaterial {
 /// [DeviceDefinitionGuideline] The characteristics, operational status and
 ///  capabilities of a medical-related component of a medical device.
 @freezed
-class DeviceDefinitionGuideline with _$DeviceDefinitionGuideline {
+sealed class DeviceDefinitionGuideline with _$DeviceDefinitionGuideline {
   /// [DeviceDefinitionGuideline] The characteristics, operational status and
   ///  capabilities of a medical-related component of a medical device.
   const DeviceDefinitionGuideline._();
@@ -5111,7 +5111,7 @@ class DeviceDefinitionGuideline with _$DeviceDefinitionGuideline {
 /// [DeviceDefinitionCorrectiveAction] The characteristics, operational status
 ///  and capabilities of a medical-related component of a medical device.
 @freezed
-class DeviceDefinitionCorrectiveAction with _$DeviceDefinitionCorrectiveAction {
+sealed class DeviceDefinitionCorrectiveAction with _$DeviceDefinitionCorrectiveAction {
   /// [DeviceDefinitionCorrectiveAction] The characteristics, operational
   ///  status and capabilities of a medical-related component of a medical
   ///  device.
@@ -5249,7 +5249,7 @@ class DeviceDefinitionCorrectiveAction with _$DeviceDefinitionCorrectiveAction {
 /// [DeviceDefinitionChargeItem] The characteristics, operational status and
 ///  capabilities of a medical-related component of a medical device.
 @freezed
-class DeviceDefinitionChargeItem with _$DeviceDefinitionChargeItem {
+sealed class DeviceDefinitionChargeItem with _$DeviceDefinitionChargeItem {
   /// [DeviceDefinitionChargeItem] The characteristics, operational status and
   ///  capabilities of a medical-related component of a medical device.
   const DeviceDefinitionChargeItem._();
@@ -6343,7 +6343,7 @@ class ExampleScenario with Resource, _$ExampleScenario {
 
 /// [ExampleScenarioActor] Example of workflow instance.
 @freezed
-class ExampleScenarioActor with _$ExampleScenarioActor {
+sealed class ExampleScenarioActor with _$ExampleScenarioActor {
   /// [ExampleScenarioActor] Example of workflow instance.
   const ExampleScenarioActor._();
 
@@ -6486,7 +6486,7 @@ class ExampleScenarioActor with _$ExampleScenarioActor {
 
 /// [ExampleScenarioInstance] Example of workflow instance.
 @freezed
-class ExampleScenarioInstance with _$ExampleScenarioInstance {
+sealed class ExampleScenarioInstance with _$ExampleScenarioInstance {
   /// [ExampleScenarioInstance] Example of workflow instance.
   const ExampleScenarioInstance._();
 
@@ -6690,7 +6690,7 @@ class ExampleScenarioInstance with _$ExampleScenarioInstance {
 
 /// [ExampleScenarioVersion] Example of workflow instance.
 @freezed
-class ExampleScenarioVersion with _$ExampleScenarioVersion {
+sealed class ExampleScenarioVersion with _$ExampleScenarioVersion {
   /// [ExampleScenarioVersion] Example of workflow instance.
   const ExampleScenarioVersion._();
 
@@ -6830,7 +6830,7 @@ class ExampleScenarioVersion with _$ExampleScenarioVersion {
 
 /// [ExampleScenarioContainedInstance] Example of workflow instance.
 @freezed
-class ExampleScenarioContainedInstance with _$ExampleScenarioContainedInstance {
+sealed class ExampleScenarioContainedInstance with _$ExampleScenarioContainedInstance {
   /// [ExampleScenarioContainedInstance] Example of workflow instance.
   const ExampleScenarioContainedInstance._();
 
@@ -6958,7 +6958,7 @@ class ExampleScenarioContainedInstance with _$ExampleScenarioContainedInstance {
 
 /// [ExampleScenarioProcess] Example of workflow instance.
 @freezed
-class ExampleScenarioProcess with _$ExampleScenarioProcess {
+sealed class ExampleScenarioProcess with _$ExampleScenarioProcess {
   /// [ExampleScenarioProcess] Example of workflow instance.
   const ExampleScenarioProcess._();
 
@@ -7109,7 +7109,7 @@ class ExampleScenarioProcess with _$ExampleScenarioProcess {
 
 /// [ExampleScenarioStep] Example of workflow instance.
 @freezed
-class ExampleScenarioStep with _$ExampleScenarioStep {
+sealed class ExampleScenarioStep with _$ExampleScenarioStep {
   /// [ExampleScenarioStep] Example of workflow instance.
   const ExampleScenarioStep._();
 
@@ -7260,7 +7260,7 @@ class ExampleScenarioStep with _$ExampleScenarioStep {
 
 /// [ExampleScenarioOperation] Example of workflow instance.
 @freezed
-class ExampleScenarioOperation with _$ExampleScenarioOperation {
+sealed class ExampleScenarioOperation with _$ExampleScenarioOperation {
   /// [ExampleScenarioOperation] Example of workflow instance.
   const ExampleScenarioOperation._();
 
@@ -7448,7 +7448,7 @@ class ExampleScenarioOperation with _$ExampleScenarioOperation {
 
 /// [ExampleScenarioAlternative] Example of workflow instance.
 @freezed
-class ExampleScenarioAlternative with _$ExampleScenarioAlternative {
+sealed class ExampleScenarioAlternative with _$ExampleScenarioAlternative {
   /// [ExampleScenarioAlternative] Example of workflow instance.
   const ExampleScenarioAlternative._();
 
@@ -8435,7 +8435,7 @@ class ObservationDefinitionQualifiedValue
 ///  kind of observation or measurement produced or consumed by an orderable
 ///  health care service.
 @freezed
-class ObservationDefinitionComponent with _$ObservationDefinitionComponent {
+sealed class ObservationDefinitionComponent with _$ObservationDefinitionComponent {
   /// [ObservationDefinitionComponent] Set of definitional characteristics for
   ///  a kind of observation or measurement produced or consumed by an
   ///  orderable health care service.
@@ -9247,7 +9247,7 @@ class PlanDefinition with Resource, _$PlanDefinition {
 ///  clinical and non-clinical artifacts such as clinical decision support
 ///  rules, order sets, protocols, and drug quality specifications.
 @freezed
-class PlanDefinitionGoal with _$PlanDefinitionGoal {
+sealed class PlanDefinitionGoal with _$PlanDefinitionGoal {
   /// [PlanDefinitionGoal] This resource allows for the definition of various
   ///  types of plans as a sharable, consumable, and executable artifact. The
   ///  resource is general enough to support the description of a broad range
@@ -9405,7 +9405,7 @@ class PlanDefinitionGoal with _$PlanDefinitionGoal {
 ///  clinical and non-clinical artifacts such as clinical decision support
 ///  rules, order sets, protocols, and drug quality specifications.
 @freezed
-class PlanDefinitionTarget with _$PlanDefinitionTarget {
+sealed class PlanDefinitionTarget with _$PlanDefinitionTarget {
   /// [PlanDefinitionTarget] This resource allows for the definition of various
   ///  types of plans as a sharable, consumable, and executable artifact. The
   ///  resource is general enough to support the description of a broad range
@@ -9671,7 +9671,7 @@ class PlanDefinitionTarget with _$PlanDefinitionTarget {
 ///  clinical and non-clinical artifacts such as clinical decision support
 ///  rules, order sets, protocols, and drug quality specifications.
 @freezed
-class PlanDefinitionActor with _$PlanDefinitionActor {
+sealed class PlanDefinitionActor with _$PlanDefinitionActor {
   /// [PlanDefinitionActor] This resource allows for the definition of various
   ///  types of plans as a sharable, consumable, and executable artifact. The
   ///  resource is general enough to support the description of a broad range
@@ -9809,7 +9809,7 @@ class PlanDefinitionActor with _$PlanDefinitionActor {
 ///  clinical and non-clinical artifacts such as clinical decision support
 ///  rules, order sets, protocols, and drug quality specifications.
 @freezed
-class PlanDefinitionOption with _$PlanDefinitionOption {
+sealed class PlanDefinitionOption with _$PlanDefinitionOption {
   /// [PlanDefinitionOption] This resource allows for the definition of various
   ///  types of plans as a sharable, consumable, and executable artifact. The
   ///  resource is general enough to support the description of a broad range
@@ -9945,7 +9945,7 @@ class PlanDefinitionOption with _$PlanDefinitionOption {
 ///  clinical and non-clinical artifacts such as clinical decision support
 ///  rules, order sets, protocols, and drug quality specifications.
 @freezed
-class PlanDefinitionAction with _$PlanDefinitionAction {
+sealed class PlanDefinitionAction with _$PlanDefinitionAction {
   /// [PlanDefinitionAction] This resource allows for the definition of various
   ///  types of plans as a sharable, consumable, and executable artifact. The
   ///  resource is general enough to support the description of a broad range
@@ -10463,7 +10463,7 @@ class PlanDefinitionAction with _$PlanDefinitionAction {
 ///  of clinical and non-clinical artifacts such as clinical decision support
 ///  rules, order sets, protocols, and drug quality specifications.
 @freezed
-class PlanDefinitionCondition with _$PlanDefinitionCondition {
+sealed class PlanDefinitionCondition with _$PlanDefinitionCondition {
   /// [PlanDefinitionCondition] This resource allows for the definition of
   ///  various types of plans as a sharable, consumable, and executable
   ///  artifact. The resource is general enough to support the description of a
@@ -10591,7 +10591,7 @@ class PlanDefinitionCondition with _$PlanDefinitionCondition {
 ///  clinical and non-clinical artifacts such as clinical decision support
 ///  rules, order sets, protocols, and drug quality specifications.
 @freezed
-class PlanDefinitionInput with _$PlanDefinitionInput {
+sealed class PlanDefinitionInput with _$PlanDefinitionInput {
   /// [PlanDefinitionInput] This resource allows for the definition of various
   ///  types of plans as a sharable, consumable, and executable artifact. The
   ///  resource is general enough to support the description of a broad range
@@ -10735,7 +10735,7 @@ class PlanDefinitionInput with _$PlanDefinitionInput {
 ///  clinical and non-clinical artifacts such as clinical decision support
 ///  rules, order sets, protocols, and drug quality specifications.
 @freezed
-class PlanDefinitionOutput with _$PlanDefinitionOutput {
+sealed class PlanDefinitionOutput with _$PlanDefinitionOutput {
   /// [PlanDefinitionOutput] This resource allows for the definition of various
   ///  types of plans as a sharable, consumable, and executable artifact. The
   ///  resource is general enough to support the description of a broad range
@@ -10877,7 +10877,7 @@ class PlanDefinitionOutput with _$PlanDefinitionOutput {
 ///  of clinical and non-clinical artifacts such as clinical decision support
 ///  rules, order sets, protocols, and drug quality specifications.
 @freezed
-class PlanDefinitionRelatedAction with _$PlanDefinitionRelatedAction {
+sealed class PlanDefinitionRelatedAction with _$PlanDefinitionRelatedAction {
   /// [PlanDefinitionRelatedAction] This resource allows for the definition of
   ///  various types of plans as a sharable, consumable, and executable
   ///  artifact. The resource is general enough to support the description of a
@@ -11039,7 +11039,7 @@ class PlanDefinitionRelatedAction with _$PlanDefinitionRelatedAction {
 ///  of clinical and non-clinical artifacts such as clinical decision support
 ///  rules, order sets, protocols, and drug quality specifications.
 @freezed
-class PlanDefinitionParticipant with _$PlanDefinitionParticipant {
+sealed class PlanDefinitionParticipant with _$PlanDefinitionParticipant {
   /// [PlanDefinitionParticipant] This resource allows for the definition of
   ///  various types of plans as a sharable, consumable, and executable
   ///  artifact. The resource is general enough to support the description of a
@@ -11196,7 +11196,7 @@ class PlanDefinitionParticipant with _$PlanDefinitionParticipant {
 ///  of clinical and non-clinical artifacts such as clinical decision support
 ///  rules, order sets, protocols, and drug quality specifications.
 @freezed
-class PlanDefinitionDynamicValue with _$PlanDefinitionDynamicValue {
+sealed class PlanDefinitionDynamicValue with _$PlanDefinitionDynamicValue {
   /// [PlanDefinitionDynamicValue] This resource allows for the definition of
   ///  various types of plans as a sharable, consumable, and executable
   ///  artifact. The resource is general enough to support the description of a
@@ -11870,7 +11870,7 @@ class Questionnaire with Resource, _$Questionnaire {
 ///  control over order, presentation, phraseology and grouping to allow
 ///  coherent, consistent data collection.
 @freezed
-class QuestionnaireItem with _$QuestionnaireItem {
+sealed class QuestionnaireItem with _$QuestionnaireItem {
   /// [QuestionnaireItem] A structured set of questions intended to guide the
   ///  collection of answers from end-users. Questionnaires provide detailed
   ///  control over order, presentation, phraseology and grouping to allow
@@ -12189,7 +12189,7 @@ class QuestionnaireItem with _$QuestionnaireItem {
 ///  control over order, presentation, phraseology and grouping to allow
 ///  coherent, consistent data collection.
 @freezed
-class QuestionnaireEnableWhen with _$QuestionnaireEnableWhen {
+sealed class QuestionnaireEnableWhen with _$QuestionnaireEnableWhen {
   /// [QuestionnaireEnableWhen] A structured set of questions intended to guide
   ///  the collection of answers from end-users. Questionnaires provide
   ///  detailed control over order, presentation, phraseology and grouping to
@@ -12485,7 +12485,7 @@ class QuestionnaireEnableWhen with _$QuestionnaireEnableWhen {
 ///  control over order, presentation, phraseology and grouping to allow
 ///  coherent, consistent data collection.
 @freezed
-class QuestionnaireAnswerOption with _$QuestionnaireAnswerOption {
+sealed class QuestionnaireAnswerOption with _$QuestionnaireAnswerOption {
   /// [QuestionnaireAnswerOption] A structured set of questions intended to
   ///  guide the collection of answers from end-users. Questionnaires provide
   ///  detailed control over order, presentation, phraseology and grouping to
@@ -12667,7 +12667,7 @@ class QuestionnaireAnswerOption with _$QuestionnaireAnswerOption {
 ///  control over order, presentation, phraseology and grouping to allow
 ///  coherent, consistent data collection.
 @freezed
-class QuestionnaireInitial with _$QuestionnaireInitial {
+sealed class QuestionnaireInitial with _$QuestionnaireInitial {
   /// [QuestionnaireInitial] A structured set of questions intended to guide
   ///  the collection of answers from end-users. Questionnaires provide
   ///  detailed control over order, presentation, phraseology and grouping to
@@ -13316,7 +13316,7 @@ class Requirements with Resource, _$Requirements {
 ///  behaviors of designed systems that are necessary to achieve organizational
 ///  or regulatory goals.
 @freezed
-class RequirementsStatement with _$RequirementsStatement {
+sealed class RequirementsStatement with _$RequirementsStatement {
   /// [RequirementsStatement] A set of requirements - a list of features or
   ///  behaviors of designed systems that are necessary to achieve
   ///  organizational or regulatory goals.
@@ -14080,7 +14080,7 @@ class SpecimenDefinition with Resource, _$SpecimenDefinition {
 /// [SpecimenDefinitionTypeTested] A kind of specimen with associated set of
 ///  requirements.
 @freezed
-class SpecimenDefinitionTypeTested with _$SpecimenDefinitionTypeTested {
+sealed class SpecimenDefinitionTypeTested with _$SpecimenDefinitionTypeTested {
   /// [SpecimenDefinitionTypeTested] A kind of specimen with associated set of
   ///  requirements.
   const SpecimenDefinitionTypeTested._();
@@ -14265,7 +14265,7 @@ class SpecimenDefinitionTypeTested with _$SpecimenDefinitionTypeTested {
 /// [SpecimenDefinitionContainer] A kind of specimen with associated set of
 ///  requirements.
 @freezed
-class SpecimenDefinitionContainer with _$SpecimenDefinitionContainer {
+sealed class SpecimenDefinitionContainer with _$SpecimenDefinitionContainer {
   /// [SpecimenDefinitionContainer] A kind of specimen with associated set of
   ///  requirements.
   const SpecimenDefinitionContainer._();
@@ -14438,7 +14438,7 @@ class SpecimenDefinitionContainer with _$SpecimenDefinitionContainer {
 /// [SpecimenDefinitionAdditive] A kind of specimen with associated set of
 ///  requirements.
 @freezed
-class SpecimenDefinitionAdditive with _$SpecimenDefinitionAdditive {
+sealed class SpecimenDefinitionAdditive with _$SpecimenDefinitionAdditive {
   /// [SpecimenDefinitionAdditive] A kind of specimen with associated set of
   ///  requirements.
   const SpecimenDefinitionAdditive._();
@@ -14556,7 +14556,7 @@ class SpecimenDefinitionAdditive with _$SpecimenDefinitionAdditive {
 /// [SpecimenDefinitionHandling] A kind of specimen with associated set of
 ///  requirements.
 @freezed
-class SpecimenDefinitionHandling with _$SpecimenDefinitionHandling {
+sealed class SpecimenDefinitionHandling with _$SpecimenDefinitionHandling {
   /// [SpecimenDefinitionHandling] A kind of specimen with associated set of
   ///  requirements.
   const SpecimenDefinitionHandling._();

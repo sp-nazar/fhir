@@ -330,7 +330,7 @@ class DeviceMetric with Resource, _$DeviceMetric {
 }
 
 @freezed
-class DeviceMetricCalibration with _$DeviceMetricCalibration {
+sealed class DeviceMetricCalibration with _$DeviceMetricCalibration {
   const DeviceMetricCalibration._();
   const factory DeviceMetricCalibration({
     @JsonKey(name: 'id') FhirId? fhirId,

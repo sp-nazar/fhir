@@ -401,7 +401,7 @@ class CarePlan with Resource, _$CarePlan {
 ///  period of time, possibly limited to care for a specific condition or set
 ///  of conditions.
 @freezed
-class CarePlanActivity with _$CarePlanActivity {
+sealed class CarePlanActivity with _$CarePlanActivity {
   /// [CarePlanActivity] Describes the intention of how one or more
   ///  practitioners intend to deliver care for a particular patient, group or
   ///  community for a period of time, possibly limited to care for a specific
@@ -869,7 +869,7 @@ class CareTeam with Resource, _$CareTeam {
 ///  organizations who plan to participate in the coordination and delivery of
 ///  care.
 @freezed
-class CareTeamParticipant with _$CareTeamParticipant {
+sealed class CareTeamParticipant with _$CareTeamParticipant {
   /// [CareTeamParticipant] The Care Team includes all the people and
   ///  organizations who plan to participate in the coordination and delivery
   ///  of care.
@@ -1327,7 +1327,7 @@ class Goal with Resource, _$Goal {
 ///  daily living, obtaining herd immunity via immunization, meeting a process
 ///  improvement objective, etc.
 @freezed
-class GoalTarget with _$GoalTarget {
+sealed class GoalTarget with _$GoalTarget {
   /// [GoalTarget] Describes the intended objective(s) for a patient, group or
   ///  organization care, for example, weight loss, restoring an activity of
   ///  daily living, obtaining herd immunity via immunization, meeting a
@@ -1987,7 +1987,7 @@ class NutritionIntake with Resource, _$NutritionIntake {
 ///  from sources such as the patient's memory, from a nutrition label,  or
 ///  from a clinician documenting observed intake.
 @freezed
-class NutritionIntakeConsumedItem with _$NutritionIntakeConsumedItem {
+sealed class NutritionIntakeConsumedItem with _$NutritionIntakeConsumedItem {
   /// [NutritionIntakeConsumedItem] A record of food or fluid that is being
   ///  consumed by a patient.   A NutritionIntake may indicate that the patient
   ///  may be consuming the food or fluid now or has consumed the food or fluid
@@ -2170,7 +2170,7 @@ class NutritionIntakeConsumedItem with _$NutritionIntakeConsumedItem {
 ///  from sources such as the patient's memory, from a nutrition label,  or
 ///  from a clinician documenting observed intake.
 @freezed
-class NutritionIntakeIngredientLabel with _$NutritionIntakeIngredientLabel {
+sealed class NutritionIntakeIngredientLabel with _$NutritionIntakeIngredientLabel {
   /// [NutritionIntakeIngredientLabel] A record of food or fluid that is being
   ///  consumed by a patient.   A NutritionIntake may indicate that the patient
   ///  may be consuming the food or fluid now or has consumed the food or fluid
@@ -2308,7 +2308,7 @@ class NutritionIntakeIngredientLabel with _$NutritionIntakeIngredientLabel {
 ///  such as the patient's memory, from a nutrition label,  or from a clinician
 ///  documenting observed intake.
 @freezed
-class NutritionIntakePerformer with _$NutritionIntakePerformer {
+sealed class NutritionIntakePerformer with _$NutritionIntakePerformer {
   /// [NutritionIntakePerformer] A record of food or fluid that is being
   ///  consumed by a patient.   A NutritionIntake may indicate that the patient
   ///  may be consuming the food or fluid now or has consumed the food or fluid
@@ -2846,7 +2846,7 @@ class NutritionOrder with Resource, _$NutritionOrder {
 /// [NutritionOrderOralDiet] A request to supply a diet, formula feeding
 ///  (enteral) or oral nutritional supplement to a patient/resident.
 @freezed
-class NutritionOrderOralDiet with _$NutritionOrderOralDiet {
+sealed class NutritionOrderOralDiet with _$NutritionOrderOralDiet {
   /// [NutritionOrderOralDiet] A request to supply a diet, formula feeding
   ///  (enteral) or oral nutritional supplement to a patient/resident.
   const NutritionOrderOralDiet._();
@@ -2995,7 +2995,7 @@ class NutritionOrderOralDiet with _$NutritionOrderOralDiet {
 /// [NutritionOrderSchedule] A request to supply a diet, formula feeding
 ///  (enteral) or oral nutritional supplement to a patient/resident.
 @freezed
-class NutritionOrderSchedule with _$NutritionOrderSchedule {
+sealed class NutritionOrderSchedule with _$NutritionOrderSchedule {
   /// [NutritionOrderSchedule] A request to supply a diet, formula feeding
   ///  (enteral) or oral nutritional supplement to a patient/resident.
   const NutritionOrderSchedule._();
@@ -3123,7 +3123,7 @@ class NutritionOrderSchedule with _$NutritionOrderSchedule {
 /// [NutritionOrderNutrient] A request to supply a diet, formula feeding
 ///  (enteral) or oral nutritional supplement to a patient/resident.
 @freezed
-class NutritionOrderNutrient with _$NutritionOrderNutrient {
+sealed class NutritionOrderNutrient with _$NutritionOrderNutrient {
   /// [NutritionOrderNutrient] A request to supply a diet, formula feeding
   ///  (enteral) or oral nutritional supplement to a patient/resident.
   const NutritionOrderNutrient._();
@@ -3235,7 +3235,7 @@ class NutritionOrderNutrient with _$NutritionOrderNutrient {
 /// [NutritionOrderTexture] A request to supply a diet, formula feeding
 ///  (enteral) or oral nutritional supplement to a patient/resident.
 @freezed
-class NutritionOrderTexture with _$NutritionOrderTexture {
+sealed class NutritionOrderTexture with _$NutritionOrderTexture {
   /// [NutritionOrderTexture] A request to supply a diet, formula feeding
   ///  (enteral) or oral nutritional supplement to a patient/resident.
   const NutritionOrderTexture._();
@@ -3349,7 +3349,7 @@ class NutritionOrderTexture with _$NutritionOrderTexture {
 /// [NutritionOrderSupplement] A request to supply a diet, formula feeding
 ///  (enteral) or oral nutritional supplement to a patient/resident.
 @freezed
-class NutritionOrderSupplement with _$NutritionOrderSupplement {
+sealed class NutritionOrderSupplement with _$NutritionOrderSupplement {
   /// [NutritionOrderSupplement] A request to supply a diet, formula feeding
   ///  (enteral) or oral nutritional supplement to a patient/resident.
   const NutritionOrderSupplement._();
@@ -3490,7 +3490,7 @@ class NutritionOrderSupplement with _$NutritionOrderSupplement {
 /// [NutritionOrderSchedule1] A request to supply a diet, formula feeding
 ///  (enteral) or oral nutritional supplement to a patient/resident.
 @freezed
-class NutritionOrderSchedule1 with _$NutritionOrderSchedule1 {
+sealed class NutritionOrderSchedule1 with _$NutritionOrderSchedule1 {
   /// [NutritionOrderSchedule1] A request to supply a diet, formula feeding
   ///  (enteral) or oral nutritional supplement to a patient/resident.
   const NutritionOrderSchedule1._();
@@ -3618,7 +3618,7 @@ class NutritionOrderSchedule1 with _$NutritionOrderSchedule1 {
 /// [NutritionOrderEnteralFormula] A request to supply a diet, formula feeding
 ///  (enteral) or oral nutritional supplement to a patient/resident.
 @freezed
-class NutritionOrderEnteralFormula with _$NutritionOrderEnteralFormula {
+sealed class NutritionOrderEnteralFormula with _$NutritionOrderEnteralFormula {
   /// [NutritionOrderEnteralFormula] A request to supply a diet, formula
   ///  feeding (enteral) or oral nutritional supplement to a patient/resident.
   const NutritionOrderEnteralFormula._();
@@ -3814,7 +3814,7 @@ class NutritionOrderEnteralFormula with _$NutritionOrderEnteralFormula {
 /// [NutritionOrderAdditive] A request to supply a diet, formula feeding
 ///  (enteral) or oral nutritional supplement to a patient/resident.
 @freezed
-class NutritionOrderAdditive with _$NutritionOrderAdditive {
+sealed class NutritionOrderAdditive with _$NutritionOrderAdditive {
   /// [NutritionOrderAdditive] A request to supply a diet, formula feeding
   ///  (enteral) or oral nutritional supplement to a patient/resident.
   const NutritionOrderAdditive._();
@@ -3942,7 +3942,7 @@ class NutritionOrderAdditive with _$NutritionOrderAdditive {
 /// [NutritionOrderAdministration] A request to supply a diet, formula feeding
 ///  (enteral) or oral nutritional supplement to a patient/resident.
 @freezed
-class NutritionOrderAdministration with _$NutritionOrderAdministration {
+sealed class NutritionOrderAdministration with _$NutritionOrderAdministration {
   /// [NutritionOrderAdministration] A request to supply a diet, formula
   ///  feeding (enteral) or oral nutritional supplement to a patient/resident.
   const NutritionOrderAdministration._();
@@ -4069,7 +4069,7 @@ class NutritionOrderAdministration with _$NutritionOrderAdministration {
 /// [NutritionOrderSchedule2] A request to supply a diet, formula feeding
 ///  (enteral) or oral nutritional supplement to a patient/resident.
 @freezed
-class NutritionOrderSchedule2 with _$NutritionOrderSchedule2 {
+sealed class NutritionOrderSchedule2 with _$NutritionOrderSchedule2 {
   /// [NutritionOrderSchedule2] A request to supply a diet, formula feeding
   ///  (enteral) or oral nutritional supplement to a patient/resident.
   const NutritionOrderSchedule2._();
@@ -4543,7 +4543,7 @@ class RequestOrchestration with Resource, _$RequestOrchestration {
 ///  capture intended activities that have inter-dependencies such as "give
 ///  this medication after that one".
 @freezed
-class RequestOrchestrationAction with _$RequestOrchestrationAction {
+sealed class RequestOrchestrationAction with _$RequestOrchestrationAction {
   /// [RequestOrchestrationAction] A set of related requests that can be used
   ///  to capture intended activities that have inter-dependencies such as
   ///  "give this medication after that one".
@@ -4982,7 +4982,7 @@ class RequestOrchestrationAction with _$RequestOrchestrationAction {
 ///  to capture intended activities that have inter-dependencies such as "give
 ///  this medication after that one".
 @freezed
-class RequestOrchestrationCondition with _$RequestOrchestrationCondition {
+sealed class RequestOrchestrationCondition with _$RequestOrchestrationCondition {
   /// [RequestOrchestrationCondition] A set of related requests that can be
   ///  used to capture intended activities that have inter-dependencies such as
   ///  "give this medication after that one".
@@ -5103,7 +5103,7 @@ class RequestOrchestrationCondition with _$RequestOrchestrationCondition {
 ///  capture intended activities that have inter-dependencies such as "give
 ///  this medication after that one".
 @freezed
-class RequestOrchestrationInput with _$RequestOrchestrationInput {
+sealed class RequestOrchestrationInput with _$RequestOrchestrationInput {
   /// [RequestOrchestrationInput] A set of related requests that can be used to
   ///  capture intended activities that have inter-dependencies such as "give
   ///  this medication after that one".
@@ -5241,7 +5241,7 @@ class RequestOrchestrationInput with _$RequestOrchestrationInput {
 ///  capture intended activities that have inter-dependencies such as "give
 ///  this medication after that one".
 @freezed
-class RequestOrchestrationOutput with _$RequestOrchestrationOutput {
+sealed class RequestOrchestrationOutput with _$RequestOrchestrationOutput {
   /// [RequestOrchestrationOutput] A set of related requests that can be used
   ///  to capture intended activities that have inter-dependencies such as
   ///  "give this medication after that one".
@@ -5532,7 +5532,7 @@ class RequestOrchestrationRelatedAction
 ///  used to capture intended activities that have inter-dependencies such as
 ///  "give this medication after that one".
 @freezed
-class RequestOrchestrationParticipant with _$RequestOrchestrationParticipant {
+sealed class RequestOrchestrationParticipant with _$RequestOrchestrationParticipant {
   /// [RequestOrchestrationParticipant] A set of related requests that can be
   ///  used to capture intended activities that have inter-dependencies such as
   ///  "give this medication after that one".
@@ -5687,7 +5687,7 @@ class RequestOrchestrationParticipant with _$RequestOrchestrationParticipant {
 ///  used to capture intended activities that have inter-dependencies such as
 ///  "give this medication after that one".
 @freezed
-class RequestOrchestrationDynamicValue with _$RequestOrchestrationDynamicValue {
+sealed class RequestOrchestrationDynamicValue with _$RequestOrchestrationDynamicValue {
   /// [RequestOrchestrationDynamicValue] A set of related requests that can be
   ///  used to capture intended activities that have inter-dependencies such as
   ///  "give this medication after that one".
@@ -6120,7 +6120,7 @@ class RiskAssessment with Resource, _$RiskAssessment {
 /// [RiskAssessmentPrediction] An assessment of the likely outcome(s) for a
 ///  patient or other subject as well as the likelihood of each outcome.
 @freezed
-class RiskAssessmentPrediction with _$RiskAssessmentPrediction {
+sealed class RiskAssessmentPrediction with _$RiskAssessmentPrediction {
   /// [RiskAssessmentPrediction] An assessment of the likely outcome(s) for a
   ///  patient or other subject as well as the likelihood of each outcome.
   const RiskAssessmentPrediction._();
@@ -6831,7 +6831,7 @@ class ServiceRequest with Resource, _$ServiceRequest {
 /// [ServiceRequestOrderDetail] A record of a request for service such as
 ///  diagnostic investigations, treatments, or operations to be performed.
 @freezed
-class ServiceRequestOrderDetail with _$ServiceRequestOrderDetail {
+sealed class ServiceRequestOrderDetail with _$ServiceRequestOrderDetail {
   /// [ServiceRequestOrderDetail] A record of a request for service such as
   ///  diagnostic investigations, treatments, or operations to be performed.
   const ServiceRequestOrderDetail._();
@@ -6942,7 +6942,7 @@ class ServiceRequestOrderDetail with _$ServiceRequestOrderDetail {
 /// [ServiceRequestParameter] A record of a request for service such as
 ///  diagnostic investigations, treatments, or operations to be performed.
 @freezed
-class ServiceRequestParameter with _$ServiceRequestParameter {
+sealed class ServiceRequestParameter with _$ServiceRequestParameter {
   /// [ServiceRequestParameter] A record of a request for service such as
   ///  diagnostic investigations, treatments, or operations to be performed.
   const ServiceRequestParameter._();
@@ -7096,7 +7096,7 @@ class ServiceRequestParameter with _$ServiceRequestParameter {
 /// [ServiceRequestPatientInstruction] A record of a request for service such
 ///  as diagnostic investigations, treatments, or operations to be performed.
 @freezed
-class ServiceRequestPatientInstruction with _$ServiceRequestPatientInstruction {
+sealed class ServiceRequestPatientInstruction with _$ServiceRequestPatientInstruction {
   /// [ServiceRequestPatientInstruction] A record of a request for service such
   ///  as diagnostic investigations, treatments, or operations to be performed.
   const ServiceRequestPatientInstruction._();
@@ -7695,7 +7695,7 @@ class VisionPrescriptionLensSpecification
 /// [VisionPrescriptionPrism] An authorization for the provision of glasses
 ///  and/or contact lenses to a patient.
 @freezed
-class VisionPrescriptionPrism with _$VisionPrescriptionPrism {
+sealed class VisionPrescriptionPrism with _$VisionPrescriptionPrism {
   /// [VisionPrescriptionPrism] An authorization for the provision of glasses
   ///  and/or contact lenses to a patient.
   const VisionPrescriptionPrism._();

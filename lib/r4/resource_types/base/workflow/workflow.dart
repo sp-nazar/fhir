@@ -415,7 +415,7 @@ class Appointment with Resource, _$Appointment {
 
 /// [AppointmentParticipant] A booking of a healthcare event among
 @freezed
-class AppointmentParticipant with _$AppointmentParticipant {
+sealed class AppointmentParticipant with _$AppointmentParticipant {
   /// [AppointmentParticipant] A booking of a healthcare event among
   const AppointmentParticipant._();
 
@@ -1714,7 +1714,7 @@ class Task with Resource, _$Task {
 
 /// [TaskRestriction] A task to be performed.
 @freezed
-class TaskRestriction with _$TaskRestriction {
+sealed class TaskRestriction with _$TaskRestriction {
   /// [TaskRestriction] A task to be performed.
   const TaskRestriction._();
 
@@ -1833,7 +1833,7 @@ class TaskRestriction with _$TaskRestriction {
 
 /// [TaskInput] A task to be performed.
 @freezed
-class TaskInput with _$TaskInput {
+sealed class TaskInput with _$TaskInput {
   /// [TaskInput] A task to be performed.
   const TaskInput._();
 
@@ -2284,7 +2284,7 @@ class TaskInput with _$TaskInput {
 
 /// [TaskOutput] A task to be performed.
 @freezed
-class TaskOutput with _$TaskOutput {
+sealed class TaskOutput with _$TaskOutput {
   /// [TaskOutput] A task to be performed.
   const TaskOutput._();
 
@@ -3010,7 +3010,7 @@ class VerificationResult with Resource, _$VerificationResult {
 
 /// [VerificationResultPrimarySource] Describes validation requirements,
 @freezed
-class VerificationResultPrimarySource with _$VerificationResultPrimarySource {
+sealed class VerificationResultPrimarySource with _$VerificationResultPrimarySource {
   /// [VerificationResultPrimarySource] Describes validation requirements,
   const VerificationResultPrimarySource._();
 
@@ -3161,7 +3161,7 @@ class VerificationResultPrimarySource with _$VerificationResultPrimarySource {
 
 /// [VerificationResultAttestation] Describes validation requirements,
 @freezed
-class VerificationResultAttestation with _$VerificationResultAttestation {
+sealed class VerificationResultAttestation with _$VerificationResultAttestation {
   /// [VerificationResultAttestation] Describes validation requirements,
   const VerificationResultAttestation._();
 
@@ -3330,7 +3330,7 @@ class VerificationResultAttestation with _$VerificationResultAttestation {
 
 /// [VerificationResultValidator] Describes validation requirements,
 @freezed
-class VerificationResultValidator with _$VerificationResultValidator {
+sealed class VerificationResultValidator with _$VerificationResultValidator {
   /// [VerificationResultValidator] Describes validation requirements,
   const VerificationResultValidator._();
 

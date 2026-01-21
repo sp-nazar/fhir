@@ -693,7 +693,7 @@ class PaymentReconciliation with Resource, _$PaymentReconciliation {
 /// [PaymentReconciliationAllocation] This resource provides the details
 ///  including amount of a payment and allocates the payment items being paid.
 @freezed
-class PaymentReconciliationAllocation with _$PaymentReconciliationAllocation {
+sealed class PaymentReconciliationAllocation with _$PaymentReconciliationAllocation {
   /// [PaymentReconciliationAllocation] This resource provides the details
   ///  including amount of a payment and allocates the payment items being paid.
   const PaymentReconciliationAllocation._();
@@ -920,7 +920,7 @@ class PaymentReconciliationAllocation with _$PaymentReconciliationAllocation {
 /// [PaymentReconciliationProcessNote] This resource provides the details
 ///  including amount of a payment and allocates the payment items being paid.
 @freezed
-class PaymentReconciliationProcessNote with _$PaymentReconciliationProcessNote {
+sealed class PaymentReconciliationProcessNote with _$PaymentReconciliationProcessNote {
   /// [PaymentReconciliationProcessNote] This resource provides the details
   ///  including amount of a payment and allocates the payment items being paid.
   const PaymentReconciliationProcessNote._();

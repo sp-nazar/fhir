@@ -373,7 +373,7 @@ class ResearchStudy with Resource, _$ResearchStudy {
 
 /// [ResearchStudyArm] A process where a researcher or organization plans
 @freezed
-class ResearchStudyArm with _$ResearchStudyArm {
+sealed class ResearchStudyArm with _$ResearchStudyArm {
   /// [ResearchStudyArm] A process where a researcher or organization plans
   const ResearchStudyArm._();
 
@@ -503,7 +503,7 @@ class ResearchStudyArm with _$ResearchStudyArm {
 
 /// [ResearchStudyObjective] A process where a researcher or organization
 @freezed
-class ResearchStudyObjective with _$ResearchStudyObjective {
+sealed class ResearchStudyObjective with _$ResearchStudyObjective {
   /// [ResearchStudyObjective] A process where a researcher or organization
   const ResearchStudyObjective._();
 

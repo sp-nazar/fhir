@@ -632,7 +632,7 @@ class CodeSystem with Resource, _$CodeSystem {
 ///  of and describe a code system or code system supplement and its key
 ///  properties, and optionally define a part or all of its content.
 @freezed
-class CodeSystemFilter with _$CodeSystemFilter {
+sealed class CodeSystemFilter with _$CodeSystemFilter {
   /// [CodeSystemFilter] The CodeSystem resource is used to declare the
   ///  existence of and describe a code system or code system supplement and
   ///  its key properties, and optionally define a part or all of its content.
@@ -779,7 +779,7 @@ class CodeSystemFilter with _$CodeSystemFilter {
 ///  existence of and describe a code system or code system supplement and its
 ///  key properties, and optionally define a part or all of its content.
 @freezed
-class CodeSystemProperty with _$CodeSystemProperty {
+sealed class CodeSystemProperty with _$CodeSystemProperty {
   /// [CodeSystemProperty] The CodeSystem resource is used to declare the
   ///  existence of and describe a code system or code system supplement and
   ///  its key properties, and optionally define a part or all of its content.
@@ -936,7 +936,7 @@ class CodeSystemProperty with _$CodeSystemProperty {
 ///  existence of and describe a code system or code system supplement and its
 ///  key properties, and optionally define a part or all of its content.
 @freezed
-class CodeSystemConcept with _$CodeSystemConcept {
+sealed class CodeSystemConcept with _$CodeSystemConcept {
   /// [CodeSystemConcept] The CodeSystem resource is used to declare the
   ///  existence of and describe a code system or code system supplement and
   ///  its key properties, and optionally define a part or all of its content.
@@ -1102,7 +1102,7 @@ class CodeSystemConcept with _$CodeSystemConcept {
 ///  existence of and describe a code system or code system supplement and its
 ///  key properties, and optionally define a part or all of its content.
 @freezed
-class CodeSystemDesignation with _$CodeSystemDesignation {
+sealed class CodeSystemDesignation with _$CodeSystemDesignation {
   /// [CodeSystemDesignation] The CodeSystem resource is used to declare the
   ///  existence of and describe a code system or code system supplement and
   ///  its key properties, and optionally define a part or all of its content.
@@ -1237,7 +1237,7 @@ class CodeSystemDesignation with _$CodeSystemDesignation {
 ///  existence of and describe a code system or code system supplement and its
 ///  key properties, and optionally define a part or all of its content.
 @freezed
-class CodeSystemProperty1 with _$CodeSystemProperty1 {
+sealed class CodeSystemProperty1 with _$CodeSystemProperty1 {
   /// [CodeSystemProperty1] The CodeSystem resource is used to declare the
   ///  existence of and describe a code system or code system supplement and
   ///  its key properties, and optionally define a part or all of its content.
@@ -2014,7 +2014,7 @@ class ConceptMap with Resource, _$ConceptMap {
 ///  to one or more other concepts - either concepts in code systems, or data
 ///  element/data element concepts, or classes in class models.
 @freezed
-class ConceptMapProperty with _$ConceptMapProperty {
+sealed class ConceptMapProperty with _$ConceptMapProperty {
   /// [ConceptMapProperty] A statement of relationships from one set of
   ///  concepts to one or more other concepts - either concepts in code
   ///  systems, or data element/data element concepts, or classes in class
@@ -2172,7 +2172,7 @@ class ConceptMapProperty with _$ConceptMapProperty {
 ///  of concepts to one or more other concepts - either concepts in code
 ///  systems, or data element/data element concepts, or classes in class models.
 @freezed
-class ConceptMapAdditionalAttribute with _$ConceptMapAdditionalAttribute {
+sealed class ConceptMapAdditionalAttribute with _$ConceptMapAdditionalAttribute {
   /// [ConceptMapAdditionalAttribute] A statement of relationships from one set
   ///  of concepts to one or more other concepts - either concepts in code
   ///  systems, or data element/data element concepts, or classes in class
@@ -2336,7 +2336,7 @@ class ConceptMapAdditionalAttribute with _$ConceptMapAdditionalAttribute {
 ///  one or more other concepts - either concepts in code systems, or data
 ///  element/data element concepts, or classes in class models.
 @freezed
-class ConceptMapGroup with _$ConceptMapGroup {
+sealed class ConceptMapGroup with _$ConceptMapGroup {
   /// [ConceptMapGroup] A statement of relationships from one set of concepts
   ///  to one or more other concepts - either concepts in code systems, or data
   ///  element/data element concepts, or classes in class models.
@@ -2473,7 +2473,7 @@ class ConceptMapGroup with _$ConceptMapGroup {
 ///  to one or more other concepts - either concepts in code systems, or data
 ///  element/data element concepts, or classes in class models.
 @freezed
-class ConceptMapElement with _$ConceptMapElement {
+sealed class ConceptMapElement with _$ConceptMapElement {
   /// [ConceptMapElement] A statement of relationships from one set of concepts
   ///  to one or more other concepts - either concepts in code systems, or data
   ///  element/data element concepts, or classes in class models.
@@ -2624,7 +2624,7 @@ class ConceptMapElement with _$ConceptMapElement {
 ///  one or more other concepts - either concepts in code systems, or data
 ///  element/data element concepts, or classes in class models.
 @freezed
-class ConceptMapTarget with _$ConceptMapTarget {
+sealed class ConceptMapTarget with _$ConceptMapTarget {
   /// [ConceptMapTarget] A statement of relationships from one set of concepts
   ///  to one or more other concepts - either concepts in code systems, or data
   ///  element/data element concepts, or classes in class models.
@@ -2811,7 +2811,7 @@ class ConceptMapTarget with _$ConceptMapTarget {
 ///  to one or more other concepts - either concepts in code systems, or data
 ///  element/data element concepts, or classes in class models.
 @freezed
-class ConceptMapProperty1 with _$ConceptMapProperty1 {
+sealed class ConceptMapProperty1 with _$ConceptMapProperty1 {
   /// [ConceptMapProperty1] A statement of relationships from one set of
   ///  concepts to one or more other concepts - either concepts in code
   ///  systems, or data element/data element concepts, or classes in class
@@ -3019,7 +3019,7 @@ class ConceptMapProperty1 with _$ConceptMapProperty1 {
 ///  to one or more other concepts - either concepts in code systems, or data
 ///  element/data element concepts, or classes in class models.
 @freezed
-class ConceptMapDependsOn with _$ConceptMapDependsOn {
+sealed class ConceptMapDependsOn with _$ConceptMapDependsOn {
   /// [ConceptMapDependsOn] A statement of relationships from one set of
   ///  concepts to one or more other concepts - either concepts in code
   ///  systems, or data element/data element concepts, or classes in class
@@ -3183,7 +3183,7 @@ class ConceptMapDependsOn with _$ConceptMapDependsOn {
 ///  to one or more other concepts - either concepts in code systems, or data
 ///  element/data element concepts, or classes in class models.
 @freezed
-class ConceptMapUnmapped with _$ConceptMapUnmapped {
+sealed class ConceptMapUnmapped with _$ConceptMapUnmapped {
   /// [ConceptMapUnmapped] A statement of relationships from one set of
   ///  concepts to one or more other concepts - either concepts in code
   ///  systems, or data element/data element concepts, or classes in class
@@ -3916,7 +3916,7 @@ class NamingSystem with Resource, _$NamingSystem {
 ///  etc.  Represents a "System" used within the Identifier and Coding data
 ///  types.
 @freezed
-class NamingSystemUniqueId with _$NamingSystemUniqueId {
+sealed class NamingSystemUniqueId with _$NamingSystemUniqueId {
   /// [NamingSystemUniqueId] A curated namespace that issues unique symbols
   ///  within that namespace for the identification of concepts, people,
   ///  devices, etc.  Represents a "System" used within the Identifier and
@@ -4616,7 +4616,7 @@ class TerminologyCapabilities with Resource, _$TerminologyCapabilities {
 ///  that may be used as a statement of actual server functionality or a
 ///  statement of required or desired server implementation.
 @freezed
-class TerminologyCapabilitiesSoftware with _$TerminologyCapabilitiesSoftware {
+sealed class TerminologyCapabilitiesSoftware with _$TerminologyCapabilitiesSoftware {
   /// [TerminologyCapabilitiesSoftware] A TerminologyCapabilities resource
   ///  documents a set of capabilities (behaviors) of a FHIR Terminology Server
   ///  that may be used as a statement of actual server functionality or a
@@ -5026,7 +5026,7 @@ class TerminologyCapabilitiesCodeSystem
 ///  that may be used as a statement of actual server functionality or a
 ///  statement of required or desired server implementation.
 @freezed
-class TerminologyCapabilitiesVersion with _$TerminologyCapabilitiesVersion {
+sealed class TerminologyCapabilitiesVersion with _$TerminologyCapabilitiesVersion {
   /// [TerminologyCapabilitiesVersion] A TerminologyCapabilities resource
   ///  documents a set of capabilities (behaviors) of a FHIR Terminology Server
   ///  that may be used as a statement of actual server functionality or a
@@ -5193,7 +5193,7 @@ class TerminologyCapabilitiesVersion with _$TerminologyCapabilitiesVersion {
 ///  that may be used as a statement of actual server functionality or a
 ///  statement of required or desired server implementation.
 @freezed
-class TerminologyCapabilitiesFilter with _$TerminologyCapabilitiesFilter {
+sealed class TerminologyCapabilitiesFilter with _$TerminologyCapabilitiesFilter {
   /// [TerminologyCapabilitiesFilter] A TerminologyCapabilities resource
   ///  documents a set of capabilities (behaviors) of a FHIR Terminology Server
   ///  that may be used as a statement of actual server functionality or a
@@ -5320,7 +5320,7 @@ class TerminologyCapabilitiesFilter with _$TerminologyCapabilitiesFilter {
 ///  that may be used as a statement of actual server functionality or a
 ///  statement of required or desired server implementation.
 @freezed
-class TerminologyCapabilitiesExpansion with _$TerminologyCapabilitiesExpansion {
+sealed class TerminologyCapabilitiesExpansion with _$TerminologyCapabilitiesExpansion {
   /// [TerminologyCapabilitiesExpansion] A TerminologyCapabilities resource
   ///  documents a set of capabilities (behaviors) of a FHIR Terminology Server
   ///  that may be used as a statement of actual server functionality or a
@@ -5474,7 +5474,7 @@ class TerminologyCapabilitiesExpansion with _$TerminologyCapabilitiesExpansion {
 ///  that may be used as a statement of actual server functionality or a
 ///  statement of required or desired server implementation.
 @freezed
-class TerminologyCapabilitiesParameter with _$TerminologyCapabilitiesParameter {
+sealed class TerminologyCapabilitiesParameter with _$TerminologyCapabilitiesParameter {
   /// [TerminologyCapabilitiesParameter] A TerminologyCapabilities resource
   ///  documents a set of capabilities (behaviors) of a FHIR Terminology Server
   ///  that may be used as a statement of actual server functionality or a
@@ -5843,7 +5843,7 @@ class TerminologyCapabilitiesTranslation
 ///  that may be used as a statement of actual server functionality or a
 ///  statement of required or desired server implementation.
 @freezed
-class TerminologyCapabilitiesClosure with _$TerminologyCapabilitiesClosure {
+sealed class TerminologyCapabilitiesClosure with _$TerminologyCapabilitiesClosure {
   /// [TerminologyCapabilitiesClosure] A TerminologyCapabilities resource
   ///  documents a set of capabilities (behaviors) of a FHIR Terminology Server
   ///  that may be used as a statement of actual server functionality or a
@@ -6510,7 +6510,7 @@ class ValueSet with Resource, _$ValueSet {
 ///  context. Value sets link between [CodeSystem](codesystem.html) definitions
 ///  and their use in [coded elements](terminologies.html).
 @freezed
-class ValueSetCompose with _$ValueSetCompose {
+sealed class ValueSetCompose with _$ValueSetCompose {
   /// [ValueSetCompose] A ValueSet resource instance specifies a set of codes
   ///  drawn from one or more code systems, intended for use in a particular
   ///  context. Value sets link between [CodeSystem](codesystem.html)
@@ -6685,7 +6685,7 @@ class ValueSetCompose with _$ValueSetCompose {
 ///  context. Value sets link between [CodeSystem](codesystem.html) definitions
 ///  and their use in [coded elements](terminologies.html).
 @freezed
-class ValueSetInclude with _$ValueSetInclude {
+sealed class ValueSetInclude with _$ValueSetInclude {
   /// [ValueSetInclude] A ValueSet resource instance specifies a set of codes
   ///  drawn from one or more code systems, intended for use in a particular
   ///  context. Value sets link between [CodeSystem](codesystem.html)
@@ -6860,7 +6860,7 @@ class ValueSetInclude with _$ValueSetInclude {
 ///  context. Value sets link between [CodeSystem](codesystem.html) definitions
 ///  and their use in [coded elements](terminologies.html).
 @freezed
-class ValueSetConcept with _$ValueSetConcept {
+sealed class ValueSetConcept with _$ValueSetConcept {
   /// [ValueSetConcept] A ValueSet resource instance specifies a set of codes
   ///  drawn from one or more code systems, intended for use in a particular
   ///  context. Value sets link between [CodeSystem](codesystem.html)
@@ -7000,7 +7000,7 @@ class ValueSetConcept with _$ValueSetConcept {
 ///  context. Value sets link between [CodeSystem](codesystem.html) definitions
 ///  and their use in [coded elements](terminologies.html).
 @freezed
-class ValueSetDesignation with _$ValueSetDesignation {
+sealed class ValueSetDesignation with _$ValueSetDesignation {
   /// [ValueSetDesignation] A ValueSet resource instance specifies a set of
   ///  codes drawn from one or more code systems, intended for use in a
   ///  particular context. Value sets link between
@@ -7140,7 +7140,7 @@ class ValueSetDesignation with _$ValueSetDesignation {
 ///  context. Value sets link between [CodeSystem](codesystem.html) definitions
 ///  and their use in [coded elements](terminologies.html).
 @freezed
-class ValueSetFilter with _$ValueSetFilter {
+sealed class ValueSetFilter with _$ValueSetFilter {
   /// [ValueSetFilter] A ValueSet resource instance specifies a set of codes
   ///  drawn from one or more code systems, intended for use in a particular
   ///  context. Value sets link between [CodeSystem](codesystem.html)
@@ -7288,7 +7288,7 @@ class ValueSetFilter with _$ValueSetFilter {
 ///  context. Value sets link between [CodeSystem](codesystem.html) definitions
 ///  and their use in [coded elements](terminologies.html).
 @freezed
-class ValueSetExpansion with _$ValueSetExpansion {
+sealed class ValueSetExpansion with _$ValueSetExpansion {
   /// [ValueSetExpansion] A ValueSet resource instance specifies a set of codes
   ///  drawn from one or more code systems, intended for use in a particular
   ///  context. Value sets link between [CodeSystem](codesystem.html)
@@ -7490,7 +7490,7 @@ class ValueSetExpansion with _$ValueSetExpansion {
 ///  context. Value sets link between [CodeSystem](codesystem.html) definitions
 ///  and their use in [coded elements](terminologies.html).
 @freezed
-class ValueSetParameter with _$ValueSetParameter {
+sealed class ValueSetParameter with _$ValueSetParameter {
   /// [ValueSetParameter] A ValueSet resource instance specifies a set of codes
   ///  drawn from one or more code systems, intended for use in a particular
   ///  context. Value sets link between [CodeSystem](codesystem.html)
@@ -7680,7 +7680,7 @@ class ValueSetParameter with _$ValueSetParameter {
 ///  context. Value sets link between [CodeSystem](codesystem.html) definitions
 ///  and their use in [coded elements](terminologies.html).
 @freezed
-class ValueSetProperty with _$ValueSetProperty {
+sealed class ValueSetProperty with _$ValueSetProperty {
   /// [ValueSetProperty] A ValueSet resource instance specifies a set of codes
   ///  drawn from one or more code systems, intended for use in a particular
   ///  context. Value sets link between [CodeSystem](codesystem.html)
@@ -7812,7 +7812,7 @@ class ValueSetProperty with _$ValueSetProperty {
 ///  context. Value sets link between [CodeSystem](codesystem.html) definitions
 ///  and their use in [coded elements](terminologies.html).
 @freezed
-class ValueSetContains with _$ValueSetContains {
+sealed class ValueSetContains with _$ValueSetContains {
   /// [ValueSetContains] A ValueSet resource instance specifies a set of codes
   ///  drawn from one or more code systems, intended for use in a particular
   ///  context. Value sets link between [CodeSystem](codesystem.html)
@@ -8027,7 +8027,7 @@ class ValueSetContains with _$ValueSetContains {
 ///  context. Value sets link between [CodeSystem](codesystem.html) definitions
 ///  and their use in [coded elements](terminologies.html).
 @freezed
-class ValueSetProperty1 with _$ValueSetProperty1 {
+sealed class ValueSetProperty1 with _$ValueSetProperty1 {
   /// [ValueSetProperty1] A ValueSet resource instance specifies a set of codes
   ///  drawn from one or more code systems, intended for use in a particular
   ///  context. Value sets link between [CodeSystem](codesystem.html)
@@ -8213,7 +8213,7 @@ class ValueSetProperty1 with _$ValueSetProperty1 {
 ///  context. Value sets link between [CodeSystem](codesystem.html) definitions
 ///  and their use in [coded elements](terminologies.html).
 @freezed
-class ValueSetSubProperty with _$ValueSetSubProperty {
+sealed class ValueSetSubProperty with _$ValueSetSubProperty {
   /// [ValueSetSubProperty] A ValueSet resource instance specifies a set of
   ///  codes drawn from one or more code systems, intended for use in a
   ///  particular context. Value sets link between
@@ -8396,7 +8396,7 @@ class ValueSetSubProperty with _$ValueSetSubProperty {
 ///  Value sets link between [CodeSystem](codesystem.html) definitions and
 ///  their use in [coded elements](terminologies.html).
 @freezed
-class ValueSetScope with _$ValueSetScope {
+sealed class ValueSetScope with _$ValueSetScope {
   /// [ValueSetScope] A ValueSet resource instance specifies a set of codes
   ///  drawn from one or more code systems, intended for use in a particular
   ///  context. Value sets link between [CodeSystem](codesystem.html)

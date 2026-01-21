@@ -359,7 +359,7 @@ class ArtifactAssessment with Resource, _$ArtifactAssessment {
 ///  classifiers or ratings about a Resource and supports attribution and
 ///  rights management metadata for the added content.
 @freezed
-class ArtifactAssessmentContent with _$ArtifactAssessmentContent {
+sealed class ArtifactAssessmentContent with _$ArtifactAssessmentContent {
   /// [ArtifactAssessmentContent] This Resource provides one or more comments,
   ///  classifiers or ratings about a Resource and supports attribution and
   ///  rights management metadata for the added content.
@@ -1074,7 +1074,7 @@ class Citation with Resource, _$Citation {
 ///  practices such as versioning, expressing complex contributorship roles,
 ///  and referencing computable resources.
 @freezed
-class CitationSummary with _$CitationSummary {
+sealed class CitationSummary with _$CitationSummary {
   /// [CitationSummary] The Citation Resource enables reference to any
   ///  knowledge artifact for purposes of identification and attribution. The
   ///  Citation Resource supports existing reference structures and developing
@@ -1198,7 +1198,7 @@ class CitationSummary with _$CitationSummary {
 ///  publication practices such as versioning, expressing complex
 ///  contributorship roles, and referencing computable resources.
 @freezed
-class CitationClassification with _$CitationClassification {
+sealed class CitationClassification with _$CitationClassification {
   /// [CitationClassification] The Citation Resource enables reference to any
   ///  knowledge artifact for purposes of identification and attribution. The
   ///  Citation Resource supports existing reference structures and developing
@@ -1317,7 +1317,7 @@ class CitationClassification with _$CitationClassification {
 ///  publication practices such as versioning, expressing complex
 ///  contributorship roles, and referencing computable resources.
 @freezed
-class CitationStatusDate with _$CitationStatusDate {
+sealed class CitationStatusDate with _$CitationStatusDate {
   /// [CitationStatusDate] The Citation Resource enables reference to any
   ///  knowledge artifact for purposes of identification and attribution. The
   ///  Citation Resource supports existing reference structures and developing
@@ -1450,7 +1450,7 @@ class CitationStatusDate with _$CitationStatusDate {
 ///  publication practices such as versioning, expressing complex
 ///  contributorship roles, and referencing computable resources.
 @freezed
-class CitationCitedArtifact with _$CitationCitedArtifact {
+sealed class CitationCitedArtifact with _$CitationCitedArtifact {
   /// [CitationCitedArtifact] The Citation Resource enables reference to any
   ///  knowledge artifact for purposes of identification and attribution. The
   ///  Citation Resource supports existing reference structures and developing
@@ -1658,7 +1658,7 @@ class CitationCitedArtifact with _$CitationCitedArtifact {
 ///  practices such as versioning, expressing complex contributorship roles,
 ///  and referencing computable resources.
 @freezed
-class CitationVersion with _$CitationVersion {
+sealed class CitationVersion with _$CitationVersion {
   /// [CitationVersion] The Citation Resource enables reference to any
   ///  knowledge artifact for purposes of identification and attribution. The
   ///  Citation Resource supports existing reference structures and developing
@@ -1782,7 +1782,7 @@ class CitationVersion with _$CitationVersion {
 ///  publication practices such as versioning, expressing complex
 ///  contributorship roles, and referencing computable resources.
 @freezed
-class CitationStatusDate1 with _$CitationStatusDate1 {
+sealed class CitationStatusDate1 with _$CitationStatusDate1 {
   /// [CitationStatusDate1] The Citation Resource enables reference to any
   ///  knowledge artifact for purposes of identification and attribution. The
   ///  Citation Resource supports existing reference structures and developing
@@ -1911,7 +1911,7 @@ class CitationStatusDate1 with _$CitationStatusDate1 {
 ///  practices such as versioning, expressing complex contributorship roles,
 ///  and referencing computable resources.
 @freezed
-class CitationTitle with _$CitationTitle {
+sealed class CitationTitle with _$CitationTitle {
   /// [CitationTitle] The Citation Resource enables reference to any knowledge
   ///  artifact for purposes of identification and attribution. The Citation
   ///  Resource supports existing reference structures and developing
@@ -2040,7 +2040,7 @@ class CitationTitle with _$CitationTitle {
 ///  practices such as versioning, expressing complex contributorship roles,
 ///  and referencing computable resources.
 @freezed
-class CitationAbstract with _$CitationAbstract {
+sealed class CitationAbstract with _$CitationAbstract {
   /// [CitationAbstract] The Citation Resource enables reference to any
   ///  knowledge artifact for purposes of identification and attribution. The
   ///  Citation Resource supports existing reference structures and developing
@@ -2179,7 +2179,7 @@ class CitationAbstract with _$CitationAbstract {
 ///  practices such as versioning, expressing complex contributorship roles,
 ///  and referencing computable resources.
 @freezed
-class CitationPart with _$CitationPart {
+sealed class CitationPart with _$CitationPart {
   /// [CitationPart] The Citation Resource enables reference to any knowledge
   ///  artifact for purposes of identification and attribution. The Citation
   ///  Resource supports existing reference structures and developing
@@ -2308,7 +2308,7 @@ class CitationPart with _$CitationPart {
 ///  publication practices such as versioning, expressing complex
 ///  contributorship roles, and referencing computable resources.
 @freezed
-class CitationRelatesTo with _$CitationRelatesTo {
+sealed class CitationRelatesTo with _$CitationRelatesTo {
   /// [CitationRelatesTo] The Citation Resource enables reference to any
   ///  knowledge artifact for purposes of identification and attribution. The
   ///  Citation Resource supports existing reference structures and developing
@@ -2497,7 +2497,7 @@ class CitationRelatesTo with _$CitationRelatesTo {
 ///  publication practices such as versioning, expressing complex
 ///  contributorship roles, and referencing computable resources.
 @freezed
-class CitationPublicationForm with _$CitationPublicationForm {
+sealed class CitationPublicationForm with _$CitationPublicationForm {
   /// [CitationPublicationForm] The Citation Resource enables reference to any
   ///  knowledge artifact for purposes of identification and attribution. The
   ///  Citation Resource supports existing reference structures and developing
@@ -2786,7 +2786,7 @@ class CitationPublicationForm with _$CitationPublicationForm {
 ///  publication practices such as versioning, expressing complex
 ///  contributorship roles, and referencing computable resources.
 @freezed
-class CitationPublishedIn with _$CitationPublishedIn {
+sealed class CitationPublishedIn with _$CitationPublishedIn {
   /// [CitationPublishedIn] The Citation Resource enables reference to any
   ///  knowledge artifact for purposes of identification and attribution. The
   ///  Citation Resource supports existing reference structures and developing
@@ -2934,7 +2934,7 @@ class CitationPublishedIn with _$CitationPublishedIn {
 ///  publication practices such as versioning, expressing complex
 ///  contributorship roles, and referencing computable resources.
 @freezed
-class CitationWebLocation with _$CitationWebLocation {
+sealed class CitationWebLocation with _$CitationWebLocation {
   /// [CitationWebLocation] The Citation Resource enables reference to any
   ///  knowledge artifact for purposes of identification and attribution. The
   ///  Citation Resource supports existing reference structures and developing
@@ -3060,7 +3060,7 @@ class CitationWebLocation with _$CitationWebLocation {
 ///  publication practices such as versioning, expressing complex
 ///  contributorship roles, and referencing computable resources.
 @freezed
-class CitationClassification1 with _$CitationClassification1 {
+sealed class CitationClassification1 with _$CitationClassification1 {
   /// [CitationClassification1] The Citation Resource enables reference to any
   ///  knowledge artifact for purposes of identification and attribution. The
   ///  Citation Resource supports existing reference structures and developing
@@ -3184,7 +3184,7 @@ class CitationClassification1 with _$CitationClassification1 {
 ///  publication practices such as versioning, expressing complex
 ///  contributorship roles, and referencing computable resources.
 @freezed
-class CitationContributorship with _$CitationContributorship {
+sealed class CitationContributorship with _$CitationContributorship {
   /// [CitationContributorship] The Citation Resource enables reference to any
   ///  knowledge artifact for purposes of identification and attribution. The
   ///  Citation Resource supports existing reference structures and developing
@@ -3318,7 +3318,7 @@ class CitationContributorship with _$CitationContributorship {
 ///  practices such as versioning, expressing complex contributorship roles,
 ///  and referencing computable resources.
 @freezed
-class CitationEntry with _$CitationEntry {
+sealed class CitationEntry with _$CitationEntry {
   /// [CitationEntry] The Citation Resource enables reference to any knowledge
   ///  artifact for purposes of identification and attribution. The Citation
   ///  Resource supports existing reference structures and developing
@@ -3497,7 +3497,7 @@ class CitationEntry with _$CitationEntry {
 ///  publication practices such as versioning, expressing complex
 ///  contributorship roles, and referencing computable resources.
 @freezed
-class CitationContributionInstance with _$CitationContributionInstance {
+sealed class CitationContributionInstance with _$CitationContributionInstance {
   /// [CitationContributionInstance] The Citation Resource enables reference to
   ///  any knowledge artifact for purposes of identification and attribution.
   ///  The Citation Resource supports existing reference structures and
@@ -3622,7 +3622,7 @@ class CitationContributionInstance with _$CitationContributionInstance {
 ///  practices such as versioning, expressing complex contributorship roles,
 ///  and referencing computable resources.
 @freezed
-class CitationSummary1 with _$CitationSummary1 {
+sealed class CitationSummary1 with _$CitationSummary1 {
   /// [CitationSummary1] The Citation Resource enables reference to any
   ///  knowledge artifact for purposes of identification and attribution. The
   ///  Citation Resource supports existing reference structures and developing
@@ -4329,7 +4329,7 @@ class Evidence with Resource, _$Evidence {
 ///  comparators, outcomes, measured variables, confounding variables), the
 ///  statistics, and the certainty of this evidence.
 @freezed
-class EvidenceVariableDefinition with _$EvidenceVariableDefinition {
+sealed class EvidenceVariableDefinition with _$EvidenceVariableDefinition {
   /// [EvidenceVariableDefinition] The Evidence Resource provides a
   ///  machine-interpretable expression of an evidence concept including the
   ///  evidence variables (e.g., population, exposures/interventions,
@@ -4478,7 +4478,7 @@ class EvidenceVariableDefinition with _$EvidenceVariableDefinition {
 ///  variables, confounding variables), the statistics, and the certainty of
 ///  this evidence.
 @freezed
-class EvidenceStatistic with _$EvidenceStatistic {
+sealed class EvidenceStatistic with _$EvidenceStatistic {
   /// [EvidenceStatistic] The Evidence Resource provides a
   ///  machine-interpretable expression of an evidence concept including the
   ///  evidence variables (e.g., population, exposures/interventions,
@@ -4669,7 +4669,7 @@ class EvidenceStatistic with _$EvidenceStatistic {
 ///  variables, confounding variables), the statistics, and the certainty of
 ///  this evidence.
 @freezed
-class EvidenceSampleSize with _$EvidenceSampleSize {
+sealed class EvidenceSampleSize with _$EvidenceSampleSize {
   /// [EvidenceSampleSize] The Evidence Resource provides a
   ///  machine-interpretable expression of an evidence concept including the
   ///  evidence variables (e.g., population, exposures/interventions,
@@ -4833,7 +4833,7 @@ class EvidenceSampleSize with _$EvidenceSampleSize {
 ///  comparators, outcomes, measured variables, confounding variables), the
 ///  statistics, and the certainty of this evidence.
 @freezed
-class EvidenceAttributeEstimate with _$EvidenceAttributeEstimate {
+sealed class EvidenceAttributeEstimate with _$EvidenceAttributeEstimate {
   /// [EvidenceAttributeEstimate] The Evidence Resource provides a
   ///  machine-interpretable expression of an evidence concept including the
   ///  evidence variables (e.g., population, exposures/interventions,
@@ -4995,7 +4995,7 @@ class EvidenceAttributeEstimate with _$EvidenceAttributeEstimate {
 ///  comparators, outcomes, measured variables, confounding variables), the
 ///  statistics, and the certainty of this evidence.
 @freezed
-class EvidenceModelCharacteristic with _$EvidenceModelCharacteristic {
+sealed class EvidenceModelCharacteristic with _$EvidenceModelCharacteristic {
   /// [EvidenceModelCharacteristic] The Evidence Resource provides a
   ///  machine-interpretable expression of an evidence concept including the
   ///  evidence variables (e.g., population, exposures/interventions,
@@ -5692,7 +5692,7 @@ class EvidenceVariable with Resource, _$EvidenceVariable {
 ///  variables, confounding variables), the statistics, and the certainty of
 ///  this evidence.
 @freezed
-class EvidenceCertainty with _$EvidenceCertainty {
+sealed class EvidenceCertainty with _$EvidenceCertainty {
   /// [EvidenceCertainty] The Evidence Resource provides a
   ///  machine-interpretable expression of an evidence concept including the
   ///  evidence variables (e.g., population, exposures/interventions,
@@ -6396,7 +6396,7 @@ class EvidenceReport with Resource, _$EvidenceReport {
 ///  support compositions of Evidence, EvidenceVariable, and Citation resources
 ///  and related concepts.
 @freezed
-class EvidenceReportSubject with _$EvidenceReportSubject {
+sealed class EvidenceReportSubject with _$EvidenceReportSubject {
   /// [EvidenceReportSubject] The EvidenceReport Resource is a specialized
   ///  container for a collection of resources and codeable concepts, adapted
   ///  to support compositions of Evidence, EvidenceVariable, and Citation
@@ -6512,7 +6512,7 @@ class EvidenceReportSubject with _$EvidenceReportSubject {
 ///  support compositions of Evidence, EvidenceVariable, and Citation resources
 ///  and related concepts.
 @freezed
-class EvidenceReportCharacteristic with _$EvidenceReportCharacteristic {
+sealed class EvidenceReportCharacteristic with _$EvidenceReportCharacteristic {
   /// [EvidenceReportCharacteristic] The EvidenceReport Resource is a
   ///  specialized container for a collection of resources and codeable
   ///  concepts, adapted to support compositions of Evidence, EvidenceVariable,
@@ -6669,7 +6669,7 @@ class EvidenceReportCharacteristic with _$EvidenceReportCharacteristic {
 ///  support compositions of Evidence, EvidenceVariable, and Citation resources
 ///  and related concepts.
 @freezed
-class EvidenceReportRelatesTo with _$EvidenceReportRelatesTo {
+sealed class EvidenceReportRelatesTo with _$EvidenceReportRelatesTo {
   /// [EvidenceReportRelatesTo] The EvidenceReport Resource is a specialized
   ///  container for a collection of resources and codeable concepts, adapted
   ///  to support compositions of Evidence, EvidenceVariable, and Citation
@@ -6792,7 +6792,7 @@ class EvidenceReportRelatesTo with _$EvidenceReportRelatesTo {
 ///  support compositions of Evidence, EvidenceVariable, and Citation resources
 ///  and related concepts.
 @freezed
-class EvidenceReportTarget with _$EvidenceReportTarget {
+sealed class EvidenceReportTarget with _$EvidenceReportTarget {
   /// [EvidenceReportTarget] The EvidenceReport Resource is a specialized
   ///  container for a collection of resources and codeable concepts, adapted
   ///  to support compositions of Evidence, EvidenceVariable, and Citation
@@ -6928,7 +6928,7 @@ class EvidenceReportTarget with _$EvidenceReportTarget {
 ///  support compositions of Evidence, EvidenceVariable, and Citation resources
 ///  and related concepts.
 @freezed
-class EvidenceReportSection with _$EvidenceReportSection {
+sealed class EvidenceReportSection with _$EvidenceReportSection {
   /// [EvidenceReportSection] The EvidenceReport Resource is a specialized
   ///  container for a collection of resources and codeable concepts, adapted
   ///  to support compositions of Evidence, EvidenceVariable, and Citation
@@ -7138,7 +7138,7 @@ class EvidenceReportSection with _$EvidenceReportSection {
 /// [EvidenceVariableCharacteristic] The EvidenceVariable resource describes an
 ///  element that knowledge (Evidence) is about.
 @freezed
-class EvidenceVariableCharacteristic with _$EvidenceVariableCharacteristic {
+sealed class EvidenceVariableCharacteristic with _$EvidenceVariableCharacteristic {
   /// [EvidenceVariableCharacteristic] The EvidenceVariable resource describes
   ///  an element that knowledge (Evidence) is about.
   const EvidenceVariableCharacteristic._();
@@ -7669,7 +7669,7 @@ class EvidenceVariableDefinitionByCombination
 /// [EvidenceVariableTimeFromEvent] The EvidenceVariable resource describes an
 ///  element that knowledge (Evidence) is about.
 @freezed
-class EvidenceVariableTimeFromEvent with _$EvidenceVariableTimeFromEvent {
+sealed class EvidenceVariableTimeFromEvent with _$EvidenceVariableTimeFromEvent {
   /// [EvidenceVariableTimeFromEvent] The EvidenceVariable resource describes
   ///  an element that knowledge (Evidence) is about.
   const EvidenceVariableTimeFromEvent._();
@@ -7835,7 +7835,7 @@ class EvidenceVariableTimeFromEvent with _$EvidenceVariableTimeFromEvent {
 /// [EvidenceVariableCategory] The EvidenceVariable resource describes an
 ///  element that knowledge (Evidence) is about.
 @freezed
-class EvidenceVariableCategory with _$EvidenceVariableCategory {
+sealed class EvidenceVariableCategory with _$EvidenceVariableCategory {
   /// [EvidenceVariableCategory] The EvidenceVariable resource describes an
   ///  element that knowledge (Evidence) is about.
   const EvidenceVariableCategory._();

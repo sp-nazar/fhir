@@ -75,7 +75,7 @@ class Order with Resource, _$Order {
 }
 
 @freezed
-class OrderWhen with _$OrderWhen {
+sealed class OrderWhen with _$OrderWhen {
   const OrderWhen._();
   const factory OrderWhen({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -255,7 +255,7 @@ class CommunicationRequest with Resource, _$CommunicationRequest {
 }
 
 @freezed
-class CommunicationRequestPayload with _$CommunicationRequestPayload {
+sealed class CommunicationRequestPayload with _$CommunicationRequestPayload {
   const CommunicationRequestPayload._();
   const factory CommunicationRequestPayload({
     @JsonKey(name: 'id') FhirId? fhirId,

@@ -15,7 +15,7 @@ part 'special_types.freezed.dart';
 part 'special_types.g.dart';
 
 @freezed
-class FhirMeta with _$FhirMeta {
+sealed class FhirMeta with _$FhirMeta {
   const FhirMeta._();
   const factory FhirMeta({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -66,7 +66,7 @@ class FhirMeta with _$FhirMeta {
 }
 
 @freezed
-class Reference with _$Reference {
+sealed class Reference with _$Reference {
   const Reference._();
   const factory Reference({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -114,7 +114,7 @@ class Reference with _$Reference {
 }
 
 @freezed
-class ElementDefinition with _$ElementDefinition {
+sealed class ElementDefinition with _$ElementDefinition {
   const ElementDefinition._();
   const factory ElementDefinition({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -496,7 +496,7 @@ class ElementDefinition with _$ElementDefinition {
 }
 
 @freezed
-class Narrative with _$Narrative {
+sealed class Narrative with _$Narrative {
   const Narrative._();
   const factory Narrative({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -544,7 +544,7 @@ class Narrative with _$Narrative {
 }
 
 @freezed
-class ElementDefinitionSlicing with _$ElementDefinitionSlicing {
+sealed class ElementDefinitionSlicing with _$ElementDefinitionSlicing {
   const ElementDefinitionSlicing._();
   const factory ElementDefinitionSlicing({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -595,7 +595,7 @@ class ElementDefinitionSlicing with _$ElementDefinitionSlicing {
 }
 
 @freezed
-class ElementDefinitionBase with _$ElementDefinitionBase {
+sealed class ElementDefinitionBase with _$ElementDefinitionBase {
   const ElementDefinitionBase._();
   const factory ElementDefinitionBase({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -644,7 +644,7 @@ class ElementDefinitionBase with _$ElementDefinitionBase {
 }
 
 @freezed
-class ElementDefinitionType with _$ElementDefinitionType {
+sealed class ElementDefinitionType with _$ElementDefinitionType {
   const ElementDefinitionType._();
   const factory ElementDefinitionType({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -693,7 +693,7 @@ class ElementDefinitionType with _$ElementDefinitionType {
 }
 
 @freezed
-class TypeCodeExtension with _$TypeCodeExtension {
+sealed class TypeCodeExtension with _$TypeCodeExtension {
   const TypeCodeExtension._();
   const factory TypeCodeExtension({
     @JsonKey(name: 'extension') List<FhirExtension>? extension_,
@@ -735,7 +735,7 @@ class TypeCodeExtension with _$TypeCodeExtension {
 }
 
 @freezed
-class ElementDefinitionConstraint with _$ElementDefinitionConstraint {
+sealed class ElementDefinitionConstraint with _$ElementDefinitionConstraint {
   const ElementDefinitionConstraint._();
   const factory ElementDefinitionConstraint({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -789,7 +789,7 @@ class ElementDefinitionConstraint with _$ElementDefinitionConstraint {
 }
 
 @freezed
-class ElementDefinitionBinding with _$ElementDefinitionBinding {
+sealed class ElementDefinitionBinding with _$ElementDefinitionBinding {
   const ElementDefinitionBinding._();
   const factory ElementDefinitionBinding({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -841,7 +841,7 @@ class ElementDefinitionBinding with _$ElementDefinitionBinding {
 }
 
 @freezed
-class ElementDefinitionMapping with _$ElementDefinitionMapping {
+sealed class ElementDefinitionMapping with _$ElementDefinitionMapping {
   const ElementDefinitionMapping._();
   const factory ElementDefinitionMapping({
     @JsonKey(name: 'id') FhirId? fhirId,

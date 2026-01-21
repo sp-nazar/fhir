@@ -658,7 +658,7 @@ class Measure with Resource, _$Measure {
 
 /// [MeasureGroup] The Measure resource provides the definition of a quality
 @freezed
-class MeasureGroup with _$MeasureGroup {
+sealed class MeasureGroup with _$MeasureGroup {
   /// [MeasureGroup] The Measure resource provides the definition of a quality
   const MeasureGroup._();
 
@@ -789,7 +789,7 @@ class MeasureGroup with _$MeasureGroup {
 
 /// [MeasurePopulation] The Measure resource provides the definition of a
 @freezed
-class MeasurePopulation with _$MeasurePopulation {
+sealed class MeasurePopulation with _$MeasurePopulation {
   /// [MeasurePopulation] The Measure resource provides the definition of a
   const MeasurePopulation._();
 
@@ -907,7 +907,7 @@ class MeasurePopulation with _$MeasurePopulation {
 
 /// [MeasureStratifier] The Measure resource provides the definition of a
 @freezed
-class MeasureStratifier with _$MeasureStratifier {
+sealed class MeasureStratifier with _$MeasureStratifier {
   /// [MeasureStratifier] The Measure resource provides the definition of a
   const MeasureStratifier._();
 
@@ -1042,7 +1042,7 @@ class MeasureStratifier with _$MeasureStratifier {
 
 /// [MeasureComponent] The Measure resource provides the definition of a
 @freezed
-class MeasureComponent with _$MeasureComponent {
+sealed class MeasureComponent with _$MeasureComponent {
   /// [MeasureComponent] The Measure resource provides the definition of a
   const MeasureComponent._();
 
@@ -1172,7 +1172,7 @@ class MeasureComponent with _$MeasureComponent {
 
 /// [MeasureSupplementalData] The Measure resource provides the definition
 @freezed
-class MeasureSupplementalData with _$MeasureSupplementalData {
+sealed class MeasureSupplementalData with _$MeasureSupplementalData {
   /// [MeasureSupplementalData] The Measure resource provides the definition
   const MeasureSupplementalData._();
 
@@ -1578,7 +1578,7 @@ class MeasureReport with Resource, _$MeasureReport {
 
 /// [MeasureReportGroup] The MeasureReport resource contains the results of
 @freezed
-class MeasureReportGroup with _$MeasureReportGroup {
+sealed class MeasureReportGroup with _$MeasureReportGroup {
   /// [MeasureReportGroup] The MeasureReport resource contains the results of
   const MeasureReportGroup._();
 
@@ -1705,7 +1705,7 @@ class MeasureReportGroup with _$MeasureReportGroup {
 
 /// [MeasureReportPopulation] The MeasureReport resource contains the
 @freezed
-class MeasureReportPopulation with _$MeasureReportPopulation {
+sealed class MeasureReportPopulation with _$MeasureReportPopulation {
   /// [MeasureReportPopulation] The MeasureReport resource contains the
   const MeasureReportPopulation._();
 
@@ -1824,7 +1824,7 @@ class MeasureReportPopulation with _$MeasureReportPopulation {
 
 /// [MeasureReportStratifier] The MeasureReport resource contains the
 @freezed
-class MeasureReportStratifier with _$MeasureReportStratifier {
+sealed class MeasureReportStratifier with _$MeasureReportStratifier {
   /// [MeasureReportStratifier] The MeasureReport resource contains the
   const MeasureReportStratifier._();
 
@@ -1937,7 +1937,7 @@ class MeasureReportStratifier with _$MeasureReportStratifier {
 
 /// [MeasureReportStratum] The MeasureReport resource contains the results
 @freezed
-class MeasureReportStratum with _$MeasureReportStratum {
+sealed class MeasureReportStratum with _$MeasureReportStratum {
   /// [MeasureReportStratum] The MeasureReport resource contains the results
   const MeasureReportStratum._();
 
@@ -2064,7 +2064,7 @@ class MeasureReportStratum with _$MeasureReportStratum {
 
 /// [MeasureReportComponent] The MeasureReport resource contains the results
 @freezed
-class MeasureReportComponent with _$MeasureReportComponent {
+sealed class MeasureReportComponent with _$MeasureReportComponent {
   /// [MeasureReportComponent] The MeasureReport resource contains the results
   const MeasureReportComponent._();
 
@@ -2171,7 +2171,7 @@ class MeasureReportComponent with _$MeasureReportComponent {
 
 /// [MeasureReportPopulation1] The MeasureReport resource contains the
 @freezed
-class MeasureReportPopulation1 with _$MeasureReportPopulation1 {
+sealed class MeasureReportPopulation1 with _$MeasureReportPopulation1 {
   /// [MeasureReportPopulation1] The MeasureReport resource contains the
   const MeasureReportPopulation1._();
 
@@ -2566,7 +2566,7 @@ class TestReport with Resource, _$TestReport {
 
 /// [TestReportParticipant] A summary of information based on the results of
 @freezed
-class TestReportParticipant with _$TestReportParticipant {
+sealed class TestReportParticipant with _$TestReportParticipant {
   /// [TestReportParticipant] A summary of information based on the results of
   const TestReportParticipant._();
 
@@ -2692,7 +2692,7 @@ class TestReportParticipant with _$TestReportParticipant {
 
 /// [TestReportSetup] A summary of information based on the results of
 @freezed
-class TestReportSetup with _$TestReportSetup {
+sealed class TestReportSetup with _$TestReportSetup {
   /// [TestReportSetup] A summary of information based on the results of
   const TestReportSetup._();
 
@@ -2793,7 +2793,7 @@ class TestReportSetup with _$TestReportSetup {
 
 /// [TestReportAction] A summary of information based on the results of
 @freezed
-class TestReportAction with _$TestReportAction {
+sealed class TestReportAction with _$TestReportAction {
   /// [TestReportAction] A summary of information based on the results of
   const TestReportAction._();
 
@@ -2901,7 +2901,7 @@ class TestReportAction with _$TestReportAction {
 
 /// [TestReportOperation] A summary of information based on the results of
 @freezed
-class TestReportOperation with _$TestReportOperation {
+sealed class TestReportOperation with _$TestReportOperation {
   /// [TestReportOperation] A summary of information based on the results of
   const TestReportOperation._();
 
@@ -3027,7 +3027,7 @@ class TestReportOperation with _$TestReportOperation {
 
 /// [TestReportAssert] A summary of information based on the results of
 @freezed
-class TestReportAssert with _$TestReportAssert {
+sealed class TestReportAssert with _$TestReportAssert {
   /// [TestReportAssert] A summary of information based on the results of
   const TestReportAssert._();
 
@@ -3153,7 +3153,7 @@ class TestReportAssert with _$TestReportAssert {
 
 /// [TestReportTest] A summary of information based on the results of
 @freezed
-class TestReportTest with _$TestReportTest {
+sealed class TestReportTest with _$TestReportTest {
   /// [TestReportTest] A summary of information based on the results of
   const TestReportTest._();
 
@@ -3278,7 +3278,7 @@ class TestReportTest with _$TestReportTest {
 
 /// [TestReportAction1] A summary of information based on the results of
 @freezed
-class TestReportAction1 with _$TestReportAction1 {
+sealed class TestReportAction1 with _$TestReportAction1 {
   /// [TestReportAction1] A summary of information based on the results of
   const TestReportAction1._();
 
@@ -3386,7 +3386,7 @@ class TestReportAction1 with _$TestReportAction1 {
 
 /// [TestReportTeardown] A summary of information based on the results of
 @freezed
-class TestReportTeardown with _$TestReportTeardown {
+sealed class TestReportTeardown with _$TestReportTeardown {
   /// [TestReportTeardown] A summary of information based on the results of
   const TestReportTeardown._();
 
@@ -3487,7 +3487,7 @@ class TestReportTeardown with _$TestReportTeardown {
 
 /// [TestReportAction2] A summary of information based on the results of
 @freezed
-class TestReportAction2 with _$TestReportAction2 {
+sealed class TestReportAction2 with _$TestReportAction2 {
   /// [TestReportAction2] A summary of information based on the results of
   const TestReportAction2._();
 
@@ -4005,7 +4005,7 @@ class TestScript with Resource, _$TestScript {
 
 /// [TestScriptOrigin] A structured set of tests against a FHIR server or
 @freezed
-class TestScriptOrigin with _$TestScriptOrigin {
+sealed class TestScriptOrigin with _$TestScriptOrigin {
   /// [TestScriptOrigin] A structured set of tests against a FHIR server or
   const TestScriptOrigin._();
 
@@ -4119,7 +4119,7 @@ class TestScriptOrigin with _$TestScriptOrigin {
 
 /// [TestScriptDestination] A structured set of tests against a FHIR server
 @freezed
-class TestScriptDestination with _$TestScriptDestination {
+sealed class TestScriptDestination with _$TestScriptDestination {
   /// [TestScriptDestination] A structured set of tests against a FHIR server
   const TestScriptDestination._();
 
@@ -4233,7 +4233,7 @@ class TestScriptDestination with _$TestScriptDestination {
 
 /// [TestScriptMetadata] A structured set of tests against a FHIR server or
 @freezed
-class TestScriptMetadata with _$TestScriptMetadata {
+sealed class TestScriptMetadata with _$TestScriptMetadata {
   /// [TestScriptMetadata] A structured set of tests against a FHIR server or
   const TestScriptMetadata._();
 
@@ -4342,7 +4342,7 @@ class TestScriptMetadata with _$TestScriptMetadata {
 
 /// [TestScriptLink] A structured set of tests against a FHIR server or
 @freezed
-class TestScriptLink with _$TestScriptLink {
+sealed class TestScriptLink with _$TestScriptLink {
   /// [TestScriptLink] A structured set of tests against a FHIR server or
   const TestScriptLink._();
 
@@ -4461,7 +4461,7 @@ class TestScriptLink with _$TestScriptLink {
 
 /// [TestScriptCapability] A structured set of tests against a FHIR server
 @freezed
-class TestScriptCapability with _$TestScriptCapability {
+sealed class TestScriptCapability with _$TestScriptCapability {
   /// [TestScriptCapability] A structured set of tests against a FHIR server
   const TestScriptCapability._();
 
@@ -4637,7 +4637,7 @@ class TestScriptCapability with _$TestScriptCapability {
 
 /// [TestScriptFixture] A structured set of tests against a FHIR server or
 @freezed
-class TestScriptFixture with _$TestScriptFixture {
+sealed class TestScriptFixture with _$TestScriptFixture {
   /// [TestScriptFixture] A structured set of tests against a FHIR server or
   const TestScriptFixture._();
 
@@ -4773,7 +4773,7 @@ class TestScriptFixture with _$TestScriptFixture {
 
 /// [TestScriptVariable] A structured set of tests against a FHIR server or
 @freezed
-class TestScriptVariable with _$TestScriptVariable {
+sealed class TestScriptVariable with _$TestScriptVariable {
   /// [TestScriptVariable] A structured set of tests against a FHIR server or
   const TestScriptVariable._();
 
@@ -4968,7 +4968,7 @@ class TestScriptVariable with _$TestScriptVariable {
 
 /// [TestScriptSetup] A structured set of tests against a FHIR server or
 @freezed
-class TestScriptSetup with _$TestScriptSetup {
+sealed class TestScriptSetup with _$TestScriptSetup {
   /// [TestScriptSetup] A structured set of tests against a FHIR server or
   const TestScriptSetup._();
 
@@ -5070,7 +5070,7 @@ class TestScriptSetup with _$TestScriptSetup {
 
 /// [TestScriptAction] A structured set of tests against a FHIR server or
 @freezed
-class TestScriptAction with _$TestScriptAction {
+sealed class TestScriptAction with _$TestScriptAction {
   /// [TestScriptAction] A structured set of tests against a FHIR server or
   const TestScriptAction._();
 
@@ -5179,7 +5179,7 @@ class TestScriptAction with _$TestScriptAction {
 
 /// [TestScriptOperation] A structured set of tests against a FHIR server or
 @freezed
-class TestScriptOperation with _$TestScriptOperation {
+sealed class TestScriptOperation with _$TestScriptOperation {
   /// [TestScriptOperation] A structured set of tests against a FHIR server or
   const TestScriptOperation._();
 
@@ -5464,7 +5464,7 @@ class TestScriptOperation with _$TestScriptOperation {
 
 /// [TestScriptRequestHeader] A structured set of tests against a FHIR
 @freezed
-class TestScriptRequestHeader with _$TestScriptRequestHeader {
+sealed class TestScriptRequestHeader with _$TestScriptRequestHeader {
   /// [TestScriptRequestHeader] A structured set of tests against a FHIR
   const TestScriptRequestHeader._();
 
@@ -5581,7 +5581,7 @@ class TestScriptRequestHeader with _$TestScriptRequestHeader {
 
 /// [TestScriptAssert] A structured set of tests against a FHIR server or
 @freezed
-class TestScriptAssert with _$TestScriptAssert {
+sealed class TestScriptAssert with _$TestScriptAssert {
   /// [TestScriptAssert] A structured set of tests against a FHIR server or
   const TestScriptAssert._();
 
@@ -5945,7 +5945,7 @@ class TestScriptAssert with _$TestScriptAssert {
 
 /// [TestScriptTest] A structured set of tests against a FHIR server or
 @freezed
-class TestScriptTest with _$TestScriptTest {
+sealed class TestScriptTest with _$TestScriptTest {
   /// [TestScriptTest] A structured set of tests against a FHIR server or
   const TestScriptTest._();
 
@@ -6071,7 +6071,7 @@ class TestScriptTest with _$TestScriptTest {
 
 /// [TestScriptAction1] A structured set of tests against a FHIR server or
 @freezed
-class TestScriptAction1 with _$TestScriptAction1 {
+sealed class TestScriptAction1 with _$TestScriptAction1 {
   /// [TestScriptAction1] A structured set of tests against a FHIR server or
   const TestScriptAction1._();
 
@@ -6180,7 +6180,7 @@ class TestScriptAction1 with _$TestScriptAction1 {
 
 /// [TestScriptTeardown] A structured set of tests against a FHIR server or
 @freezed
-class TestScriptTeardown with _$TestScriptTeardown {
+sealed class TestScriptTeardown with _$TestScriptTeardown {
   /// [TestScriptTeardown] A structured set of tests against a FHIR server or
   const TestScriptTeardown._();
 
@@ -6282,7 +6282,7 @@ class TestScriptTeardown with _$TestScriptTeardown {
 
 /// [TestScriptAction2] A structured set of tests against a FHIR server or
 @freezed
-class TestScriptAction2 with _$TestScriptAction2 {
+sealed class TestScriptAction2 with _$TestScriptAction2 {
   /// [TestScriptAction2] A structured set of tests against a FHIR server or
   const TestScriptAction2._();
 

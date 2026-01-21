@@ -167,7 +167,7 @@ class Device with Resource, _$Device {
 }
 
 @freezed
-class DeviceUdi with _$DeviceUdi {
+sealed class DeviceUdi with _$DeviceUdi {
   const DeviceUdi._();
   const factory DeviceUdi({
     String? deviceIdentifier,
@@ -385,7 +385,7 @@ class DeviceMetric with Resource, _$DeviceMetric {
 }
 
 @freezed
-class DeviceMetricCalibration with _$DeviceMetricCalibration {
+sealed class DeviceMetricCalibration with _$DeviceMetricCalibration {
   const DeviceMetricCalibration._();
   const factory DeviceMetricCalibration({
     DeviceMetricCalibrationType? type,
@@ -740,7 +740,7 @@ class HealthcareService with Resource, _$HealthcareService {
 }
 
 @freezed
-class HealthcareServiceAvailableTime with _$HealthcareServiceAvailableTime {
+sealed class HealthcareServiceAvailableTime with _$HealthcareServiceAvailableTime {
   const HealthcareServiceAvailableTime._();
   const factory HealthcareServiceAvailableTime({
     List<HealthcareServiceAvailableTimeDaysOfWeek>? daysOfWeek,
@@ -790,7 +790,7 @@ class HealthcareServiceAvailableTime with _$HealthcareServiceAvailableTime {
 }
 
 @freezed
-class HealthcareServiceNotAvailable with _$HealthcareServiceNotAvailable {
+sealed class HealthcareServiceNotAvailable with _$HealthcareServiceNotAvailable {
   const HealthcareServiceNotAvailable._();
   const factory HealthcareServiceNotAvailable({
     String? description,
@@ -1023,7 +1023,7 @@ class Location with Resource, _$Location {
 }
 
 @freezed
-class LocationPosition with _$LocationPosition {
+sealed class LocationPosition with _$LocationPosition {
   const LocationPosition._();
   const factory LocationPosition({
     FhirDecimal? longitude,
@@ -1355,7 +1355,7 @@ class Organization with Resource, _$Organization {
 }
 
 @freezed
-class OrganizationContact with _$OrganizationContact {
+sealed class OrganizationContact with _$OrganizationContact {
   const OrganizationContact._();
   const factory OrganizationContact({
     CodeableConcept? purpose,
@@ -1610,7 +1610,7 @@ class Substance with Resource, _$Substance {
 }
 
 @freezed
-class SubstanceInstance with _$SubstanceInstance {
+sealed class SubstanceInstance with _$SubstanceInstance {
   const SubstanceInstance._();
   const factory SubstanceInstance({
     Identifier? identifier,
@@ -1655,7 +1655,7 @@ class SubstanceInstance with _$SubstanceInstance {
 }
 
 @freezed
-class SubstanceIngredient with _$SubstanceIngredient {
+sealed class SubstanceIngredient with _$SubstanceIngredient {
   const SubstanceIngredient._();
   const factory SubstanceIngredient({
     Ratio? quantity,

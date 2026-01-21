@@ -6,55 +6,51 @@ part of 'draft_types.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$PopulationImpl _$$PopulationImplFromJson(Map<String, dynamic> json) =>
-    _$PopulationImpl(
-      fhirId: json['id'] as String?,
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      ageRange: json['ageRange'] == null
-          ? null
-          : Range.fromJson(json['ageRange'] as Map<String, dynamic>),
-      ageCodeableConcept: json['ageCodeableConcept'] == null
-          ? null
-          : CodeableConcept.fromJson(
-              json['ageCodeableConcept'] as Map<String, dynamic>),
-      gender: json['gender'] == null
-          ? null
-          : CodeableConcept.fromJson(json['gender'] as Map<String, dynamic>),
-      race: json['race'] == null
-          ? null
-          : CodeableConcept.fromJson(json['race'] as Map<String, dynamic>),
-      physiologicalCondition: json['physiologicalCondition'] == null
-          ? null
-          : CodeableConcept.fromJson(
-              json['physiologicalCondition'] as Map<String, dynamic>),
-    );
+_Population _$PopulationFromJson(Map<String, dynamic> json) => _Population(
+  fhirId: json['id'] as String?,
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  ageRange: json['ageRange'] == null
+      ? null
+      : Range.fromJson(json['ageRange'] as Map<String, dynamic>),
+  ageCodeableConcept: json['ageCodeableConcept'] == null
+      ? null
+      : CodeableConcept.fromJson(
+          json['ageCodeableConcept'] as Map<String, dynamic>,
+        ),
+  gender: json['gender'] == null
+      ? null
+      : CodeableConcept.fromJson(json['gender'] as Map<String, dynamic>),
+  race: json['race'] == null
+      ? null
+      : CodeableConcept.fromJson(json['race'] as Map<String, dynamic>),
+  physiologicalCondition: json['physiologicalCondition'] == null
+      ? null
+      : CodeableConcept.fromJson(
+          json['physiologicalCondition'] as Map<String, dynamic>,
+        ),
+);
 
-Map<String, dynamic> _$$PopulationImplToJson(_$PopulationImpl instance) =>
+Map<String, dynamic> _$PopulationToJson(_Population instance) =>
     <String, dynamic>{
-      if (instance.fhirId case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.ageRange?.toJson() case final value?) 'ageRange': value,
-      if (instance.ageCodeableConcept?.toJson() case final value?)
-        'ageCodeableConcept': value,
-      if (instance.gender?.toJson() case final value?) 'gender': value,
-      if (instance.race?.toJson() case final value?) 'race': value,
-      if (instance.physiologicalCondition?.toJson() case final value?)
-        'physiologicalCondition': value,
+      'id': ?instance.fhirId,
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'ageRange': ?instance.ageRange?.toJson(),
+      'ageCodeableConcept': ?instance.ageCodeableConcept?.toJson(),
+      'gender': ?instance.gender?.toJson(),
+      'race': ?instance.race?.toJson(),
+      'physiologicalCondition': ?instance.physiologicalCondition?.toJson(),
     };
 
-_$ProductShelfLifeImpl _$$ProductShelfLifeImplFromJson(
-        Map<String, dynamic> json) =>
-    _$ProductShelfLifeImpl(
+_ProductShelfLife _$ProductShelfLifeFromJson(Map<String, dynamic> json) =>
+    _ProductShelfLife(
       fhirId: json['id'] as String?,
       extension_: (json['extension'] as List<dynamic>?)
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -68,7 +64,8 @@ _$ProductShelfLifeImpl _$$ProductShelfLifeImplFromJson(
       periodDuration: json['periodDuration'] == null
           ? null
           : FhirDuration.fromJson(
-              json['periodDuration'] as Map<String, dynamic>),
+              json['periodDuration'] as Map<String, dynamic>,
+            ),
       periodString: json['periodString'] as String?,
       periodStringElement: json['_periodString'] == null
           ? null
@@ -79,30 +76,24 @@ _$ProductShelfLifeImpl _$$ProductShelfLifeImplFromJson(
               .toList(),
     );
 
-Map<String, dynamic> _$$ProductShelfLifeImplToJson(
-        _$ProductShelfLifeImpl instance) =>
+Map<String, dynamic> _$ProductShelfLifeToJson(_ProductShelfLife instance) =>
     <String, dynamic>{
-      if (instance.fhirId case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.type?.toJson() case final value?) 'type': value,
-      if (instance.periodDuration?.toJson() case final value?)
-        'periodDuration': value,
-      if (instance.periodString case final value?) 'periodString': value,
-      if (instance.periodStringElement?.toJson() case final value?)
-        '_periodString': value,
-      if (instance.specialPrecautionsForStorage?.map((e) => e.toJson()).toList()
-          case final value?)
-        'specialPrecautionsForStorage': value,
+      'id': ?instance.fhirId,
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'type': ?instance.type?.toJson(),
+      'periodDuration': ?instance.periodDuration?.toJson(),
+      'periodString': ?instance.periodString,
+      '_periodString': ?instance.periodStringElement?.toJson(),
+      'specialPrecautionsForStorage': ?instance.specialPrecautionsForStorage
+          ?.map((e) => e.toJson())
+          .toList(),
     };
 
-_$MarketingStatusImpl _$$MarketingStatusImplFromJson(
-        Map<String, dynamic> json) =>
-    _$MarketingStatusImpl(
+_MarketingStatus _$MarketingStatusFromJson(Map<String, dynamic> json) =>
+    _MarketingStatus(
       fhirId: json['id'] as String?,
       extension_: (json['extension'] as List<dynamic>?)
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -116,7 +107,8 @@ _$MarketingStatusImpl _$$MarketingStatusImplFromJson(
       jurisdiction: json['jurisdiction'] == null
           ? null
           : CodeableConcept.fromJson(
-              json['jurisdiction'] as Map<String, dynamic>),
+              json['jurisdiction'] as Map<String, dynamic>,
+            ),
       status: CodeableConcept.fromJson(json['status'] as Map<String, dynamic>),
       dateRange: json['dateRange'] == null
           ? null
@@ -129,23 +121,17 @@ _$MarketingStatusImpl _$$MarketingStatusImplFromJson(
           : Element.fromJson(json['_restoreDate'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$MarketingStatusImplToJson(
-        _$MarketingStatusImpl instance) =>
+Map<String, dynamic> _$MarketingStatusToJson(_MarketingStatus instance) =>
     <String, dynamic>{
-      if (instance.fhirId case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.country?.toJson() case final value?) 'country': value,
-      if (instance.jurisdiction?.toJson() case final value?)
-        'jurisdiction': value,
+      'id': ?instance.fhirId,
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'country': ?instance.country?.toJson(),
+      'jurisdiction': ?instance.jurisdiction?.toJson(),
       'status': instance.status.toJson(),
-      if (instance.dateRange?.toJson() case final value?) 'dateRange': value,
-      if (instance.restoreDate?.toJson() case final value?)
-        'restoreDate': value,
-      if (instance.restoreDateElement?.toJson() case final value?)
-        '_restoreDate': value,
+      'dateRange': ?instance.dateRange?.toJson(),
+      'restoreDate': ?instance.restoreDate?.toJson(),
+      '_restoreDate': ?instance.restoreDateElement?.toJson(),
     };

@@ -6,16 +6,15 @@ part of 'misc.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$ImplementationGuideImpl _$$ImplementationGuideImplFromJson(
-    Map<String, dynamic> json) {
-  $checkKeys(
-    json,
-    requiredKeys: const ['status'],
-  );
-  return _$ImplementationGuideImpl(
-    resourceType: $enumDecodeNullable(
-            _$Dstu2ResourceTypeEnumMap, json['resourceType'],
-            unknownValue: Dstu2ResourceType.ImplementationGuide) ??
+_ImplementationGuide _$ImplementationGuideFromJson(Map<String, dynamic> json) {
+  $checkKeys(json, requiredKeys: const ['status']);
+  return _ImplementationGuide(
+    resourceType:
+        $enumDecodeNullable(
+          _$Dstu2ResourceTypeEnumMap,
+          json['resourceType'],
+          unknownValue: Dstu2ResourceType.ImplementationGuide,
+        ) ??
         Dstu2ResourceType.ImplementationGuide,
     dbId: (json['dbId'] as num?)?.toInt(),
     fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
@@ -28,8 +27,9 @@ _$ImplementationGuideImpl _$$ImplementationGuideImplFromJson(
     implicitRulesElement: json['_implicitRules'] == null
         ? null
         : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-    language:
-        json['language'] == null ? null : FhirCode.fromJson(json['language']),
+    language: json['language'] == null
+        ? null
+        : FhirCode.fromJson(json['language']),
     languageElement: json['_language'] == null
         ? null
         : Element.fromJson(json['_language'] as Map<String, dynamic>),
@@ -57,8 +57,11 @@ _$ImplementationGuideImpl _$$ImplementationGuideImplFromJson(
     nameElement: json['_name'] == null
         ? null
         : Element.fromJson(json['_name'] as Map<String, dynamic>),
-    status: $enumDecode(_$ImplementationGuideStatusEnumMap, json['status'],
-        unknownValue: ImplementationGuideStatus.unknown),
+    status: $enumDecode(
+      _$ImplementationGuideStatusEnumMap,
+      json['status'],
+      unknownValue: ImplementationGuideStatus.unknown,
+    ),
     statusElement: json['_status'] == null
         ? null
         : Element.fromJson(json['_status'] as Map<String, dynamic>),
@@ -73,8 +76,9 @@ _$ImplementationGuideImpl _$$ImplementationGuideImplFromJson(
         ? null
         : Element.fromJson(json['_publisher'] as Map<String, dynamic>),
     contact: (json['contact'] as List<dynamic>?)
-        ?.map((e) =>
-            ImplementationGuideContact.fromJson(e as Map<String, dynamic>))
+        ?.map(
+          (e) => ImplementationGuideContact.fromJson(e as Map<String, dynamic>),
+        )
         .toList(),
     date: json['date'] == null
         ? null
@@ -97,93 +101,79 @@ _$ImplementationGuideImpl _$$ImplementationGuideImplFromJson(
         ? null
         : FhirId.fromJson(json['fhirVersion']),
     fhirVersionElement: (json['_fhirVersion'] as List<dynamic>?)
-        ?.map((e) =>
-            e == null ? null : Element.fromJson(e as Map<String, dynamic>))
+        ?.map(
+          (e) => e == null ? null : Element.fromJson(e as Map<String, dynamic>),
+        )
         .toList(),
     dependency: (json['dependency'] as List<dynamic>?)
-        ?.map((e) =>
-            ImplementationGuideDependency.fromJson(e as Map<String, dynamic>))
+        ?.map(
+          (e) =>
+              ImplementationGuideDependency.fromJson(e as Map<String, dynamic>),
+        )
         .toList(),
     package: (json['package'] as List<dynamic>)
-        .map((e) =>
-            ImplementationGuidePackage.fromJson(e as Map<String, dynamic>))
+        .map(
+          (e) => ImplementationGuidePackage.fromJson(e as Map<String, dynamic>),
+        )
         .toList(),
     global: (json['global'] as List<dynamic>?)
-        ?.map((e) =>
-            ImplementationGuideGlobal.fromJson(e as Map<String, dynamic>))
+        ?.map(
+          (e) => ImplementationGuideGlobal.fromJson(e as Map<String, dynamic>),
+        )
         .toList(),
     binary: (json['binary'] as List<dynamic>?)?.map(FhirUri.fromJson).toList(),
-    page:
-        ImplementationGuidePage.fromJson(json['page'] as Map<String, dynamic>),
+    page: ImplementationGuidePage.fromJson(
+      json['page'] as Map<String, dynamic>,
+    ),
   );
 }
 
-Map<String, dynamic> _$$ImplementationGuideImplToJson(
-        _$ImplementationGuideImpl instance) =>
-    <String, dynamic>{
-      'resourceType': _$Dstu2ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      'url': instance.url.toJson(),
-      if (instance.urlElement?.toJson() case final value?) '_url': value,
-      if (instance.version case final value?) 'version': value,
-      if (instance.versionElement?.toJson() case final value?)
-        '_version': value,
-      'name': instance.name,
-      if (instance.nameElement?.toJson() case final value?) '_name': value,
-      'status': _$ImplementationGuideStatusEnumMap[instance.status]!,
-      if (instance.statusElement?.toJson() case final value?) '_status': value,
-      if (instance.experimental?.toJson() case final value?)
-        'experimental': value,
-      if (instance.experimentalElement?.toJson() case final value?)
-        '_experimental': value,
-      if (instance.publisher case final value?) 'publisher': value,
-      if (instance.publisherElement?.toJson() case final value?)
-        '_publisher': value,
-      if (instance.contact?.map((e) => e.toJson()).toList() case final value?)
-        'contact': value,
-      if (instance.date?.toJson() case final value?) 'date': value,
-      if (instance.dateElement?.toJson() case final value?) '_date': value,
-      if (instance.description case final value?) 'description': value,
-      if (instance.descriptionElement?.toJson() case final value?)
-        '_description': value,
-      if (instance.useContext?.map((e) => e.toJson()).toList()
-          case final value?)
-        'useContext': value,
-      if (instance.copyright case final value?) 'copyright': value,
-      if (instance.copyrightElement?.toJson() case final value?)
-        '_copyright': value,
-      if (instance.fhirVersion?.toJson() case final value?)
-        'fhirVersion': value,
-      if (instance.fhirVersionElement?.map((e) => e?.toJson()).toList()
-          case final value?)
-        '_fhirVersion': value,
-      if (instance.dependency?.map((e) => e.toJson()).toList()
-          case final value?)
-        'dependency': value,
-      'package': instance.package.map((e) => e.toJson()).toList(),
-      if (instance.global?.map((e) => e.toJson()).toList() case final value?)
-        'global': value,
-      if (instance.binary?.map((e) => e.toJson()).toList() case final value?)
-        'binary': value,
-      'page': instance.page.toJson(),
-    };
+Map<String, dynamic> _$ImplementationGuideToJson(
+  _ImplementationGuide instance,
+) => <String, dynamic>{
+  'resourceType': _$Dstu2ResourceTypeEnumMap[instance.resourceType]!,
+  'id': ?instance.fhirId?.toJson(),
+  'meta': ?instance.meta?.toJson(),
+  'implicitRules': ?instance.implicitRules?.toJson(),
+  '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+  'language': ?instance.language?.toJson(),
+  '_language': ?instance.languageElement?.toJson(),
+  'text': ?instance.text?.toJson(),
+  'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'url': instance.url.toJson(),
+  '_url': ?instance.urlElement?.toJson(),
+  'version': ?instance.version,
+  '_version': ?instance.versionElement?.toJson(),
+  'name': instance.name,
+  '_name': ?instance.nameElement?.toJson(),
+  'status': _$ImplementationGuideStatusEnumMap[instance.status]!,
+  '_status': ?instance.statusElement?.toJson(),
+  'experimental': ?instance.experimental?.toJson(),
+  '_experimental': ?instance.experimentalElement?.toJson(),
+  'publisher': ?instance.publisher,
+  '_publisher': ?instance.publisherElement?.toJson(),
+  'contact': ?instance.contact?.map((e) => e.toJson()).toList(),
+  'date': ?instance.date?.toJson(),
+  '_date': ?instance.dateElement?.toJson(),
+  'description': ?instance.description,
+  '_description': ?instance.descriptionElement?.toJson(),
+  'useContext': ?instance.useContext?.map((e) => e.toJson()).toList(),
+  'copyright': ?instance.copyright,
+  '_copyright': ?instance.copyrightElement?.toJson(),
+  'fhirVersion': ?instance.fhirVersion?.toJson(),
+  '_fhirVersion': ?instance.fhirVersionElement
+      ?.map((e) => e?.toJson())
+      .toList(),
+  'dependency': ?instance.dependency?.map((e) => e.toJson()).toList(),
+  'package': instance.package.map((e) => e.toJson()).toList(),
+  'global': ?instance.global?.map((e) => e.toJson()).toList(),
+  'binary': ?instance.binary?.map((e) => e.toJson()).toList(),
+  'page': instance.page.toJson(),
+};
 
 const _$Dstu2ResourceTypeEnumMap = {
   Dstu2ResourceType.Account: 'Account',
@@ -290,69 +280,67 @@ const _$ImplementationGuideStatusEnumMap = {
   ImplementationGuideStatus.unknown: 'unknown',
 };
 
-_$ImplementationGuideContactImpl _$$ImplementationGuideContactImplFromJson(
-        Map<String, dynamic> json) =>
-    _$ImplementationGuideContactImpl(
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      name: json['name'] as String?,
-      telecom: (json['telecom'] as List<dynamic>?)
-          ?.map((e) => ContactPoint.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_ImplementationGuideContact _$ImplementationGuideContactFromJson(
+  Map<String, dynamic> json,
+) => _ImplementationGuideContact(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  name: json['name'] as String?,
+  telecom: (json['telecom'] as List<dynamic>?)
+      ?.map((e) => ContactPoint.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$ImplementationGuideContactImplToJson(
-        _$ImplementationGuideContactImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.name case final value?) 'name': value,
-      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
-        'telecom': value,
-    };
+Map<String, dynamic> _$ImplementationGuideContactToJson(
+  _ImplementationGuideContact instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'name': ?instance.name,
+  'telecom': ?instance.telecom?.map((e) => e.toJson()).toList(),
+};
 
-_$ImplementationGuideDependencyImpl
-    _$$ImplementationGuideDependencyImplFromJson(Map<String, dynamic> json) =>
-        _$ImplementationGuideDependencyImpl(
-          fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-          extension_: (json['extension'] as List<dynamic>?)
-              ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-              .toList(),
-          modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-              ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-              .toList(),
-          type: $enumDecode(_$DependencyTypeEnumMap, json['type'],
-              unknownValue: DependencyType.unknown),
-          uri: FhirUri.fromJson(json['uri']),
-          uriElement: json['_uri'] == null
-              ? null
-              : Element.fromJson(json['_uri'] as Map<String, dynamic>),
-        );
+_ImplementationGuideDependency _$ImplementationGuideDependencyFromJson(
+  Map<String, dynamic> json,
+) => _ImplementationGuideDependency(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  type: $enumDecode(
+    _$DependencyTypeEnumMap,
+    json['type'],
+    unknownValue: DependencyType.unknown,
+  ),
+  uri: FhirUri.fromJson(json['uri']),
+  uriElement: json['_uri'] == null
+      ? null
+      : Element.fromJson(json['_uri'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$ImplementationGuideDependencyImplToJson(
-        _$ImplementationGuideDependencyImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      'type': _$DependencyTypeEnumMap[instance.type]!,
-      'uri': instance.uri.toJson(),
-      if (instance.uriElement?.toJson() case final value?) '_uri': value,
-    };
+Map<String, dynamic> _$ImplementationGuideDependencyToJson(
+  _ImplementationGuideDependency instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'type': _$DependencyTypeEnumMap[instance.type]!,
+  'uri': instance.uri.toJson(),
+  '_uri': ?instance.uriElement?.toJson(),
+};
 
 const _$DependencyTypeEnumMap = {
   DependencyType.reference: 'reference',
@@ -360,13 +348,11 @@ const _$DependencyTypeEnumMap = {
   DependencyType.unknown: 'unknown',
 };
 
-_$ImplementationGuidePackageImpl _$$ImplementationGuidePackageImplFromJson(
-    Map<String, dynamic> json) {
-  $checkKeys(
-    json,
-    requiredKeys: const ['resource'],
-  );
-  return _$ImplementationGuidePackageImpl(
+_ImplementationGuidePackage _$ImplementationGuidePackageFromJson(
+  Map<String, dynamic> json,
+) {
+  $checkKeys(json, requiredKeys: const ['resource']);
+  return _ImplementationGuidePackage(
     fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
     extension_: (json['extension'] as List<dynamic>?)
         ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -377,103 +363,101 @@ _$ImplementationGuidePackageImpl _$$ImplementationGuidePackageImplFromJson(
     name: json['name'] as String,
     description: json['description'] as String?,
     resource: (json['resource'] as List<dynamic>)
-        .map((e) => ImplementationGuidePackageResource.fromJson(
-            e as Map<String, dynamic>))
+        .map(
+          (e) => ImplementationGuidePackageResource.fromJson(
+            e as Map<String, dynamic>,
+          ),
+        )
         .toList(),
   );
 }
 
-Map<String, dynamic> _$$ImplementationGuidePackageImplToJson(
-        _$ImplementationGuidePackageImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      'name': instance.name,
-      if (instance.description case final value?) 'description': value,
-      'resource': instance.resource.map((e) => e.toJson()).toList(),
-    };
+Map<String, dynamic> _$ImplementationGuidePackageToJson(
+  _ImplementationGuidePackage instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'name': instance.name,
+  'description': ?instance.description,
+  'resource': instance.resource.map((e) => e.toJson()).toList(),
+};
 
-_$ImplementationGuideGlobalImpl _$$ImplementationGuideGlobalImplFromJson(
-        Map<String, dynamic> json) =>
-    _$ImplementationGuideGlobalImpl(
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      type: FhirCode.fromJson(json['type']),
-      typeElement: json['_type'] == null
-          ? null
-          : Element.fromJson(json['_type'] as Map<String, dynamic>),
-      profile: Reference.fromJson(json['profile'] as Map<String, dynamic>),
-    );
+_ImplementationGuideGlobal _$ImplementationGuideGlobalFromJson(
+  Map<String, dynamic> json,
+) => _ImplementationGuideGlobal(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  type: FhirCode.fromJson(json['type']),
+  typeElement: json['_type'] == null
+      ? null
+      : Element.fromJson(json['_type'] as Map<String, dynamic>),
+  profile: Reference.fromJson(json['profile'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$ImplementationGuideGlobalImplToJson(
-        _$ImplementationGuideGlobalImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      'type': instance.type.toJson(),
-      if (instance.typeElement?.toJson() case final value?) '_type': value,
-      'profile': instance.profile.toJson(),
-    };
+Map<String, dynamic> _$ImplementationGuideGlobalToJson(
+  _ImplementationGuideGlobal instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'type': instance.type.toJson(),
+  '_type': ?instance.typeElement?.toJson(),
+  'profile': instance.profile.toJson(),
+};
 
-_$ImplementationGuidePageImpl _$$ImplementationGuidePageImplFromJson(
-        Map<String, dynamic> json) =>
-    _$ImplementationGuidePageImpl(
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      source: FhirUri.fromJson(json['source']),
-      name: json['name'] as String,
-      kind: $enumDecode(_$PageKindEnumMap, json['kind'],
-          unknownValue: PageKind.unknown),
-      type: (json['type'] as List<dynamic>?)?.map(FhirCode.fromJson).toList(),
-      package:
-          (json['package'] as List<dynamic>?)?.map((e) => e as String).toList(),
-      format: json['format'] == null ? null : FhirCode.fromJson(json['format']),
-      page: (json['page'] as List<dynamic>?)
-          ?.map((e) =>
-              ImplementationGuidePage.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_ImplementationGuidePage _$ImplementationGuidePageFromJson(
+  Map<String, dynamic> json,
+) => _ImplementationGuidePage(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  source: FhirUri.fromJson(json['source']),
+  name: json['name'] as String,
+  kind: $enumDecode(
+    _$PageKindEnumMap,
+    json['kind'],
+    unknownValue: PageKind.unknown,
+  ),
+  type: (json['type'] as List<dynamic>?)?.map(FhirCode.fromJson).toList(),
+  package: (json['package'] as List<dynamic>?)
+      ?.map((e) => e as String)
+      .toList(),
+  format: json['format'] == null ? null : FhirCode.fromJson(json['format']),
+  page: (json['page'] as List<dynamic>?)
+      ?.map((e) => ImplementationGuidePage.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$ImplementationGuidePageImplToJson(
-        _$ImplementationGuidePageImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      'source': instance.source.toJson(),
-      'name': instance.name,
-      'kind': _$PageKindEnumMap[instance.kind]!,
-      if (instance.type?.map((e) => e.toJson()).toList() case final value?)
-        'type': value,
-      if (instance.package case final value?) 'package': value,
-      if (instance.format?.toJson() case final value?) 'format': value,
-      if (instance.page?.map((e) => e.toJson()).toList() case final value?)
-        'page': value,
-    };
+Map<String, dynamic> _$ImplementationGuidePageToJson(
+  _ImplementationGuidePage instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'source': instance.source.toJson(),
+  'name': instance.name,
+  'kind': _$PageKindEnumMap[instance.kind]!,
+  'type': ?instance.type?.map((e) => e.toJson()).toList(),
+  'package': ?instance.package,
+  'format': ?instance.format?.toJson(),
+  'page': ?instance.page?.map((e) => e.toJson()).toList(),
+};
 
 const _$PageKindEnumMap = {
   PageKind.page: 'page',
@@ -487,58 +471,55 @@ const _$PageKindEnumMap = {
   PageKind.unknown: 'unknown',
 };
 
-_$ImplementationGuidePackageResourceImpl
-    _$$ImplementationGuidePackageResourceImplFromJson(
-            Map<String, dynamic> json) =>
-        _$ImplementationGuidePackageResourceImpl(
-          fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-          extension_: (json['extension'] as List<dynamic>?)
-              ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-              .toList(),
-          modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-              ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-              .toList(),
-          purpose: $enumDecode(_$ResourcePurposeEnumMap, json['purpose'],
-              unknownValue: ResourcePurpose.unknown),
-          name: json['name'] as String?,
-          description: json['description'] as String?,
-          acronym: json['acronym'] as String?,
-          acronymElement: json['_acronym'] == null
-              ? null
-              : Element.fromJson(json['_acronym'] as Map<String, dynamic>),
-          sourceUri: json['sourceUri'] == null
-              ? null
-              : FhirUri.fromJson(json['sourceUri']),
-          sourceReference: json['sourceReference'] == null
-              ? null
-              : Reference.fromJson(
-                  json['sourceReference'] as Map<String, dynamic>),
-          exampleFor: json['exampleFor'] == null
-              ? null
-              : Reference.fromJson(json['exampleFor'] as Map<String, dynamic>),
-        );
+_ImplementationGuidePackageResource
+_$ImplementationGuidePackageResourceFromJson(Map<String, dynamic> json) =>
+    _ImplementationGuidePackageResource(
+      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+      extension_: (json['extension'] as List<dynamic>?)
+          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+          .toList(),
+      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+          .toList(),
+      purpose: $enumDecode(
+        _$ResourcePurposeEnumMap,
+        json['purpose'],
+        unknownValue: ResourcePurpose.unknown,
+      ),
+      name: json['name'] as String?,
+      description: json['description'] as String?,
+      acronym: json['acronym'] as String?,
+      acronymElement: json['_acronym'] == null
+          ? null
+          : Element.fromJson(json['_acronym'] as Map<String, dynamic>),
+      sourceUri: json['sourceUri'] == null
+          ? null
+          : FhirUri.fromJson(json['sourceUri']),
+      sourceReference: json['sourceReference'] == null
+          ? null
+          : Reference.fromJson(json['sourceReference'] as Map<String, dynamic>),
+      exampleFor: json['exampleFor'] == null
+          ? null
+          : Reference.fromJson(json['exampleFor'] as Map<String, dynamic>),
+    );
 
-Map<String, dynamic> _$$ImplementationGuidePackageResourceImplToJson(
-        _$ImplementationGuidePackageResourceImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      'purpose': _$ResourcePurposeEnumMap[instance.purpose]!,
-      if (instance.name case final value?) 'name': value,
-      if (instance.description case final value?) 'description': value,
-      if (instance.acronym case final value?) 'acronym': value,
-      if (instance.acronymElement?.toJson() case final value?)
-        '_acronym': value,
-      if (instance.sourceUri?.toJson() case final value?) 'sourceUri': value,
-      if (instance.sourceReference?.toJson() case final value?)
-        'sourceReference': value,
-      if (instance.exampleFor?.toJson() case final value?) 'exampleFor': value,
-    };
+Map<String, dynamic> _$ImplementationGuidePackageResourceToJson(
+  _ImplementationGuidePackageResource instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'purpose': _$ResourcePurposeEnumMap[instance.purpose]!,
+  'name': ?instance.name,
+  'description': ?instance.description,
+  'acronym': ?instance.acronym,
+  '_acronym': ?instance.acronymElement?.toJson(),
+  'sourceUri': ?instance.sourceUri?.toJson(),
+  'sourceReference': ?instance.sourceReference?.toJson(),
+  'exampleFor': ?instance.exampleFor?.toJson(),
+};
 
 const _$ResourcePurposeEnumMap = {
   ResourcePurpose.example: 'example',
@@ -550,179 +531,164 @@ const _$ResourcePurposeEnumMap = {
   ResourcePurpose.unknown: 'unknown',
 };
 
-_$TestScriptImpl _$$TestScriptImplFromJson(Map<String, dynamic> json) =>
-    _$TestScriptImpl(
-      resourceType: $enumDecodeNullable(
-              _$Dstu2ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Dstu2ResourceType.TestScript) ??
-          Dstu2ResourceType.TestScript,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      url: FhirUri.fromJson(json['url']),
-      urlElement: json['_url'] == null
-          ? null
-          : Element.fromJson(json['_url'] as Map<String, dynamic>),
-      version: json['version'] as String?,
-      name: json['name'] as String,
-      nameElement: json['_name'] == null
-          ? null
-          : Element.fromJson(json['_name'] as Map<String, dynamic>),
-      status: $enumDecode(_$TestScriptStatusEnumMap, json['status'],
-          unknownValue: TestScriptStatus.unknown),
-      statusElement: json['_status'] == null
-          ? null
-          : Element.fromJson(json['_status'] as Map<String, dynamic>),
-      identifier: json['identifier'] == null
-          ? null
-          : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
-      experimental: json['experimental'] == null
-          ? null
-          : FhirBoolean.fromJson(json['experimental']),
-      experimentalElement: json['_experimental'] == null
-          ? null
-          : Element.fromJson(json['_experimental'] as Map<String, dynamic>),
-      publisher: json['publisher'] as String?,
-      publisherElement: json['_publisher'] == null
-          ? null
-          : Element.fromJson(json['_publisher'] as Map<String, dynamic>),
-      contact: (json['contact'] as List<dynamic>?)
-          ?.map((e) => TestScriptContact.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      date: json['date'] == null
-          ? null
-          : FhirDateTime.fromJson(json['date'] as String),
-      dateElement: json['_date'] == null
-          ? null
-          : Element.fromJson(json['_date'] as Map<String, dynamic>),
-      description: json['description'] as String?,
-      descriptionElement: json['_description'] == null
-          ? null
-          : Element.fromJson(json['_description'] as Map<String, dynamic>),
-      useContext: (json['useContext'] as List<dynamic>?)
-          ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      requirements: json['requirements'] as String?,
-      copyright: json['copyright'] as String?,
-      copyrightElement: json['_copyright'] == null
-          ? null
-          : Element.fromJson(json['_copyright'] as Map<String, dynamic>),
-      metadata: json['metadata'] == null
-          ? null
-          : TestScriptMetadata.fromJson(
-              json['metadata'] as Map<String, dynamic>),
-      multiserver: json['multiserver'] == null
-          ? null
-          : FhirBoolean.fromJson(json['multiserver']),
-      fixture: (json['fixture'] as List<dynamic>?)
-          ?.map((e) => TestScriptFixture.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      profile: (json['profile'] as List<dynamic>?)
-          ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      variable: (json['variable'] as List<dynamic>?)
-          ?.map((e) => TestScriptVariable.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      setup: json['setup'] == null
-          ? null
-          : TestScriptSetup.fromJson(json['setup'] as Map<String, dynamic>),
-      test: (json['test'] as List<dynamic>?)
-          ?.map((e) => TestScriptTest.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      teardown: json['teardown'] == null
-          ? null
-          : TestScriptTeardown.fromJson(
-              json['teardown'] as Map<String, dynamic>),
-    );
+_TestScript _$TestScriptFromJson(Map<String, dynamic> json) => _TestScript(
+  resourceType:
+      $enumDecodeNullable(
+        _$Dstu2ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: Dstu2ResourceType.TestScript,
+      ) ??
+      Dstu2ResourceType.TestScript,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  url: FhirUri.fromJson(json['url']),
+  urlElement: json['_url'] == null
+      ? null
+      : Element.fromJson(json['_url'] as Map<String, dynamic>),
+  version: json['version'] as String?,
+  name: json['name'] as String,
+  nameElement: json['_name'] == null
+      ? null
+      : Element.fromJson(json['_name'] as Map<String, dynamic>),
+  status: $enumDecode(
+    _$TestScriptStatusEnumMap,
+    json['status'],
+    unknownValue: TestScriptStatus.unknown,
+  ),
+  statusElement: json['_status'] == null
+      ? null
+      : Element.fromJson(json['_status'] as Map<String, dynamic>),
+  identifier: json['identifier'] == null
+      ? null
+      : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
+  experimental: json['experimental'] == null
+      ? null
+      : FhirBoolean.fromJson(json['experimental']),
+  experimentalElement: json['_experimental'] == null
+      ? null
+      : Element.fromJson(json['_experimental'] as Map<String, dynamic>),
+  publisher: json['publisher'] as String?,
+  publisherElement: json['_publisher'] == null
+      ? null
+      : Element.fromJson(json['_publisher'] as Map<String, dynamic>),
+  contact: (json['contact'] as List<dynamic>?)
+      ?.map((e) => TestScriptContact.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  date: json['date'] == null
+      ? null
+      : FhirDateTime.fromJson(json['date'] as String),
+  dateElement: json['_date'] == null
+      ? null
+      : Element.fromJson(json['_date'] as Map<String, dynamic>),
+  description: json['description'] as String?,
+  descriptionElement: json['_description'] == null
+      ? null
+      : Element.fromJson(json['_description'] as Map<String, dynamic>),
+  useContext: (json['useContext'] as List<dynamic>?)
+      ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  requirements: json['requirements'] as String?,
+  copyright: json['copyright'] as String?,
+  copyrightElement: json['_copyright'] == null
+      ? null
+      : Element.fromJson(json['_copyright'] as Map<String, dynamic>),
+  metadata: json['metadata'] == null
+      ? null
+      : TestScriptMetadata.fromJson(json['metadata'] as Map<String, dynamic>),
+  multiserver: json['multiserver'] == null
+      ? null
+      : FhirBoolean.fromJson(json['multiserver']),
+  fixture: (json['fixture'] as List<dynamic>?)
+      ?.map((e) => TestScriptFixture.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  profile: (json['profile'] as List<dynamic>?)
+      ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  variable: (json['variable'] as List<dynamic>?)
+      ?.map((e) => TestScriptVariable.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  setup: json['setup'] == null
+      ? null
+      : TestScriptSetup.fromJson(json['setup'] as Map<String, dynamic>),
+  test: (json['test'] as List<dynamic>?)
+      ?.map((e) => TestScriptTest.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  teardown: json['teardown'] == null
+      ? null
+      : TestScriptTeardown.fromJson(json['teardown'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$TestScriptImplToJson(_$TestScriptImpl instance) =>
+Map<String, dynamic> _$TestScriptToJson(_TestScript instance) =>
     <String, dynamic>{
       'resourceType': _$Dstu2ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
+      'id': ?instance.fhirId?.toJson(),
+      'meta': ?instance.meta?.toJson(),
+      'implicitRules': ?instance.implicitRules?.toJson(),
+      '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+      'language': ?instance.language?.toJson(),
+      '_language': ?instance.languageElement?.toJson(),
+      'text': ?instance.text?.toJson(),
+      'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
       'url': instance.url.toJson(),
-      if (instance.urlElement?.toJson() case final value?) '_url': value,
-      if (instance.version case final value?) 'version': value,
+      '_url': ?instance.urlElement?.toJson(),
+      'version': ?instance.version,
       'name': instance.name,
-      if (instance.nameElement?.toJson() case final value?) '_name': value,
+      '_name': ?instance.nameElement?.toJson(),
       'status': _$TestScriptStatusEnumMap[instance.status]!,
-      if (instance.statusElement?.toJson() case final value?) '_status': value,
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      if (instance.experimental?.toJson() case final value?)
-        'experimental': value,
-      if (instance.experimentalElement?.toJson() case final value?)
-        '_experimental': value,
-      if (instance.publisher case final value?) 'publisher': value,
-      if (instance.publisherElement?.toJson() case final value?)
-        '_publisher': value,
-      if (instance.contact?.map((e) => e.toJson()).toList() case final value?)
-        'contact': value,
-      if (instance.date?.toJson() case final value?) 'date': value,
-      if (instance.dateElement?.toJson() case final value?) '_date': value,
-      if (instance.description case final value?) 'description': value,
-      if (instance.descriptionElement?.toJson() case final value?)
-        '_description': value,
-      if (instance.useContext?.map((e) => e.toJson()).toList()
-          case final value?)
-        'useContext': value,
-      if (instance.requirements case final value?) 'requirements': value,
-      if (instance.copyright case final value?) 'copyright': value,
-      if (instance.copyrightElement?.toJson() case final value?)
-        '_copyright': value,
-      if (instance.metadata?.toJson() case final value?) 'metadata': value,
-      if (instance.multiserver?.toJson() case final value?)
-        'multiserver': value,
-      if (instance.fixture?.map((e) => e.toJson()).toList() case final value?)
-        'fixture': value,
-      if (instance.profile?.map((e) => e.toJson()).toList() case final value?)
-        'profile': value,
-      if (instance.variable?.map((e) => e.toJson()).toList() case final value?)
-        'variable': value,
-      if (instance.setup?.toJson() case final value?) 'setup': value,
-      if (instance.test?.map((e) => e.toJson()).toList() case final value?)
-        'test': value,
-      if (instance.teardown?.toJson() case final value?) 'teardown': value,
+      '_status': ?instance.statusElement?.toJson(),
+      'identifier': ?instance.identifier?.toJson(),
+      'experimental': ?instance.experimental?.toJson(),
+      '_experimental': ?instance.experimentalElement?.toJson(),
+      'publisher': ?instance.publisher,
+      '_publisher': ?instance.publisherElement?.toJson(),
+      'contact': ?instance.contact?.map((e) => e.toJson()).toList(),
+      'date': ?instance.date?.toJson(),
+      '_date': ?instance.dateElement?.toJson(),
+      'description': ?instance.description,
+      '_description': ?instance.descriptionElement?.toJson(),
+      'useContext': ?instance.useContext?.map((e) => e.toJson()).toList(),
+      'requirements': ?instance.requirements,
+      'copyright': ?instance.copyright,
+      '_copyright': ?instance.copyrightElement?.toJson(),
+      'metadata': ?instance.metadata?.toJson(),
+      'multiserver': ?instance.multiserver?.toJson(),
+      'fixture': ?instance.fixture?.map((e) => e.toJson()).toList(),
+      'profile': ?instance.profile?.map((e) => e.toJson()).toList(),
+      'variable': ?instance.variable?.map((e) => e.toJson()).toList(),
+      'setup': ?instance.setup?.toJson(),
+      'test': ?instance.test?.map((e) => e.toJson()).toList(),
+      'teardown': ?instance.teardown?.toJson(),
     };
 
 const _$TestScriptStatusEnumMap = {
@@ -732,9 +698,8 @@ const _$TestScriptStatusEnumMap = {
   TestScriptStatus.unknown: 'unknown',
 };
 
-_$TestScriptContactImpl _$$TestScriptContactImplFromJson(
-        Map<String, dynamic> json) =>
-    _$TestScriptContactImpl(
+_TestScriptContact _$TestScriptContactFromJson(Map<String, dynamic> json) =>
+    _TestScriptContact(
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       extension_: (json['extension'] as List<dynamic>?)
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -748,28 +713,20 @@ _$TestScriptContactImpl _$$TestScriptContactImplFromJson(
           .toList(),
     );
 
-Map<String, dynamic> _$$TestScriptContactImplToJson(
-        _$TestScriptContactImpl instance) =>
+Map<String, dynamic> _$TestScriptContactToJson(_TestScriptContact instance) =>
     <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.name case final value?) 'name': value,
-      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
-        'telecom': value,
+      'id': ?instance.fhirId?.toJson(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'name': ?instance.name,
+      'telecom': ?instance.telecom?.map((e) => e.toJson()).toList(),
     };
 
-_$TestScriptMetadataImpl _$$TestScriptMetadataImplFromJson(
-    Map<String, dynamic> json) {
-  $checkKeys(
-    json,
-    requiredKeys: const ['capability'],
-  );
-  return _$TestScriptMetadataImpl(
+_TestScriptMetadata _$TestScriptMetadataFromJson(Map<String, dynamic> json) {
+  $checkKeys(json, requiredKeys: const ['capability']);
+  return _TestScriptMetadata(
     fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
     extension_: (json['extension'] as List<dynamic>?)
         ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -781,139 +738,123 @@ _$TestScriptMetadataImpl _$$TestScriptMetadataImplFromJson(
         ?.map((e) => TestScriptMetadataLink.fromJson(e as Map<String, dynamic>))
         .toList(),
     capability: (json['capability'] as List<dynamic>)
-        .map((e) =>
-            TestScriptMetadataCapability.fromJson(e as Map<String, dynamic>))
+        .map(
+          (e) =>
+              TestScriptMetadataCapability.fromJson(e as Map<String, dynamic>),
+        )
         .toList(),
   );
 }
 
-Map<String, dynamic> _$$TestScriptMetadataImplToJson(
-        _$TestScriptMetadataImpl instance) =>
+Map<String, dynamic> _$TestScriptMetadataToJson(_TestScriptMetadata instance) =>
     <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.link?.map((e) => e.toJson()).toList() case final value?)
-        'link': value,
+      'id': ?instance.fhirId?.toJson(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'link': ?instance.link?.map((e) => e.toJson()).toList(),
       'capability': instance.capability.map((e) => e.toJson()).toList(),
     };
 
-_$TestScriptMetadataLinkImpl _$$TestScriptMetadataLinkImplFromJson(
-        Map<String, dynamic> json) =>
-    _$TestScriptMetadataLinkImpl(
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      url: FhirUri.fromJson(json['url']),
-      urlElement: json['_url'] == null
-          ? null
-          : Element.fromJson(json['_url'] as Map<String, dynamic>),
-      description: json['description'] as String?,
-      descriptionElement: json['_description'] == null
-          ? null
-          : Element.fromJson(json['_description'] as Map<String, dynamic>),
-    );
+_TestScriptMetadataLink _$TestScriptMetadataLinkFromJson(
+  Map<String, dynamic> json,
+) => _TestScriptMetadataLink(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  url: FhirUri.fromJson(json['url']),
+  urlElement: json['_url'] == null
+      ? null
+      : Element.fromJson(json['_url'] as Map<String, dynamic>),
+  description: json['description'] as String?,
+  descriptionElement: json['_description'] == null
+      ? null
+      : Element.fromJson(json['_description'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$TestScriptMetadataLinkImplToJson(
-        _$TestScriptMetadataLinkImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      'url': instance.url.toJson(),
-      if (instance.urlElement?.toJson() case final value?) '_url': value,
-      if (instance.description case final value?) 'description': value,
-      if (instance.descriptionElement?.toJson() case final value?)
-        '_description': value,
-    };
+Map<String, dynamic> _$TestScriptMetadataLinkToJson(
+  _TestScriptMetadataLink instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'url': instance.url.toJson(),
+  '_url': ?instance.urlElement?.toJson(),
+  'description': ?instance.description,
+  '_description': ?instance.descriptionElement?.toJson(),
+};
 
-_$TestScriptMetadataCapabilityImpl _$$TestScriptMetadataCapabilityImplFromJson(
-        Map<String, dynamic> json) =>
-    _$TestScriptMetadataCapabilityImpl(
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      required_: json['required'] == null
-          ? null
-          : FhirBoolean.fromJson(json['required']),
-      requiredElement: json['_required'] == null
-          ? null
-          : Element.fromJson(json['_required'] as Map<String, dynamic>),
-      validated: json['validated'] == null
-          ? null
-          : FhirBoolean.fromJson(json['validated']),
-      validatedElement: json['_validated'] == null
-          ? null
-          : Element.fromJson(json['_validated'] as Map<String, dynamic>),
-      description: json['description'] as String?,
-      descriptionElement: json['_description'] == null
-          ? null
-          : Element.fromJson(json['_description'] as Map<String, dynamic>),
-      destination: json['destination'] == null
-          ? null
-          : FhirInteger.fromJson(json['destination']),
-      destinationElement: json['_destination'] == null
-          ? null
-          : Element.fromJson(json['_destination'] as Map<String, dynamic>),
-      link: (json['link'] as List<dynamic>?)?.map(FhirUri.fromJson).toList(),
-      linkElement: (json['_link'] as List<dynamic>?)
-          ?.map((e) =>
-              e == null ? null : Element.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      conformance:
-          Reference.fromJson(json['conformance'] as Map<String, dynamic>),
-    );
+_TestScriptMetadataCapability _$TestScriptMetadataCapabilityFromJson(
+  Map<String, dynamic> json,
+) => _TestScriptMetadataCapability(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  required_: json['required'] == null
+      ? null
+      : FhirBoolean.fromJson(json['required']),
+  requiredElement: json['_required'] == null
+      ? null
+      : Element.fromJson(json['_required'] as Map<String, dynamic>),
+  validated: json['validated'] == null
+      ? null
+      : FhirBoolean.fromJson(json['validated']),
+  validatedElement: json['_validated'] == null
+      ? null
+      : Element.fromJson(json['_validated'] as Map<String, dynamic>),
+  description: json['description'] as String?,
+  descriptionElement: json['_description'] == null
+      ? null
+      : Element.fromJson(json['_description'] as Map<String, dynamic>),
+  destination: json['destination'] == null
+      ? null
+      : FhirInteger.fromJson(json['destination']),
+  destinationElement: json['_destination'] == null
+      ? null
+      : Element.fromJson(json['_destination'] as Map<String, dynamic>),
+  link: (json['link'] as List<dynamic>?)?.map(FhirUri.fromJson).toList(),
+  linkElement: (json['_link'] as List<dynamic>?)
+      ?.map(
+        (e) => e == null ? null : Element.fromJson(e as Map<String, dynamic>),
+      )
+      .toList(),
+  conformance: Reference.fromJson(json['conformance'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$TestScriptMetadataCapabilityImplToJson(
-        _$TestScriptMetadataCapabilityImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.required_?.toJson() case final value?) 'required': value,
-      if (instance.requiredElement?.toJson() case final value?)
-        '_required': value,
-      if (instance.validated?.toJson() case final value?) 'validated': value,
-      if (instance.validatedElement?.toJson() case final value?)
-        '_validated': value,
-      if (instance.description case final value?) 'description': value,
-      if (instance.descriptionElement?.toJson() case final value?)
-        '_description': value,
-      if (instance.destination?.toJson() case final value?)
-        'destination': value,
-      if (instance.destinationElement?.toJson() case final value?)
-        '_destination': value,
-      if (instance.link?.map((e) => e.toJson()).toList() case final value?)
-        'link': value,
-      if (instance.linkElement?.map((e) => e?.toJson()).toList()
-          case final value?)
-        '_link': value,
-      'conformance': instance.conformance.toJson(),
-    };
+Map<String, dynamic> _$TestScriptMetadataCapabilityToJson(
+  _TestScriptMetadataCapability instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'required': ?instance.required_?.toJson(),
+  '_required': ?instance.requiredElement?.toJson(),
+  'validated': ?instance.validated?.toJson(),
+  '_validated': ?instance.validatedElement?.toJson(),
+  'description': ?instance.description,
+  '_description': ?instance.descriptionElement?.toJson(),
+  'destination': ?instance.destination?.toJson(),
+  '_destination': ?instance.destinationElement?.toJson(),
+  'link': ?instance.link?.map((e) => e.toJson()).toList(),
+  '_link': ?instance.linkElement?.map((e) => e?.toJson()).toList(),
+  'conformance': instance.conformance.toJson(),
+};
 
-_$TestScriptFixtureImpl _$$TestScriptFixtureImplFromJson(
-        Map<String, dynamic> json) =>
-    _$TestScriptFixtureImpl(
+_TestScriptFixture _$TestScriptFixtureFromJson(Map<String, dynamic> json) =>
+    _TestScriptFixture(
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       extension_: (json['extension'] as List<dynamic>?)
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -938,28 +879,22 @@ _$TestScriptFixtureImpl _$$TestScriptFixtureImplFromJson(
           : Reference.fromJson(json['resource'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$TestScriptFixtureImplToJson(
-        _$TestScriptFixtureImpl instance) =>
+Map<String, dynamic> _$TestScriptFixtureToJson(_TestScriptFixture instance) =>
     <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.autocreate?.toJson() case final value?) 'autocreate': value,
-      if (instance.autocreateElement?.toJson() case final value?)
-        '_autocreate': value,
-      if (instance.autodelete?.toJson() case final value?) 'autodelete': value,
-      if (instance.autodeleteElement?.toJson() case final value?)
-        '_autodelete': value,
-      if (instance.resource?.toJson() case final value?) 'resource': value,
+      'id': ?instance.fhirId?.toJson(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'autocreate': ?instance.autocreate?.toJson(),
+      '_autocreate': ?instance.autocreateElement?.toJson(),
+      'autodelete': ?instance.autodelete?.toJson(),
+      '_autodelete': ?instance.autodeleteElement?.toJson(),
+      'resource': ?instance.resource?.toJson(),
     };
 
-_$TestScriptVariableImpl _$$TestScriptVariableImplFromJson(
-        Map<String, dynamic> json) =>
-    _$TestScriptVariableImpl(
+_TestScriptVariable _$TestScriptVariableFromJson(Map<String, dynamic> json) =>
+    _TestScriptVariable(
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       extension_: (json['extension'] as List<dynamic>?)
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -979,38 +914,33 @@ _$TestScriptVariableImpl _$$TestScriptVariableImplFromJson(
       pathElement: json['_path'] == null
           ? null
           : Element.fromJson(json['_path'] as Map<String, dynamic>),
-      sourceId:
-          json['sourceId'] == null ? null : FhirId.fromJson(json['sourceId']),
+      sourceId: json['sourceId'] == null
+          ? null
+          : FhirId.fromJson(json['sourceId']),
       sourceIdElement: json['_sourceId'] == null
           ? null
           : Element.fromJson(json['_sourceId'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$TestScriptVariableImplToJson(
-        _$TestScriptVariableImpl instance) =>
+Map<String, dynamic> _$TestScriptVariableToJson(_TestScriptVariable instance) =>
     <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
+      'id': ?instance.fhirId?.toJson(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
       'name': instance.name,
-      if (instance.nameElement?.toJson() case final value?) '_name': value,
-      if (instance.headerField case final value?) 'headerField': value,
-      if (instance.headerFieldElement?.toJson() case final value?)
-        '_headerField': value,
-      if (instance.path case final value?) 'path': value,
-      if (instance.pathElement?.toJson() case final value?) '_path': value,
-      if (instance.sourceId?.toJson() case final value?) 'sourceId': value,
-      if (instance.sourceIdElement?.toJson() case final value?)
-        '_sourceId': value,
+      '_name': ?instance.nameElement?.toJson(),
+      'headerField': ?instance.headerField,
+      '_headerField': ?instance.headerFieldElement?.toJson(),
+      'path': ?instance.path,
+      '_path': ?instance.pathElement?.toJson(),
+      'sourceId': ?instance.sourceId?.toJson(),
+      '_sourceId': ?instance.sourceIdElement?.toJson(),
     };
 
-_$TestScriptSetupImpl _$$TestScriptSetupImplFromJson(
-        Map<String, dynamic> json) =>
-    _$TestScriptSetupImpl(
+_TestScriptSetup _$TestScriptSetupFromJson(Map<String, dynamic> json) =>
+    _TestScriptSetup(
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       extension_: (json['extension'] as List<dynamic>?)
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -1021,198 +951,185 @@ _$TestScriptSetupImpl _$$TestScriptSetupImplFromJson(
       metadata: json['metadata'] == null
           ? null
           : TestScriptMetadata.fromJson(
-              json['metadata'] as Map<String, dynamic>),
+              json['metadata'] as Map<String, dynamic>,
+            ),
       action: (json['action'] as List<dynamic>)
           .map((e) => TestScriptSetupAction.fromJson(e as Map<String, dynamic>))
           .toList(),
     );
 
-Map<String, dynamic> _$$TestScriptSetupImplToJson(
-        _$TestScriptSetupImpl instance) =>
+Map<String, dynamic> _$TestScriptSetupToJson(_TestScriptSetup instance) =>
     <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.metadata?.toJson() case final value?) 'metadata': value,
+      'id': ?instance.fhirId?.toJson(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'metadata': ?instance.metadata?.toJson(),
       'action': instance.action.map((e) => e.toJson()).toList(),
     };
 
-_$TestScriptSetupActionImpl _$$TestScriptSetupActionImplFromJson(
-        Map<String, dynamic> json) =>
-    _$TestScriptSetupActionImpl(
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      fhirComments: (json['fhir_comments'] as List<dynamic>?)
-          ?.map((e) => e as String)
-          .toList(),
-      operation: json['operation'] == null
-          ? null
-          : TestScriptActionOperation.fromJson(
-              json['operation'] as Map<String, dynamic>),
-      assert_: json['assert'] == null
-          ? null
-          : TestScriptActionAssert.fromJson(
-              json['assert'] as Map<String, dynamic>),
-    );
+_TestScriptSetupAction _$TestScriptSetupActionFromJson(
+  Map<String, dynamic> json,
+) => _TestScriptSetupAction(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  fhirComments: (json['fhir_comments'] as List<dynamic>?)
+      ?.map((e) => e as String)
+      .toList(),
+  operation: json['operation'] == null
+      ? null
+      : TestScriptActionOperation.fromJson(
+          json['operation'] as Map<String, dynamic>,
+        ),
+  assert_: json['assert'] == null
+      ? null
+      : TestScriptActionAssert.fromJson(json['assert'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$TestScriptSetupActionImplToJson(
-        _$TestScriptSetupActionImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.fhirComments case final value?) 'fhir_comments': value,
-      if (instance.operation?.toJson() case final value?) 'operation': value,
-      if (instance.assert_?.toJson() case final value?) 'assert': value,
-    };
+Map<String, dynamic> _$TestScriptSetupActionToJson(
+  _TestScriptSetupAction instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'fhir_comments': ?instance.fhirComments,
+  'operation': ?instance.operation?.toJson(),
+  'assert': ?instance.assert_?.toJson(),
+};
 
-_$TestScriptActionOperationImpl _$$TestScriptActionOperationImplFromJson(
-        Map<String, dynamic> json) =>
-    _$TestScriptActionOperationImpl(
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      fhirComments: (json['fhir_comments'] as List<dynamic>?)
-          ?.map((e) => e as String)
-          .toList(),
-      type: json['type'] == null
-          ? null
-          : Coding.fromJson(json['type'] as Map<String, dynamic>),
-      resource:
-          json['resource'] == null ? null : FhirCode.fromJson(json['resource']),
-      resourceElement: json['_resource'] == null
-          ? null
-          : Element.fromJson(json['_resource'] as Map<String, dynamic>),
-      label: json['label'] as String?,
-      labelElement: json['_label'] == null
-          ? null
-          : Element.fromJson(json['_label'] as Map<String, dynamic>),
-      description: json['description'] as String?,
-      descriptionElement: json['_description'] == null
-          ? null
-          : Element.fromJson(json['_description'] as Map<String, dynamic>),
-      accept: $enumDecodeNullable(_$OperationAcceptEnumMap, json['accept'],
-          unknownValue: OperationAccept.unknown),
-      acceptElement: json['_accept'] == null
-          ? null
-          : Element.fromJson(json['_accept'] as Map<String, dynamic>),
-      contentType: $enumDecodeNullable(
-          _$OperationContentTypeEnumMap, json['contentType'],
-          unknownValue: OperationContentType.unknown),
-      contentTypeElement: json['_contentType'] == null
-          ? null
-          : Element.fromJson(json['_contentType'] as Map<String, dynamic>),
-      destination: json['destination'] == null
-          ? null
-          : FhirInteger.fromJson(json['destination']),
-      destinationElement: json['_destination'] == null
-          ? null
-          : Element.fromJson(json['_destination'] as Map<String, dynamic>),
-      encodeRequestUrl: json['encodeRequestUrl'] == null
-          ? null
-          : FhirBoolean.fromJson(json['encodeRequestUrl']),
-      encodeRequestUrlElement: json['_encodeRequestUrl'] == null
-          ? null
-          : Element.fromJson(json['_encodeRequestUrl'] as Map<String, dynamic>),
-      params: json['params'] as String?,
-      paramsElement: json['_params'] == null
-          ? null
-          : Element.fromJson(json['_params'] as Map<String, dynamic>),
-      requestHeader: (json['requestHeader'] as List<dynamic>?)
-          ?.map((e) => TestScriptOperationRequestHeader.fromJson(
-              e as Map<String, dynamic>))
-          .toList(),
-      responseId: json['responseId'] == null
-          ? null
-          : FhirId.fromJson(json['responseId']),
-      responseIdElement: json['_responseId'] == null
-          ? null
-          : Element.fromJson(json['_responseId'] as Map<String, dynamic>),
-      sourceId:
-          json['sourceId'] == null ? null : FhirId.fromJson(json['sourceId']),
-      sourceIdElement: json['_sourceId'] == null
-          ? null
-          : Element.fromJson(json['_sourceId'] as Map<String, dynamic>),
-      targetId:
-          json['targetId'] == null ? null : FhirId.fromJson(json['targetId']),
-      targetIdElement: json['_targetId'] == null
-          ? null
-          : Element.fromJson(json['_targetId'] as Map<String, dynamic>),
-      url: json['url'] as String?,
-      urlElement: json['_url'] == null
-          ? null
-          : Element.fromJson(json['_url'] as Map<String, dynamic>),
-    );
+_TestScriptActionOperation _$TestScriptActionOperationFromJson(
+  Map<String, dynamic> json,
+) => _TestScriptActionOperation(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  fhirComments: (json['fhir_comments'] as List<dynamic>?)
+      ?.map((e) => e as String)
+      .toList(),
+  type: json['type'] == null
+      ? null
+      : Coding.fromJson(json['type'] as Map<String, dynamic>),
+  resource: json['resource'] == null
+      ? null
+      : FhirCode.fromJson(json['resource']),
+  resourceElement: json['_resource'] == null
+      ? null
+      : Element.fromJson(json['_resource'] as Map<String, dynamic>),
+  label: json['label'] as String?,
+  labelElement: json['_label'] == null
+      ? null
+      : Element.fromJson(json['_label'] as Map<String, dynamic>),
+  description: json['description'] as String?,
+  descriptionElement: json['_description'] == null
+      ? null
+      : Element.fromJson(json['_description'] as Map<String, dynamic>),
+  accept: $enumDecodeNullable(
+    _$OperationAcceptEnumMap,
+    json['accept'],
+    unknownValue: OperationAccept.unknown,
+  ),
+  acceptElement: json['_accept'] == null
+      ? null
+      : Element.fromJson(json['_accept'] as Map<String, dynamic>),
+  contentType: $enumDecodeNullable(
+    _$OperationContentTypeEnumMap,
+    json['contentType'],
+    unknownValue: OperationContentType.unknown,
+  ),
+  contentTypeElement: json['_contentType'] == null
+      ? null
+      : Element.fromJson(json['_contentType'] as Map<String, dynamic>),
+  destination: json['destination'] == null
+      ? null
+      : FhirInteger.fromJson(json['destination']),
+  destinationElement: json['_destination'] == null
+      ? null
+      : Element.fromJson(json['_destination'] as Map<String, dynamic>),
+  encodeRequestUrl: json['encodeRequestUrl'] == null
+      ? null
+      : FhirBoolean.fromJson(json['encodeRequestUrl']),
+  encodeRequestUrlElement: json['_encodeRequestUrl'] == null
+      ? null
+      : Element.fromJson(json['_encodeRequestUrl'] as Map<String, dynamic>),
+  params: json['params'] as String?,
+  paramsElement: json['_params'] == null
+      ? null
+      : Element.fromJson(json['_params'] as Map<String, dynamic>),
+  requestHeader: (json['requestHeader'] as List<dynamic>?)
+      ?.map(
+        (e) => TestScriptOperationRequestHeader.fromJson(
+          e as Map<String, dynamic>,
+        ),
+      )
+      .toList(),
+  responseId: json['responseId'] == null
+      ? null
+      : FhirId.fromJson(json['responseId']),
+  responseIdElement: json['_responseId'] == null
+      ? null
+      : Element.fromJson(json['_responseId'] as Map<String, dynamic>),
+  sourceId: json['sourceId'] == null ? null : FhirId.fromJson(json['sourceId']),
+  sourceIdElement: json['_sourceId'] == null
+      ? null
+      : Element.fromJson(json['_sourceId'] as Map<String, dynamic>),
+  targetId: json['targetId'] == null ? null : FhirId.fromJson(json['targetId']),
+  targetIdElement: json['_targetId'] == null
+      ? null
+      : Element.fromJson(json['_targetId'] as Map<String, dynamic>),
+  url: json['url'] as String?,
+  urlElement: json['_url'] == null
+      ? null
+      : Element.fromJson(json['_url'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$TestScriptActionOperationImplToJson(
-        _$TestScriptActionOperationImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.fhirComments case final value?) 'fhir_comments': value,
-      if (instance.type?.toJson() case final value?) 'type': value,
-      if (instance.resource?.toJson() case final value?) 'resource': value,
-      if (instance.resourceElement?.toJson() case final value?)
-        '_resource': value,
-      if (instance.label case final value?) 'label': value,
-      if (instance.labelElement?.toJson() case final value?) '_label': value,
-      if (instance.description case final value?) 'description': value,
-      if (instance.descriptionElement?.toJson() case final value?)
-        '_description': value,
-      if (_$OperationAcceptEnumMap[instance.accept] case final value?)
-        'accept': value,
-      if (instance.acceptElement?.toJson() case final value?) '_accept': value,
-      if (_$OperationContentTypeEnumMap[instance.contentType] case final value?)
-        'contentType': value,
-      if (instance.contentTypeElement?.toJson() case final value?)
-        '_contentType': value,
-      if (instance.destination?.toJson() case final value?)
-        'destination': value,
-      if (instance.destinationElement?.toJson() case final value?)
-        '_destination': value,
-      if (instance.encodeRequestUrl?.toJson() case final value?)
-        'encodeRequestUrl': value,
-      if (instance.encodeRequestUrlElement?.toJson() case final value?)
-        '_encodeRequestUrl': value,
-      if (instance.params case final value?) 'params': value,
-      if (instance.paramsElement?.toJson() case final value?) '_params': value,
-      if (instance.requestHeader?.map((e) => e.toJson()).toList()
-          case final value?)
-        'requestHeader': value,
-      if (instance.responseId?.toJson() case final value?) 'responseId': value,
-      if (instance.responseIdElement?.toJson() case final value?)
-        '_responseId': value,
-      if (instance.sourceId?.toJson() case final value?) 'sourceId': value,
-      if (instance.sourceIdElement?.toJson() case final value?)
-        '_sourceId': value,
-      if (instance.targetId?.toJson() case final value?) 'targetId': value,
-      if (instance.targetIdElement?.toJson() case final value?)
-        '_targetId': value,
-      if (instance.url case final value?) 'url': value,
-      if (instance.urlElement?.toJson() case final value?) '_url': value,
-    };
+Map<String, dynamic> _$TestScriptActionOperationToJson(
+  _TestScriptActionOperation instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'fhir_comments': ?instance.fhirComments,
+  'type': ?instance.type?.toJson(),
+  'resource': ?instance.resource?.toJson(),
+  '_resource': ?instance.resourceElement?.toJson(),
+  'label': ?instance.label,
+  '_label': ?instance.labelElement?.toJson(),
+  'description': ?instance.description,
+  '_description': ?instance.descriptionElement?.toJson(),
+  'accept': ?_$OperationAcceptEnumMap[instance.accept],
+  '_accept': ?instance.acceptElement?.toJson(),
+  'contentType': ?_$OperationContentTypeEnumMap[instance.contentType],
+  '_contentType': ?instance.contentTypeElement?.toJson(),
+  'destination': ?instance.destination?.toJson(),
+  '_destination': ?instance.destinationElement?.toJson(),
+  'encodeRequestUrl': ?instance.encodeRequestUrl?.toJson(),
+  '_encodeRequestUrl': ?instance.encodeRequestUrlElement?.toJson(),
+  'params': ?instance.params,
+  '_params': ?instance.paramsElement?.toJson(),
+  'requestHeader': ?instance.requestHeader?.map((e) => e.toJson()).toList(),
+  'responseId': ?instance.responseId?.toJson(),
+  '_responseId': ?instance.responseIdElement?.toJson(),
+  'sourceId': ?instance.sourceId?.toJson(),
+  '_sourceId': ?instance.sourceIdElement?.toJson(),
+  'targetId': ?instance.targetId?.toJson(),
+  '_targetId': ?instance.targetIdElement?.toJson(),
+  'url': ?instance.url,
+  '_url': ?instance.urlElement?.toJson(),
+};
 
 const _$OperationAcceptEnumMap = {
   OperationAccept.xml: 'xml',
@@ -1226,211 +1143,189 @@ const _$OperationContentTypeEnumMap = {
   OperationContentType.unknown: 'unknown',
 };
 
-_$TestScriptOperationRequestHeaderImpl
-    _$$TestScriptOperationRequestHeaderImplFromJson(
-            Map<String, dynamic> json) =>
-        _$TestScriptOperationRequestHeaderImpl(
-          fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-          extension_: (json['extension'] as List<dynamic>?)
-              ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-              .toList(),
-          modifierExtension: json['modifierExtension'] == null
-              ? null
-              : FhirExtension.fromJson(
-                  json['modifierExtension'] as Map<String, dynamic>),
-          field: json['field'] as String,
-          fieldElement: json['_field'] == null
-              ? null
-              : Element.fromJson(json['_field'] as Map<String, dynamic>),
-          value: json['value'] as String,
-          valueElement: json['_value'] == null
-              ? null
-              : Element.fromJson(json['_value'] as Map<String, dynamic>),
-        );
+_TestScriptOperationRequestHeader _$TestScriptOperationRequestHeaderFromJson(
+  Map<String, dynamic> json,
+) => _TestScriptOperationRequestHeader(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: json['modifierExtension'] == null
+      ? null
+      : FhirExtension.fromJson(
+          json['modifierExtension'] as Map<String, dynamic>,
+        ),
+  field: json['field'] as String,
+  fieldElement: json['_field'] == null
+      ? null
+      : Element.fromJson(json['_field'] as Map<String, dynamic>),
+  value: json['value'] as String,
+  valueElement: json['_value'] == null
+      ? null
+      : Element.fromJson(json['_value'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$TestScriptOperationRequestHeaderImplToJson(
-        _$TestScriptOperationRequestHeaderImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.toJson() case final value?)
-        'modifierExtension': value,
-      'field': instance.field,
-      if (instance.fieldElement?.toJson() case final value?) '_field': value,
-      'value': instance.value,
-      if (instance.valueElement?.toJson() case final value?) '_value': value,
-    };
+Map<String, dynamic> _$TestScriptOperationRequestHeaderToJson(
+  _TestScriptOperationRequestHeader instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension?.toJson(),
+  'field': instance.field,
+  '_field': ?instance.fieldElement?.toJson(),
+  'value': instance.value,
+  '_value': ?instance.valueElement?.toJson(),
+};
 
-_$TestScriptActionAssertImpl _$$TestScriptActionAssertImplFromJson(
-        Map<String, dynamic> json) =>
-    _$TestScriptActionAssertImpl(
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      label: json['label'] as String?,
-      description: json['description'] as String?,
-      descriptionElement: json['_description'] == null
-          ? null
-          : Element.fromJson(json['_description'] as Map<String, dynamic>),
-      direction: $enumDecodeNullable(
-          _$AssertDirectionEnumMap, json['direction'],
-          unknownValue: AssertDirection.unknown),
-      directionElement: json['_direction'] == null
-          ? null
-          : Element.fromJson(json['_direction'] as Map<String, dynamic>),
-      compareToSourceId: json['compareToSourceId'] as String?,
-      compareToSourceIdElement: json['_compareToSourceId'] == null
-          ? null
-          : Element.fromJson(
-              json['_compareToSourceId'] as Map<String, dynamic>),
-      compareToSourcePath: json['compareToSourcePath'] as String?,
-      compareToSourcePathElement: json['_compareToSourcePath'] == null
-          ? null
-          : Element.fromJson(
-              json['_compareToSourcePath'] as Map<String, dynamic>),
-      contentType: $enumDecodeNullable(
-          _$AssertContentTypeEnumMap, json['contentType'],
-          unknownValue: AssertContentType.unknown),
-      contentTypeElement: json['_contentType'] == null
-          ? null
-          : Element.fromJson(json['_contentType'] as Map<String, dynamic>),
-      headerField: json['headerField'] as String?,
-      headerFieldElement: json['_headerField'] == null
-          ? null
-          : Element.fromJson(json['_headerField'] as Map<String, dynamic>),
-      minimumId: json['minimumId'] as String?,
-      minimumIdElement: json['_minimumId'] == null
-          ? null
-          : Element.fromJson(json['_minimumId'] as Map<String, dynamic>),
-      navigationLinks: json['navigationLinks'] == null
-          ? null
-          : FhirBoolean.fromJson(json['navigationLinks']),
-      navigationLinksElement: json['_navigationLinks'] == null
-          ? null
-          : Element.fromJson(json['_navigationLinks'] as Map<String, dynamic>),
-      operator_: $enumDecodeNullable(_$AssertOperatorEnumMap, json['operator'],
-          unknownValue: AssertOperator.unknown),
-      operatorElement: json['_operator'] == null
-          ? null
-          : Element.fromJson(json['_operator'] as Map<String, dynamic>),
-      path: json['path'] as String?,
-      pathElement: json['_path'] == null
-          ? null
-          : Element.fromJson(json['_path'] as Map<String, dynamic>),
-      resource:
-          json['resource'] == null ? null : FhirCode.fromJson(json['resource']),
-      resourceElement: json['_resource'] == null
-          ? null
-          : Element.fromJson(json['_resource'] as Map<String, dynamic>),
-      response: $enumDecodeNullable(_$AssertResponseEnumMap, json['response'],
-          unknownValue: AssertResponse.unknown),
-      responseElement: json['_response'] == null
-          ? null
-          : Element.fromJson(json['_response'] as Map<String, dynamic>),
-      responseCode: json['responseCode'] as String?,
-      responseCodeElement: json['_responseCode'] == null
-          ? null
-          : Element.fromJson(json['_responseCode'] as Map<String, dynamic>),
-      sourceId:
-          json['sourceId'] == null ? null : FhirId.fromJson(json['sourceId']),
-      sourceIdElement: json['_sourceId'] == null
-          ? null
-          : Element.fromJson(json['_sourceId'] as Map<String, dynamic>),
-      validateProfileId: json['validateProfileId'] == null
-          ? null
-          : FhirId.fromJson(json['validateProfileId']),
-      validateProfileIdElement: json['_validateProfileId'] == null
-          ? null
-          : Element.fromJson(
-              json['_validateProfileId'] as Map<String, dynamic>),
-      value: json['value'] as String?,
-      valueElement: json['_value'] == null
-          ? null
-          : Element.fromJson(json['_value'] as Map<String, dynamic>),
-      warningOnly: json['warningOnly'] == null
-          ? null
-          : FhirBoolean.fromJson(json['warningOnly']),
-      warningOnlyElement: json['_warningOnly'] == null
-          ? null
-          : Element.fromJson(json['_warningOnly'] as Map<String, dynamic>),
-    );
+_TestScriptActionAssert _$TestScriptActionAssertFromJson(
+  Map<String, dynamic> json,
+) => _TestScriptActionAssert(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  label: json['label'] as String?,
+  description: json['description'] as String?,
+  descriptionElement: json['_description'] == null
+      ? null
+      : Element.fromJson(json['_description'] as Map<String, dynamic>),
+  direction: $enumDecodeNullable(
+    _$AssertDirectionEnumMap,
+    json['direction'],
+    unknownValue: AssertDirection.unknown,
+  ),
+  directionElement: json['_direction'] == null
+      ? null
+      : Element.fromJson(json['_direction'] as Map<String, dynamic>),
+  compareToSourceId: json['compareToSourceId'] as String?,
+  compareToSourceIdElement: json['_compareToSourceId'] == null
+      ? null
+      : Element.fromJson(json['_compareToSourceId'] as Map<String, dynamic>),
+  compareToSourcePath: json['compareToSourcePath'] as String?,
+  compareToSourcePathElement: json['_compareToSourcePath'] == null
+      ? null
+      : Element.fromJson(json['_compareToSourcePath'] as Map<String, dynamic>),
+  contentType: $enumDecodeNullable(
+    _$AssertContentTypeEnumMap,
+    json['contentType'],
+    unknownValue: AssertContentType.unknown,
+  ),
+  contentTypeElement: json['_contentType'] == null
+      ? null
+      : Element.fromJson(json['_contentType'] as Map<String, dynamic>),
+  headerField: json['headerField'] as String?,
+  headerFieldElement: json['_headerField'] == null
+      ? null
+      : Element.fromJson(json['_headerField'] as Map<String, dynamic>),
+  minimumId: json['minimumId'] as String?,
+  minimumIdElement: json['_minimumId'] == null
+      ? null
+      : Element.fromJson(json['_minimumId'] as Map<String, dynamic>),
+  navigationLinks: json['navigationLinks'] == null
+      ? null
+      : FhirBoolean.fromJson(json['navigationLinks']),
+  navigationLinksElement: json['_navigationLinks'] == null
+      ? null
+      : Element.fromJson(json['_navigationLinks'] as Map<String, dynamic>),
+  operator_: $enumDecodeNullable(
+    _$AssertOperatorEnumMap,
+    json['operator'],
+    unknownValue: AssertOperator.unknown,
+  ),
+  operatorElement: json['_operator'] == null
+      ? null
+      : Element.fromJson(json['_operator'] as Map<String, dynamic>),
+  path: json['path'] as String?,
+  pathElement: json['_path'] == null
+      ? null
+      : Element.fromJson(json['_path'] as Map<String, dynamic>),
+  resource: json['resource'] == null
+      ? null
+      : FhirCode.fromJson(json['resource']),
+  resourceElement: json['_resource'] == null
+      ? null
+      : Element.fromJson(json['_resource'] as Map<String, dynamic>),
+  response: $enumDecodeNullable(
+    _$AssertResponseEnumMap,
+    json['response'],
+    unknownValue: AssertResponse.unknown,
+  ),
+  responseElement: json['_response'] == null
+      ? null
+      : Element.fromJson(json['_response'] as Map<String, dynamic>),
+  responseCode: json['responseCode'] as String?,
+  responseCodeElement: json['_responseCode'] == null
+      ? null
+      : Element.fromJson(json['_responseCode'] as Map<String, dynamic>),
+  sourceId: json['sourceId'] == null ? null : FhirId.fromJson(json['sourceId']),
+  sourceIdElement: json['_sourceId'] == null
+      ? null
+      : Element.fromJson(json['_sourceId'] as Map<String, dynamic>),
+  validateProfileId: json['validateProfileId'] == null
+      ? null
+      : FhirId.fromJson(json['validateProfileId']),
+  validateProfileIdElement: json['_validateProfileId'] == null
+      ? null
+      : Element.fromJson(json['_validateProfileId'] as Map<String, dynamic>),
+  value: json['value'] as String?,
+  valueElement: json['_value'] == null
+      ? null
+      : Element.fromJson(json['_value'] as Map<String, dynamic>),
+  warningOnly: json['warningOnly'] == null
+      ? null
+      : FhirBoolean.fromJson(json['warningOnly']),
+  warningOnlyElement: json['_warningOnly'] == null
+      ? null
+      : Element.fromJson(json['_warningOnly'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$TestScriptActionAssertImplToJson(
-        _$TestScriptActionAssertImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.label case final value?) 'label': value,
-      if (instance.description case final value?) 'description': value,
-      if (instance.descriptionElement?.toJson() case final value?)
-        '_description': value,
-      if (_$AssertDirectionEnumMap[instance.direction] case final value?)
-        'direction': value,
-      if (instance.directionElement?.toJson() case final value?)
-        '_direction': value,
-      if (instance.compareToSourceId case final value?)
-        'compareToSourceId': value,
-      if (instance.compareToSourceIdElement?.toJson() case final value?)
-        '_compareToSourceId': value,
-      if (instance.compareToSourcePath case final value?)
-        'compareToSourcePath': value,
-      if (instance.compareToSourcePathElement?.toJson() case final value?)
-        '_compareToSourcePath': value,
-      if (_$AssertContentTypeEnumMap[instance.contentType] case final value?)
-        'contentType': value,
-      if (instance.contentTypeElement?.toJson() case final value?)
-        '_contentType': value,
-      if (instance.headerField case final value?) 'headerField': value,
-      if (instance.headerFieldElement?.toJson() case final value?)
-        '_headerField': value,
-      if (instance.minimumId case final value?) 'minimumId': value,
-      if (instance.minimumIdElement?.toJson() case final value?)
-        '_minimumId': value,
-      if (instance.navigationLinks?.toJson() case final value?)
-        'navigationLinks': value,
-      if (instance.navigationLinksElement?.toJson() case final value?)
-        '_navigationLinks': value,
-      if (_$AssertOperatorEnumMap[instance.operator_] case final value?)
-        'operator': value,
-      if (instance.operatorElement?.toJson() case final value?)
-        '_operator': value,
-      if (instance.path case final value?) 'path': value,
-      if (instance.pathElement?.toJson() case final value?) '_path': value,
-      if (instance.resource?.toJson() case final value?) 'resource': value,
-      if (instance.resourceElement?.toJson() case final value?)
-        '_resource': value,
-      if (_$AssertResponseEnumMap[instance.response] case final value?)
-        'response': value,
-      if (instance.responseElement?.toJson() case final value?)
-        '_response': value,
-      if (instance.responseCode case final value?) 'responseCode': value,
-      if (instance.responseCodeElement?.toJson() case final value?)
-        '_responseCode': value,
-      if (instance.sourceId?.toJson() case final value?) 'sourceId': value,
-      if (instance.sourceIdElement?.toJson() case final value?)
-        '_sourceId': value,
-      if (instance.validateProfileId?.toJson() case final value?)
-        'validateProfileId': value,
-      if (instance.validateProfileIdElement?.toJson() case final value?)
-        '_validateProfileId': value,
-      if (instance.value case final value?) 'value': value,
-      if (instance.valueElement?.toJson() case final value?) '_value': value,
-      if (instance.warningOnly?.toJson() case final value?)
-        'warningOnly': value,
-      if (instance.warningOnlyElement?.toJson() case final value?)
-        '_warningOnly': value,
-    };
+Map<String, dynamic> _$TestScriptActionAssertToJson(
+  _TestScriptActionAssert instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'label': ?instance.label,
+  'description': ?instance.description,
+  '_description': ?instance.descriptionElement?.toJson(),
+  'direction': ?_$AssertDirectionEnumMap[instance.direction],
+  '_direction': ?instance.directionElement?.toJson(),
+  'compareToSourceId': ?instance.compareToSourceId,
+  '_compareToSourceId': ?instance.compareToSourceIdElement?.toJson(),
+  'compareToSourcePath': ?instance.compareToSourcePath,
+  '_compareToSourcePath': ?instance.compareToSourcePathElement?.toJson(),
+  'contentType': ?_$AssertContentTypeEnumMap[instance.contentType],
+  '_contentType': ?instance.contentTypeElement?.toJson(),
+  'headerField': ?instance.headerField,
+  '_headerField': ?instance.headerFieldElement?.toJson(),
+  'minimumId': ?instance.minimumId,
+  '_minimumId': ?instance.minimumIdElement?.toJson(),
+  'navigationLinks': ?instance.navigationLinks?.toJson(),
+  '_navigationLinks': ?instance.navigationLinksElement?.toJson(),
+  'operator': ?_$AssertOperatorEnumMap[instance.operator_],
+  '_operator': ?instance.operatorElement?.toJson(),
+  'path': ?instance.path,
+  '_path': ?instance.pathElement?.toJson(),
+  'resource': ?instance.resource?.toJson(),
+  '_resource': ?instance.resourceElement?.toJson(),
+  'response': ?_$AssertResponseEnumMap[instance.response],
+  '_response': ?instance.responseElement?.toJson(),
+  'responseCode': ?instance.responseCode,
+  '_responseCode': ?instance.responseCodeElement?.toJson(),
+  'sourceId': ?instance.sourceId?.toJson(),
+  '_sourceId': ?instance.sourceIdElement?.toJson(),
+  'validateProfileId': ?instance.validateProfileId?.toJson(),
+  '_validateProfileId': ?instance.validateProfileIdElement?.toJson(),
+  'value': ?instance.value,
+  '_value': ?instance.valueElement?.toJson(),
+  'warningOnly': ?instance.warningOnly?.toJson(),
+  '_warningOnly': ?instance.warningOnlyElement?.toJson(),
+};
 
 const _$AssertDirectionEnumMap = {
   AssertDirection.response: 'response',
@@ -1474,8 +1369,8 @@ const _$AssertResponseEnumMap = {
   AssertResponse.unknown: 'unknown',
 };
 
-_$TestScriptTestImpl _$$TestScriptTestImplFromJson(Map<String, dynamic> json) =>
-    _$TestScriptTestImpl(
+_TestScriptTest _$TestScriptTestFromJson(Map<String, dynamic> json) =>
+    _TestScriptTest(
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       extension_: (json['extension'] as List<dynamic>?)
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -1494,34 +1389,30 @@ _$TestScriptTestImpl _$$TestScriptTestImplFromJson(Map<String, dynamic> json) =>
       metadata: json['metadata'] == null
           ? null
           : TestScriptMetadata.fromJson(
-              json['metadata'] as Map<String, dynamic>),
+              json['metadata'] as Map<String, dynamic>,
+            ),
       action: (json['action'] as List<dynamic>)
           .map((e) => TestScriptSetupAction.fromJson(e as Map<String, dynamic>))
           .toList(),
     );
 
-Map<String, dynamic> _$$TestScriptTestImplToJson(
-        _$TestScriptTestImpl instance) =>
+Map<String, dynamic> _$TestScriptTestToJson(_TestScriptTest instance) =>
     <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.name case final value?) 'name': value,
-      if (instance.nameElement?.toJson() case final value?) '_name': value,
-      if (instance.description case final value?) 'description': value,
-      if (instance.descriptionElement?.toJson() case final value?)
-        '_description': value,
-      if (instance.metadata?.toJson() case final value?) 'metadata': value,
+      'id': ?instance.fhirId?.toJson(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'name': ?instance.name,
+      '_name': ?instance.nameElement?.toJson(),
+      'description': ?instance.description,
+      '_description': ?instance.descriptionElement?.toJson(),
+      'metadata': ?instance.metadata?.toJson(),
       'action': instance.action.map((e) => e.toJson()).toList(),
     };
 
-_$TestScriptTeardownImpl _$$TestScriptTeardownImplFromJson(
-        Map<String, dynamic> json) =>
-    _$TestScriptTeardownImpl(
+_TestScriptTeardown _$TestScriptTeardownFromJson(Map<String, dynamic> json) =>
+    _TestScriptTeardown(
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
       extension_: (json['extension'] as List<dynamic>?)
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -1530,53 +1421,50 @@ _$TestScriptTeardownImpl _$$TestScriptTeardownImplFromJson(
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
           .toList(),
       action: (json['action'] as List<dynamic>)
-          .map((e) =>
-              TestScriptTeardownAction.fromJson(e as Map<String, dynamic>))
+          .map(
+            (e) => TestScriptTeardownAction.fromJson(e as Map<String, dynamic>),
+          )
           .toList(),
     );
 
-Map<String, dynamic> _$$TestScriptTeardownImplToJson(
-        _$TestScriptTeardownImpl instance) =>
+Map<String, dynamic> _$TestScriptTeardownToJson(_TestScriptTeardown instance) =>
     <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
+      'id': ?instance.fhirId?.toJson(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
       'action': instance.action.map((e) => e.toJson()).toList(),
     };
 
-_$TestScriptTeardownActionImpl _$$TestScriptTeardownActionImplFromJson(
-        Map<String, dynamic> json) =>
-    _$TestScriptTeardownActionImpl(
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      fhirComments: (json['fhir_comments'] as List<dynamic>?)
-          ?.map((e) => e as String)
-          .toList(),
-      operation: json['operation'] == null
-          ? null
-          : TestScriptActionOperation.fromJson(
-              json['operation'] as Map<String, dynamic>),
-    );
+_TestScriptTeardownAction _$TestScriptTeardownActionFromJson(
+  Map<String, dynamic> json,
+) => _TestScriptTeardownAction(
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  fhirComments: (json['fhir_comments'] as List<dynamic>?)
+      ?.map((e) => e as String)
+      .toList(),
+  operation: json['operation'] == null
+      ? null
+      : TestScriptActionOperation.fromJson(
+          json['operation'] as Map<String, dynamic>,
+        ),
+);
 
-Map<String, dynamic> _$$TestScriptTeardownActionImplToJson(
-        _$TestScriptTeardownActionImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.fhirComments case final value?) 'fhir_comments': value,
-      if (instance.operation?.toJson() case final value?) 'operation': value,
-    };
+Map<String, dynamic> _$TestScriptTeardownActionToJson(
+  _TestScriptTeardownAction instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId?.toJson(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'fhir_comments': ?instance.fhirComments,
+  'operation': ?instance.operation?.toJson(),
+};

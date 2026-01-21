@@ -6,120 +6,110 @@ part of 'individuals.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$FhirGroupImpl _$$FhirGroupImplFromJson(Map<String, dynamic> json) =>
-    _$FhirGroupImpl(
-      resourceType: $enumDecodeNullable(
-              _$Stu3ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Stu3ResourceType.Group) ??
-          Stu3ResourceType.Group,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      identifier: (json['identifier'] as List<dynamic>?)
-          ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      active:
-          json['active'] == null ? null : FhirBoolean.fromJson(json['active']),
-      activeElement: json['_active'] == null
-          ? null
-          : Element.fromJson(json['_active'] as Map<String, dynamic>),
-      type: $enumDecodeNullable(_$GroupTypeEnumMap, json['type']),
-      typeElement: json['_type'] == null
-          ? null
-          : Element.fromJson(json['_type'] as Map<String, dynamic>),
-      actual:
-          json['actual'] == null ? null : FhirBoolean.fromJson(json['actual']),
-      actualElement: json['_actual'] == null
-          ? null
-          : Element.fromJson(json['_actual'] as Map<String, dynamic>),
-      code: json['code'] == null
-          ? null
-          : CodeableConcept.fromJson(json['code'] as Map<String, dynamic>),
-      name: json['name'] as String?,
-      nameElement: json['_name'] == null
-          ? null
-          : Element.fromJson(json['_name'] as Map<String, dynamic>),
-      quantity: json['quantity'] == null
-          ? null
-          : FhirDecimal.fromJson(json['quantity']),
-      quantityElement: json['_quantity'] == null
-          ? null
-          : Element.fromJson(json['_quantity'] as Map<String, dynamic>),
-      characteristic: (json['characteristic'] as List<dynamic>?)
-          ?.map((e) => GroupCharacteristic.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      member: (json['member'] as List<dynamic>?)
-          ?.map((e) => GroupMember.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_FhirGroup _$FhirGroupFromJson(Map<String, dynamic> json) => _FhirGroup(
+  resourceType:
+      $enumDecodeNullable(
+        _$Stu3ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: Stu3ResourceType.Group,
+      ) ??
+      Stu3ResourceType.Group,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  identifier: (json['identifier'] as List<dynamic>?)
+      ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  active: json['active'] == null ? null : FhirBoolean.fromJson(json['active']),
+  activeElement: json['_active'] == null
+      ? null
+      : Element.fromJson(json['_active'] as Map<String, dynamic>),
+  type: $enumDecodeNullable(_$GroupTypeEnumMap, json['type']),
+  typeElement: json['_type'] == null
+      ? null
+      : Element.fromJson(json['_type'] as Map<String, dynamic>),
+  actual: json['actual'] == null ? null : FhirBoolean.fromJson(json['actual']),
+  actualElement: json['_actual'] == null
+      ? null
+      : Element.fromJson(json['_actual'] as Map<String, dynamic>),
+  code: json['code'] == null
+      ? null
+      : CodeableConcept.fromJson(json['code'] as Map<String, dynamic>),
+  name: json['name'] as String?,
+  nameElement: json['_name'] == null
+      ? null
+      : Element.fromJson(json['_name'] as Map<String, dynamic>),
+  quantity: json['quantity'] == null
+      ? null
+      : FhirDecimal.fromJson(json['quantity']),
+  quantityElement: json['_quantity'] == null
+      ? null
+      : Element.fromJson(json['_quantity'] as Map<String, dynamic>),
+  characteristic: (json['characteristic'] as List<dynamic>?)
+      ?.map((e) => GroupCharacteristic.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  member: (json['member'] as List<dynamic>?)
+      ?.map((e) => GroupMember.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$FhirGroupImplToJson(_$FhirGroupImpl instance) =>
-    <String, dynamic>{
-      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (instance.active?.toJson() case final value?) 'active': value,
-      if (instance.activeElement?.toJson() case final value?) '_active': value,
-      if (_$GroupTypeEnumMap[instance.type] case final value?) 'type': value,
-      if (instance.typeElement?.toJson() case final value?) '_type': value,
-      if (instance.actual?.toJson() case final value?) 'actual': value,
-      if (instance.actualElement?.toJson() case final value?) '_actual': value,
-      if (instance.code?.toJson() case final value?) 'code': value,
-      if (instance.name case final value?) 'name': value,
-      if (instance.nameElement?.toJson() case final value?) '_name': value,
-      if (instance.quantity?.toJson() case final value?) 'quantity': value,
-      if (instance.quantityElement?.toJson() case final value?)
-        '_quantity': value,
-      if (instance.characteristic?.map((e) => e.toJson()).toList()
-          case final value?)
-        'characteristic': value,
-      if (instance.member?.map((e) => e.toJson()).toList() case final value?)
-        'member': value,
-    };
+Map<String, dynamic> _$FhirGroupToJson(
+  _FhirGroup instance,
+) => <String, dynamic>{
+  'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+  'id': ?instance.fhirId?.toJson(),
+  'meta': ?instance.meta?.toJson(),
+  'implicitRules': ?instance.implicitRules?.toJson(),
+  '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+  'language': ?instance.language?.toJson(),
+  '_language': ?instance.languageElement?.toJson(),
+  'text': ?instance.text?.toJson(),
+  'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+  'active': ?instance.active?.toJson(),
+  '_active': ?instance.activeElement?.toJson(),
+  'type': ?_$GroupTypeEnumMap[instance.type],
+  '_type': ?instance.typeElement?.toJson(),
+  'actual': ?instance.actual?.toJson(),
+  '_actual': ?instance.actualElement?.toJson(),
+  'code': ?instance.code?.toJson(),
+  'name': ?instance.name,
+  '_name': ?instance.nameElement?.toJson(),
+  'quantity': ?instance.quantity?.toJson(),
+  '_quantity': ?instance.quantityElement?.toJson(),
+  'characteristic': ?instance.characteristic?.map((e) => e.toJson()).toList(),
+  'member': ?instance.member?.map((e) => e.toJson()).toList(),
+};
 
 const _$Stu3ResourceTypeEnumMap = {
   Stu3ResourceType.Account: 'Account',
@@ -251,14 +241,14 @@ const _$GroupTypeEnumMap = {
   GroupType.unknown: 'unknown',
 };
 
-_$GroupCharacteristicImpl _$$GroupCharacteristicImplFromJson(
-        Map<String, dynamic> json) =>
-    _$GroupCharacteristicImpl(
+_GroupCharacteristic _$GroupCharacteristicFromJson(Map<String, dynamic> json) =>
+    _GroupCharacteristic(
       code: CodeableConcept.fromJson(json['code'] as Map<String, dynamic>),
       valueCodeableConcept: json['valueCodeableConcept'] == null
           ? null
           : CodeableConcept.fromJson(
-              json['valueCodeableConcept'] as Map<String, dynamic>),
+              json['valueCodeableConcept'] as Map<String, dynamic>,
+            ),
       valueBoolean: json['valueBoolean'] == null
           ? null
           : FhirBoolean.fromJson(json['valueBoolean']),
@@ -282,235 +272,199 @@ _$GroupCharacteristicImpl _$$GroupCharacteristicImplFromJson(
           : Period.fromJson(json['period'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$GroupCharacteristicImplToJson(
-        _$GroupCharacteristicImpl instance) =>
-    <String, dynamic>{
-      'code': instance.code.toJson(),
-      if (instance.valueCodeableConcept?.toJson() case final value?)
-        'valueCodeableConcept': value,
-      if (instance.valueBoolean?.toJson() case final value?)
-        'valueBoolean': value,
-      if (instance.valueBooleanElement?.toJson() case final value?)
-        '_valueBoolean': value,
-      if (instance.valueQuantity?.toJson() case final value?)
-        'valueQuantity': value,
-      if (instance.valueRange?.toJson() case final value?) 'valueRange': value,
-      if (instance.exclude?.toJson() case final value?) 'exclude': value,
-      if (instance.excludeElement?.toJson() case final value?)
-        '_exclude': value,
-      if (instance.period?.toJson() case final value?) 'period': value,
-    };
+Map<String, dynamic> _$GroupCharacteristicToJson(
+  _GroupCharacteristic instance,
+) => <String, dynamic>{
+  'code': instance.code.toJson(),
+  'valueCodeableConcept': ?instance.valueCodeableConcept?.toJson(),
+  'valueBoolean': ?instance.valueBoolean?.toJson(),
+  '_valueBoolean': ?instance.valueBooleanElement?.toJson(),
+  'valueQuantity': ?instance.valueQuantity?.toJson(),
+  'valueRange': ?instance.valueRange?.toJson(),
+  'exclude': ?instance.exclude?.toJson(),
+  '_exclude': ?instance.excludeElement?.toJson(),
+  'period': ?instance.period?.toJson(),
+};
 
-_$GroupMemberImpl _$$GroupMemberImplFromJson(Map<String, dynamic> json) =>
-    _$GroupMemberImpl(
-      entity: Reference.fromJson(json['entity'] as Map<String, dynamic>),
-      period: json['period'] == null
-          ? null
-          : Period.fromJson(json['period'] as Map<String, dynamic>),
-      inactive: json['inactive'] == null
-          ? null
-          : FhirBoolean.fromJson(json['inactive']),
-      inactiveElement: json['_inactive'] == null
-          ? null
-          : Element.fromJson(json['_inactive'] as Map<String, dynamic>),
-    );
+_GroupMember _$GroupMemberFromJson(Map<String, dynamic> json) => _GroupMember(
+  entity: Reference.fromJson(json['entity'] as Map<String, dynamic>),
+  period: json['period'] == null
+      ? null
+      : Period.fromJson(json['period'] as Map<String, dynamic>),
+  inactive: json['inactive'] == null
+      ? null
+      : FhirBoolean.fromJson(json['inactive']),
+  inactiveElement: json['_inactive'] == null
+      ? null
+      : Element.fromJson(json['_inactive'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$GroupMemberImplToJson(_$GroupMemberImpl instance) =>
+Map<String, dynamic> _$GroupMemberToJson(_GroupMember instance) =>
     <String, dynamic>{
       'entity': instance.entity.toJson(),
-      if (instance.period?.toJson() case final value?) 'period': value,
-      if (instance.inactive?.toJson() case final value?) 'inactive': value,
-      if (instance.inactiveElement?.toJson() case final value?)
-        '_inactive': value,
+      'period': ?instance.period?.toJson(),
+      'inactive': ?instance.inactive?.toJson(),
+      '_inactive': ?instance.inactiveElement?.toJson(),
     };
 
-_$PatientImpl _$$PatientImplFromJson(Map<String, dynamic> json) =>
-    _$PatientImpl(
-      resourceType: $enumDecodeNullable(
-              _$Stu3ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Stu3ResourceType.Patient) ??
-          Stu3ResourceType.Patient,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      identifier: (json['identifier'] as List<dynamic>?)
-          ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      active:
-          json['active'] == null ? null : FhirBoolean.fromJson(json['active']),
-      activeElement: json['_active'] == null
-          ? null
-          : Element.fromJson(json['_active'] as Map<String, dynamic>),
-      name: (json['name'] as List<dynamic>?)
-          ?.map((e) => HumanName.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      telecom: (json['telecom'] as List<dynamic>?)
-          ?.map((e) => ContactPoint.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      gender: $enumDecodeNullable(_$PatientGenderEnumMap, json['gender']),
-      genderElement: json['_gender'] == null
-          ? null
-          : Element.fromJson(json['_gender'] as Map<String, dynamic>),
-      birthDate: json['birthDate'] == null
-          ? null
-          : FhirDate.fromJson(json['birthDate'] as String),
-      birthDateElement: json['_birthDate'] == null
-          ? null
-          : Element.fromJson(json['_birthDate'] as Map<String, dynamic>),
-      deceasedBoolean: json['deceasedBoolean'] == null
-          ? null
-          : FhirBoolean.fromJson(json['deceasedBoolean']),
-      deceasedBooleanElement: json['_deceasedBoolean'] == null
-          ? null
-          : Element.fromJson(json['_deceasedBoolean'] as Map<String, dynamic>),
-      deceasedDateTime: json['deceasedDateTime'] == null
-          ? null
-          : FhirDateTime.fromJson(json['deceasedDateTime'] as String),
-      deceasedDateTimeElement: json['_deceasedDateTime'] == null
-          ? null
-          : Element.fromJson(json['_deceasedDateTime'] as Map<String, dynamic>),
-      address: (json['address'] as List<dynamic>?)
-          ?.map((e) => Address.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      maritalStatus: json['maritalStatus'] == null
-          ? null
-          : CodeableConcept.fromJson(
-              json['maritalStatus'] as Map<String, dynamic>),
-      multipleBirthBoolean: json['multipleBirthBoolean'] == null
-          ? null
-          : FhirBoolean.fromJson(json['multipleBirthBoolean']),
-      multipleBirthBooleanElement: json['_multipleBirthBoolean'] == null
-          ? null
-          : Element.fromJson(
-              json['_multipleBirthBoolean'] as Map<String, dynamic>),
-      multipleBirthInteger: json['multipleBirthInteger'] == null
-          ? null
-          : FhirDecimal.fromJson(json['multipleBirthInteger']),
-      multipleBirthIntegerElement: json['_multipleBirthInteger'] == null
-          ? null
-          : Element.fromJson(
-              json['_multipleBirthInteger'] as Map<String, dynamic>),
-      photo: (json['photo'] as List<dynamic>?)
-          ?.map((e) => Attachment.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      contact: (json['contact'] as List<dynamic>?)
-          ?.map((e) => PatientContact.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      animal: json['animal'] == null
-          ? null
-          : PatientAnimal.fromJson(json['animal'] as Map<String, dynamic>),
-      communication: (json['communication'] as List<dynamic>?)
-          ?.map((e) => PatientCommunication.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      generalPractitioner: (json['generalPractitioner'] as List<dynamic>?)
-          ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      managingOrganization: json['managingOrganization'] == null
-          ? null
-          : Reference.fromJson(
-              json['managingOrganization'] as Map<String, dynamic>),
-      link: (json['link'] as List<dynamic>?)
-          ?.map((e) => PatientLink.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_Patient _$PatientFromJson(Map<String, dynamic> json) => _Patient(
+  resourceType:
+      $enumDecodeNullable(
+        _$Stu3ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: Stu3ResourceType.Patient,
+      ) ??
+      Stu3ResourceType.Patient,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  identifier: (json['identifier'] as List<dynamic>?)
+      ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  active: json['active'] == null ? null : FhirBoolean.fromJson(json['active']),
+  activeElement: json['_active'] == null
+      ? null
+      : Element.fromJson(json['_active'] as Map<String, dynamic>),
+  name: (json['name'] as List<dynamic>?)
+      ?.map((e) => HumanName.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  telecom: (json['telecom'] as List<dynamic>?)
+      ?.map((e) => ContactPoint.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  gender: $enumDecodeNullable(_$PatientGenderEnumMap, json['gender']),
+  genderElement: json['_gender'] == null
+      ? null
+      : Element.fromJson(json['_gender'] as Map<String, dynamic>),
+  birthDate: json['birthDate'] == null
+      ? null
+      : FhirDate.fromJson(json['birthDate'] as String),
+  birthDateElement: json['_birthDate'] == null
+      ? null
+      : Element.fromJson(json['_birthDate'] as Map<String, dynamic>),
+  deceasedBoolean: json['deceasedBoolean'] == null
+      ? null
+      : FhirBoolean.fromJson(json['deceasedBoolean']),
+  deceasedBooleanElement: json['_deceasedBoolean'] == null
+      ? null
+      : Element.fromJson(json['_deceasedBoolean'] as Map<String, dynamic>),
+  deceasedDateTime: json['deceasedDateTime'] == null
+      ? null
+      : FhirDateTime.fromJson(json['deceasedDateTime'] as String),
+  deceasedDateTimeElement: json['_deceasedDateTime'] == null
+      ? null
+      : Element.fromJson(json['_deceasedDateTime'] as Map<String, dynamic>),
+  address: (json['address'] as List<dynamic>?)
+      ?.map((e) => Address.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  maritalStatus: json['maritalStatus'] == null
+      ? null
+      : CodeableConcept.fromJson(json['maritalStatus'] as Map<String, dynamic>),
+  multipleBirthBoolean: json['multipleBirthBoolean'] == null
+      ? null
+      : FhirBoolean.fromJson(json['multipleBirthBoolean']),
+  multipleBirthBooleanElement: json['_multipleBirthBoolean'] == null
+      ? null
+      : Element.fromJson(json['_multipleBirthBoolean'] as Map<String, dynamic>),
+  multipleBirthInteger: json['multipleBirthInteger'] == null
+      ? null
+      : FhirDecimal.fromJson(json['multipleBirthInteger']),
+  multipleBirthIntegerElement: json['_multipleBirthInteger'] == null
+      ? null
+      : Element.fromJson(json['_multipleBirthInteger'] as Map<String, dynamic>),
+  photo: (json['photo'] as List<dynamic>?)
+      ?.map((e) => Attachment.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  contact: (json['contact'] as List<dynamic>?)
+      ?.map((e) => PatientContact.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  animal: json['animal'] == null
+      ? null
+      : PatientAnimal.fromJson(json['animal'] as Map<String, dynamic>),
+  communication: (json['communication'] as List<dynamic>?)
+      ?.map((e) => PatientCommunication.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  generalPractitioner: (json['generalPractitioner'] as List<dynamic>?)
+      ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  managingOrganization: json['managingOrganization'] == null
+      ? null
+      : Reference.fromJson(
+          json['managingOrganization'] as Map<String, dynamic>,
+        ),
+  link: (json['link'] as List<dynamic>?)
+      ?.map((e) => PatientLink.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$PatientImplToJson(_$PatientImpl instance) =>
-    <String, dynamic>{
-      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (instance.active?.toJson() case final value?) 'active': value,
-      if (instance.activeElement?.toJson() case final value?) '_active': value,
-      if (instance.name?.map((e) => e.toJson()).toList() case final value?)
-        'name': value,
-      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
-        'telecom': value,
-      if (_$PatientGenderEnumMap[instance.gender] case final value?)
-        'gender': value,
-      if (instance.genderElement?.toJson() case final value?) '_gender': value,
-      if (instance.birthDate?.toJson() case final value?) 'birthDate': value,
-      if (instance.birthDateElement?.toJson() case final value?)
-        '_birthDate': value,
-      if (instance.deceasedBoolean?.toJson() case final value?)
-        'deceasedBoolean': value,
-      if (instance.deceasedBooleanElement?.toJson() case final value?)
-        '_deceasedBoolean': value,
-      if (instance.deceasedDateTime?.toJson() case final value?)
-        'deceasedDateTime': value,
-      if (instance.deceasedDateTimeElement?.toJson() case final value?)
-        '_deceasedDateTime': value,
-      if (instance.address?.map((e) => e.toJson()).toList() case final value?)
-        'address': value,
-      if (instance.maritalStatus?.toJson() case final value?)
-        'maritalStatus': value,
-      if (instance.multipleBirthBoolean?.toJson() case final value?)
-        'multipleBirthBoolean': value,
-      if (instance.multipleBirthBooleanElement?.toJson() case final value?)
-        '_multipleBirthBoolean': value,
-      if (instance.multipleBirthInteger?.toJson() case final value?)
-        'multipleBirthInteger': value,
-      if (instance.multipleBirthIntegerElement?.toJson() case final value?)
-        '_multipleBirthInteger': value,
-      if (instance.photo?.map((e) => e.toJson()).toList() case final value?)
-        'photo': value,
-      if (instance.contact?.map((e) => e.toJson()).toList() case final value?)
-        'contact': value,
-      if (instance.animal?.toJson() case final value?) 'animal': value,
-      if (instance.communication?.map((e) => e.toJson()).toList()
-          case final value?)
-        'communication': value,
-      if (instance.generalPractitioner?.map((e) => e.toJson()).toList()
-          case final value?)
-        'generalPractitioner': value,
-      if (instance.managingOrganization?.toJson() case final value?)
-        'managingOrganization': value,
-      if (instance.link?.map((e) => e.toJson()).toList() case final value?)
-        'link': value,
-    };
+Map<String, dynamic> _$PatientToJson(_Patient instance) => <String, dynamic>{
+  'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+  'id': ?instance.fhirId?.toJson(),
+  'meta': ?instance.meta?.toJson(),
+  'implicitRules': ?instance.implicitRules?.toJson(),
+  '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+  'language': ?instance.language?.toJson(),
+  '_language': ?instance.languageElement?.toJson(),
+  'text': ?instance.text?.toJson(),
+  'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+  'active': ?instance.active?.toJson(),
+  '_active': ?instance.activeElement?.toJson(),
+  'name': ?instance.name?.map((e) => e.toJson()).toList(),
+  'telecom': ?instance.telecom?.map((e) => e.toJson()).toList(),
+  'gender': ?_$PatientGenderEnumMap[instance.gender],
+  '_gender': ?instance.genderElement?.toJson(),
+  'birthDate': ?instance.birthDate?.toJson(),
+  '_birthDate': ?instance.birthDateElement?.toJson(),
+  'deceasedBoolean': ?instance.deceasedBoolean?.toJson(),
+  '_deceasedBoolean': ?instance.deceasedBooleanElement?.toJson(),
+  'deceasedDateTime': ?instance.deceasedDateTime?.toJson(),
+  '_deceasedDateTime': ?instance.deceasedDateTimeElement?.toJson(),
+  'address': ?instance.address?.map((e) => e.toJson()).toList(),
+  'maritalStatus': ?instance.maritalStatus?.toJson(),
+  'multipleBirthBoolean': ?instance.multipleBirthBoolean?.toJson(),
+  '_multipleBirthBoolean': ?instance.multipleBirthBooleanElement?.toJson(),
+  'multipleBirthInteger': ?instance.multipleBirthInteger?.toJson(),
+  '_multipleBirthInteger': ?instance.multipleBirthIntegerElement?.toJson(),
+  'photo': ?instance.photo?.map((e) => e.toJson()).toList(),
+  'contact': ?instance.contact?.map((e) => e.toJson()).toList(),
+  'animal': ?instance.animal?.toJson(),
+  'communication': ?instance.communication?.map((e) => e.toJson()).toList(),
+  'generalPractitioner': ?instance.generalPractitioner
+      ?.map((e) => e.toJson())
+      .toList(),
+  'managingOrganization': ?instance.managingOrganization?.toJson(),
+  'link': ?instance.link?.map((e) => e.toJson()).toList(),
+};
 
 const _$PatientGenderEnumMap = {
   PatientGender.male: 'male',
@@ -519,8 +473,8 @@ const _$PatientGenderEnumMap = {
   PatientGender.unknown: 'unknown',
 };
 
-_$PatientContactImpl _$$PatientContactImplFromJson(Map<String, dynamic> json) =>
-    _$PatientContactImpl(
+_PatientContact _$PatientContactFromJson(Map<String, dynamic> json) =>
+    _PatientContact(
       relationship: (json['relationship'] as List<dynamic>?)
           ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
           .toList(),
@@ -533,8 +487,10 @@ _$PatientContactImpl _$$PatientContactImplFromJson(Map<String, dynamic> json) =>
       address: json['address'] == null
           ? null
           : Address.fromJson(json['address'] as Map<String, dynamic>),
-      gender:
-          $enumDecodeNullable(_$PatientContactGenderEnumMap, json['gender']),
+      gender: $enumDecodeNullable(
+        _$PatientContactGenderEnumMap,
+        json['gender'],
+      ),
       genderElement: json['_gender'] == null
           ? null
           : Element.fromJson(json['_gender'] as Map<String, dynamic>),
@@ -546,22 +502,16 @@ _$PatientContactImpl _$$PatientContactImplFromJson(Map<String, dynamic> json) =>
           : Period.fromJson(json['period'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$PatientContactImplToJson(
-        _$PatientContactImpl instance) =>
+Map<String, dynamic> _$PatientContactToJson(_PatientContact instance) =>
     <String, dynamic>{
-      if (instance.relationship?.map((e) => e.toJson()).toList()
-          case final value?)
-        'relationship': value,
-      if (instance.name?.toJson() case final value?) 'name': value,
-      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
-        'telecom': value,
-      if (instance.address?.toJson() case final value?) 'address': value,
-      if (_$PatientContactGenderEnumMap[instance.gender] case final value?)
-        'gender': value,
-      if (instance.genderElement?.toJson() case final value?) '_gender': value,
-      if (instance.organization?.toJson() case final value?)
-        'organization': value,
-      if (instance.period?.toJson() case final value?) 'period': value,
+      'relationship': ?instance.relationship?.map((e) => e.toJson()).toList(),
+      'name': ?instance.name?.toJson(),
+      'telecom': ?instance.telecom?.map((e) => e.toJson()).toList(),
+      'address': ?instance.address?.toJson(),
+      'gender': ?_$PatientContactGenderEnumMap[instance.gender],
+      '_gender': ?instance.genderElement?.toJson(),
+      'organization': ?instance.organization?.toJson(),
+      'period': ?instance.period?.toJson(),
     };
 
 const _$PatientContactGenderEnumMap = {
@@ -571,64 +521,58 @@ const _$PatientContactGenderEnumMap = {
   PatientContactGender.unknown: 'unknown',
 };
 
-_$PatientAnimalImpl _$$PatientAnimalImplFromJson(Map<String, dynamic> json) =>
-    _$PatientAnimalImpl(
-      species:
-          CodeableConcept.fromJson(json['species'] as Map<String, dynamic>),
-      breed: json['breed'] == null
-          ? null
-          : CodeableConcept.fromJson(json['breed'] as Map<String, dynamic>),
-      genderStatus: json['genderStatus'] == null
-          ? null
-          : CodeableConcept.fromJson(
-              json['genderStatus'] as Map<String, dynamic>),
-    );
+_PatientAnimal _$PatientAnimalFromJson(
+  Map<String, dynamic> json,
+) => _PatientAnimal(
+  species: CodeableConcept.fromJson(json['species'] as Map<String, dynamic>),
+  breed: json['breed'] == null
+      ? null
+      : CodeableConcept.fromJson(json['breed'] as Map<String, dynamic>),
+  genderStatus: json['genderStatus'] == null
+      ? null
+      : CodeableConcept.fromJson(json['genderStatus'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$PatientAnimalImplToJson(_$PatientAnimalImpl instance) =>
+Map<String, dynamic> _$PatientAnimalToJson(_PatientAnimal instance) =>
     <String, dynamic>{
       'species': instance.species.toJson(),
-      if (instance.breed?.toJson() case final value?) 'breed': value,
-      if (instance.genderStatus?.toJson() case final value?)
-        'genderStatus': value,
+      'breed': ?instance.breed?.toJson(),
+      'genderStatus': ?instance.genderStatus?.toJson(),
     };
 
-_$PatientCommunicationImpl _$$PatientCommunicationImplFromJson(
-        Map<String, dynamic> json) =>
-    _$PatientCommunicationImpl(
-      language:
-          CodeableConcept.fromJson(json['language'] as Map<String, dynamic>),
-      preferred: json['preferred'] == null
-          ? null
-          : FhirBoolean.fromJson(json['preferred']),
-      preferredElement: json['_preferred'] == null
-          ? null
-          : Element.fromJson(json['_preferred'] as Map<String, dynamic>),
-    );
+_PatientCommunication _$PatientCommunicationFromJson(
+  Map<String, dynamic> json,
+) => _PatientCommunication(
+  language: CodeableConcept.fromJson(json['language'] as Map<String, dynamic>),
+  preferred: json['preferred'] == null
+      ? null
+      : FhirBoolean.fromJson(json['preferred']),
+  preferredElement: json['_preferred'] == null
+      ? null
+      : Element.fromJson(json['_preferred'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$PatientCommunicationImplToJson(
-        _$PatientCommunicationImpl instance) =>
-    <String, dynamic>{
-      'language': instance.language.toJson(),
-      if (instance.preferred?.toJson() case final value?) 'preferred': value,
-      if (instance.preferredElement?.toJson() case final value?)
-        '_preferred': value,
-    };
+Map<String, dynamic> _$PatientCommunicationToJson(
+  _PatientCommunication instance,
+) => <String, dynamic>{
+  'language': instance.language.toJson(),
+  'preferred': ?instance.preferred?.toJson(),
+  '_preferred': ?instance.preferredElement?.toJson(),
+};
 
-_$PatientLinkImpl _$$PatientLinkImplFromJson(Map<String, dynamic> json) =>
-    _$PatientLinkImpl(
-      other: Reference.fromJson(json['other'] as Map<String, dynamic>),
-      type: $enumDecodeNullable(_$PatientLinkTypeEnumMap, json['type']),
-      typeElement: json['_type'] == null
-          ? null
-          : Element.fromJson(json['_type'] as Map<String, dynamic>),
-    );
+_PatientLink _$PatientLinkFromJson(Map<String, dynamic> json) => _PatientLink(
+  other: Reference.fromJson(json['other'] as Map<String, dynamic>),
+  type: $enumDecodeNullable(_$PatientLinkTypeEnumMap, json['type']),
+  typeElement: json['_type'] == null
+      ? null
+      : Element.fromJson(json['_type'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$PatientLinkImplToJson(_$PatientLinkImpl instance) =>
+Map<String, dynamic> _$PatientLinkToJson(_PatientLink instance) =>
     <String, dynamic>{
       'other': instance.other.toJson(),
-      if (_$PatientLinkTypeEnumMap[instance.type] case final value?)
-        'type': value,
-      if (instance.typeElement?.toJson() case final value?) '_type': value,
+      'type': ?_$PatientLinkTypeEnumMap[instance.type],
+      '_type': ?instance.typeElement?.toJson(),
     };
 
 const _$PatientLinkTypeEnumMap = {
@@ -639,122 +583,110 @@ const _$PatientLinkTypeEnumMap = {
   PatientLinkType.unknown: 'unknown',
 };
 
-_$PersonImpl _$$PersonImplFromJson(Map<String, dynamic> json) => _$PersonImpl(
-      resourceType: $enumDecodeNullable(
-              _$Stu3ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Stu3ResourceType.Person) ??
-          Stu3ResourceType.Person,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      identifier: (json['identifier'] as List<dynamic>?)
-          ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      name: (json['name'] as List<dynamic>?)
-          ?.map((e) => HumanName.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      telecom: (json['telecom'] as List<dynamic>?)
-          ?.map((e) => ContactPoint.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      gender: $enumDecodeNullable(_$PersonGenderEnumMap, json['gender']),
-      genderElement: json['_gender'] == null
-          ? null
-          : Element.fromJson(json['_gender'] as Map<String, dynamic>),
-      birthDate: json['birthDate'] == null
-          ? null
-          : FhirDate.fromJson(json['birthDate'] as String),
-      birthDateElement: json['_birthDate'] == null
-          ? null
-          : Element.fromJson(json['_birthDate'] as Map<String, dynamic>),
-      address: (json['address'] as List<dynamic>?)
-          ?.map((e) => Address.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      photo: json['photo'] == null
-          ? null
-          : Attachment.fromJson(json['photo'] as Map<String, dynamic>),
-      managingOrganization: json['managingOrganization'] == null
-          ? null
-          : Reference.fromJson(
-              json['managingOrganization'] as Map<String, dynamic>),
-      active:
-          json['active'] == null ? null : FhirBoolean.fromJson(json['active']),
-      activeElement: json['_active'] == null
-          ? null
-          : Element.fromJson(json['_active'] as Map<String, dynamic>),
-      link: (json['link'] as List<dynamic>?)
-          ?.map((e) => PersonLink.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_Person _$PersonFromJson(Map<String, dynamic> json) => _Person(
+  resourceType:
+      $enumDecodeNullable(
+        _$Stu3ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: Stu3ResourceType.Person,
+      ) ??
+      Stu3ResourceType.Person,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  identifier: (json['identifier'] as List<dynamic>?)
+      ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  name: (json['name'] as List<dynamic>?)
+      ?.map((e) => HumanName.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  telecom: (json['telecom'] as List<dynamic>?)
+      ?.map((e) => ContactPoint.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  gender: $enumDecodeNullable(_$PersonGenderEnumMap, json['gender']),
+  genderElement: json['_gender'] == null
+      ? null
+      : Element.fromJson(json['_gender'] as Map<String, dynamic>),
+  birthDate: json['birthDate'] == null
+      ? null
+      : FhirDate.fromJson(json['birthDate'] as String),
+  birthDateElement: json['_birthDate'] == null
+      ? null
+      : Element.fromJson(json['_birthDate'] as Map<String, dynamic>),
+  address: (json['address'] as List<dynamic>?)
+      ?.map((e) => Address.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  photo: json['photo'] == null
+      ? null
+      : Attachment.fromJson(json['photo'] as Map<String, dynamic>),
+  managingOrganization: json['managingOrganization'] == null
+      ? null
+      : Reference.fromJson(
+          json['managingOrganization'] as Map<String, dynamic>,
+        ),
+  active: json['active'] == null ? null : FhirBoolean.fromJson(json['active']),
+  activeElement: json['_active'] == null
+      ? null
+      : Element.fromJson(json['_active'] as Map<String, dynamic>),
+  link: (json['link'] as List<dynamic>?)
+      ?.map((e) => PersonLink.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$PersonImplToJson(_$PersonImpl instance) =>
-    <String, dynamic>{
-      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (instance.name?.map((e) => e.toJson()).toList() case final value?)
-        'name': value,
-      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
-        'telecom': value,
-      if (_$PersonGenderEnumMap[instance.gender] case final value?)
-        'gender': value,
-      if (instance.genderElement?.toJson() case final value?) '_gender': value,
-      if (instance.birthDate?.toJson() case final value?) 'birthDate': value,
-      if (instance.birthDateElement?.toJson() case final value?)
-        '_birthDate': value,
-      if (instance.address?.map((e) => e.toJson()).toList() case final value?)
-        'address': value,
-      if (instance.photo?.toJson() case final value?) 'photo': value,
-      if (instance.managingOrganization?.toJson() case final value?)
-        'managingOrganization': value,
-      if (instance.active?.toJson() case final value?) 'active': value,
-      if (instance.activeElement?.toJson() case final value?) '_active': value,
-      if (instance.link?.map((e) => e.toJson()).toList() case final value?)
-        'link': value,
-    };
+Map<String, dynamic> _$PersonToJson(_Person instance) => <String, dynamic>{
+  'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+  'id': ?instance.fhirId?.toJson(),
+  'meta': ?instance.meta?.toJson(),
+  'implicitRules': ?instance.implicitRules?.toJson(),
+  '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+  'language': ?instance.language?.toJson(),
+  '_language': ?instance.languageElement?.toJson(),
+  'text': ?instance.text?.toJson(),
+  'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+  'name': ?instance.name?.map((e) => e.toJson()).toList(),
+  'telecom': ?instance.telecom?.map((e) => e.toJson()).toList(),
+  'gender': ?_$PersonGenderEnumMap[instance.gender],
+  '_gender': ?instance.genderElement?.toJson(),
+  'birthDate': ?instance.birthDate?.toJson(),
+  '_birthDate': ?instance.birthDateElement?.toJson(),
+  'address': ?instance.address?.map((e) => e.toJson()).toList(),
+  'photo': ?instance.photo?.toJson(),
+  'managingOrganization': ?instance.managingOrganization?.toJson(),
+  'active': ?instance.active?.toJson(),
+  '_active': ?instance.activeElement?.toJson(),
+  'link': ?instance.link?.map((e) => e.toJson()).toList(),
+};
 
 const _$PersonGenderEnumMap = {
   PersonGender.male: 'male',
@@ -763,23 +695,22 @@ const _$PersonGenderEnumMap = {
   PersonGender.unknown: 'unknown',
 };
 
-_$PersonLinkImpl _$$PersonLinkImplFromJson(Map<String, dynamic> json) =>
-    _$PersonLinkImpl(
-      target: Reference.fromJson(json['target'] as Map<String, dynamic>),
-      assurance:
-          $enumDecodeNullable(_$PersonLinkAssuranceEnumMap, json['assurance']),
-      assuranceElement: json['_assurance'] == null
-          ? null
-          : Element.fromJson(json['_assurance'] as Map<String, dynamic>),
-    );
+_PersonLink _$PersonLinkFromJson(Map<String, dynamic> json) => _PersonLink(
+  target: Reference.fromJson(json['target'] as Map<String, dynamic>),
+  assurance: $enumDecodeNullable(
+    _$PersonLinkAssuranceEnumMap,
+    json['assurance'],
+  ),
+  assuranceElement: json['_assurance'] == null
+      ? null
+      : Element.fromJson(json['_assurance'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$PersonLinkImplToJson(_$PersonLinkImpl instance) =>
+Map<String, dynamic> _$PersonLinkToJson(_PersonLink instance) =>
     <String, dynamic>{
       'target': instance.target.toJson(),
-      if (_$PersonLinkAssuranceEnumMap[instance.assurance] case final value?)
-        'assurance': value,
-      if (instance.assuranceElement?.toJson() case final value?)
-        '_assurance': value,
+      'assurance': ?_$PersonLinkAssuranceEnumMap[instance.assurance],
+      '_assurance': ?instance.assuranceElement?.toJson(),
     };
 
 const _$PersonLinkAssuranceEnumMap = {
@@ -790,11 +721,14 @@ const _$PersonLinkAssuranceEnumMap = {
   PersonLinkAssurance.unknown: 'unknown',
 };
 
-_$PractitionerImpl _$$PractitionerImplFromJson(Map<String, dynamic> json) =>
-    _$PractitionerImpl(
-      resourceType: $enumDecodeNullable(
-              _$Stu3ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Stu3ResourceType.Practitioner) ??
+_Practitioner _$PractitionerFromJson(Map<String, dynamic> json) =>
+    _Practitioner(
+      resourceType:
+          $enumDecodeNullable(
+            _$Stu3ResourceTypeEnumMap,
+            json['resourceType'],
+            unknownValue: Stu3ResourceType.Practitioner,
+          ) ??
           Stu3ResourceType.Practitioner,
       dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
@@ -807,8 +741,9 @@ _$PractitionerImpl _$$PractitionerImplFromJson(Map<String, dynamic> json) =>
       implicitRulesElement: json['_implicitRules'] == null
           ? null
           : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
+      language: json['language'] == null
+          ? null
+          : FhirCode.fromJson(json['language']),
       languageElement: json['_language'] == null
           ? null
           : Element.fromJson(json['_language'] as Map<String, dynamic>),
@@ -827,8 +762,9 @@ _$PractitionerImpl _$$PractitionerImplFromJson(Map<String, dynamic> json) =>
       identifier: (json['identifier'] as List<dynamic>?)
           ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
           .toList(),
-      active:
-          json['active'] == null ? null : FhirBoolean.fromJson(json['active']),
+      active: json['active'] == null
+          ? null
+          : FhirBoolean.fromJson(json['active']),
       activeElement: json['_active'] == null
           ? null
           : Element.fromJson(json['_active'] as Map<String, dynamic>),
@@ -855,60 +791,44 @@ _$PractitionerImpl _$$PractitionerImplFromJson(Map<String, dynamic> json) =>
           ?.map((e) => Attachment.fromJson(e as Map<String, dynamic>))
           .toList(),
       qualification: (json['qualification'] as List<dynamic>?)
-          ?.map((e) =>
-              PractitionerQualification.fromJson(e as Map<String, dynamic>))
+          ?.map(
+            (e) =>
+                PractitionerQualification.fromJson(e as Map<String, dynamic>),
+          )
           .toList(),
       communication: (json['communication'] as List<dynamic>?)
           ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
           .toList(),
     );
 
-Map<String, dynamic> _$$PractitionerImplToJson(_$PractitionerImpl instance) =>
+Map<String, dynamic> _$PractitionerToJson(_Practitioner instance) =>
     <String, dynamic>{
       'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (instance.active?.toJson() case final value?) 'active': value,
-      if (instance.activeElement?.toJson() case final value?) '_active': value,
-      if (instance.name?.map((e) => e.toJson()).toList() case final value?)
-        'name': value,
-      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
-        'telecom': value,
-      if (instance.address?.map((e) => e.toJson()).toList() case final value?)
-        'address': value,
-      if (_$PractitionerGenderEnumMap[instance.gender] case final value?)
-        'gender': value,
-      if (instance.genderElement?.toJson() case final value?) '_gender': value,
-      if (instance.birthDate?.toJson() case final value?) 'birthDate': value,
-      if (instance.birthDateElement?.toJson() case final value?)
-        '_birthDate': value,
-      if (instance.photo?.map((e) => e.toJson()).toList() case final value?)
-        'photo': value,
-      if (instance.qualification?.map((e) => e.toJson()).toList()
-          case final value?)
-        'qualification': value,
-      if (instance.communication?.map((e) => e.toJson()).toList()
-          case final value?)
-        'communication': value,
+      'id': ?instance.fhirId?.toJson(),
+      'meta': ?instance.meta?.toJson(),
+      'implicitRules': ?instance.implicitRules?.toJson(),
+      '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+      'language': ?instance.language?.toJson(),
+      '_language': ?instance.languageElement?.toJson(),
+      'text': ?instance.text?.toJson(),
+      'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+      'active': ?instance.active?.toJson(),
+      '_active': ?instance.activeElement?.toJson(),
+      'name': ?instance.name?.map((e) => e.toJson()).toList(),
+      'telecom': ?instance.telecom?.map((e) => e.toJson()).toList(),
+      'address': ?instance.address?.map((e) => e.toJson()).toList(),
+      'gender': ?_$PractitionerGenderEnumMap[instance.gender],
+      '_gender': ?instance.genderElement?.toJson(),
+      'birthDate': ?instance.birthDate?.toJson(),
+      '_birthDate': ?instance.birthDateElement?.toJson(),
+      'photo': ?instance.photo?.map((e) => e.toJson()).toList(),
+      'qualification': ?instance.qualification?.map((e) => e.toJson()).toList(),
+      'communication': ?instance.communication?.map((e) => e.toJson()).toList(),
     };
 
 const _$PractitionerGenderEnumMap = {
@@ -918,365 +838,326 @@ const _$PractitionerGenderEnumMap = {
   PractitionerGender.unknown: 'unknown',
 };
 
-_$PractitionerQualificationImpl _$$PractitionerQualificationImplFromJson(
-        Map<String, dynamic> json) =>
-    _$PractitionerQualificationImpl(
-      identifier: (json['identifier'] as List<dynamic>?)
-          ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      code: CodeableConcept.fromJson(json['code'] as Map<String, dynamic>),
-      period: json['period'] == null
-          ? null
-          : Period.fromJson(json['period'] as Map<String, dynamic>),
-      issuer: json['issuer'] == null
-          ? null
-          : Reference.fromJson(json['issuer'] as Map<String, dynamic>),
-    );
+_PractitionerQualification _$PractitionerQualificationFromJson(
+  Map<String, dynamic> json,
+) => _PractitionerQualification(
+  identifier: (json['identifier'] as List<dynamic>?)
+      ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  code: CodeableConcept.fromJson(json['code'] as Map<String, dynamic>),
+  period: json['period'] == null
+      ? null
+      : Period.fromJson(json['period'] as Map<String, dynamic>),
+  issuer: json['issuer'] == null
+      ? null
+      : Reference.fromJson(json['issuer'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$PractitionerQualificationImplToJson(
-        _$PractitionerQualificationImpl instance) =>
-    <String, dynamic>{
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      'code': instance.code.toJson(),
-      if (instance.period?.toJson() case final value?) 'period': value,
-      if (instance.issuer?.toJson() case final value?) 'issuer': value,
-    };
+Map<String, dynamic> _$PractitionerQualificationToJson(
+  _PractitionerQualification instance,
+) => <String, dynamic>{
+  'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+  'code': instance.code.toJson(),
+  'period': ?instance.period?.toJson(),
+  'issuer': ?instance.issuer?.toJson(),
+};
 
-_$PractitionerRoleImpl _$$PractitionerRoleImplFromJson(
-        Map<String, dynamic> json) =>
-    _$PractitionerRoleImpl(
-      resourceType: $enumDecodeNullable(
-              _$Stu3ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Stu3ResourceType.PractitionerRole) ??
-          Stu3ResourceType.PractitionerRole,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      identifier: (json['identifier'] as List<dynamic>?)
-          ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      active:
-          json['active'] == null ? null : FhirBoolean.fromJson(json['active']),
-      activeElement: json['_active'] == null
-          ? null
-          : Element.fromJson(json['_active'] as Map<String, dynamic>),
-      period: json['period'] == null
-          ? null
-          : Period.fromJson(json['period'] as Map<String, dynamic>),
-      practitioner: json['practitioner'] == null
-          ? null
-          : Reference.fromJson(json['practitioner'] as Map<String, dynamic>),
-      organization: json['organization'] == null
-          ? null
-          : Reference.fromJson(json['organization'] as Map<String, dynamic>),
-      code: (json['code'] as List<dynamic>?)
-          ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      specialty: (json['specialty'] as List<dynamic>?)
-          ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      location: (json['location'] as List<dynamic>?)
-          ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      healthcareService: (json['healthcareService'] as List<dynamic>?)
-          ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      telecom: (json['telecom'] as List<dynamic>?)
-          ?.map((e) => ContactPoint.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      availableTime: (json['availableTime'] as List<dynamic>?)
-          ?.map((e) =>
-              PractitionerRoleAvailableTime.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      notAvailable: (json['notAvailable'] as List<dynamic>?)
-          ?.map((e) =>
-              PractitionerRoleNotAvailable.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      availabilityExceptions: json['availabilityExceptions'] as String?,
-      availabilityExceptionsElement: json['_availabilityExceptions'] == null
-          ? null
-          : Element.fromJson(
-              json['_availabilityExceptions'] as Map<String, dynamic>),
-      endpoint: (json['endpoint'] as List<dynamic>?)
-          ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_PractitionerRole _$PractitionerRoleFromJson(
+  Map<String, dynamic> json,
+) => _PractitionerRole(
+  resourceType:
+      $enumDecodeNullable(
+        _$Stu3ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: Stu3ResourceType.PractitionerRole,
+      ) ??
+      Stu3ResourceType.PractitionerRole,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  identifier: (json['identifier'] as List<dynamic>?)
+      ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  active: json['active'] == null ? null : FhirBoolean.fromJson(json['active']),
+  activeElement: json['_active'] == null
+      ? null
+      : Element.fromJson(json['_active'] as Map<String, dynamic>),
+  period: json['period'] == null
+      ? null
+      : Period.fromJson(json['period'] as Map<String, dynamic>),
+  practitioner: json['practitioner'] == null
+      ? null
+      : Reference.fromJson(json['practitioner'] as Map<String, dynamic>),
+  organization: json['organization'] == null
+      ? null
+      : Reference.fromJson(json['organization'] as Map<String, dynamic>),
+  code: (json['code'] as List<dynamic>?)
+      ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  specialty: (json['specialty'] as List<dynamic>?)
+      ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  location: (json['location'] as List<dynamic>?)
+      ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  healthcareService: (json['healthcareService'] as List<dynamic>?)
+      ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  telecom: (json['telecom'] as List<dynamic>?)
+      ?.map((e) => ContactPoint.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  availableTime: (json['availableTime'] as List<dynamic>?)
+      ?.map(
+        (e) =>
+            PractitionerRoleAvailableTime.fromJson(e as Map<String, dynamic>),
+      )
+      .toList(),
+  notAvailable: (json['notAvailable'] as List<dynamic>?)
+      ?.map(
+        (e) => PractitionerRoleNotAvailable.fromJson(e as Map<String, dynamic>),
+      )
+      .toList(),
+  availabilityExceptions: json['availabilityExceptions'] as String?,
+  availabilityExceptionsElement: json['_availabilityExceptions'] == null
+      ? null
+      : Element.fromJson(
+          json['_availabilityExceptions'] as Map<String, dynamic>,
+        ),
+  endpoint: (json['endpoint'] as List<dynamic>?)
+      ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$PractitionerRoleImplToJson(
-        _$PractitionerRoleImpl instance) =>
-    <String, dynamic>{
-      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (instance.active?.toJson() case final value?) 'active': value,
-      if (instance.activeElement?.toJson() case final value?) '_active': value,
-      if (instance.period?.toJson() case final value?) 'period': value,
-      if (instance.practitioner?.toJson() case final value?)
-        'practitioner': value,
-      if (instance.organization?.toJson() case final value?)
-        'organization': value,
-      if (instance.code?.map((e) => e.toJson()).toList() case final value?)
-        'code': value,
-      if (instance.specialty?.map((e) => e.toJson()).toList() case final value?)
-        'specialty': value,
-      if (instance.location?.map((e) => e.toJson()).toList() case final value?)
-        'location': value,
-      if (instance.healthcareService?.map((e) => e.toJson()).toList()
-          case final value?)
-        'healthcareService': value,
-      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
-        'telecom': value,
-      if (instance.availableTime?.map((e) => e.toJson()).toList()
-          case final value?)
-        'availableTime': value,
-      if (instance.notAvailable?.map((e) => e.toJson()).toList()
-          case final value?)
-        'notAvailable': value,
-      if (instance.availabilityExceptions case final value?)
-        'availabilityExceptions': value,
-      if (instance.availabilityExceptionsElement?.toJson() case final value?)
-        '_availabilityExceptions': value,
-      if (instance.endpoint?.map((e) => e.toJson()).toList() case final value?)
-        'endpoint': value,
-    };
+Map<String, dynamic> _$PractitionerRoleToJson(
+  _PractitionerRole instance,
+) => <String, dynamic>{
+  'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+  'id': ?instance.fhirId?.toJson(),
+  'meta': ?instance.meta?.toJson(),
+  'implicitRules': ?instance.implicitRules?.toJson(),
+  '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+  'language': ?instance.language?.toJson(),
+  '_language': ?instance.languageElement?.toJson(),
+  'text': ?instance.text?.toJson(),
+  'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+  'active': ?instance.active?.toJson(),
+  '_active': ?instance.activeElement?.toJson(),
+  'period': ?instance.period?.toJson(),
+  'practitioner': ?instance.practitioner?.toJson(),
+  'organization': ?instance.organization?.toJson(),
+  'code': ?instance.code?.map((e) => e.toJson()).toList(),
+  'specialty': ?instance.specialty?.map((e) => e.toJson()).toList(),
+  'location': ?instance.location?.map((e) => e.toJson()).toList(),
+  'healthcareService': ?instance.healthcareService
+      ?.map((e) => e.toJson())
+      .toList(),
+  'telecom': ?instance.telecom?.map((e) => e.toJson()).toList(),
+  'availableTime': ?instance.availableTime?.map((e) => e.toJson()).toList(),
+  'notAvailable': ?instance.notAvailable?.map((e) => e.toJson()).toList(),
+  'availabilityExceptions': ?instance.availabilityExceptions,
+  '_availabilityExceptions': ?instance.availabilityExceptionsElement?.toJson(),
+  'endpoint': ?instance.endpoint?.map((e) => e.toJson()).toList(),
+};
 
-_$PractitionerRoleAvailableTimeImpl
-    _$$PractitionerRoleAvailableTimeImplFromJson(Map<String, dynamic> json) =>
-        _$PractitionerRoleAvailableTimeImpl(
-          daysOfWeek: (json['daysOfWeek'] as List<dynamic>?)
-              ?.map((e) => e as String)
-              .toList(),
-          daysOfWeekElement: (json['_daysOfWeek'] as List<dynamic>?)
-              ?.map((e) => e == null
-                  ? null
-                  : Element.fromJson(e as Map<String, dynamic>))
-              .toList(),
-          allDay: json['allDay'] == null
-              ? null
-              : FhirBoolean.fromJson(json['allDay']),
-          allDayElement: json['_allDay'] == null
-              ? null
-              : Element.fromJson(json['_allDay'] as Map<String, dynamic>),
-          availableStartTime: json['availableStartTime'] == null
-              ? null
-              : FhirTime.fromJson(json['availableStartTime']),
-          availableStartTimeElement: json['_availableStartTime'] == null
-              ? null
-              : Element.fromJson(
-                  json['_availableStartTime'] as Map<String, dynamic>),
-          availableEndTime: json['availableEndTime'] == null
-              ? null
-              : FhirTime.fromJson(json['availableEndTime']),
-          availableEndTimeElement: json['_availableEndTime'] == null
-              ? null
-              : Element.fromJson(
-                  json['_availableEndTime'] as Map<String, dynamic>),
-        );
+_PractitionerRoleAvailableTime _$PractitionerRoleAvailableTimeFromJson(
+  Map<String, dynamic> json,
+) => _PractitionerRoleAvailableTime(
+  daysOfWeek: (json['daysOfWeek'] as List<dynamic>?)
+      ?.map((e) => e as String)
+      .toList(),
+  daysOfWeekElement: (json['_daysOfWeek'] as List<dynamic>?)
+      ?.map(
+        (e) => e == null ? null : Element.fromJson(e as Map<String, dynamic>),
+      )
+      .toList(),
+  allDay: json['allDay'] == null ? null : FhirBoolean.fromJson(json['allDay']),
+  allDayElement: json['_allDay'] == null
+      ? null
+      : Element.fromJson(json['_allDay'] as Map<String, dynamic>),
+  availableStartTime: json['availableStartTime'] == null
+      ? null
+      : FhirTime.fromJson(json['availableStartTime']),
+  availableStartTimeElement: json['_availableStartTime'] == null
+      ? null
+      : Element.fromJson(json['_availableStartTime'] as Map<String, dynamic>),
+  availableEndTime: json['availableEndTime'] == null
+      ? null
+      : FhirTime.fromJson(json['availableEndTime']),
+  availableEndTimeElement: json['_availableEndTime'] == null
+      ? null
+      : Element.fromJson(json['_availableEndTime'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$PractitionerRoleAvailableTimeImplToJson(
-        _$PractitionerRoleAvailableTimeImpl instance) =>
-    <String, dynamic>{
-      if (instance.daysOfWeek case final value?) 'daysOfWeek': value,
-      if (instance.daysOfWeekElement?.map((e) => e?.toJson()).toList()
-          case final value?)
-        '_daysOfWeek': value,
-      if (instance.allDay?.toJson() case final value?) 'allDay': value,
-      if (instance.allDayElement?.toJson() case final value?) '_allDay': value,
-      if (instance.availableStartTime?.toJson() case final value?)
-        'availableStartTime': value,
-      if (instance.availableStartTimeElement?.toJson() case final value?)
-        '_availableStartTime': value,
-      if (instance.availableEndTime?.toJson() case final value?)
-        'availableEndTime': value,
-      if (instance.availableEndTimeElement?.toJson() case final value?)
-        '_availableEndTime': value,
-    };
+Map<String, dynamic> _$PractitionerRoleAvailableTimeToJson(
+  _PractitionerRoleAvailableTime instance,
+) => <String, dynamic>{
+  'daysOfWeek': ?instance.daysOfWeek,
+  '_daysOfWeek': ?instance.daysOfWeekElement?.map((e) => e?.toJson()).toList(),
+  'allDay': ?instance.allDay?.toJson(),
+  '_allDay': ?instance.allDayElement?.toJson(),
+  'availableStartTime': ?instance.availableStartTime?.toJson(),
+  '_availableStartTime': ?instance.availableStartTimeElement?.toJson(),
+  'availableEndTime': ?instance.availableEndTime?.toJson(),
+  '_availableEndTime': ?instance.availableEndTimeElement?.toJson(),
+};
 
-_$PractitionerRoleNotAvailableImpl _$$PractitionerRoleNotAvailableImplFromJson(
-        Map<String, dynamic> json) =>
-    _$PractitionerRoleNotAvailableImpl(
-      description: json['description'] as String?,
-      descriptionElement: json['_description'] == null
-          ? null
-          : Element.fromJson(json['_description'] as Map<String, dynamic>),
-      during: json['during'] == null
-          ? null
-          : Period.fromJson(json['during'] as Map<String, dynamic>),
-    );
+_PractitionerRoleNotAvailable _$PractitionerRoleNotAvailableFromJson(
+  Map<String, dynamic> json,
+) => _PractitionerRoleNotAvailable(
+  description: json['description'] as String?,
+  descriptionElement: json['_description'] == null
+      ? null
+      : Element.fromJson(json['_description'] as Map<String, dynamic>),
+  during: json['during'] == null
+      ? null
+      : Period.fromJson(json['during'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$PractitionerRoleNotAvailableImplToJson(
-        _$PractitionerRoleNotAvailableImpl instance) =>
-    <String, dynamic>{
-      if (instance.description case final value?) 'description': value,
-      if (instance.descriptionElement?.toJson() case final value?)
-        '_description': value,
-      if (instance.during?.toJson() case final value?) 'during': value,
-    };
+Map<String, dynamic> _$PractitionerRoleNotAvailableToJson(
+  _PractitionerRoleNotAvailable instance,
+) => <String, dynamic>{
+  'description': ?instance.description,
+  '_description': ?instance.descriptionElement?.toJson(),
+  'during': ?instance.during?.toJson(),
+};
 
-_$RelatedPersonImpl _$$RelatedPersonImplFromJson(Map<String, dynamic> json) =>
-    _$RelatedPersonImpl(
-      resourceType: $enumDecodeNullable(
-              _$Stu3ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Stu3ResourceType.RelatedPerson) ??
-          Stu3ResourceType.RelatedPerson,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      identifier: (json['identifier'] as List<dynamic>?)
-          ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      active:
-          json['active'] == null ? null : FhirBoolean.fromJson(json['active']),
-      activeElement: json['_active'] == null
-          ? null
-          : Element.fromJson(json['_active'] as Map<String, dynamic>),
-      patient: Reference.fromJson(json['patient'] as Map<String, dynamic>),
-      relationship: json['relationship'] == null
-          ? null
-          : CodeableConcept.fromJson(
-              json['relationship'] as Map<String, dynamic>),
-      name: (json['name'] as List<dynamic>?)
-          ?.map((e) => HumanName.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      telecom: (json['telecom'] as List<dynamic>?)
-          ?.map((e) => ContactPoint.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      gender: $enumDecodeNullable(_$RelatedPersonGenderEnumMap, json['gender']),
-      genderElement: json['_gender'] == null
-          ? null
-          : Element.fromJson(json['_gender'] as Map<String, dynamic>),
-      birthDate: json['birthDate'] == null
-          ? null
-          : FhirDate.fromJson(json['birthDate'] as String),
-      birthDateElement: json['_birthDate'] == null
-          ? null
-          : Element.fromJson(json['_birthDate'] as Map<String, dynamic>),
-      address: (json['address'] as List<dynamic>?)
-          ?.map((e) => Address.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      photo: (json['photo'] as List<dynamic>?)
-          ?.map((e) => Attachment.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      period: json['period'] == null
-          ? null
-          : Period.fromJson(json['period'] as Map<String, dynamic>),
-    );
+_RelatedPerson _$RelatedPersonFromJson(
+  Map<String, dynamic> json,
+) => _RelatedPerson(
+  resourceType:
+      $enumDecodeNullable(
+        _$Stu3ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: Stu3ResourceType.RelatedPerson,
+      ) ??
+      Stu3ResourceType.RelatedPerson,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  identifier: (json['identifier'] as List<dynamic>?)
+      ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  active: json['active'] == null ? null : FhirBoolean.fromJson(json['active']),
+  activeElement: json['_active'] == null
+      ? null
+      : Element.fromJson(json['_active'] as Map<String, dynamic>),
+  patient: Reference.fromJson(json['patient'] as Map<String, dynamic>),
+  relationship: json['relationship'] == null
+      ? null
+      : CodeableConcept.fromJson(json['relationship'] as Map<String, dynamic>),
+  name: (json['name'] as List<dynamic>?)
+      ?.map((e) => HumanName.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  telecom: (json['telecom'] as List<dynamic>?)
+      ?.map((e) => ContactPoint.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  gender: $enumDecodeNullable(_$RelatedPersonGenderEnumMap, json['gender']),
+  genderElement: json['_gender'] == null
+      ? null
+      : Element.fromJson(json['_gender'] as Map<String, dynamic>),
+  birthDate: json['birthDate'] == null
+      ? null
+      : FhirDate.fromJson(json['birthDate'] as String),
+  birthDateElement: json['_birthDate'] == null
+      ? null
+      : Element.fromJson(json['_birthDate'] as Map<String, dynamic>),
+  address: (json['address'] as List<dynamic>?)
+      ?.map((e) => Address.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  photo: (json['photo'] as List<dynamic>?)
+      ?.map((e) => Attachment.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  period: json['period'] == null
+      ? null
+      : Period.fromJson(json['period'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$RelatedPersonImplToJson(_$RelatedPersonImpl instance) =>
+Map<String, dynamic> _$RelatedPersonToJson(_RelatedPerson instance) =>
     <String, dynamic>{
       'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (instance.active?.toJson() case final value?) 'active': value,
-      if (instance.activeElement?.toJson() case final value?) '_active': value,
+      'id': ?instance.fhirId?.toJson(),
+      'meta': ?instance.meta?.toJson(),
+      'implicitRules': ?instance.implicitRules?.toJson(),
+      '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+      'language': ?instance.language?.toJson(),
+      '_language': ?instance.languageElement?.toJson(),
+      'text': ?instance.text?.toJson(),
+      'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+      'active': ?instance.active?.toJson(),
+      '_active': ?instance.activeElement?.toJson(),
       'patient': instance.patient.toJson(),
-      if (instance.relationship?.toJson() case final value?)
-        'relationship': value,
-      if (instance.name?.map((e) => e.toJson()).toList() case final value?)
-        'name': value,
-      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
-        'telecom': value,
-      if (_$RelatedPersonGenderEnumMap[instance.gender] case final value?)
-        'gender': value,
-      if (instance.genderElement?.toJson() case final value?) '_gender': value,
-      if (instance.birthDate?.toJson() case final value?) 'birthDate': value,
-      if (instance.birthDateElement?.toJson() case final value?)
-        '_birthDate': value,
-      if (instance.address?.map((e) => e.toJson()).toList() case final value?)
-        'address': value,
-      if (instance.photo?.map((e) => e.toJson()).toList() case final value?)
-        'photo': value,
-      if (instance.period?.toJson() case final value?) 'period': value,
+      'relationship': ?instance.relationship?.toJson(),
+      'name': ?instance.name?.map((e) => e.toJson()).toList(),
+      'telecom': ?instance.telecom?.map((e) => e.toJson()).toList(),
+      'gender': ?_$RelatedPersonGenderEnumMap[instance.gender],
+      '_gender': ?instance.genderElement?.toJson(),
+      'birthDate': ?instance.birthDate?.toJson(),
+      '_birthDate': ?instance.birthDateElement?.toJson(),
+      'address': ?instance.address?.map((e) => e.toJson()).toList(),
+      'photo': ?instance.photo?.map((e) => e.toJson()).toList(),
+      'period': ?instance.period?.toJson(),
     };
 
 const _$RelatedPersonGenderEnumMap = {

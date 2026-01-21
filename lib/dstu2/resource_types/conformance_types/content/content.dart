@@ -110,7 +110,7 @@ class StructureDefinition with Resource, _$StructureDefinition {
 }
 
 @freezed
-class StructureDefinitionContact with _$StructureDefinitionContact {
+sealed class StructureDefinitionContact with _$StructureDefinitionContact {
   const StructureDefinitionContact._();
   const factory StructureDefinitionContact({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -236,7 +236,7 @@ class StructureDefinitionContact with _$StructureDefinitionContact {
 }
 
 @freezed
-class StructureDefinitionMapping with _$StructureDefinitionMapping {
+sealed class StructureDefinitionMapping with _$StructureDefinitionMapping {
   const StructureDefinitionMapping._();
   const factory StructureDefinitionMapping({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -289,7 +289,7 @@ class StructureDefinitionMapping with _$StructureDefinitionMapping {
 }
 
 @freezed
-class StructureDefinitionSnapshot with _$StructureDefinitionSnapshot {
+sealed class StructureDefinitionSnapshot with _$StructureDefinitionSnapshot {
   const StructureDefinitionSnapshot._();
   const factory StructureDefinitionSnapshot({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -334,7 +334,7 @@ class StructureDefinitionSnapshot with _$StructureDefinitionSnapshot {
 }
 
 @freezed
-class StructureDefinitionDifferential with _$StructureDefinitionDifferential {
+sealed class StructureDefinitionDifferential with _$StructureDefinitionDifferential {
   const StructureDefinitionDifferential._();
   const factory StructureDefinitionDifferential({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -449,7 +449,7 @@ class DataElement with Resource, _$DataElement {
 }
 
 @freezed
-class DataElementContact with _$DataElementContact {
+sealed class DataElementContact with _$DataElementContact {
   const DataElementContact._();
   const factory DataElementContact({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -573,7 +573,7 @@ class DataElementContact with _$DataElementContact {
 }
 
 @freezed
-class DataElementMapping with _$DataElementMapping {
+sealed class DataElementMapping with _$DataElementMapping {
   const DataElementMapping._();
   const factory DataElementMapping({
     @JsonKey(name: 'id') FhirId? fhirId,

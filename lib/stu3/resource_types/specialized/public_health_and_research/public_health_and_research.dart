@@ -91,7 +91,7 @@ class ResearchStudy with Resource, _$ResearchStudy {
 }
 
 @freezed
-class ResearchStudyArm with _$ResearchStudyArm {
+sealed class ResearchStudyArm with _$ResearchStudyArm {
   const ResearchStudyArm._();
   const factory ResearchStudyArm({
     String? name,

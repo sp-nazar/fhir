@@ -111,7 +111,7 @@ class CodeSystem with Resource, _$CodeSystem {
 }
 
 @freezed
-class CodeSystemFilter with _$CodeSystemFilter {
+sealed class CodeSystemFilter with _$CodeSystemFilter {
   const CodeSystemFilter._();
   const factory CodeSystemFilter({
     FhirCode? code,
@@ -160,7 +160,7 @@ class CodeSystemFilter with _$CodeSystemFilter {
 }
 
 @freezed
-class CodeSystemProperty with _$CodeSystemProperty {
+sealed class CodeSystemProperty with _$CodeSystemProperty {
   const CodeSystemProperty._();
   const factory CodeSystemProperty({
     FhirCode? code,
@@ -209,7 +209,7 @@ class CodeSystemProperty with _$CodeSystemProperty {
 }
 
 @freezed
-class CodeSystemConcept with _$CodeSystemConcept {
+sealed class CodeSystemConcept with _$CodeSystemConcept {
   const CodeSystemConcept._();
   const factory CodeSystemConcept({
     @JsonKey(name: 'extension') List<FhirExtension>? extension_,
@@ -260,7 +260,7 @@ class CodeSystemConcept with _$CodeSystemConcept {
 }
 
 @freezed
-class CodeSystemDesignation with _$CodeSystemDesignation {
+sealed class CodeSystemDesignation with _$CodeSystemDesignation {
   const CodeSystemDesignation._();
   const factory CodeSystemDesignation({
     String? language,
@@ -306,7 +306,7 @@ class CodeSystemDesignation with _$CodeSystemDesignation {
 }
 
 @freezed
-class CodeSystemProperty1 with _$CodeSystemProperty1 {
+sealed class CodeSystemProperty1 with _$CodeSystemProperty1 {
   const CodeSystemProperty1._();
   const factory CodeSystemProperty1({
     FhirCode? code,
@@ -446,7 +446,7 @@ class ConceptMap with Resource, _$ConceptMap {
 }
 
 @freezed
-class ConceptMapGroup with _$ConceptMapGroup {
+sealed class ConceptMapGroup with _$ConceptMapGroup {
   const ConceptMapGroup._();
   const factory ConceptMapGroup({
     String? source,
@@ -497,7 +497,7 @@ class ConceptMapGroup with _$ConceptMapGroup {
 }
 
 @freezed
-class ConceptMapElement with _$ConceptMapElement {
+sealed class ConceptMapElement with _$ConceptMapElement {
   const ConceptMapElement._();
   const factory ConceptMapElement({
     FhirCode? code,
@@ -543,7 +543,7 @@ class ConceptMapElement with _$ConceptMapElement {
 }
 
 @freezed
-class ConceptMapTarget with _$ConceptMapTarget {
+sealed class ConceptMapTarget with _$ConceptMapTarget {
   const ConceptMapTarget._();
   const factory ConceptMapTarget({
     FhirCode? code,
@@ -594,7 +594,7 @@ class ConceptMapTarget with _$ConceptMapTarget {
 }
 
 @freezed
-class ConceptMapDependsOn with _$ConceptMapDependsOn {
+sealed class ConceptMapDependsOn with _$ConceptMapDependsOn {
   const ConceptMapDependsOn._();
   const factory ConceptMapDependsOn({
     String? property,
@@ -643,7 +643,7 @@ class ConceptMapDependsOn with _$ConceptMapDependsOn {
 }
 
 @freezed
-class ConceptMapUnmapped with _$ConceptMapUnmapped {
+sealed class ConceptMapUnmapped with _$ConceptMapUnmapped {
   const ConceptMapUnmapped._();
   const factory ConceptMapUnmapped({
     ConceptMapUnmappedMode? mode,
@@ -785,7 +785,7 @@ class ExpansionProfile with Resource, _$ExpansionProfile {
 }
 
 @freezed
-class ExpansionProfileFixedVersion with _$ExpansionProfileFixedVersion {
+sealed class ExpansionProfileFixedVersion with _$ExpansionProfileFixedVersion {
   const ExpansionProfileFixedVersion._();
   const factory ExpansionProfileFixedVersion({
     String? system,
@@ -832,7 +832,7 @@ class ExpansionProfileFixedVersion with _$ExpansionProfileFixedVersion {
 }
 
 @freezed
-class ExpansionProfileExcludedSystem with _$ExpansionProfileExcludedSystem {
+sealed class ExpansionProfileExcludedSystem with _$ExpansionProfileExcludedSystem {
   const ExpansionProfileExcludedSystem._();
   const factory ExpansionProfileExcludedSystem({
     String? system,
@@ -878,7 +878,7 @@ class ExpansionProfileExcludedSystem with _$ExpansionProfileExcludedSystem {
 }
 
 @freezed
-class ExpansionProfileDesignation with _$ExpansionProfileDesignation {
+sealed class ExpansionProfileDesignation with _$ExpansionProfileDesignation {
   const ExpansionProfileDesignation._();
   const factory ExpansionProfileDesignation({
     ExpansionProfileInclude? include,
@@ -921,7 +921,7 @@ class ExpansionProfileDesignation with _$ExpansionProfileDesignation {
 }
 
 @freezed
-class ExpansionProfileInclude with _$ExpansionProfileInclude {
+sealed class ExpansionProfileInclude with _$ExpansionProfileInclude {
   const ExpansionProfileInclude._();
   const factory ExpansionProfileInclude({
     List<ExpansionProfileDesignation1>? designation,
@@ -963,7 +963,7 @@ class ExpansionProfileInclude with _$ExpansionProfileInclude {
 }
 
 @freezed
-class ExpansionProfileDesignation1 with _$ExpansionProfileDesignation1 {
+sealed class ExpansionProfileDesignation1 with _$ExpansionProfileDesignation1 {
   const ExpansionProfileDesignation1._();
   const factory ExpansionProfileDesignation1({
     String? language,
@@ -1007,7 +1007,7 @@ class ExpansionProfileDesignation1 with _$ExpansionProfileDesignation1 {
 }
 
 @freezed
-class ExpansionProfileExclude with _$ExpansionProfileExclude {
+sealed class ExpansionProfileExclude with _$ExpansionProfileExclude {
   const ExpansionProfileExclude._();
   const factory ExpansionProfileExclude({
     List<ExpansionProfileDesignation2>? designation,
@@ -1049,7 +1049,7 @@ class ExpansionProfileExclude with _$ExpansionProfileExclude {
 }
 
 @freezed
-class ExpansionProfileDesignation2 with _$ExpansionProfileDesignation2 {
+sealed class ExpansionProfileDesignation2 with _$ExpansionProfileDesignation2 {
   const ExpansionProfileDesignation2._();
   const factory ExpansionProfileDesignation2({
     String? language,
@@ -1168,7 +1168,7 @@ class NamingSystem with Resource, _$NamingSystem {
 }
 
 @freezed
-class NamingSystemUniqueId with _$NamingSystemUniqueId {
+sealed class NamingSystemUniqueId with _$NamingSystemUniqueId {
   const NamingSystemUniqueId._();
   const factory NamingSystemUniqueId({
     NamingSystemUniqueIdType? type,
@@ -1303,7 +1303,7 @@ class ValueSet with Resource, _$ValueSet {
 }
 
 @freezed
-class ValueSetCompose with _$ValueSetCompose {
+sealed class ValueSetCompose with _$ValueSetCompose {
   const ValueSetCompose._();
   const factory ValueSetCompose({
     FhirDate? lockedDate,
@@ -1350,7 +1350,7 @@ class ValueSetCompose with _$ValueSetCompose {
 }
 
 @freezed
-class ValueSetInclude with _$ValueSetInclude {
+sealed class ValueSetInclude with _$ValueSetInclude {
   const ValueSetInclude._();
   const factory ValueSetInclude({
     @JsonKey(name: 'extension') List<FhirExtension>? extension_,
@@ -1400,7 +1400,7 @@ class ValueSetInclude with _$ValueSetInclude {
 }
 
 @freezed
-class ValueSetConcept with _$ValueSetConcept {
+sealed class ValueSetConcept with _$ValueSetConcept {
   const ValueSetConcept._();
   const factory ValueSetConcept({
     @JsonKey(name: 'extension') List<FhirExtension>? extension_,
@@ -1447,7 +1447,7 @@ class ValueSetConcept with _$ValueSetConcept {
 }
 
 @freezed
-class ValueSetDesignation with _$ValueSetDesignation {
+sealed class ValueSetDesignation with _$ValueSetDesignation {
   const ValueSetDesignation._();
   const factory ValueSetDesignation({
     String? language,
@@ -1493,7 +1493,7 @@ class ValueSetDesignation with _$ValueSetDesignation {
 }
 
 @freezed
-class ValueSetFilter with _$ValueSetFilter {
+sealed class ValueSetFilter with _$ValueSetFilter {
   const ValueSetFilter._();
   const factory ValueSetFilter({
     String? property,
@@ -1540,7 +1540,7 @@ class ValueSetFilter with _$ValueSetFilter {
 }
 
 @freezed
-class ValueSetExpansion with _$ValueSetExpansion {
+sealed class ValueSetExpansion with _$ValueSetExpansion {
   const ValueSetExpansion._();
   const factory ValueSetExpansion({
     String? identifier,
@@ -1591,7 +1591,7 @@ class ValueSetExpansion with _$ValueSetExpansion {
 }
 
 @freezed
-class ValueSetParameter with _$ValueSetParameter {
+sealed class ValueSetParameter with _$ValueSetParameter {
   const ValueSetParameter._();
   const factory ValueSetParameter({
     String? name,
@@ -1646,7 +1646,7 @@ class ValueSetParameter with _$ValueSetParameter {
 }
 
 @freezed
-class ValueSetContains with _$ValueSetContains {
+sealed class ValueSetContains with _$ValueSetContains {
   const ValueSetContains._();
   const factory ValueSetContains({
     String? system,

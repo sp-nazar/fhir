@@ -339,7 +339,7 @@ class Account with Resource, _$Account {
 ///  particular purpose.  In the healthcare field, used to track charges for a
 ///  patient, cost centers, etc.
 @freezed
-class AccountCoverage with _$AccountCoverage {
+sealed class AccountCoverage with _$AccountCoverage {
   /// [AccountCoverage] A financial tool for tracking value accrued for a
   ///  particular purpose.  In the healthcare field, used to track charges for
   ///  a patient, cost centers, etc.
@@ -464,7 +464,7 @@ class AccountCoverage with _$AccountCoverage {
 ///  particular purpose.  In the healthcare field, used to track charges for a
 ///  patient, cost centers, etc.
 @freezed
-class AccountGuarantor with _$AccountGuarantor {
+sealed class AccountGuarantor with _$AccountGuarantor {
   /// [AccountGuarantor] A financial tool for tracking value accrued for a
   ///  particular purpose.  In the healthcare field, used to track charges for
   ///  a patient, cost centers, etc.
@@ -591,7 +591,7 @@ class AccountGuarantor with _$AccountGuarantor {
 ///  particular purpose.  In the healthcare field, used to track charges for a
 ///  patient, cost centers, etc.
 @freezed
-class AccountDiagnosis with _$AccountDiagnosis {
+sealed class AccountDiagnosis with _$AccountDiagnosis {
   /// [AccountDiagnosis] A financial tool for tracking value accrued for a
   ///  particular purpose.  In the healthcare field, used to track charges for
   ///  a patient, cost centers, etc.
@@ -747,7 +747,7 @@ class AccountDiagnosis with _$AccountDiagnosis {
 ///  particular purpose.  In the healthcare field, used to track charges for a
 ///  patient, cost centers, etc.
 @freezed
-class AccountProcedure with _$AccountProcedure {
+sealed class AccountProcedure with _$AccountProcedure {
   /// [AccountProcedure] A financial tool for tracking value accrued for a
   ///  particular purpose.  In the healthcare field, used to track charges for
   ///  a patient, cost centers, etc.
@@ -898,7 +898,7 @@ class AccountProcedure with _$AccountProcedure {
 ///  particular purpose.  In the healthcare field, used to track charges for a
 ///  patient, cost centers, etc.
 @freezed
-class AccountRelatedAccount with _$AccountRelatedAccount {
+sealed class AccountRelatedAccount with _$AccountRelatedAccount {
   /// [AccountRelatedAccount] A financial tool for tracking value accrued for a
   ///  particular purpose.  In the healthcare field, used to track charges for
   ///  a patient, cost centers, etc.
@@ -1011,7 +1011,7 @@ class AccountRelatedAccount with _$AccountRelatedAccount {
 ///  particular purpose.  In the healthcare field, used to track charges for a
 ///  patient, cost centers, etc.
 @freezed
-class AccountBalance with _$AccountBalance {
+sealed class AccountBalance with _$AccountBalance {
   /// [AccountBalance] A financial tool for tracking value accrued for a
   ///  particular purpose.  In the healthcare field, used to track charges for
   ///  a patient, cost centers, etc.
@@ -1533,7 +1533,7 @@ class ChargeItem with Resource, _$ChargeItem {
 ///  persons. Main Usage of the ChargeItem is to enable the billing process and
 ///  internal cost allocation.
 @freezed
-class ChargeItemPerformer with _$ChargeItemPerformer {
+sealed class ChargeItemPerformer with _$ChargeItemPerformer {
   /// [ChargeItemPerformer] The resource ChargeItem describes the provision of
   ///  healthcare provider products for a certain patient, therefore referring
   ///  not only to the product, but containing in addition details of the
@@ -3030,7 +3030,7 @@ class Contract with Resource, _$Contract {
 /// [ContractContentDefinition] Legally enforceable, formally recorded
 ///  unilateral or bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractContentDefinition with _$ContractContentDefinition {
+sealed class ContractContentDefinition with _$ContractContentDefinition {
   /// [ContractContentDefinition] Legally enforceable, formally recorded
   ///  unilateral or bilateral directive i.e., a policy or agreement.
   const ContractContentDefinition._();
@@ -3199,7 +3199,7 @@ class ContractContentDefinition with _$ContractContentDefinition {
 /// [ContractTerm] Legally enforceable, formally recorded unilateral or
 ///  bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractTerm with _$ContractTerm {
+sealed class ContractTerm with _$ContractTerm {
   /// [ContractTerm] Legally enforceable, formally recorded unilateral or
   ///  bilateral directive i.e., a policy or agreement.
   const ContractTerm._();
@@ -3391,7 +3391,7 @@ class ContractTerm with _$ContractTerm {
 /// [ContractSecurityLabel] Legally enforceable, formally recorded unilateral
 ///  or bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractSecurityLabel with _$ContractSecurityLabel {
+sealed class ContractSecurityLabel with _$ContractSecurityLabel {
   /// [ContractSecurityLabel] Legally enforceable, formally recorded unilateral
   ///  or bilateral directive i.e., a policy or agreement.
   const ContractSecurityLabel._();
@@ -3524,7 +3524,7 @@ class ContractSecurityLabel with _$ContractSecurityLabel {
 /// [ContractOffer] Legally enforceable, formally recorded unilateral or
 ///  bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractOffer with _$ContractOffer {
+sealed class ContractOffer with _$ContractOffer {
   /// [ContractOffer] Legally enforceable, formally recorded unilateral or
   ///  bilateral directive i.e., a policy or agreement.
   const ContractOffer._();
@@ -3703,7 +3703,7 @@ class ContractOffer with _$ContractOffer {
 /// [ContractParty] Legally enforceable, formally recorded unilateral or
 ///  bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractParty with _$ContractParty {
+sealed class ContractParty with _$ContractParty {
   /// [ContractParty] Legally enforceable, formally recorded unilateral or
   ///  bilateral directive i.e., a policy or agreement.
   const ContractParty._();
@@ -3813,7 +3813,7 @@ class ContractParty with _$ContractParty {
 /// [ContractAnswer] Legally enforceable, formally recorded unilateral or
 ///  bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractAnswer with _$ContractAnswer {
+sealed class ContractAnswer with _$ContractAnswer {
   /// [ContractAnswer] Legally enforceable, formally recorded unilateral or
   ///  bilateral directive i.e., a policy or agreement.
   const ContractAnswer._();
@@ -4085,7 +4085,7 @@ class ContractAnswer with _$ContractAnswer {
 /// [ContractAsset] Legally enforceable, formally recorded unilateral or
 ///  bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractAsset with _$ContractAsset {
+sealed class ContractAsset with _$ContractAsset {
   /// [ContractAsset] Legally enforceable, formally recorded unilateral or
   ///  bilateral directive i.e., a policy or agreement.
   const ContractAsset._();
@@ -4295,7 +4295,7 @@ class ContractAsset with _$ContractAsset {
 /// [ContractContext] Legally enforceable, formally recorded unilateral or
 ///  bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractContext with _$ContractContext {
+sealed class ContractContext with _$ContractContext {
   /// [ContractContext] Legally enforceable, formally recorded unilateral or
   ///  bilateral directive i.e., a policy or agreement.
   const ContractContext._();
@@ -4421,7 +4421,7 @@ class ContractContext with _$ContractContext {
 /// [ContractValuedItem] Legally enforceable, formally recorded unilateral or
 ///  bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractValuedItem with _$ContractValuedItem {
+sealed class ContractValuedItem with _$ContractValuedItem {
   /// [ContractValuedItem] Legally enforceable, formally recorded unilateral or
   ///  bilateral directive i.e., a policy or agreement.
   const ContractValuedItem._();
@@ -4668,7 +4668,7 @@ class ContractValuedItem with _$ContractValuedItem {
 /// [ContractAction] Legally enforceable, formally recorded unilateral or
 ///  bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractAction with _$ContractAction {
+sealed class ContractAction with _$ContractAction {
   /// [ContractAction] Legally enforceable, formally recorded unilateral or
   ///  bilateral directive i.e., a policy or agreement.
   const ContractAction._();
@@ -4962,7 +4962,7 @@ class ContractAction with _$ContractAction {
 /// [ContractSubject] Legally enforceable, formally recorded unilateral or
 ///  bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractSubject with _$ContractSubject {
+sealed class ContractSubject with _$ContractSubject {
   /// [ContractSubject] Legally enforceable, formally recorded unilateral or
   ///  bilateral directive i.e., a policy or agreement.
   const ContractSubject._();
@@ -5073,7 +5073,7 @@ class ContractSubject with _$ContractSubject {
 /// [ContractSigner] Legally enforceable, formally recorded unilateral or
 ///  bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractSigner with _$ContractSigner {
+sealed class ContractSigner with _$ContractSigner {
   /// [ContractSigner] Legally enforceable, formally recorded unilateral or
   ///  bilateral directive i.e., a policy or agreement.
   const ContractSigner._();
@@ -5188,7 +5188,7 @@ class ContractSigner with _$ContractSigner {
 /// [ContractFriendly] Legally enforceable, formally recorded unilateral or
 ///  bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractFriendly with _$ContractFriendly {
+sealed class ContractFriendly with _$ContractFriendly {
   /// [ContractFriendly] Legally enforceable, formally recorded unilateral or
   ///  bilateral directive i.e., a policy or agreement.
   const ContractFriendly._();
@@ -5306,7 +5306,7 @@ class ContractFriendly with _$ContractFriendly {
 /// [ContractLegal] Legally enforceable, formally recorded unilateral or
 ///  bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractLegal with _$ContractLegal {
+sealed class ContractLegal with _$ContractLegal {
   /// [ContractLegal] Legally enforceable, formally recorded unilateral or
   ///  bilateral directive i.e., a policy or agreement.
   const ContractLegal._();
@@ -5416,7 +5416,7 @@ class ContractLegal with _$ContractLegal {
 /// [ContractRule] Legally enforceable, formally recorded unilateral or
 ///  bilateral directive i.e., a policy or agreement.
 @freezed
-class ContractRule with _$ContractRule {
+sealed class ContractRule with _$ContractRule {
   /// [ContractRule] Legally enforceable, formally recorded unilateral or
   ///  bilateral directive i.e., a policy or agreement.
   const ContractRule._();
@@ -6115,7 +6115,7 @@ class ExplanationOfBenefit with Resource, _$ExplanationOfBenefit {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitRelated with _$ExplanationOfBenefitRelated {
+sealed class ExplanationOfBenefitRelated with _$ExplanationOfBenefitRelated {
   /// [ExplanationOfBenefitRelated] This resource provides: the claim details;
   ///  adjudication details from the processing of a Claim; and optionally
   ///  account balance information, for informing the subscriber of the
@@ -6239,7 +6239,7 @@ class ExplanationOfBenefitRelated with _$ExplanationOfBenefitRelated {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitEvent with _$ExplanationOfBenefitEvent {
+sealed class ExplanationOfBenefitEvent with _$ExplanationOfBenefitEvent {
   /// [ExplanationOfBenefitEvent] This resource provides: the claim details;
   ///  adjudication details from the processing of a Claim; and optionally
   ///  account balance information, for informing the subscriber of the
@@ -6370,7 +6370,7 @@ class ExplanationOfBenefitEvent with _$ExplanationOfBenefitEvent {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitPayee with _$ExplanationOfBenefitPayee {
+sealed class ExplanationOfBenefitPayee with _$ExplanationOfBenefitPayee {
   /// [ExplanationOfBenefitPayee] This resource provides: the claim details;
   ///  adjudication details from the processing of a Claim; and optionally
   ///  account balance information, for informing the subscriber of the
@@ -6488,7 +6488,7 @@ class ExplanationOfBenefitPayee with _$ExplanationOfBenefitPayee {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitCareTeam with _$ExplanationOfBenefitCareTeam {
+sealed class ExplanationOfBenefitCareTeam with _$ExplanationOfBenefitCareTeam {
   /// [ExplanationOfBenefitCareTeam] This resource provides: the claim details;
   ///  adjudication details from the processing of a Claim; and optionally
   ///  account balance information, for informing the subscriber of the
@@ -6858,7 +6858,7 @@ class ExplanationOfBenefitSupportingInfo
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitDiagnosis with _$ExplanationOfBenefitDiagnosis {
+sealed class ExplanationOfBenefitDiagnosis with _$ExplanationOfBenefitDiagnosis {
   /// [ExplanationOfBenefitDiagnosis] This resource provides: the claim
   ///  details; adjudication details from the processing of a Claim; and
   ///  optionally account balance information, for informing the subscriber of
@@ -7001,7 +7001,7 @@ class ExplanationOfBenefitDiagnosis with _$ExplanationOfBenefitDiagnosis {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitProcedure with _$ExplanationOfBenefitProcedure {
+sealed class ExplanationOfBenefitProcedure with _$ExplanationOfBenefitProcedure {
   /// [ExplanationOfBenefitProcedure] This resource provides: the claim
   ///  details; adjudication details from the processing of a Claim; and
   ///  optionally account balance information, for informing the subscriber of
@@ -7152,7 +7152,7 @@ class ExplanationOfBenefitProcedure with _$ExplanationOfBenefitProcedure {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitInsurance with _$ExplanationOfBenefitInsurance {
+sealed class ExplanationOfBenefitInsurance with _$ExplanationOfBenefitInsurance {
   /// [ExplanationOfBenefitInsurance] This resource provides: the claim
   ///  details; adjudication details from the processing of a Claim; and
   ///  optionally account balance information, for informing the subscriber of
@@ -7296,7 +7296,7 @@ class ExplanationOfBenefitInsurance with _$ExplanationOfBenefitInsurance {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitAccident with _$ExplanationOfBenefitAccident {
+sealed class ExplanationOfBenefitAccident with _$ExplanationOfBenefitAccident {
   /// [ExplanationOfBenefitAccident] This resource provides: the claim details;
   ///  adjudication details from the processing of a Claim; and optionally
   ///  account balance information, for informing the subscriber of the
@@ -7434,7 +7434,7 @@ class ExplanationOfBenefitAccident with _$ExplanationOfBenefitAccident {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitItem with _$ExplanationOfBenefitItem {
+sealed class ExplanationOfBenefitItem with _$ExplanationOfBenefitItem {
   /// [ExplanationOfBenefitItem] This resource provides: the claim details;
   ///  adjudication details from the processing of a Claim; and optionally
   ///  account balance information, for informing the subscriber of the
@@ -7806,7 +7806,7 @@ class ExplanationOfBenefitItem with _$ExplanationOfBenefitItem {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitBodySite with _$ExplanationOfBenefitBodySite {
+sealed class ExplanationOfBenefitBodySite with _$ExplanationOfBenefitBodySite {
   /// [ExplanationOfBenefitBodySite] This resource provides: the claim details;
   ///  adjudication details from the processing of a Claim; and optionally
   ///  account balance information, for informing the subscriber of the
@@ -8068,7 +8068,7 @@ class ExplanationOfBenefitReviewOutcome
 ///  optionally account balance information, for informing the subscriber of
 ///  the benefits provided.
 @freezed
-class ExplanationOfBenefitAdjudication with _$ExplanationOfBenefitAdjudication {
+sealed class ExplanationOfBenefitAdjudication with _$ExplanationOfBenefitAdjudication {
   /// [ExplanationOfBenefitAdjudication] This resource provides: the claim
   ///  details; adjudication details from the processing of a Claim; and
   ///  optionally account balance information, for informing the subscriber of
@@ -8210,7 +8210,7 @@ class ExplanationOfBenefitAdjudication with _$ExplanationOfBenefitAdjudication {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitDetail with _$ExplanationOfBenefitDetail {
+sealed class ExplanationOfBenefitDetail with _$ExplanationOfBenefitDetail {
   /// [ExplanationOfBenefitDetail] This resource provides: the claim details;
   ///  adjudication details from the processing of a Claim; and optionally
   ///  account balance information, for informing the subscriber of the
@@ -8476,7 +8476,7 @@ class ExplanationOfBenefitDetail with _$ExplanationOfBenefitDetail {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitSubDetail with _$ExplanationOfBenefitSubDetail {
+sealed class ExplanationOfBenefitSubDetail with _$ExplanationOfBenefitSubDetail {
   /// [ExplanationOfBenefitSubDetail] This resource provides: the claim
   ///  details; adjudication details from the processing of a Claim; and
   ///  optionally account balance information, for informing the subscriber of
@@ -8738,7 +8738,7 @@ class ExplanationOfBenefitSubDetail with _$ExplanationOfBenefitSubDetail {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitAddItem with _$ExplanationOfBenefitAddItem {
+sealed class ExplanationOfBenefitAddItem with _$ExplanationOfBenefitAddItem {
   /// [ExplanationOfBenefitAddItem] This resource provides: the claim details;
   ///  adjudication details from the processing of a Claim; and optionally
   ///  account balance information, for informing the subscriber of the
@@ -9071,7 +9071,7 @@ class ExplanationOfBenefitAddItem with _$ExplanationOfBenefitAddItem {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitBodySite1 with _$ExplanationOfBenefitBodySite1 {
+sealed class ExplanationOfBenefitBodySite1 with _$ExplanationOfBenefitBodySite1 {
   /// [ExplanationOfBenefitBodySite1] This resource provides: the claim
   ///  details; adjudication details from the processing of a Claim; and
   ///  optionally account balance information, for informing the subscriber of
@@ -9190,7 +9190,7 @@ class ExplanationOfBenefitBodySite1 with _$ExplanationOfBenefitBodySite1 {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitDetail1 with _$ExplanationOfBenefitDetail1 {
+sealed class ExplanationOfBenefitDetail1 with _$ExplanationOfBenefitDetail1 {
   /// [ExplanationOfBenefitDetail1] This resource provides: the claim details;
   ///  adjudication details from the processing of a Claim; and optionally
   ///  account balance information, for informing the subscriber of the
@@ -9429,7 +9429,7 @@ class ExplanationOfBenefitDetail1 with _$ExplanationOfBenefitDetail1 {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitSubDetail1 with _$ExplanationOfBenefitSubDetail1 {
+sealed class ExplanationOfBenefitSubDetail1 with _$ExplanationOfBenefitSubDetail1 {
   /// [ExplanationOfBenefitSubDetail1] This resource provides: the claim
   ///  details; adjudication details from the processing of a Claim; and
   ///  optionally account balance information, for informing the subscriber of
@@ -9663,7 +9663,7 @@ class ExplanationOfBenefitSubDetail1 with _$ExplanationOfBenefitSubDetail1 {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitTotal with _$ExplanationOfBenefitTotal {
+sealed class ExplanationOfBenefitTotal with _$ExplanationOfBenefitTotal {
   /// [ExplanationOfBenefitTotal] This resource provides: the claim details;
   ///  adjudication details from the processing of a Claim; and optionally
   ///  account balance information, for informing the subscriber of the
@@ -9788,7 +9788,7 @@ class ExplanationOfBenefitTotal with _$ExplanationOfBenefitTotal {
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitPayment with _$ExplanationOfBenefitPayment {
+sealed class ExplanationOfBenefitPayment with _$ExplanationOfBenefitPayment {
   /// [ExplanationOfBenefitPayment] This resource provides: the claim details;
   ///  adjudication details from the processing of a Claim; and optionally
   ///  account balance information, for informing the subscriber of the
@@ -9936,7 +9936,7 @@ class ExplanationOfBenefitPayment with _$ExplanationOfBenefitPayment {
 ///  optionally account balance information, for informing the subscriber of
 ///  the benefits provided.
 @freezed
-class ExplanationOfBenefitProcessNote with _$ExplanationOfBenefitProcessNote {
+sealed class ExplanationOfBenefitProcessNote with _$ExplanationOfBenefitProcessNote {
   /// [ExplanationOfBenefitProcessNote] This resource provides: the claim
   ///  details; adjudication details from the processing of a Claim; and
   ///  optionally account balance information, for informing the subscriber of
@@ -10250,7 +10250,7 @@ class ExplanationOfBenefitBenefitBalance
 ///  account balance information, for informing the subscriber of the benefits
 ///  provided.
 @freezed
-class ExplanationOfBenefitFinancial with _$ExplanationOfBenefitFinancial {
+sealed class ExplanationOfBenefitFinancial with _$ExplanationOfBenefitFinancial {
   /// [ExplanationOfBenefitFinancial] This resource provides: the claim
   ///  details; adjudication details from the processing of a Claim; and
   ///  optionally account balance information, for informing the subscriber of
@@ -10705,7 +10705,7 @@ class InsurancePlan with Resource, _$InsurancePlan {
 /// [InsurancePlanCoverage] Details of a Health Insurance product/plan provided
 ///  by an organization.
 @freezed
-class InsurancePlanCoverage with _$InsurancePlanCoverage {
+sealed class InsurancePlanCoverage with _$InsurancePlanCoverage {
   /// [InsurancePlanCoverage] Details of a Health Insurance product/plan
   ///  provided by an organization.
   const InsurancePlanCoverage._();
@@ -10822,7 +10822,7 @@ class InsurancePlanCoverage with _$InsurancePlanCoverage {
 /// [InsurancePlanBenefit] Details of a Health Insurance product/plan provided
 ///  by an organization.
 @freezed
-class InsurancePlanBenefit with _$InsurancePlanBenefit {
+sealed class InsurancePlanBenefit with _$InsurancePlanBenefit {
   /// [InsurancePlanBenefit] Details of a Health Insurance product/plan
   ///  provided by an organization.
   const InsurancePlanBenefit._();
@@ -10946,7 +10946,7 @@ class InsurancePlanBenefit with _$InsurancePlanBenefit {
 /// [InsurancePlanLimit] Details of a Health Insurance product/plan provided by
 ///  an organization.
 @freezed
-class InsurancePlanLimit with _$InsurancePlanLimit {
+sealed class InsurancePlanLimit with _$InsurancePlanLimit {
   /// [InsurancePlanLimit] Details of a Health Insurance product/plan provided
   ///  by an organization.
   const InsurancePlanLimit._();
@@ -11058,7 +11058,7 @@ class InsurancePlanLimit with _$InsurancePlanLimit {
 /// [InsurancePlanPlan] Details of a Health Insurance product/plan provided by
 ///  an organization.
 @freezed
-class InsurancePlanPlan with _$InsurancePlanPlan {
+sealed class InsurancePlanPlan with _$InsurancePlanPlan {
   /// [InsurancePlanPlan] Details of a Health Insurance product/plan provided
   ///  by an organization.
   const InsurancePlanPlan._();
@@ -11195,7 +11195,7 @@ class InsurancePlanPlan with _$InsurancePlanPlan {
 /// [InsurancePlanGeneralCost] Details of a Health Insurance product/plan
 ///  provided by an organization.
 @freezed
-class InsurancePlanGeneralCost with _$InsurancePlanGeneralCost {
+sealed class InsurancePlanGeneralCost with _$InsurancePlanGeneralCost {
   /// [InsurancePlanGeneralCost] Details of a Health Insurance product/plan
   ///  provided by an organization.
   const InsurancePlanGeneralCost._();
@@ -11327,7 +11327,7 @@ class InsurancePlanGeneralCost with _$InsurancePlanGeneralCost {
 /// [InsurancePlanSpecificCost] Details of a Health Insurance product/plan
 ///  provided by an organization.
 @freezed
-class InsurancePlanSpecificCost with _$InsurancePlanSpecificCost {
+sealed class InsurancePlanSpecificCost with _$InsurancePlanSpecificCost {
   /// [InsurancePlanSpecificCost] Details of a Health Insurance product/plan
   ///  provided by an organization.
   const InsurancePlanSpecificCost._();
@@ -11439,7 +11439,7 @@ class InsurancePlanSpecificCost with _$InsurancePlanSpecificCost {
 /// [InsurancePlanBenefit1] Details of a Health Insurance product/plan provided
 ///  by an organization.
 @freezed
-class InsurancePlanBenefit1 with _$InsurancePlanBenefit1 {
+sealed class InsurancePlanBenefit1 with _$InsurancePlanBenefit1 {
   /// [InsurancePlanBenefit1] Details of a Health Insurance product/plan
   ///  provided by an organization.
   const InsurancePlanBenefit1._();
@@ -11552,7 +11552,7 @@ class InsurancePlanBenefit1 with _$InsurancePlanBenefit1 {
 /// [InsurancePlanCost] Details of a Health Insurance product/plan provided by
 ///  an organization.
 @freezed
-class InsurancePlanCost with _$InsurancePlanCost {
+sealed class InsurancePlanCost with _$InsurancePlanCost {
   /// [InsurancePlanCost] Details of a Health Insurance product/plan provided
   ///  by an organization.
   const InsurancePlanCost._();

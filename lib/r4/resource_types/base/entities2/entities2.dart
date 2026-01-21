@@ -1176,7 +1176,7 @@ class Device with Resource, _$Device {
 
 /// [DeviceUdiCarrier] A type of a manufactured item that is used in the
 @freezed
-class DeviceUdiCarrier with _$DeviceUdiCarrier {
+sealed class DeviceUdiCarrier with _$DeviceUdiCarrier {
   /// [DeviceUdiCarrier] A type of a manufactured item that is used in the
   const DeviceUdiCarrier._();
 
@@ -1375,7 +1375,7 @@ class DeviceUdiCarrier with _$DeviceUdiCarrier {
 
 /// [DeviceDeviceName] A type of a manufactured item that is used in the
 @freezed
-class DeviceDeviceName with _$DeviceDeviceName {
+sealed class DeviceDeviceName with _$DeviceDeviceName {
   /// [DeviceDeviceName] A type of a manufactured item that is used in the
   const DeviceDeviceName._();
 
@@ -1496,7 +1496,7 @@ class DeviceDeviceName with _$DeviceDeviceName {
 
 /// [DeviceSpecialization] A type of a manufactured item that is used in the
 @freezed
-class DeviceSpecialization with _$DeviceSpecialization {
+sealed class DeviceSpecialization with _$DeviceSpecialization {
   /// [DeviceSpecialization] A type of a manufactured item that is used in the
   const DeviceSpecialization._();
 
@@ -1610,7 +1610,7 @@ class DeviceSpecialization with _$DeviceSpecialization {
 
 /// [DeviceVersion] A type of a manufactured item that is used in the
 @freezed
-class DeviceVersion with _$DeviceVersion {
+sealed class DeviceVersion with _$DeviceVersion {
   /// [DeviceVersion] A type of a manufactured item that is used in the
   const DeviceVersion._();
 
@@ -1727,7 +1727,7 @@ class DeviceVersion with _$DeviceVersion {
 
 /// [DeviceProperty] A type of a manufactured item that is used in the
 @freezed
-class DeviceProperty with _$DeviceProperty {
+sealed class DeviceProperty with _$DeviceProperty {
   /// [DeviceProperty] A type of a manufactured item that is used in the
   const DeviceProperty._();
 
@@ -2122,7 +2122,7 @@ class DeviceMetric with Resource, _$DeviceMetric {
 
 /// [DeviceMetricCalibration] Describes a measurement, calculation or
 @freezed
-class DeviceMetricCalibration with _$DeviceMetricCalibration {
+sealed class DeviceMetricCalibration with _$DeviceMetricCalibration {
   /// [DeviceMetricCalibration] Describes a measurement, calculation or
   const DeviceMetricCalibration._();
 
@@ -2399,7 +2399,7 @@ class NutritionProduct with Resource, _$NutritionProduct {
 
 /// [NutritionProductNutrient] A food or supplement that is consumed by patients.
 @freezed
-class NutritionProductNutrient with _$NutritionProductNutrient {
+sealed class NutritionProductNutrient with _$NutritionProductNutrient {
   /// [NutritionProductNutrient] A food or supplement that is consumed by patients.
   const NutritionProductNutrient._();
 
@@ -2475,7 +2475,7 @@ class NutritionProductNutrient with _$NutritionProductNutrient {
 
 /// [NutritionProductIngredient] A food or supplement that is consumed by patients.
 @freezed
-class NutritionProductIngredient with _$NutritionProductIngredient {
+sealed class NutritionProductIngredient with _$NutritionProductIngredient {
   /// [NutritionProductIngredient] A food or supplement that is consumed by patients.
   const NutritionProductIngredient._();
 
@@ -2551,7 +2551,7 @@ class NutritionProductIngredient with _$NutritionProductIngredient {
 
 /// [NutritionProductCharacteristic] A food or supplement that is consumed by patients.
 @freezed
-class NutritionProductCharacteristic with _$NutritionProductCharacteristic {
+sealed class NutritionProductCharacteristic with _$NutritionProductCharacteristic {
   /// [NutritionProductCharacteristic] A food or supplement that is consumed by patients.
   const NutritionProductCharacteristic._();
 
@@ -2673,7 +2673,7 @@ class NutritionProductCharacteristic with _$NutritionProductCharacteristic {
 
 /// [NutritionProductInstance] A food or supplement that is consumed by patients.
 @freezed
-class NutritionProductInstance with _$NutritionProductInstance {
+sealed class NutritionProductInstance with _$NutritionProductInstance {
   /// [NutritionProductInstance] A food or supplement that is consumed by patients.
   const NutritionProductInstance._();
 
@@ -2907,7 +2907,7 @@ class Substance with Resource, _$Substance {
 
 /// [SubstanceInstance] A homogeneous material with a definite composition.
 @freezed
-class SubstanceInstance with _$SubstanceInstance {
+sealed class SubstanceInstance with _$SubstanceInstance {
   /// [SubstanceInstance] A homogeneous material with a definite composition.
   const SubstanceInstance._();
 
@@ -2993,7 +2993,7 @@ class SubstanceInstance with _$SubstanceInstance {
 
 /// [SubstanceIngredient] A homogeneous material with a definite
 @freezed
-class SubstanceIngredient with _$SubstanceIngredient {
+sealed class SubstanceIngredient with _$SubstanceIngredient {
   /// [SubstanceIngredient] A homogeneous material with a definite
   const SubstanceIngredient._();
 

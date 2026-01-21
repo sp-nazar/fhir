@@ -83,7 +83,7 @@ class Account with Resource, _$Account {
 }
 
 @freezed
-class AccountCoverage with _$AccountCoverage {
+sealed class AccountCoverage with _$AccountCoverage {
   const AccountCoverage._();
   const factory AccountCoverage({
     required Reference coverage,
@@ -127,7 +127,7 @@ class AccountCoverage with _$AccountCoverage {
 }
 
 @freezed
-class AccountGuarantor with _$AccountGuarantor {
+sealed class AccountGuarantor with _$AccountGuarantor {
   const AccountGuarantor._();
   const factory AccountGuarantor({
     required Reference party,
@@ -256,7 +256,7 @@ class ChargeItem with Resource, _$ChargeItem {
 }
 
 @freezed
-class ChargeItemParticipant with _$ChargeItemParticipant {
+sealed class ChargeItemParticipant with _$ChargeItemParticipant {
   const ChargeItemParticipant._();
   const factory ChargeItemParticipant({
     CodeableConcept? role,
@@ -378,7 +378,7 @@ class Contract with Resource, _$Contract {
 }
 
 @freezed
-class ContractAgent with _$ContractAgent {
+sealed class ContractAgent with _$ContractAgent {
   const ContractAgent._();
   const factory ContractAgent({
     required Reference actor,
@@ -421,7 +421,7 @@ class ContractAgent with _$ContractAgent {
 }
 
 @freezed
-class ContractSigner with _$ContractSigner {
+sealed class ContractSigner with _$ContractSigner {
   const ContractSigner._();
   const factory ContractSigner({
     required Coding type,
@@ -465,7 +465,7 @@ class ContractSigner with _$ContractSigner {
 }
 
 @freezed
-class ContractValuedItem with _$ContractValuedItem {
+sealed class ContractValuedItem with _$ContractValuedItem {
   const ContractValuedItem._();
   const factory ContractValuedItem({
     CodeableConcept? entityCodeableConcept,
@@ -518,7 +518,7 @@ class ContractValuedItem with _$ContractValuedItem {
 }
 
 @freezed
-class ContractTerm with _$ContractTerm {
+sealed class ContractTerm with _$ContractTerm {
   const ContractTerm._();
   const factory ContractTerm({
     Identifier? identifier,
@@ -574,7 +574,7 @@ class ContractTerm with _$ContractTerm {
 }
 
 @freezed
-class ContractAgent1 with _$ContractAgent1 {
+sealed class ContractAgent1 with _$ContractAgent1 {
   const ContractAgent1._();
   const factory ContractAgent1({
     required Reference actor,
@@ -617,7 +617,7 @@ class ContractAgent1 with _$ContractAgent1 {
 }
 
 @freezed
-class ContractValuedItem1 with _$ContractValuedItem1 {
+sealed class ContractValuedItem1 with _$ContractValuedItem1 {
   const ContractValuedItem1._();
   const factory ContractValuedItem1({
     CodeableConcept? entityCodeableConcept,
@@ -670,7 +670,7 @@ class ContractValuedItem1 with _$ContractValuedItem1 {
 }
 
 @freezed
-class ContractFriendly with _$ContractFriendly {
+sealed class ContractFriendly with _$ContractFriendly {
   const ContractFriendly._();
   const factory ContractFriendly({
     Attachment? contentAttachment,
@@ -713,7 +713,7 @@ class ContractFriendly with _$ContractFriendly {
 }
 
 @freezed
-class ContractLegal with _$ContractLegal {
+sealed class ContractLegal with _$ContractLegal {
   const ContractLegal._();
   const factory ContractLegal({
     Attachment? contentAttachment,
@@ -756,7 +756,7 @@ class ContractLegal with _$ContractLegal {
 }
 
 @freezed
-class ContractRule with _$ContractRule {
+sealed class ContractRule with _$ContractRule {
   const ContractRule._();
   const factory ContractRule({
     Attachment? contentAttachment,
@@ -895,7 +895,7 @@ class ExplanationOfBenefit with Resource, _$ExplanationOfBenefit {
 }
 
 @freezed
-class ExplanationOfBenefitRelated with _$ExplanationOfBenefitRelated {
+sealed class ExplanationOfBenefitRelated with _$ExplanationOfBenefitRelated {
   const ExplanationOfBenefitRelated._();
   const factory ExplanationOfBenefitRelated({
     Reference? claim,
@@ -939,7 +939,7 @@ class ExplanationOfBenefitRelated with _$ExplanationOfBenefitRelated {
 }
 
 @freezed
-class ExplanationOfBenefitPayee with _$ExplanationOfBenefitPayee {
+sealed class ExplanationOfBenefitPayee with _$ExplanationOfBenefitPayee {
   const ExplanationOfBenefitPayee._();
   const factory ExplanationOfBenefitPayee({
     CodeableConcept? type,
@@ -982,7 +982,7 @@ class ExplanationOfBenefitPayee with _$ExplanationOfBenefitPayee {
 }
 
 @freezed
-class ExplanationOfBenefitInformation with _$ExplanationOfBenefitInformation {
+sealed class ExplanationOfBenefitInformation with _$ExplanationOfBenefitInformation {
   const ExplanationOfBenefitInformation._();
   const factory ExplanationOfBenefitInformation({
     FhirDecimal? sequence,
@@ -1037,7 +1037,7 @@ class ExplanationOfBenefitInformation with _$ExplanationOfBenefitInformation {
 }
 
 @freezed
-class ExplanationOfBenefitCareTeam with _$ExplanationOfBenefitCareTeam {
+sealed class ExplanationOfBenefitCareTeam with _$ExplanationOfBenefitCareTeam {
   const ExplanationOfBenefitCareTeam._();
   const factory ExplanationOfBenefitCareTeam({
     FhirDecimal? sequence,
@@ -1085,7 +1085,7 @@ class ExplanationOfBenefitCareTeam with _$ExplanationOfBenefitCareTeam {
 }
 
 @freezed
-class ExplanationOfBenefitDiagnosis with _$ExplanationOfBenefitDiagnosis {
+sealed class ExplanationOfBenefitDiagnosis with _$ExplanationOfBenefitDiagnosis {
   const ExplanationOfBenefitDiagnosis._();
   const factory ExplanationOfBenefitDiagnosis({
     FhirDecimal? sequence,
@@ -1132,7 +1132,7 @@ class ExplanationOfBenefitDiagnosis with _$ExplanationOfBenefitDiagnosis {
 }
 
 @freezed
-class ExplanationOfBenefitProcedure with _$ExplanationOfBenefitProcedure {
+sealed class ExplanationOfBenefitProcedure with _$ExplanationOfBenefitProcedure {
   const ExplanationOfBenefitProcedure._();
   const factory ExplanationOfBenefitProcedure({
     FhirDecimal? sequence,
@@ -1179,7 +1179,7 @@ class ExplanationOfBenefitProcedure with _$ExplanationOfBenefitProcedure {
 }
 
 @freezed
-class ExplanationOfBenefitInsurance with _$ExplanationOfBenefitInsurance {
+sealed class ExplanationOfBenefitInsurance with _$ExplanationOfBenefitInsurance {
   const ExplanationOfBenefitInsurance._();
   const factory ExplanationOfBenefitInsurance({
     Reference? coverage,
@@ -1223,7 +1223,7 @@ class ExplanationOfBenefitInsurance with _$ExplanationOfBenefitInsurance {
 }
 
 @freezed
-class ExplanationOfBenefitAccident with _$ExplanationOfBenefitAccident {
+sealed class ExplanationOfBenefitAccident with _$ExplanationOfBenefitAccident {
   const ExplanationOfBenefitAccident._();
   const factory ExplanationOfBenefitAccident({
     FhirDate? date,
@@ -1269,7 +1269,7 @@ class ExplanationOfBenefitAccident with _$ExplanationOfBenefitAccident {
 }
 
 @freezed
-class ExplanationOfBenefitItem with _$ExplanationOfBenefitItem {
+sealed class ExplanationOfBenefitItem with _$ExplanationOfBenefitItem {
   const ExplanationOfBenefitItem._();
   const factory ExplanationOfBenefitItem({
     FhirDecimal? sequence,
@@ -1345,7 +1345,7 @@ class ExplanationOfBenefitItem with _$ExplanationOfBenefitItem {
 }
 
 @freezed
-class ExplanationOfBenefitAdjudication with _$ExplanationOfBenefitAdjudication {
+sealed class ExplanationOfBenefitAdjudication with _$ExplanationOfBenefitAdjudication {
   const ExplanationOfBenefitAdjudication._();
   const factory ExplanationOfBenefitAdjudication({
     required CodeableConcept category,
@@ -1376,7 +1376,7 @@ class ExplanationOfBenefitAdjudication with _$ExplanationOfBenefitAdjudication {
 }
 
 @freezed
-class ExplanationOfBenefitDetail with _$ExplanationOfBenefitDetail {
+sealed class ExplanationOfBenefitDetail with _$ExplanationOfBenefitDetail {
   const ExplanationOfBenefitDetail._();
   const factory ExplanationOfBenefitDetail({
     FhirDecimal? sequence,
@@ -1435,7 +1435,7 @@ class ExplanationOfBenefitDetail with _$ExplanationOfBenefitDetail {
 }
 
 @freezed
-class ExplanationOfBenefitSubDetail with _$ExplanationOfBenefitSubDetail {
+sealed class ExplanationOfBenefitSubDetail with _$ExplanationOfBenefitSubDetail {
   const ExplanationOfBenefitSubDetail._();
   const factory ExplanationOfBenefitSubDetail({
     FhirDecimal? sequence,
@@ -1493,7 +1493,7 @@ class ExplanationOfBenefitSubDetail with _$ExplanationOfBenefitSubDetail {
 }
 
 @freezed
-class ExplanationOfBenefitAddItem with _$ExplanationOfBenefitAddItem {
+sealed class ExplanationOfBenefitAddItem with _$ExplanationOfBenefitAddItem {
   const ExplanationOfBenefitAddItem._();
   const factory ExplanationOfBenefitAddItem({
     List<FhirId>? sequenceLinkId,
@@ -1545,7 +1545,7 @@ class ExplanationOfBenefitAddItem with _$ExplanationOfBenefitAddItem {
 }
 
 @freezed
-class ExplanationOfBenefitDetail1 with _$ExplanationOfBenefitDetail1 {
+sealed class ExplanationOfBenefitDetail1 with _$ExplanationOfBenefitDetail1 {
   const ExplanationOfBenefitDetail1._();
   const factory ExplanationOfBenefitDetail1({
     CodeableConcept? revenue,
@@ -1594,7 +1594,7 @@ class ExplanationOfBenefitDetail1 with _$ExplanationOfBenefitDetail1 {
 }
 
 @freezed
-class ExplanationOfBenefitPayment with _$ExplanationOfBenefitPayment {
+sealed class ExplanationOfBenefitPayment with _$ExplanationOfBenefitPayment {
   const ExplanationOfBenefitPayment._();
   const factory ExplanationOfBenefitPayment({
     CodeableConcept? type,
@@ -1642,7 +1642,7 @@ class ExplanationOfBenefitPayment with _$ExplanationOfBenefitPayment {
 }
 
 @freezed
-class ExplanationOfBenefitProcessNote with _$ExplanationOfBenefitProcessNote {
+sealed class ExplanationOfBenefitProcessNote with _$ExplanationOfBenefitProcessNote {
   const ExplanationOfBenefitProcessNote._();
   const factory ExplanationOfBenefitProcessNote({
     FhirDecimal? number,
@@ -1729,7 +1729,7 @@ class ExplanationOfBenefitBenefitBalance
 }
 
 @freezed
-class ExplanationOfBenefitFinancial with _$ExplanationOfBenefitFinancial {
+sealed class ExplanationOfBenefitFinancial with _$ExplanationOfBenefitFinancial {
   const ExplanationOfBenefitFinancial._();
   const factory ExplanationOfBenefitFinancial({
     required CodeableConcept type,

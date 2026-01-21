@@ -585,7 +585,7 @@ class DiagnosticReport with Resource, _$DiagnosticReport {
 
 /// [DiagnosticReportMedia] The findings and interpretation of diagnostic
 @freezed
-class DiagnosticReportMedia with _$DiagnosticReportMedia {
+sealed class DiagnosticReportMedia with _$DiagnosticReportMedia {
   /// [DiagnosticReportMedia] The findings and interpretation of diagnostic
   const DiagnosticReportMedia._();
 
@@ -1045,7 +1045,7 @@ class ImagingStudy with Resource, _$ImagingStudy {
 
 /// [ImagingStudySeries] Representation of the content produced in a DICOM
 @freezed
-class ImagingStudySeries with _$ImagingStudySeries {
+sealed class ImagingStudySeries with _$ImagingStudySeries {
   /// [ImagingStudySeries] Representation of the content produced in a DICOM
   const ImagingStudySeries._();
 
@@ -1262,7 +1262,7 @@ class ImagingStudySeries with _$ImagingStudySeries {
 
 /// [ImagingStudyPerformer] Representation of the content produced in a
 @freezed
-class ImagingStudyPerformer with _$ImagingStudyPerformer {
+sealed class ImagingStudyPerformer with _$ImagingStudyPerformer {
   /// [ImagingStudyPerformer] Representation of the content produced in a
   const ImagingStudyPerformer._();
 
@@ -1374,7 +1374,7 @@ class ImagingStudyPerformer with _$ImagingStudyPerformer {
 
 /// [ImagingStudyInstance] Representation of the content produced in a DICOM
 @freezed
-class ImagingStudyInstance with _$ImagingStudyInstance {
+sealed class ImagingStudyInstance with _$ImagingStudyInstance {
   /// [ImagingStudyInstance] Representation of the content produced in a DICOM
   const ImagingStudyInstance._();
 
@@ -2166,7 +2166,7 @@ class MolecularSequence with Resource, _$MolecularSequence {
 
 /// [MolecularSequenceReferenceSeq] Raw data describing a biological
 @freezed
-class MolecularSequenceReferenceSeq with _$MolecularSequenceReferenceSeq {
+sealed class MolecularSequenceReferenceSeq with _$MolecularSequenceReferenceSeq {
   /// [MolecularSequenceReferenceSeq] Raw data describing a biological
   const MolecularSequenceReferenceSeq._();
 
@@ -2375,7 +2375,7 @@ class MolecularSequenceReferenceSeq with _$MolecularSequenceReferenceSeq {
 
 /// [MolecularSequenceVariant] Raw data describing a biological sequence.
 @freezed
-class MolecularSequenceVariant with _$MolecularSequenceVariant {
+sealed class MolecularSequenceVariant with _$MolecularSequenceVariant {
   /// [MolecularSequenceVariant] Raw data describing a biological sequence.
   const MolecularSequenceVariant._();
 
@@ -2565,7 +2565,7 @@ class MolecularSequenceVariant with _$MolecularSequenceVariant {
 
 /// [MolecularSequenceQuality] Raw data describing a biological sequence.
 @freezed
-class MolecularSequenceQuality with _$MolecularSequenceQuality {
+sealed class MolecularSequenceQuality with _$MolecularSequenceQuality {
   /// [MolecularSequenceQuality] Raw data describing a biological sequence.
   const MolecularSequenceQuality._();
 
@@ -2838,7 +2838,7 @@ class MolecularSequenceQuality with _$MolecularSequenceQuality {
 
 /// [MolecularSequenceRoc] Raw data describing a biological sequence.
 @freezed
-class MolecularSequenceRoc with _$MolecularSequenceRoc {
+sealed class MolecularSequenceRoc with _$MolecularSequenceRoc {
   /// [MolecularSequenceRoc] Raw data describing a biological sequence.
   const MolecularSequenceRoc._();
 
@@ -3017,7 +3017,7 @@ class MolecularSequenceRoc with _$MolecularSequenceRoc {
 
 /// [MolecularSequenceRepository] Raw data describing a biological sequence.
 @freezed
-class MolecularSequenceRepository with _$MolecularSequenceRepository {
+sealed class MolecularSequenceRepository with _$MolecularSequenceRepository {
   /// [MolecularSequenceRepository] Raw data describing a biological sequence.
   const MolecularSequenceRepository._();
 
@@ -3305,7 +3305,7 @@ class MolecularSequenceStructureVariant
 
 /// [MolecularSequenceOuter] Raw data describing a biological sequence.
 @freezed
-class MolecularSequenceOuter with _$MolecularSequenceOuter {
+sealed class MolecularSequenceOuter with _$MolecularSequenceOuter {
   /// [MolecularSequenceOuter] Raw data describing a biological sequence.
   const MolecularSequenceOuter._();
 
@@ -3428,7 +3428,7 @@ class MolecularSequenceOuter with _$MolecularSequenceOuter {
 
 /// [MolecularSequenceInner] Raw data describing a biological sequence.
 @freezed
-class MolecularSequenceInner with _$MolecularSequenceInner {
+sealed class MolecularSequenceInner with _$MolecularSequenceInner {
   /// [MolecularSequenceInner] Raw data describing a biological sequence.
   const MolecularSequenceInner._();
 
@@ -4073,7 +4073,7 @@ class Observation with Resource, _$Observation {
 
 /// [ObservationReferenceRange] Measurements and simple assertions made
 @freezed
-class ObservationReferenceRange with _$ObservationReferenceRange {
+sealed class ObservationReferenceRange with _$ObservationReferenceRange {
   /// [ObservationReferenceRange] Measurements and simple assertions made
   const ObservationReferenceRange._();
 
@@ -4236,7 +4236,7 @@ class ObservationReferenceRange with _$ObservationReferenceRange {
 
 /// [ObservationComponent] Measurements and simple assertions made about a
 @freezed
-class ObservationComponent with _$ObservationComponent {
+sealed class ObservationComponent with _$ObservationComponent {
   /// [ObservationComponent] Measurements and simple assertions made about a
   const ObservationComponent._();
 
@@ -4725,7 +4725,7 @@ class QuestionnaireResponse with Resource, _$QuestionnaireResponse {
 
 /// [QuestionnaireResponseItem] A structured set of questions and their
 @freezed
-class QuestionnaireResponseItem with _$QuestionnaireResponseItem {
+sealed class QuestionnaireResponseItem with _$QuestionnaireResponseItem {
   /// [QuestionnaireResponseItem] A structured set of questions and their
   const QuestionnaireResponseItem._();
 
@@ -4869,7 +4869,7 @@ class QuestionnaireResponseItem with _$QuestionnaireResponseItem {
 
 /// [QuestionnaireResponseAnswer] A structured set of questions and their
 @freezed
-class QuestionnaireResponseAnswer with _$QuestionnaireResponseAnswer {
+sealed class QuestionnaireResponseAnswer with _$QuestionnaireResponseAnswer {
   /// [QuestionnaireResponseAnswer] A structured set of questions and their
   const QuestionnaireResponseAnswer._();
 
@@ -5358,7 +5358,7 @@ class Specimen with Resource, _$Specimen {
 
 /// [SpecimenCollection] A sample to be used for analysis.
 @freezed
-class SpecimenCollection with _$SpecimenCollection {
+sealed class SpecimenCollection with _$SpecimenCollection {
   /// [SpecimenCollection] A sample to be used for analysis.
   const SpecimenCollection._();
 
@@ -5523,7 +5523,7 @@ class SpecimenCollection with _$SpecimenCollection {
 
 /// [SpecimenProcessing] A sample to be used for analysis.
 @freezed
-class SpecimenProcessing with _$SpecimenProcessing {
+sealed class SpecimenProcessing with _$SpecimenProcessing {
   /// [SpecimenProcessing] A sample to be used for analysis.
   const SpecimenProcessing._();
 
@@ -5663,7 +5663,7 @@ class SpecimenProcessing with _$SpecimenProcessing {
 
 /// [SpecimenContainer] A sample to be used for analysis.
 @freezed
-class SpecimenContainer with _$SpecimenContainer {
+sealed class SpecimenContainer with _$SpecimenContainer {
   /// [SpecimenContainer] A sample to be used for analysis.
   const SpecimenContainer._();
 

@@ -100,7 +100,7 @@ class ValueSet with Resource, _$ValueSet {
 }
 
 @freezed
-class ValueSetContact with _$ValueSetContact {
+sealed class ValueSetContact with _$ValueSetContact {
   const ValueSetContact._();
   const factory ValueSetContact({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -224,7 +224,7 @@ class ValueSetContact with _$ValueSetContact {
 }
 
 @freezed
-class ValueSetCodeSystem with _$ValueSetCodeSystem {
+sealed class ValueSetCodeSystem with _$ValueSetCodeSystem {
   const ValueSetCodeSystem._();
   const factory ValueSetCodeSystem({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -276,7 +276,7 @@ class ValueSetCodeSystem with _$ValueSetCodeSystem {
 }
 
 @freezed
-class ValueSetCodeSystemConcept with _$ValueSetCodeSystemConcept {
+sealed class ValueSetCodeSystemConcept with _$ValueSetCodeSystemConcept {
   const ValueSetCodeSystemConcept._();
   const factory ValueSetCodeSystemConcept({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -329,7 +329,7 @@ class ValueSetCodeSystemConcept with _$ValueSetCodeSystemConcept {
 }
 
 @freezed
-class ValueSetConceptDesignation with _$ValueSetConceptDesignation {
+sealed class ValueSetConceptDesignation with _$ValueSetConceptDesignation {
   const ValueSetConceptDesignation._();
   const factory ValueSetConceptDesignation({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -378,7 +378,7 @@ class ValueSetConceptDesignation with _$ValueSetConceptDesignation {
 }
 
 @freezed
-class ValueSetCompose with _$ValueSetCompose {
+sealed class ValueSetCompose with _$ValueSetCompose {
   const ValueSetCompose._();
   const factory ValueSetCompose({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -426,7 +426,7 @@ class ValueSetCompose with _$ValueSetCompose {
 }
 
 @freezed
-class ValueSetComposeInclude with _$ValueSetComposeInclude {
+sealed class ValueSetComposeInclude with _$ValueSetComposeInclude {
   const ValueSetComposeInclude._();
   const factory ValueSetComposeInclude({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -477,7 +477,7 @@ class ValueSetComposeInclude with _$ValueSetComposeInclude {
 }
 
 @freezed
-class ValueSetIncludeConcept with _$ValueSetIncludeConcept {
+sealed class ValueSetIncludeConcept with _$ValueSetIncludeConcept {
   const ValueSetIncludeConcept._();
   const factory ValueSetIncludeConcept({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -527,7 +527,7 @@ class ValueSetIncludeConcept with _$ValueSetIncludeConcept {
 }
 
 @freezed
-class ValueSetIncludeFilter with _$ValueSetIncludeFilter {
+sealed class ValueSetIncludeFilter with _$ValueSetIncludeFilter {
   const ValueSetIncludeFilter._();
   const factory ValueSetIncludeFilter({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -578,7 +578,7 @@ class ValueSetIncludeFilter with _$ValueSetIncludeFilter {
 }
 
 @freezed
-class ValueSetExpansion with _$ValueSetExpansion {
+sealed class ValueSetExpansion with _$ValueSetExpansion {
   const ValueSetExpansion._();
   const factory ValueSetExpansion({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -633,7 +633,7 @@ class ValueSetExpansion with _$ValueSetExpansion {
 }
 
 @freezed
-class ValueSetExpansionParameter with _$ValueSetExpansionParameter {
+sealed class ValueSetExpansionParameter with _$ValueSetExpansionParameter {
   const ValueSetExpansionParameter._();
   const factory ValueSetExpansionParameter({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -692,7 +692,7 @@ class ValueSetExpansionParameter with _$ValueSetExpansionParameter {
 }
 
 @freezed
-class ValueSetExpansionContains with _$ValueSetExpansionContains {
+sealed class ValueSetExpansionContains with _$ValueSetExpansionContains {
   const ValueSetExpansionContains._();
   const factory ValueSetExpansionContains({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -831,7 +831,7 @@ class ConceptMap with Resource, _$ConceptMap {
 }
 
 @freezed
-class ConceptMapContact with _$ConceptMapContact {
+sealed class ConceptMapContact with _$ConceptMapContact {
   const ConceptMapContact._();
   const factory ConceptMapContact({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -955,7 +955,7 @@ class ConceptMapContact with _$ConceptMapContact {
 }
 
 @freezed
-class ConceptMapElement with _$ConceptMapElement {
+sealed class ConceptMapElement with _$ConceptMapElement {
   const ConceptMapElement._();
   const factory ConceptMapElement({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1003,7 +1003,7 @@ class ConceptMapElement with _$ConceptMapElement {
 }
 
 @freezed
-class ConceptMapElementTarget with _$ConceptMapElementTarget {
+sealed class ConceptMapElementTarget with _$ConceptMapElementTarget {
   const ConceptMapElementTarget._();
   const factory ConceptMapElementTarget({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1057,7 +1057,7 @@ class ConceptMapElementTarget with _$ConceptMapElementTarget {
 }
 
 @freezed
-class ConceptMapTargetDependsOn with _$ConceptMapTargetDependsOn {
+sealed class ConceptMapTargetDependsOn with _$ConceptMapTargetDependsOn {
   const ConceptMapTargetDependsOn._();
   const factory ConceptMapTargetDependsOn({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1180,7 +1180,7 @@ class NamingSystem with Resource, _$NamingSystem {
 }
 
 @freezed
-class NamingSystemContact with _$NamingSystemContact {
+sealed class NamingSystemContact with _$NamingSystemContact {
   const NamingSystemContact._();
   const factory NamingSystemContact({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1304,7 +1304,7 @@ class NamingSystemContact with _$NamingSystemContact {
 }
 
 @freezed
-class NamingSystemUniqueId with _$NamingSystemUniqueId {
+sealed class NamingSystemUniqueId with _$NamingSystemUniqueId {
   const NamingSystemUniqueId._();
   const factory NamingSystemUniqueId({
     @JsonKey(name: 'id') FhirId? fhirId,

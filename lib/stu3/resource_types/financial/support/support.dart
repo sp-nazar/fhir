@@ -90,7 +90,7 @@ class Coverage with Resource, _$Coverage {
 }
 
 @freezed
-class CoverageGrouping with _$CoverageGrouping {
+sealed class CoverageGrouping with _$CoverageGrouping {
   const CoverageGrouping._();
   const factory CoverageGrouping({
     String? group,
@@ -298,7 +298,7 @@ class EligibilityResponse with Resource, _$EligibilityResponse {
 }
 
 @freezed
-class EligibilityResponseInsurance with _$EligibilityResponseInsurance {
+sealed class EligibilityResponseInsurance with _$EligibilityResponseInsurance {
   const EligibilityResponseInsurance._();
   const factory EligibilityResponseInsurance({
     Reference? coverage,
@@ -381,7 +381,7 @@ class EligibilityResponseBenefitBalance
 }
 
 @freezed
-class EligibilityResponseFinancial with _$EligibilityResponseFinancial {
+sealed class EligibilityResponseFinancial with _$EligibilityResponseFinancial {
   const EligibilityResponseFinancial._();
   const factory EligibilityResponseFinancial({
     required CodeableConcept type,
@@ -431,7 +431,7 @@ class EligibilityResponseFinancial with _$EligibilityResponseFinancial {
 }
 
 @freezed
-class EligibilityResponseError with _$EligibilityResponseError {
+sealed class EligibilityResponseError with _$EligibilityResponseError {
   const EligibilityResponseError._();
   const factory EligibilityResponseError({
     required CodeableConcept code,

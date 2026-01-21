@@ -106,7 +106,7 @@ class Observation with Resource, _$Observation {
 }
 
 @freezed
-class ObservationReferenceRange with _$ObservationReferenceRange {
+sealed class ObservationReferenceRange with _$ObservationReferenceRange {
   const ObservationReferenceRange._();
   const factory ObservationReferenceRange({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -157,7 +157,7 @@ class ObservationReferenceRange with _$ObservationReferenceRange {
 }
 
 @freezed
-class ObservationRelated with _$ObservationRelated {
+sealed class ObservationRelated with _$ObservationRelated {
   const ObservationRelated._();
   const factory ObservationRelated({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -204,7 +204,7 @@ class ObservationRelated with _$ObservationRelated {
 }
 
 @freezed
-class ObservationComponent with _$ObservationComponent {
+sealed class ObservationComponent with _$ObservationComponent {
   const ObservationComponent._();
   const factory ObservationComponent({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -341,7 +341,7 @@ class DiagnosticReport with Resource, _$DiagnosticReport {
 }
 
 @freezed
-class DiagnosticReportImage with _$DiagnosticReportImage {
+sealed class DiagnosticReportImage with _$DiagnosticReportImage {
   const DiagnosticReportImage._();
   const factory DiagnosticReportImage({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -455,7 +455,7 @@ class DiagnosticOrder with Resource, _$DiagnosticOrder {
 }
 
 @freezed
-class DiagnosticOrderEvent with _$DiagnosticOrderEvent {
+sealed class DiagnosticOrderEvent with _$DiagnosticOrderEvent {
   const DiagnosticOrderEvent._();
   const factory DiagnosticOrderEvent({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -503,7 +503,7 @@ class DiagnosticOrderEvent with _$DiagnosticOrderEvent {
 }
 
 @freezed
-class DiagnosticOrderItem with _$DiagnosticOrderItem {
+sealed class DiagnosticOrderItem with _$DiagnosticOrderItem {
   const DiagnosticOrderItem._();
   const factory DiagnosticOrderItem({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -617,7 +617,7 @@ class Specimen with Resource, _$Specimen {
 }
 
 @freezed
-class SpecimenCollection with _$SpecimenCollection {
+sealed class SpecimenCollection with _$SpecimenCollection {
   const SpecimenCollection._();
   const factory SpecimenCollection({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -670,7 +670,7 @@ class SpecimenCollection with _$SpecimenCollection {
 }
 
 @freezed
-class SpecimenTreatment with _$SpecimenTreatment {
+sealed class SpecimenTreatment with _$SpecimenTreatment {
   const SpecimenTreatment._();
   const factory SpecimenTreatment({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -717,7 +717,7 @@ class SpecimenTreatment with _$SpecimenTreatment {
 }
 
 @freezed
-class SpecimenContainer with _$SpecimenContainer {
+sealed class SpecimenContainer with _$SpecimenContainer {
   const SpecimenContainer._();
   const factory SpecimenContainer({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -902,7 +902,7 @@ class ImagingStudy with Resource, _$ImagingStudy {
 }
 
 @freezed
-class ImagingStudySeries with _$ImagingStudySeries {
+sealed class ImagingStudySeries with _$ImagingStudySeries {
   const ImagingStudySeries._();
   const factory ImagingStudySeries({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -963,7 +963,7 @@ class ImagingStudySeries with _$ImagingStudySeries {
 }
 
 @freezed
-class ImagingStudySeriesInstance with _$ImagingStudySeriesInstance {
+sealed class ImagingStudySeriesInstance with _$ImagingStudySeriesInstance {
   const ImagingStudySeriesInstance._();
   const factory ImagingStudySeriesInstance({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1076,7 +1076,7 @@ class ImagingObjectSelection with Resource, _$ImagingObjectSelection {
 }
 
 @freezed
-class ImagingObjectSelectionStudy with _$ImagingObjectSelectionStudy {
+sealed class ImagingObjectSelectionStudy with _$ImagingObjectSelectionStudy {
   const ImagingObjectSelectionStudy._();
   const factory ImagingObjectSelectionStudy({
     @JsonKey(name: 'id') FhirId? fhirId,

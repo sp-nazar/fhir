@@ -73,7 +73,7 @@ class Medication with Resource, _$Medication {
 }
 
 @freezed
-class MedicationProduct with _$MedicationProduct {
+sealed class MedicationProduct with _$MedicationProduct {
   const MedicationProduct._();
   const factory MedicationProduct({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -121,7 +121,7 @@ class MedicationProduct with _$MedicationProduct {
 }
 
 @freezed
-class MedicationProductIngredient with _$MedicationProductIngredient {
+sealed class MedicationProductIngredient with _$MedicationProductIngredient {
   const MedicationProductIngredient._();
   const factory MedicationProductIngredient({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -167,7 +167,7 @@ class MedicationProductIngredient with _$MedicationProductIngredient {
 }
 
 @freezed
-class MedicationProductBatch with _$MedicationProductBatch {
+sealed class MedicationProductBatch with _$MedicationProductBatch {
   const MedicationProductBatch._();
   const factory MedicationProductBatch({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -215,7 +215,7 @@ class MedicationProductBatch with _$MedicationProductBatch {
 }
 
 @freezed
-class MedicationPackage with _$MedicationPackage {
+sealed class MedicationPackage with _$MedicationPackage {
   const MedicationPackage._();
   const factory MedicationPackage({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -262,7 +262,7 @@ class MedicationPackage with _$MedicationPackage {
 }
 
 @freezed
-class MedicationPackageContent with _$MedicationPackageContent {
+sealed class MedicationPackageContent with _$MedicationPackageContent {
   const MedicationPackageContent._();
   const factory MedicationPackageContent({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -380,7 +380,7 @@ class MedicationOrder with Resource, _$MedicationOrder {
 }
 
 @freezed
-class MedicationOrderDosageInstruction with _$MedicationOrderDosageInstruction {
+sealed class MedicationOrderDosageInstruction with _$MedicationOrderDosageInstruction {
   const MedicationOrderDosageInstruction._();
   const factory MedicationOrderDosageInstruction({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -423,7 +423,7 @@ class MedicationOrderDosageInstruction with _$MedicationOrderDosageInstruction {
 }
 
 @freezed
-class MedicationOrderDispenseRequest with _$MedicationOrderDispenseRequest {
+sealed class MedicationOrderDispenseRequest with _$MedicationOrderDispenseRequest {
   const MedicationOrderDispenseRequest._();
   const factory MedicationOrderDispenseRequest({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -474,7 +474,7 @@ class MedicationOrderDispenseRequest with _$MedicationOrderDispenseRequest {
 }
 
 @freezed
-class MedicationOrderSubstitution with _$MedicationOrderSubstitution {
+sealed class MedicationOrderSubstitution with _$MedicationOrderSubstitution {
   const MedicationOrderSubstitution._();
   const factory MedicationOrderSubstitution({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -594,7 +594,7 @@ class MedicationAdministration with Resource, _$MedicationAdministration {
 }
 
 @freezed
-class MedicationAdministrationDosage with _$MedicationAdministrationDosage {
+sealed class MedicationAdministrationDosage with _$MedicationAdministrationDosage {
   const MedicationAdministrationDosage._();
   const factory MedicationAdministrationDosage({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -766,7 +766,7 @@ class MedicationDispenseDosageInstruction
 }
 
 @freezed
-class MedicationDispenseSubstitution with _$MedicationDispenseSubstitution {
+sealed class MedicationDispenseSubstitution with _$MedicationDispenseSubstitution {
   const MedicationDispenseSubstitution._();
   const factory MedicationDispenseSubstitution({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -888,7 +888,7 @@ class MedicationStatement with Resource, _$MedicationStatement {
 }
 
 @freezed
-class MedicationStatementDosage with _$MedicationStatementDosage {
+sealed class MedicationStatementDosage with _$MedicationStatementDosage {
   const MedicationStatementDosage._();
   const factory MedicationStatementDosage({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1023,7 +1023,7 @@ class Immunization with Resource, _$Immunization {
 }
 
 @freezed
-class ImmunizationExplanation with _$ImmunizationExplanation {
+sealed class ImmunizationExplanation with _$ImmunizationExplanation {
   const ImmunizationExplanation._();
   const factory ImmunizationExplanation({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1069,7 +1069,7 @@ class ImmunizationExplanation with _$ImmunizationExplanation {
 }
 
 @freezed
-class ImmunizationReaction with _$ImmunizationReaction {
+sealed class ImmunizationReaction with _$ImmunizationReaction {
   const ImmunizationReaction._();
   const factory ImmunizationReaction({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1118,7 +1118,7 @@ class ImmunizationReaction with _$ImmunizationReaction {
 }
 
 @freezed
-class ImmunizationVaccinationProtocol with _$ImmunizationVaccinationProtocol {
+sealed class ImmunizationVaccinationProtocol with _$ImmunizationVaccinationProtocol {
   const ImmunizationVaccinationProtocol._();
   const factory ImmunizationVaccinationProtocol({
     @JsonKey(name: 'id') FhirId? fhirId,

@@ -255,7 +255,7 @@ class BodyStructure with Resource, _$BodyStructure {
 ///  structure.  This resource may be used when a coded concept does not
 ///  provide the necessary detail needed for the use case.
 @freezed
-class BodyStructureIncludedStructure with _$BodyStructureIncludedStructure {
+sealed class BodyStructureIncludedStructure with _$BodyStructureIncludedStructure {
   /// [BodyStructureIncludedStructure] Record details about an anatomical
   ///  structure.  This resource may be used when a coded concept does not
   ///  provide the necessary detail needed for the use case.
@@ -1047,7 +1047,7 @@ class DiagnosticReport with Resource, _$DiagnosticReport {
 ///  report also includes non-clinical context such as batch analysis and
 ///  stability reporting of products and substances.
 @freezed
-class DiagnosticReportSupportingInfo with _$DiagnosticReportSupportingInfo {
+sealed class DiagnosticReportSupportingInfo with _$DiagnosticReportSupportingInfo {
   /// [DiagnosticReportSupportingInfo] The findings and interpretation of
   ///  diagnostic tests performed on patients, groups of patients, products,
   ///  substances, devices, and locations, and/or specimens derived from these.
@@ -1181,7 +1181,7 @@ class DiagnosticReportSupportingInfo with _$DiagnosticReportSupportingInfo {
 ///  non-clinical context such as batch analysis and stability reporting of
 ///  products and substances.
 @freezed
-class DiagnosticReportMedia with _$DiagnosticReportMedia {
+sealed class DiagnosticReportMedia with _$DiagnosticReportMedia {
   /// [DiagnosticReportMedia] The findings and interpretation of diagnostic
   ///  tests performed on patients, groups of patients, products, substances,
   ///  devices, and locations, and/or specimens derived from these. The report
@@ -1595,7 +1595,7 @@ class GenomicStudy with Resource, _$GenomicStudy {
 /// [GenomicStudyAnalysis] A GenomicStudy is a set of analyses performed to
 ///  analyze and generate genomic data.
 @freezed
-class GenomicStudyAnalysis with _$GenomicStudyAnalysis {
+sealed class GenomicStudyAnalysis with _$GenomicStudyAnalysis {
   /// [GenomicStudyAnalysis] A GenomicStudy is a set of analyses performed to
   ///  analyze and generate genomic data.
   const GenomicStudyAnalysis._();
@@ -1827,7 +1827,7 @@ class GenomicStudyAnalysis with _$GenomicStudyAnalysis {
 /// [GenomicStudyInput] A GenomicStudy is a set of analyses performed to
 ///  analyze and generate genomic data.
 @freezed
-class GenomicStudyInput with _$GenomicStudyInput {
+sealed class GenomicStudyInput with _$GenomicStudyInput {
   /// [GenomicStudyInput] A GenomicStudy is a set of analyses performed to
   ///  analyze and generate genomic data.
   const GenomicStudyInput._();
@@ -1951,7 +1951,7 @@ class GenomicStudyInput with _$GenomicStudyInput {
 /// [GenomicStudyOutput] A GenomicStudy is a set of analyses performed to
 ///  analyze and generate genomic data.
 @freezed
-class GenomicStudyOutput with _$GenomicStudyOutput {
+sealed class GenomicStudyOutput with _$GenomicStudyOutput {
   /// [GenomicStudyOutput] A GenomicStudy is a set of analyses performed to
   ///  analyze and generate genomic data.
   const GenomicStudyOutput._();
@@ -2061,7 +2061,7 @@ class GenomicStudyOutput with _$GenomicStudyOutput {
 /// [GenomicStudyPerformer] A GenomicStudy is a set of analyses performed to
 ///  analyze and generate genomic data.
 @freezed
-class GenomicStudyPerformer with _$GenomicStudyPerformer {
+sealed class GenomicStudyPerformer with _$GenomicStudyPerformer {
   /// [GenomicStudyPerformer] A GenomicStudy is a set of analyses performed to
   ///  analyze and generate genomic data.
   const GenomicStudyPerformer._();
@@ -2173,7 +2173,7 @@ class GenomicStudyPerformer with _$GenomicStudyPerformer {
 /// [GenomicStudyDevice] A GenomicStudy is a set of analyses performed to
 ///  analyze and generate genomic data.
 @freezed
-class GenomicStudyDevice with _$GenomicStudyDevice {
+sealed class GenomicStudyDevice with _$GenomicStudyDevice {
   /// [GenomicStudyDevice] A GenomicStudy is a set of analyses performed to
   ///  analyze and generate genomic data.
   const GenomicStudyDevice._();
@@ -2638,7 +2638,7 @@ class ImagingSelection with Resource, _$ImagingSelection {
 ///  Number, allowing linkage to an Observation Resource or transferring this
 ///  information along with the ImagingStudy Resource.
 @freezed
-class ImagingSelectionPerformer with _$ImagingSelectionPerformer {
+sealed class ImagingSelectionPerformer with _$ImagingSelectionPerformer {
   /// [ImagingSelectionPerformer] A selection of DICOM SOP instances and/or
   ///  frames within a single Study and Series. This might include additional
   ///  specifics such as an image region, an Observation UID or a Segmentation
@@ -2759,7 +2759,7 @@ class ImagingSelectionPerformer with _$ImagingSelectionPerformer {
 ///  allowing linkage to an Observation Resource or transferring this
 ///  information along with the ImagingStudy Resource.
 @freezed
-class ImagingSelectionInstance with _$ImagingSelectionInstance {
+sealed class ImagingSelectionInstance with _$ImagingSelectionInstance {
   /// [ImagingSelectionInstance] A selection of DICOM SOP instances and/or
   ///  frames within a single Study and Series. This might include additional
   ///  specifics such as an image region, an Observation UID or a Segmentation
@@ -2940,7 +2940,7 @@ class ImagingSelectionInstance with _$ImagingSelectionInstance {
 ///  Number, allowing linkage to an Observation Resource or transferring this
 ///  information along with the ImagingStudy Resource.
 @freezed
-class ImagingSelectionImageRegion2D with _$ImagingSelectionImageRegion2D {
+sealed class ImagingSelectionImageRegion2D with _$ImagingSelectionImageRegion2D {
   /// [ImagingSelectionImageRegion2D] A selection of DICOM SOP instances and/or
   ///  frames within a single Study and Series. This might include additional
   ///  specifics such as an image region, an Observation UID or a Segmentation
@@ -3082,7 +3082,7 @@ class ImagingSelectionImageRegion2D with _$ImagingSelectionImageRegion2D {
 ///  Number, allowing linkage to an Observation Resource or transferring this
 ///  information along with the ImagingStudy Resource.
 @freezed
-class ImagingSelectionImageRegion3D with _$ImagingSelectionImageRegion3D {
+sealed class ImagingSelectionImageRegion3D with _$ImagingSelectionImageRegion3D {
   /// [ImagingSelectionImageRegion3D] A selection of DICOM SOP instances and/or
   ///  frames within a single Study and Series. This might include additional
   ///  specifics such as an image region, an Observation UID or a Segmentation
@@ -3580,7 +3580,7 @@ class ImagingStudy with Resource, _$ImagingStudy {
 ///  modality (e.g. X-ray, CT, MR, ultrasound), but a study may have multiple
 ///  series of different modalities.
 @freezed
-class ImagingStudySeries with _$ImagingStudySeries {
+sealed class ImagingStudySeries with _$ImagingStudySeries {
   /// [ImagingStudySeries] Representation of the content produced in a DICOM
   ///  imaging study. A study comprises a set of series, each of which includes
   ///  a set of Service-Object Pair Instances (SOP Instances - images or other
@@ -3810,7 +3810,7 @@ class ImagingStudySeries with _$ImagingStudySeries {
 ///  modality (e.g. X-ray, CT, MR, ultrasound), but a study may have multiple
 ///  series of different modalities.
 @freezed
-class ImagingStudyPerformer with _$ImagingStudyPerformer {
+sealed class ImagingStudyPerformer with _$ImagingStudyPerformer {
   /// [ImagingStudyPerformer] Representation of the content produced in a DICOM
   ///  imaging study. A study comprises a set of series, each of which includes
   ///  a set of Service-Object Pair Instances (SOP Instances - images or other
@@ -3934,7 +3934,7 @@ class ImagingStudyPerformer with _$ImagingStudyPerformer {
 ///  modality (e.g. X-ray, CT, MR, ultrasound), but a study may have multiple
 ///  series of different modalities.
 @freezed
-class ImagingStudyInstance with _$ImagingStudyInstance {
+sealed class ImagingStudyInstance with _$ImagingStudyInstance {
   /// [ImagingStudyInstance] Representation of the content produced in a DICOM
   ///  imaging study. A study comprises a set of series, each of which includes
   ///  a set of Service-Object Pair Instances (SOP Instances - images or other
@@ -4320,7 +4320,7 @@ class MolecularSequence with Resource, _$MolecularSequence {
 
 /// [MolecularSequenceRelative] Representation of a molecular sequence.
 @freezed
-class MolecularSequenceRelative with _$MolecularSequenceRelative {
+sealed class MolecularSequenceRelative with _$MolecularSequenceRelative {
   /// [MolecularSequenceRelative] Representation of a molecular sequence.
   const MolecularSequenceRelative._();
 
@@ -4665,7 +4665,7 @@ class MolecularSequenceStartingSequence
 
 /// [MolecularSequenceEdit] Representation of a molecular sequence.
 @freezed
-class MolecularSequenceEdit with _$MolecularSequenceEdit {
+sealed class MolecularSequenceEdit with _$MolecularSequenceEdit {
   /// [MolecularSequenceEdit] Representation of a molecular sequence.
   const MolecularSequenceEdit._();
 
@@ -5435,7 +5435,7 @@ class Observation with Resource, _$Observation {
 /// [ObservationTriggeredBy] Measurements and simple assertions made about a
 ///  patient, device or other subject.
 @freezed
-class ObservationTriggeredBy with _$ObservationTriggeredBy {
+sealed class ObservationTriggeredBy with _$ObservationTriggeredBy {
   /// [ObservationTriggeredBy] Measurements and simple assertions made about a
   ///  patient, device or other subject.
   const ObservationTriggeredBy._();
@@ -5562,7 +5562,7 @@ class ObservationTriggeredBy with _$ObservationTriggeredBy {
 /// [ObservationReferenceRange] Measurements and simple assertions made about a
 ///  patient, device or other subject.
 @freezed
-class ObservationReferenceRange with _$ObservationReferenceRange {
+sealed class ObservationReferenceRange with _$ObservationReferenceRange {
   /// [ObservationReferenceRange] Measurements and simple assertions made about
   ///  a patient, device or other subject.
   const ObservationReferenceRange._();
@@ -5734,7 +5734,7 @@ class ObservationReferenceRange with _$ObservationReferenceRange {
 /// [ObservationComponent] Measurements and simple assertions made about a
 ///  patient, device or other subject.
 @freezed
-class ObservationComponent with _$ObservationComponent {
+sealed class ObservationComponent with _$ObservationComponent {
   /// [ObservationComponent] Measurements and simple assertions made about a
   ///  patient, device or other subject.
   const ObservationComponent._();
@@ -6259,7 +6259,7 @@ class QuestionnaireResponse with Resource, _$QuestionnaireResponse {
 ///  corresponding to the structure of the grouping of the questionnaire being
 ///  responded to.
 @freezed
-class QuestionnaireResponseItem with _$QuestionnaireResponseItem {
+sealed class QuestionnaireResponseItem with _$QuestionnaireResponseItem {
   /// [QuestionnaireResponseItem] A structured set of questions and their
   ///  answers. The questions are ordered and grouped into coherent subsets,
   ///  corresponding to the structure of the grouping of the questionnaire
@@ -6414,7 +6414,7 @@ class QuestionnaireResponseItem with _$QuestionnaireResponseItem {
 ///  corresponding to the structure of the grouping of the questionnaire being
 ///  responded to.
 @freezed
-class QuestionnaireResponseAnswer with _$QuestionnaireResponseAnswer {
+sealed class QuestionnaireResponseAnswer with _$QuestionnaireResponseAnswer {
   /// [QuestionnaireResponseAnswer] A structured set of questions and their
   ///  answers. The questions are ordered and grouped into coherent subsets,
   ///  corresponding to the structure of the grouping of the questionnaire
@@ -6952,7 +6952,7 @@ class Specimen with Resource, _$Specimen {
 
 /// [SpecimenFeature] A sample to be used for analysis.
 @freezed
-class SpecimenFeature with _$SpecimenFeature {
+sealed class SpecimenFeature with _$SpecimenFeature {
   /// [SpecimenFeature] A sample to be used for analysis.
   const SpecimenFeature._();
 
@@ -7064,7 +7064,7 @@ class SpecimenFeature with _$SpecimenFeature {
 
 /// [SpecimenCollection] A sample to be used for analysis.
 @freezed
-class SpecimenCollection with _$SpecimenCollection {
+sealed class SpecimenCollection with _$SpecimenCollection {
   /// [SpecimenCollection] A sample to be used for analysis.
   const SpecimenCollection._();
 
@@ -7247,7 +7247,7 @@ class SpecimenCollection with _$SpecimenCollection {
 
 /// [SpecimenProcessing] A sample to be used for analysis.
 @freezed
-class SpecimenProcessing with _$SpecimenProcessing {
+sealed class SpecimenProcessing with _$SpecimenProcessing {
   /// [SpecimenProcessing] A sample to be used for analysis.
   const SpecimenProcessing._();
 
@@ -7388,7 +7388,7 @@ class SpecimenProcessing with _$SpecimenProcessing {
 
 /// [SpecimenContainer] A sample to be used for analysis.
 @freezed
-class SpecimenContainer with _$SpecimenContainer {
+sealed class SpecimenContainer with _$SpecimenContainer {
   /// [SpecimenContainer] A sample to be used for analysis.
   const SpecimenContainer._();
 

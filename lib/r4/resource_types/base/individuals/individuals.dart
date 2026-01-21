@@ -274,7 +274,7 @@ class FhirGroup with Resource, _$FhirGroup {
 
 /// [GroupCharacteristic] Represents a defined collection of entities that
 @freezed
-class GroupCharacteristic with _$GroupCharacteristic {
+sealed class GroupCharacteristic with _$GroupCharacteristic {
   /// [GroupCharacteristic] Represents a defined collection of entities that
   const GroupCharacteristic._();
 
@@ -436,7 +436,7 @@ class GroupCharacteristic with _$GroupCharacteristic {
 
 /// [GroupMember] Represents a defined collection of entities that may be
 @freezed
-class GroupMember with _$GroupMember {
+sealed class GroupMember with _$GroupMember {
   /// [GroupMember] Represents a defined collection of entities that may be
   const GroupMember._();
 
@@ -1208,7 +1208,7 @@ class Patient with Resource, _$Patient {
 
 /// [PatientContact] Demographics and other administrative information about
 @freezed
-class PatientContact with _$PatientContact {
+sealed class PatientContact with _$PatientContact {
   /// [PatientContact] Demographics and other administrative information about
   const PatientContact._();
 
@@ -1499,7 +1499,7 @@ class PatientContact with _$PatientContact {
 
 /// [PatientCommunication] Demographics and other administrative information
 @freezed
-class PatientCommunication with _$PatientCommunication {
+sealed class PatientCommunication with _$PatientCommunication {
   /// [PatientCommunication] Demographics and other administrative information
   const PatientCommunication._();
 
@@ -1619,7 +1619,7 @@ class PatientCommunication with _$PatientCommunication {
 
 /// [PatientLink] Demographics and other administrative information about an
 @freezed
-class PatientLink with _$PatientLink {
+sealed class PatientLink with _$PatientLink {
   /// [PatientLink] Demographics and other administrative information about an
   const PatientLink._();
 
@@ -2282,7 +2282,7 @@ class Person with Resource, _$Person {
 
 /// [PersonLink] Demographics and administrative information about a person
 @freezed
-class PersonLink with _$PersonLink {
+sealed class PersonLink with _$PersonLink {
   /// [PersonLink] Demographics and administrative information about a person
   const PersonLink._();
 
@@ -2961,7 +2961,7 @@ class Practitioner with Resource, _$Practitioner {
 
 /// [PractitionerQualification] A person who is directly or indirectly
 @freezed
-class PractitionerQualification with _$PractitionerQualification {
+sealed class PractitionerQualification with _$PractitionerQualification {
   /// [PractitionerQualification] A person who is directly or indirectly
   const PractitionerQualification._();
 
@@ -3423,7 +3423,7 @@ class PractitionerRole with Resource, _$PractitionerRole {
 
 /// [PractitionerRoleAvailableTime] A specific set of
 @freezed
-class PractitionerRoleAvailableTime with _$PractitionerRoleAvailableTime {
+sealed class PractitionerRoleAvailableTime with _$PractitionerRoleAvailableTime {
   /// [PractitionerRoleAvailableTime] A specific set of
   const PractitionerRoleAvailableTime._();
 
@@ -3568,7 +3568,7 @@ class PractitionerRoleAvailableTime with _$PractitionerRoleAvailableTime {
 
 /// [PractitionerRoleNotAvailable] A specific set of
 @freezed
-class PractitionerRoleNotAvailable with _$PractitionerRoleNotAvailable {
+sealed class PractitionerRoleNotAvailable with _$PractitionerRoleNotAvailable {
   /// [PractitionerRoleNotAvailable] A specific set of
   const PractitionerRoleNotAvailable._();
 
@@ -4251,7 +4251,7 @@ class RelatedPerson with Resource, _$RelatedPerson {
 
 /// [RelatedPersonCommunication] Information about a person that is involved
 @freezed
-class RelatedPersonCommunication with _$RelatedPersonCommunication {
+sealed class RelatedPersonCommunication with _$RelatedPersonCommunication {
   /// [RelatedPersonCommunication] Information about a person that is involved
   const RelatedPersonCommunication._();
 

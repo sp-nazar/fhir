@@ -14,7 +14,7 @@ part 'fhir_extension.freezed.dart';
 part 'fhir_extension.g.dart';
 
 @freezed
-class FhirExtension with _$FhirExtension {
+sealed class FhirExtension with _$FhirExtension {
   const FhirExtension._();
   const factory FhirExtension({
     @JsonKey(name: 'id') String? fhirId,

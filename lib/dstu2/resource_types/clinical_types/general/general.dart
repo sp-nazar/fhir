@@ -92,7 +92,7 @@ class AllergyIntolerance with Resource, _$AllergyIntolerance {
 }
 
 @freezed
-class AllergyIntoleranceReaction with _$AllergyIntoleranceReaction {
+sealed class AllergyIntoleranceReaction with _$AllergyIntoleranceReaction {
   const AllergyIntoleranceReaction._();
   const factory AllergyIntoleranceReaction({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -237,7 +237,7 @@ class Condition with Resource, _$Condition {
 }
 
 @freezed
-class ConditionStage with _$ConditionStage {
+sealed class ConditionStage with _$ConditionStage {
   const ConditionStage._();
   const factory ConditionStage({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -284,7 +284,7 @@ class ConditionStage with _$ConditionStage {
 }
 
 @freezed
-class ConditionEvidence with _$ConditionEvidence {
+sealed class ConditionEvidence with _$ConditionEvidence {
   const ConditionEvidence._();
   const factory ConditionEvidence({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -410,7 +410,7 @@ class Procedure with Resource, _$Procedure {
 }
 
 @freezed
-class ProcedurePerformer with _$ProcedurePerformer {
+sealed class ProcedurePerformer with _$ProcedurePerformer {
   const ProcedurePerformer._();
   const factory ProcedurePerformer({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -457,7 +457,7 @@ class ProcedurePerformer with _$ProcedurePerformer {
 }
 
 @freezed
-class ProcedureFocalDevice with _$ProcedureFocalDevice {
+sealed class ProcedureFocalDevice with _$ProcedureFocalDevice {
   const ProcedureFocalDevice._();
   const factory ProcedureFocalDevice({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -580,7 +580,7 @@ class ClinicalImpression with Resource, _$ClinicalImpression {
 }
 
 @freezed
-class ClinicalImpressionInvestigations with _$ClinicalImpressionInvestigations {
+sealed class ClinicalImpressionInvestigations with _$ClinicalImpressionInvestigations {
   const ClinicalImpressionInvestigations._();
   const factory ClinicalImpressionInvestigations({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -611,7 +611,7 @@ class ClinicalImpressionInvestigations with _$ClinicalImpressionInvestigations {
 }
 
 @freezed
-class ClinicalImpressionFinding with _$ClinicalImpressionFinding {
+sealed class ClinicalImpressionFinding with _$ClinicalImpressionFinding {
   const ClinicalImpressionFinding._();
   const factory ClinicalImpressionFinding({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -657,7 +657,7 @@ class ClinicalImpressionFinding with _$ClinicalImpressionFinding {
 }
 
 @freezed
-class ClinicalImpressionRuledOut with _$ClinicalImpressionRuledOut {
+sealed class ClinicalImpressionRuledOut with _$ClinicalImpressionRuledOut {
   const ClinicalImpressionRuledOut._();
   const factory ClinicalImpressionRuledOut({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -788,7 +788,7 @@ class FamilyMemberHistory with Resource, _$FamilyMemberHistory {
 }
 
 @freezed
-class FamilyMemberHistoryCondition with _$FamilyMemberHistoryCondition {
+sealed class FamilyMemberHistoryCondition with _$FamilyMemberHistoryCondition {
   const FamilyMemberHistoryCondition._();
   const factory FamilyMemberHistoryCondition({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -904,7 +904,7 @@ class RiskAssessment with Resource, _$RiskAssessment {
 }
 
 @freezed
-class RiskAssessmentPrediction with _$RiskAssessmentPrediction {
+sealed class RiskAssessmentPrediction with _$RiskAssessmentPrediction {
   const RiskAssessmentPrediction._();
   const factory RiskAssessmentPrediction({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1026,7 +1026,7 @@ class DetectedIssue with Resource, _$DetectedIssue {
 }
 
 @freezed
-class DetectedIssueMitigation with _$DetectedIssueMitigation {
+sealed class DetectedIssueMitigation with _$DetectedIssueMitigation {
   const DetectedIssueMitigation._();
   const factory DetectedIssueMitigation({
     @JsonKey(name: 'id') FhirId? fhirId,

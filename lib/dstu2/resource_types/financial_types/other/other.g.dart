@@ -6,128 +6,116 @@ part of 'other.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$ExplanationOfBenefitImpl _$$ExplanationOfBenefitImplFromJson(
-        Map<String, dynamic> json) =>
-    _$ExplanationOfBenefitImpl(
-      resourceType: $enumDecodeNullable(
-              _$Dstu2ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Dstu2ResourceType.ExplanationOfBenefit) ??
-          Dstu2ResourceType.ExplanationOfBenefit,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      identifier: (json['identifier'] as List<dynamic>?)
-          ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      request: json['request'] == null
-          ? null
-          : Reference.fromJson(json['request'] as Map<String, dynamic>),
-      outcome: $enumDecodeNullable(
-          _$ExplanationOfBenefitOutcomeEnumMap, json['outcome'],
-          unknownValue: ExplanationOfBenefitOutcome.unknown),
-      outcomeElement: json['_outcome'] == null
-          ? null
-          : Element.fromJson(json['_outcome'] as Map<String, dynamic>),
-      disposition: json['disposition'] as String?,
-      dispositionElement: json['_disposition'] == null
-          ? null
-          : Element.fromJson(json['_disposition'] as Map<String, dynamic>),
-      ruleset: json['ruleset'] == null
-          ? null
-          : Coding.fromJson(json['ruleset'] as Map<String, dynamic>),
-      originalRuleset: json['originalRuleset'] == null
-          ? null
-          : Coding.fromJson(json['originalRuleset'] as Map<String, dynamic>),
-      created: json['created'] == null
-          ? null
-          : FhirDateTime.fromJson(json['created'] as String),
-      createdElement: json['_created'] == null
-          ? null
-          : Element.fromJson(json['_created'] as Map<String, dynamic>),
-      organization: json['organization'] == null
-          ? null
-          : Reference.fromJson(json['organization'] as Map<String, dynamic>),
-      requestProvider: json['requestProvider'] == null
-          ? null
-          : Reference.fromJson(json['requestProvider'] as Map<String, dynamic>),
-      requestOrganization: json['requestOrganization'] == null
-          ? null
-          : Reference.fromJson(
-              json['requestOrganization'] as Map<String, dynamic>),
-    );
+_ExplanationOfBenefit _$ExplanationOfBenefitFromJson(
+  Map<String, dynamic> json,
+) => _ExplanationOfBenefit(
+  resourceType:
+      $enumDecodeNullable(
+        _$Dstu2ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: Dstu2ResourceType.ExplanationOfBenefit,
+      ) ??
+      Dstu2ResourceType.ExplanationOfBenefit,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  identifier: (json['identifier'] as List<dynamic>?)
+      ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  request: json['request'] == null
+      ? null
+      : Reference.fromJson(json['request'] as Map<String, dynamic>),
+  outcome: $enumDecodeNullable(
+    _$ExplanationOfBenefitOutcomeEnumMap,
+    json['outcome'],
+    unknownValue: ExplanationOfBenefitOutcome.unknown,
+  ),
+  outcomeElement: json['_outcome'] == null
+      ? null
+      : Element.fromJson(json['_outcome'] as Map<String, dynamic>),
+  disposition: json['disposition'] as String?,
+  dispositionElement: json['_disposition'] == null
+      ? null
+      : Element.fromJson(json['_disposition'] as Map<String, dynamic>),
+  ruleset: json['ruleset'] == null
+      ? null
+      : Coding.fromJson(json['ruleset'] as Map<String, dynamic>),
+  originalRuleset: json['originalRuleset'] == null
+      ? null
+      : Coding.fromJson(json['originalRuleset'] as Map<String, dynamic>),
+  created: json['created'] == null
+      ? null
+      : FhirDateTime.fromJson(json['created'] as String),
+  createdElement: json['_created'] == null
+      ? null
+      : Element.fromJson(json['_created'] as Map<String, dynamic>),
+  organization: json['organization'] == null
+      ? null
+      : Reference.fromJson(json['organization'] as Map<String, dynamic>),
+  requestProvider: json['requestProvider'] == null
+      ? null
+      : Reference.fromJson(json['requestProvider'] as Map<String, dynamic>),
+  requestOrganization: json['requestOrganization'] == null
+      ? null
+      : Reference.fromJson(json['requestOrganization'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$ExplanationOfBenefitImplToJson(
-        _$ExplanationOfBenefitImpl instance) =>
-    <String, dynamic>{
-      'resourceType': _$Dstu2ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (instance.request?.toJson() case final value?) 'request': value,
-      if (_$ExplanationOfBenefitOutcomeEnumMap[instance.outcome]
-          case final value?)
-        'outcome': value,
-      if (instance.outcomeElement?.toJson() case final value?)
-        '_outcome': value,
-      if (instance.disposition case final value?) 'disposition': value,
-      if (instance.dispositionElement?.toJson() case final value?)
-        '_disposition': value,
-      if (instance.ruleset?.toJson() case final value?) 'ruleset': value,
-      if (instance.originalRuleset?.toJson() case final value?)
-        'originalRuleset': value,
-      if (instance.created?.toJson() case final value?) 'created': value,
-      if (instance.createdElement?.toJson() case final value?)
-        '_created': value,
-      if (instance.organization?.toJson() case final value?)
-        'organization': value,
-      if (instance.requestProvider?.toJson() case final value?)
-        'requestProvider': value,
-      if (instance.requestOrganization?.toJson() case final value?)
-        'requestOrganization': value,
-    };
+Map<String, dynamic> _$ExplanationOfBenefitToJson(
+  _ExplanationOfBenefit instance,
+) => <String, dynamic>{
+  'resourceType': _$Dstu2ResourceTypeEnumMap[instance.resourceType]!,
+  'id': ?instance.fhirId?.toJson(),
+  'meta': ?instance.meta?.toJson(),
+  'implicitRules': ?instance.implicitRules?.toJson(),
+  '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+  'language': ?instance.language?.toJson(),
+  '_language': ?instance.languageElement?.toJson(),
+  'text': ?instance.text?.toJson(),
+  'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+  'request': ?instance.request?.toJson(),
+  'outcome': ?_$ExplanationOfBenefitOutcomeEnumMap[instance.outcome],
+  '_outcome': ?instance.outcomeElement?.toJson(),
+  'disposition': ?instance.disposition,
+  '_disposition': ?instance.dispositionElement?.toJson(),
+  'ruleset': ?instance.ruleset?.toJson(),
+  'originalRuleset': ?instance.originalRuleset?.toJson(),
+  'created': ?instance.created?.toJson(),
+  '_created': ?instance.createdElement?.toJson(),
+  'organization': ?instance.organization?.toJson(),
+  'requestProvider': ?instance.requestProvider?.toJson(),
+  'requestOrganization': ?instance.requestOrganization?.toJson(),
+};
 
 const _$Dstu2ResourceTypeEnumMap = {
   Dstu2ResourceType.Account: 'Account',

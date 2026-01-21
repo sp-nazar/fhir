@@ -88,7 +88,7 @@ class Appointment with Resource, _$Appointment {
 }
 
 @freezed
-class AppointmentParticipant with _$AppointmentParticipant {
+sealed class AppointmentParticipant with _$AppointmentParticipant {
   const AppointmentParticipant._();
   const factory AppointmentParticipant({
     @JsonKey(name: 'id') FhirId? fhirId,

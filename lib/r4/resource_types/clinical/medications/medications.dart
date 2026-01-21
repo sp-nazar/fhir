@@ -407,7 +407,7 @@ class Immunization with Resource, _$Immunization {
 
 /// [ImmunizationPerformer] Describes the event of a patient being
 @freezed
-class ImmunizationPerformer with _$ImmunizationPerformer {
+sealed class ImmunizationPerformer with _$ImmunizationPerformer {
   /// [ImmunizationPerformer] Describes the event of a patient being
   const ImmunizationPerformer._();
 
@@ -516,7 +516,7 @@ class ImmunizationPerformer with _$ImmunizationPerformer {
 
 /// [ImmunizationEducation] Describes the event of a patient being
 @freezed
-class ImmunizationEducation with _$ImmunizationEducation {
+sealed class ImmunizationEducation with _$ImmunizationEducation {
   /// [ImmunizationEducation] Describes the event of a patient being
   const ImmunizationEducation._();
 
@@ -657,7 +657,7 @@ class ImmunizationEducation with _$ImmunizationEducation {
 
 /// [ImmunizationReaction] Describes the event of a patient being
 @freezed
-class ImmunizationReaction with _$ImmunizationReaction {
+sealed class ImmunizationReaction with _$ImmunizationReaction {
   /// [ImmunizationReaction] Describes the event of a patient being
   const ImmunizationReaction._();
 
@@ -779,7 +779,7 @@ class ImmunizationReaction with _$ImmunizationReaction {
 
 /// [ImmunizationProtocolApplied] Describes the event of a patient being
 @freezed
-class ImmunizationProtocolApplied with _$ImmunizationProtocolApplied {
+sealed class ImmunizationProtocolApplied with _$ImmunizationProtocolApplied {
   /// [ImmunizationProtocolApplied] Describes the event of a patient being
   const ImmunizationProtocolApplied._();
 
@@ -1985,7 +1985,7 @@ class Medication with Resource, _$Medication {
 
 /// [MedicationIngredient] This resource is primarily used for the
 @freezed
-class MedicationIngredient with _$MedicationIngredient {
+sealed class MedicationIngredient with _$MedicationIngredient {
   /// [MedicationIngredient] This resource is primarily used for the
   const MedicationIngredient._();
 
@@ -2118,7 +2118,7 @@ class MedicationIngredient with _$MedicationIngredient {
 
 /// [MedicationBatch] This resource is primarily used for the identification
 @freezed
-class MedicationBatch with _$MedicationBatch {
+sealed class MedicationBatch with _$MedicationBatch {
   /// [MedicationBatch] This resource is primarily used for the identification
   const MedicationBatch._();
 
@@ -2686,7 +2686,7 @@ class MedicationAdministrationPerformer
 
 /// [MedicationAdministrationDosage] Describes the event of a patient
 @freezed
-class MedicationAdministrationDosage with _$MedicationAdministrationDosage {
+sealed class MedicationAdministrationDosage with _$MedicationAdministrationDosage {
   /// [MedicationAdministrationDosage] Describes the event of a patient
   const MedicationAdministrationDosage._();
 
@@ -3252,7 +3252,7 @@ class MedicationDispense with Resource, _$MedicationDispense {
 
 /// [MedicationDispensePerformer] Indicates that a medication product is to
 @freezed
-class MedicationDispensePerformer with _$MedicationDispensePerformer {
+sealed class MedicationDispensePerformer with _$MedicationDispensePerformer {
   /// [MedicationDispensePerformer] Indicates that a medication product is to
   const MedicationDispensePerformer._();
 
@@ -3365,7 +3365,7 @@ class MedicationDispensePerformer with _$MedicationDispensePerformer {
 
 /// [MedicationDispenseSubstitution] Indicates that a medication product is
 @freezed
-class MedicationDispenseSubstitution with _$MedicationDispenseSubstitution {
+sealed class MedicationDispenseSubstitution with _$MedicationDispenseSubstitution {
   /// [MedicationDispenseSubstitution] Indicates that a medication product is
   const MedicationDispenseSubstitution._();
 
@@ -3934,7 +3934,7 @@ class MedicationKnowledgeRelatedMedicationKnowledge
 
 /// [MedicationKnowledgeMonograph] Information about a medication that is
 @freezed
-class MedicationKnowledgeMonograph with _$MedicationKnowledgeMonograph {
+sealed class MedicationKnowledgeMonograph with _$MedicationKnowledgeMonograph {
   /// [MedicationKnowledgeMonograph] Information about a medication that is
   const MedicationKnowledgeMonograph._();
 
@@ -4042,7 +4042,7 @@ class MedicationKnowledgeMonograph with _$MedicationKnowledgeMonograph {
 
 /// [MedicationKnowledgeIngredient] Information about a medication that is
 @freezed
-class MedicationKnowledgeIngredient with _$MedicationKnowledgeIngredient {
+sealed class MedicationKnowledgeIngredient with _$MedicationKnowledgeIngredient {
   /// [MedicationKnowledgeIngredient] Information about a medication that is
   const MedicationKnowledgeIngredient._();
 
@@ -4173,7 +4173,7 @@ class MedicationKnowledgeIngredient with _$MedicationKnowledgeIngredient {
 
 /// [MedicationKnowledgeCost] Information about a medication that is used to
 @freezed
-class MedicationKnowledgeCost with _$MedicationKnowledgeCost {
+sealed class MedicationKnowledgeCost with _$MedicationKnowledgeCost {
   /// [MedicationKnowledgeCost] Information about a medication that is used to
   const MedicationKnowledgeCost._();
 
@@ -4494,7 +4494,7 @@ class MedicationKnowledgeAdministrationGuidelines
 
 /// [MedicationKnowledgeDosage] Information about a medication that is used
 @freezed
-class MedicationKnowledgeDosage with _$MedicationKnowledgeDosage {
+sealed class MedicationKnowledgeDosage with _$MedicationKnowledgeDosage {
   /// [MedicationKnowledgeDosage] Information about a medication that is used
   const MedicationKnowledgeDosage._();
 
@@ -4800,7 +4800,7 @@ class MedicationKnowledgeMedicineClassification
 
 /// [MedicationKnowledgePackaging] Information about a medication that is
 @freezed
-class MedicationKnowledgePackaging with _$MedicationKnowledgePackaging {
+sealed class MedicationKnowledgePackaging with _$MedicationKnowledgePackaging {
   /// [MedicationKnowledgePackaging] Information about a medication that is
   const MedicationKnowledgePackaging._();
 
@@ -5027,7 +5027,7 @@ class MedicationKnowledgeDrugCharacteristic
 
 /// [MedicationKnowledgeRegulatory] Information about a medication that is
 @freezed
-class MedicationKnowledgeRegulatory with _$MedicationKnowledgeRegulatory {
+sealed class MedicationKnowledgeRegulatory with _$MedicationKnowledgeRegulatory {
   /// [MedicationKnowledgeRegulatory] Information about a medication that is
   const MedicationKnowledgeRegulatory._();
 
@@ -5147,7 +5147,7 @@ class MedicationKnowledgeRegulatory with _$MedicationKnowledgeRegulatory {
 
 /// [MedicationKnowledgeSubstitution] Information about a medication that is
 @freezed
-class MedicationKnowledgeSubstitution with _$MedicationKnowledgeSubstitution {
+sealed class MedicationKnowledgeSubstitution with _$MedicationKnowledgeSubstitution {
   /// [MedicationKnowledgeSubstitution] Information about a medication that is
   const MedicationKnowledgeSubstitution._();
 
@@ -5261,7 +5261,7 @@ class MedicationKnowledgeSubstitution with _$MedicationKnowledgeSubstitution {
 
 /// [MedicationKnowledgeSchedule] Information about a medication that is
 @freezed
-class MedicationKnowledgeSchedule with _$MedicationKnowledgeSchedule {
+sealed class MedicationKnowledgeSchedule with _$MedicationKnowledgeSchedule {
   /// [MedicationKnowledgeSchedule] Information about a medication that is
   const MedicationKnowledgeSchedule._();
 
@@ -5362,7 +5362,7 @@ class MedicationKnowledgeSchedule with _$MedicationKnowledgeSchedule {
 
 /// [MedicationKnowledgeMaxDispense] Information about a medication that is
 @freezed
-class MedicationKnowledgeMaxDispense with _$MedicationKnowledgeMaxDispense {
+sealed class MedicationKnowledgeMaxDispense with _$MedicationKnowledgeMaxDispense {
   /// [MedicationKnowledgeMaxDispense] Information about a medication that is
   const MedicationKnowledgeMaxDispense._();
 
@@ -5471,7 +5471,7 @@ class MedicationKnowledgeMaxDispense with _$MedicationKnowledgeMaxDispense {
 
 /// [MedicationKnowledgeKinetics] Information about a medication that is
 @freezed
-class MedicationKnowledgeKinetics with _$MedicationKnowledgeKinetics {
+sealed class MedicationKnowledgeKinetics with _$MedicationKnowledgeKinetics {
   /// [MedicationKnowledgeKinetics] Information about a medication that is
   const MedicationKnowledgeKinetics._();
 
@@ -6079,7 +6079,7 @@ class MedicationRequest with Resource, _$MedicationRequest {
 
 /// [MedicationRequestDispenseRequest] An order or request for both supply
 @freezed
-class MedicationRequestDispenseRequest with _$MedicationRequestDispenseRequest {
+sealed class MedicationRequestDispenseRequest with _$MedicationRequestDispenseRequest {
   /// [MedicationRequestDispenseRequest] An order or request for both supply
   const MedicationRequestDispenseRequest._();
 
@@ -6231,7 +6231,7 @@ class MedicationRequestDispenseRequest with _$MedicationRequestDispenseRequest {
 
 /// [MedicationRequestInitialFill] An order or request for both supply of
 @freezed
-class MedicationRequestInitialFill with _$MedicationRequestInitialFill {
+sealed class MedicationRequestInitialFill with _$MedicationRequestInitialFill {
   /// [MedicationRequestInitialFill] An order or request for both supply of
   const MedicationRequestInitialFill._();
 
@@ -6345,7 +6345,7 @@ class MedicationRequestInitialFill with _$MedicationRequestInitialFill {
 
 /// [MedicationRequestSubstitution] An order or request for both supply of
 @freezed
-class MedicationRequestSubstitution with _$MedicationRequestSubstitution {
+sealed class MedicationRequestSubstitution with _$MedicationRequestSubstitution {
   /// [MedicationRequestSubstitution] An order or request for both supply of
   const MedicationRequestSubstitution._();
 

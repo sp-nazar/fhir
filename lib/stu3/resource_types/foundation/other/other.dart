@@ -189,7 +189,7 @@ class Bundle with Resource, _$Bundle {
 }
 
 @freezed
-class BundleLink with _$BundleLink {
+sealed class BundleLink with _$BundleLink {
   const BundleLink._();
   const factory BundleLink({
     String? relation,
@@ -234,7 +234,7 @@ class BundleLink with _$BundleLink {
 }
 
 @freezed
-class BundleEntry with _$BundleEntry {
+sealed class BundleEntry with _$BundleEntry {
   const BundleEntry._();
   const factory BundleEntry({
     List<BundleLink>? link,
@@ -327,7 +327,7 @@ class BundleEntry with _$BundleEntry {
 }
 
 @freezed
-class BundleSearch with _$BundleSearch {
+sealed class BundleSearch with _$BundleSearch {
   const BundleSearch._();
   const factory BundleSearch({
     BundleSearchMode? mode,
@@ -372,7 +372,7 @@ class BundleSearch with _$BundleSearch {
 }
 
 @freezed
-class BundleRequest with _$BundleRequest {
+sealed class BundleRequest with _$BundleRequest {
   const BundleRequest._();
   const factory BundleRequest({
     BundleRequestMethod? method,
@@ -425,7 +425,7 @@ class BundleRequest with _$BundleRequest {
 }
 
 @freezed
-class BundleResponse with _$BundleResponse {
+sealed class BundleResponse with _$BundleResponse {
   const BundleResponse._();
   const factory BundleResponse({
     String? status,
@@ -532,7 +532,7 @@ class Linkage with Resource, _$Linkage {
 }
 
 @freezed
-class LinkageItem with _$LinkageItem {
+sealed class LinkageItem with _$LinkageItem {
   const LinkageItem._();
   const factory LinkageItem({
     LinkageItemType? type,
@@ -718,7 +718,7 @@ class MessageHeader with Resource, _$MessageHeader {
 }
 
 @freezed
-class MessageHeaderDestination with _$MessageHeaderDestination {
+sealed class MessageHeaderDestination with _$MessageHeaderDestination {
   const MessageHeaderDestination._();
   const factory MessageHeaderDestination({
     String? name,
@@ -764,7 +764,7 @@ class MessageHeaderDestination with _$MessageHeaderDestination {
 }
 
 @freezed
-class MessageHeaderSource with _$MessageHeaderSource {
+sealed class MessageHeaderSource with _$MessageHeaderSource {
   const MessageHeaderSource._();
   const factory MessageHeaderSource({
     String? name,
@@ -849,7 +849,7 @@ class MessageHeaderSource with _$MessageHeaderSource {
 }
 
 @freezed
-class MessageHeaderResponse with _$MessageHeaderResponse {
+sealed class MessageHeaderResponse with _$MessageHeaderResponse {
   const MessageHeaderResponse._();
   const factory MessageHeaderResponse({
     FhirId? identifier,
@@ -952,7 +952,7 @@ class OperationOutcome with Resource, _$OperationOutcome {
 }
 
 @freezed
-class OperationOutcomeIssue with _$OperationOutcomeIssue {
+sealed class OperationOutcomeIssue with _$OperationOutcomeIssue {
   const OperationOutcomeIssue._();
   const factory OperationOutcomeIssue({
     OperationOutcomeIssueSeverity? severity,
@@ -1058,7 +1058,7 @@ class Parameters with Resource, _$Parameters {
 }
 
 @freezed
-class ParametersParameter with _$ParametersParameter {
+sealed class ParametersParameter with _$ParametersParameter {
   const ParametersParameter._();
   const factory ParametersParameter({
     String? name,
@@ -1315,7 +1315,7 @@ class Subscription with Resource, _$Subscription {
 }
 
 @freezed
-class SubscriptionChannel with _$SubscriptionChannel {
+sealed class SubscriptionChannel with _$SubscriptionChannel {
   const SubscriptionChannel._();
   const factory SubscriptionChannel({
     SubscriptionChannelType? type,

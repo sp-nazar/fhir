@@ -15,7 +15,7 @@ part 'metadata_types.freezed.dart';
 part 'metadata_types.g.dart';
 
 @freezed
-class ContactDetail with _$ContactDetail {
+sealed class ContactDetail with _$ContactDetail {
   const ContactDetail._();
   const factory ContactDetail({
     String? name,
@@ -135,7 +135,7 @@ class ContactDetail with _$ContactDetail {
 }
 
 @freezed
-class Contributor with _$Contributor {
+sealed class Contributor with _$Contributor {
   const Contributor._();
   const factory Contributor({
     ContributorType? type,
@@ -181,7 +181,7 @@ class Contributor with _$Contributor {
 }
 
 @freezed
-class RelatedArtifact with _$RelatedArtifact {
+sealed class RelatedArtifact with _$RelatedArtifact {
   const RelatedArtifact._();
   const factory RelatedArtifact({
     RelatedArtifactType? type,
@@ -232,7 +232,7 @@ class RelatedArtifact with _$RelatedArtifact {
 }
 
 @freezed
-class UsageContext with _$UsageContext {
+sealed class UsageContext with _$UsageContext {
   const UsageContext._();
   const factory UsageContext({
     required Coding code,
@@ -277,7 +277,7 @@ class UsageContext with _$UsageContext {
 }
 
 @freezed
-class DataRequirement with _$DataRequirement {
+sealed class DataRequirement with _$DataRequirement {
   const DataRequirement._();
   const factory DataRequirement({
     String? type,
@@ -326,7 +326,7 @@ class DataRequirement with _$DataRequirement {
 }
 
 @freezed
-class DataRequirementCodeFilter with _$DataRequirementCodeFilter {
+sealed class DataRequirementCodeFilter with _$DataRequirementCodeFilter {
   const DataRequirementCodeFilter._();
   const factory DataRequirementCodeFilter({
     String? path,
@@ -376,7 +376,7 @@ class DataRequirementCodeFilter with _$DataRequirementCodeFilter {
 }
 
 @freezed
-class DataRequirementDateFilter with _$DataRequirementDateFilter {
+sealed class DataRequirementDateFilter with _$DataRequirementDateFilter {
   const DataRequirementDateFilter._();
   const factory DataRequirementDateFilter({
     String? path,
@@ -423,7 +423,7 @@ class DataRequirementDateFilter with _$DataRequirementDateFilter {
 }
 
 @freezed
-class ParameterDefinition with _$ParameterDefinition {
+sealed class ParameterDefinition with _$ParameterDefinition {
   const ParameterDefinition._();
   const factory ParameterDefinition({
     String? name,
@@ -477,7 +477,7 @@ class ParameterDefinition with _$ParameterDefinition {
 }
 
 @freezed
-class TriggerDefinition with _$TriggerDefinition {
+sealed class TriggerDefinition with _$TriggerDefinition {
   const TriggerDefinition._();
   const factory TriggerDefinition({
     TriggerDefinitionType? type,

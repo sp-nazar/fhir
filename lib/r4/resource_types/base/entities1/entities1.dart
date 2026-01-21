@@ -804,7 +804,7 @@ class HealthcareService with Resource, _$HealthcareService {
 
 /// [HealthcareServiceEligibility] The details of a healthcare service
 @freezed
-class HealthcareServiceEligibility with _$HealthcareServiceEligibility {
+sealed class HealthcareServiceEligibility with _$HealthcareServiceEligibility {
   /// [HealthcareServiceEligibility] The details of a healthcare service
   const HealthcareServiceEligibility._();
 
@@ -915,7 +915,7 @@ class HealthcareServiceEligibility with _$HealthcareServiceEligibility {
 
 /// [HealthcareServiceAvailableTime] The details of a healthcare service
 @freezed
-class HealthcareServiceAvailableTime with _$HealthcareServiceAvailableTime {
+sealed class HealthcareServiceAvailableTime with _$HealthcareServiceAvailableTime {
   /// [HealthcareServiceAvailableTime] The details of a healthcare service
   const HealthcareServiceAvailableTime._();
 
@@ -1060,7 +1060,7 @@ class HealthcareServiceAvailableTime with _$HealthcareServiceAvailableTime {
 
 /// [HealthcareServiceNotAvailable] The details of a healthcare service
 @freezed
-class HealthcareServiceNotAvailable with _$HealthcareServiceNotAvailable {
+sealed class HealthcareServiceNotAvailable with _$HealthcareServiceNotAvailable {
   /// [HealthcareServiceNotAvailable] The details of a healthcare service
   const HealthcareServiceNotAvailable._();
 
@@ -1612,7 +1612,7 @@ class Location with Resource, _$Location {
 
 /// [LocationPosition] Details and position information for a physical place
 @freezed
-class LocationPosition with _$LocationPosition {
+sealed class LocationPosition with _$LocationPosition {
   /// [LocationPosition] Details and position information for a physical place
   const LocationPosition._();
 
@@ -1745,7 +1745,7 @@ class LocationPosition with _$LocationPosition {
 
 /// [LocationHoursOfOperation] Details and position information for a
 @freezed
-class LocationHoursOfOperation with _$LocationHoursOfOperation {
+sealed class LocationHoursOfOperation with _$LocationHoursOfOperation {
   /// [LocationHoursOfOperation] Details and position information for a
   const LocationHoursOfOperation._();
 
@@ -2340,7 +2340,7 @@ class Organization with Resource, _$Organization {
 
 /// [OrganizationContact] A formally or informally recognized grouping of
 @freezed
-class OrganizationContact with _$OrganizationContact {
+sealed class OrganizationContact with _$OrganizationContact {
   /// [OrganizationContact] A formally or informally recognized grouping of
   const OrganizationContact._();
 

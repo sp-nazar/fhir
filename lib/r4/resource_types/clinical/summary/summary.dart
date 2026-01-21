@@ -222,7 +222,7 @@ class AdverseEvent with Resource, _$AdverseEvent {
 
 /// [AdverseEventSuspectEntity] Actual or  potential/avoided event causing
 @freezed
-class AdverseEventSuspectEntity with _$AdverseEventSuspectEntity {
+sealed class AdverseEventSuspectEntity with _$AdverseEventSuspectEntity {
   /// [AdverseEventSuspectEntity] Actual or  potential/avoided event causing
   const AdverseEventSuspectEntity._();
 
@@ -306,7 +306,7 @@ class AdverseEventSuspectEntity with _$AdverseEventSuspectEntity {
 
 /// [AdverseEventCausality] Actual or  potential/avoided event causing
 @freezed
-class AdverseEventCausality with _$AdverseEventCausality {
+sealed class AdverseEventCausality with _$AdverseEventCausality {
   /// [AdverseEventCausality] Actual or  potential/avoided event causing
   const AdverseEventCausality._();
 
@@ -624,7 +624,7 @@ class AllergyIntolerance with Resource, _$AllergyIntolerance {
 
 /// [AllergyIntoleranceReaction] Risk of harmful or undesirable,
 @freezed
-class AllergyIntoleranceReaction with _$AllergyIntoleranceReaction {
+sealed class AllergyIntoleranceReaction with _$AllergyIntoleranceReaction {
   /// [AllergyIntoleranceReaction] Risk of harmful or undesirable,
   const AllergyIntoleranceReaction._();
 
@@ -961,7 +961,7 @@ class ClinicalImpression with Resource, _$ClinicalImpression {
 
 /// [ClinicalImpressionInvestigation] A record of a clinical assessment
 @freezed
-class ClinicalImpressionInvestigation with _$ClinicalImpressionInvestigation {
+sealed class ClinicalImpressionInvestigation with _$ClinicalImpressionInvestigation {
   /// [ClinicalImpressionInvestigation] A record of a clinical assessment
   const ClinicalImpressionInvestigation._();
 
@@ -1050,7 +1050,7 @@ class ClinicalImpressionInvestigation with _$ClinicalImpressionInvestigation {
 
 /// [ClinicalImpressionFinding] A record of a clinical assessment performed
 @freezed
-class ClinicalImpressionFinding with _$ClinicalImpressionFinding {
+sealed class ClinicalImpressionFinding with _$ClinicalImpressionFinding {
   /// [ClinicalImpressionFinding] A record of a clinical assessment performed
   const ClinicalImpressionFinding._();
 
@@ -1378,7 +1378,7 @@ class Condition with Resource, _$Condition {
 
 /// [ConditionStage] A clinical condition, problem, diagnosis, or other
 @freezed
-class ConditionStage with _$ConditionStage {
+sealed class ConditionStage with _$ConditionStage {
   /// [ConditionStage] A clinical condition, problem, diagnosis, or other
   const ConditionStage._();
 
@@ -1463,7 +1463,7 @@ class ConditionStage with _$ConditionStage {
 
 /// [ConditionEvidence] A clinical condition, problem, diagnosis, or other
 @freezed
-class ConditionEvidence with _$ConditionEvidence {
+sealed class ConditionEvidence with _$ConditionEvidence {
   /// [ConditionEvidence] A clinical condition, problem, diagnosis, or other
   const ConditionEvidence._();
 
@@ -1726,7 +1726,7 @@ class DetectedIssue with Resource, _$DetectedIssue {
 
 /// [DetectedIssueEvidence] Indicates an actual or potential clinical issue
 @freezed
-class DetectedIssueEvidence with _$DetectedIssueEvidence {
+sealed class DetectedIssueEvidence with _$DetectedIssueEvidence {
   /// [DetectedIssueEvidence] Indicates an actual or potential clinical issue
   const DetectedIssueEvidence._();
 
@@ -1808,7 +1808,7 @@ class DetectedIssueEvidence with _$DetectedIssueEvidence {
 
 /// [DetectedIssueMitigation] Indicates an actual or potential clinical
 @freezed
-class DetectedIssueMitigation with _$DetectedIssueMitigation {
+sealed class DetectedIssueMitigation with _$DetectedIssueMitigation {
   /// [DetectedIssueMitigation] Indicates an actual or potential clinical
   const DetectedIssueMitigation._();
 
@@ -2147,7 +2147,7 @@ class FamilyMemberHistory with Resource, _$FamilyMemberHistory {
 
 /// [FamilyMemberHistoryCondition] Significant health conditions for a
 @freezed
-class FamilyMemberHistoryCondition with _$FamilyMemberHistoryCondition {
+sealed class FamilyMemberHistoryCondition with _$FamilyMemberHistoryCondition {
   /// [FamilyMemberHistoryCondition] Significant health conditions for a
   const FamilyMemberHistoryCondition._();
 
@@ -2534,7 +2534,7 @@ class Procedure with Resource, _$Procedure {
 
 /// [ProcedurePerformer] An action that is or was performed on or for a
 @freezed
-class ProcedurePerformer with _$ProcedurePerformer {
+sealed class ProcedurePerformer with _$ProcedurePerformer {
   /// [ProcedurePerformer] An action that is or was performed on or for a
   const ProcedurePerformer._();
 
@@ -2619,7 +2619,7 @@ class ProcedurePerformer with _$ProcedurePerformer {
 
 /// [ProcedureFocalDevice] An action that is or was performed on or for a
 @freezed
-class ProcedureFocalDevice with _$ProcedureFocalDevice {
+sealed class ProcedureFocalDevice with _$ProcedureFocalDevice {
   /// [ProcedureFocalDevice] An action that is or was performed on or for a
   const ProcedureFocalDevice._();
 

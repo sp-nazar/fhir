@@ -15,7 +15,7 @@ part 'special_types.freezed.dart';
 part 'special_types.g.dart';
 
 @freezed
-class Narrative with _$Narrative {
+sealed class Narrative with _$Narrative {
   const Narrative._();
   const factory Narrative({
     NarrativeStatus? status,
@@ -59,7 +59,7 @@ class Narrative with _$Narrative {
 }
 
 @freezed
-class Reference with _$Reference {
+sealed class Reference with _$Reference {
   const Reference._();
   const factory Reference({
     String? reference,
@@ -105,7 +105,7 @@ class Reference with _$Reference {
 }
 
 @freezed
-class FhirMeta with _$FhirMeta {
+sealed class FhirMeta with _$FhirMeta {
   const FhirMeta._();
   const factory FhirMeta({
     FhirId? versionId,
@@ -154,7 +154,7 @@ class FhirMeta with _$FhirMeta {
 }
 
 @freezed
-class ElementDefinition with _$ElementDefinition {
+sealed class ElementDefinition with _$ElementDefinition {
   const ElementDefinition._();
   const factory ElementDefinition({
     @JsonKey(name: 'id') String? fhirId,
@@ -492,7 +492,7 @@ class ElementDefinition with _$ElementDefinition {
 }
 
 @freezed
-class ElementDefinitionSlicing with _$ElementDefinitionSlicing {
+sealed class ElementDefinitionSlicing with _$ElementDefinitionSlicing {
   const ElementDefinitionSlicing._();
   const factory ElementDefinitionSlicing({
     List<ElementDefinitionDiscriminator>? discriminator,
@@ -540,7 +540,7 @@ class ElementDefinitionSlicing with _$ElementDefinitionSlicing {
 }
 
 @freezed
-class ElementDefinitionDiscriminator with _$ElementDefinitionDiscriminator {
+sealed class ElementDefinitionDiscriminator with _$ElementDefinitionDiscriminator {
   const ElementDefinitionDiscriminator._();
   const factory ElementDefinitionDiscriminator({
     ElementDefinitionDiscriminatorType? type,
@@ -586,7 +586,7 @@ class ElementDefinitionDiscriminator with _$ElementDefinitionDiscriminator {
 }
 
 @freezed
-class ElementDefinitionBase with _$ElementDefinitionBase {
+sealed class ElementDefinitionBase with _$ElementDefinitionBase {
   const ElementDefinitionBase._();
   const factory ElementDefinitionBase({
     String? path,
@@ -633,7 +633,7 @@ class ElementDefinitionBase with _$ElementDefinitionBase {
 }
 
 @freezed
-class ElementDefinitionType with _$ElementDefinitionType {
+sealed class ElementDefinitionType with _$ElementDefinitionType {
   const ElementDefinitionType._();
   const factory ElementDefinitionType({
     @JsonKey(name: 'extension') List<FhirExtension>? extension_,
@@ -685,7 +685,7 @@ class ElementDefinitionType with _$ElementDefinitionType {
 }
 
 @freezed
-class ElementDefinitionExample with _$ElementDefinitionExample {
+sealed class ElementDefinitionExample with _$ElementDefinitionExample {
   const ElementDefinitionExample._();
   const factory ElementDefinitionExample({
     String? label,
@@ -798,7 +798,7 @@ class ElementDefinitionExample with _$ElementDefinitionExample {
 }
 
 @freezed
-class ElementDefinitionConstraint with _$ElementDefinitionConstraint {
+sealed class ElementDefinitionConstraint with _$ElementDefinitionConstraint {
   const ElementDefinitionConstraint._();
   const factory ElementDefinitionConstraint({
     String? key,
@@ -853,7 +853,7 @@ class ElementDefinitionConstraint with _$ElementDefinitionConstraint {
 }
 
 @freezed
-class ElementDefinitionBinding with _$ElementDefinitionBinding {
+sealed class ElementDefinitionBinding with _$ElementDefinitionBinding {
   const ElementDefinitionBinding._();
   const factory ElementDefinitionBinding({
     @JsonKey(name: 'extension') List<FhirExtension>? extension_,
@@ -902,7 +902,7 @@ class ElementDefinitionBinding with _$ElementDefinitionBinding {
 }
 
 @freezed
-class ElementDefinitionMapping with _$ElementDefinitionMapping {
+sealed class ElementDefinitionMapping with _$ElementDefinitionMapping {
   const ElementDefinitionMapping._();
   const factory ElementDefinitionMapping({
     FhirId? identity,
@@ -951,7 +951,7 @@ class ElementDefinitionMapping with _$ElementDefinitionMapping {
 }
 
 @freezed
-class Dosage with _$Dosage {
+sealed class Dosage with _$Dosage {
   const Dosage._();
   const factory Dosage({
     FhirDecimal? sequence,

@@ -92,7 +92,7 @@ class Communication with Resource, _$Communication {
 }
 
 @freezed
-class CommunicationPayload with _$CommunicationPayload {
+sealed class CommunicationPayload with _$CommunicationPayload {
   const CommunicationPayload._();
   const factory CommunicationPayload({
     String? contentString,
@@ -215,7 +215,7 @@ class CommunicationRequest with Resource, _$CommunicationRequest {
 }
 
 @freezed
-class CommunicationRequestPayload with _$CommunicationRequestPayload {
+sealed class CommunicationRequestPayload with _$CommunicationRequestPayload {
   const CommunicationRequestPayload._();
   const factory CommunicationRequestPayload({
     String? contentString,
@@ -260,7 +260,7 @@ class CommunicationRequestPayload with _$CommunicationRequestPayload {
 }
 
 @freezed
-class CommunicationRequestRequester with _$CommunicationRequestRequester {
+sealed class CommunicationRequestRequester with _$CommunicationRequestRequester {
   const CommunicationRequestRequester._();
   const factory CommunicationRequestRequester({
     required Reference agent,
@@ -384,7 +384,7 @@ class DeviceRequest with Resource, _$DeviceRequest {
 }
 
 @freezed
-class DeviceRequestRequester with _$DeviceRequestRequester {
+sealed class DeviceRequestRequester with _$DeviceRequestRequester {
   const DeviceRequestRequester._();
   const factory DeviceRequestRequester({
     required Reference agent,
@@ -564,7 +564,7 @@ class SupplyDelivery with Resource, _$SupplyDelivery {
 }
 
 @freezed
-class SupplyDeliverySuppliedItem with _$SupplyDeliverySuppliedItem {
+sealed class SupplyDeliverySuppliedItem with _$SupplyDeliverySuppliedItem {
   const SupplyDeliverySuppliedItem._();
   const factory SupplyDeliverySuppliedItem({
     Quantity? quantity,
@@ -680,7 +680,7 @@ class SupplyRequest with Resource, _$SupplyRequest {
 }
 
 @freezed
-class SupplyRequestOrderedItem with _$SupplyRequestOrderedItem {
+sealed class SupplyRequestOrderedItem with _$SupplyRequestOrderedItem {
   const SupplyRequestOrderedItem._();
   const factory SupplyRequestOrderedItem({
     required Quantity quantity,
@@ -724,7 +724,7 @@ class SupplyRequestOrderedItem with _$SupplyRequestOrderedItem {
 }
 
 @freezed
-class SupplyRequestRequester with _$SupplyRequestRequester {
+sealed class SupplyRequestRequester with _$SupplyRequestRequester {
   const SupplyRequestRequester._();
   const factory SupplyRequestRequester({
     required Reference agent,

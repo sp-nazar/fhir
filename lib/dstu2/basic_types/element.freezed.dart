@@ -1,5 +1,5 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -9,231 +9,285 @@ part of 'element.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-Element _$ElementFromJson(Map<String, dynamic> json) {
-  return _Element.fromJson(json);
-}
 
 /// @nodoc
 mixin _$Element {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_;@JsonKey(name: 'fhir_comments') List<String>? get fhirComments;
+/// Create a copy of Element
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ElementCopyWith<Element> get copyWith => _$ElementCopyWithImpl<Element>(this as Element, _$identity);
 
   /// Serializes this Element to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Element
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $ElementCopyWith<Element> get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Element&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.fhirComments, fhirComments));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(fhirComments));
+
+@override
+String toString() {
+  return 'Element(fhirId: $fhirId, extension_: $extension_, fhirComments: $fhirComments)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ElementCopyWith<$Res> {
-  factory $ElementCopyWith(Element value, $Res Function(Element) then) =
-      _$ElementCopyWithImpl<$Res, Element>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      @JsonKey(name: 'fhir_comments') List<String>? fhirComments});
-}
+abstract mixin class $ElementCopyWith<$Res>  {
+  factory $ElementCopyWith(Element value, $Res Function(Element) _then) = _$ElementCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_,@JsonKey(name: 'fhir_comments') List<String>? fhirComments
+});
 
+
+
+
+}
 /// @nodoc
-class _$ElementCopyWithImpl<$Res, $Val extends Element>
+class _$ElementCopyWithImpl<$Res>
     implements $ElementCopyWith<$Res> {
-  _$ElementCopyWithImpl(this._value, this._then);
+  _$ElementCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Element _self;
+  final $Res Function(Element) _then;
 
-  /// Create a copy of Element
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? fhirComments = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      fhirComments: freezed == fhirComments
-          ? _value.fhirComments
-          : fhirComments // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-    ) as $Val);
-  }
+/// Create a copy of Element
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? fhirComments = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,fhirComments: freezed == fhirComments ? _self.fhirComments : fhirComments // ignore: cast_nullable_to_non_nullable
+as List<String>?,
+  ));
 }
 
-/// @nodoc
-abstract class _$$ElementImplCopyWith<$Res> implements $ElementCopyWith<$Res> {
-  factory _$$ElementImplCopyWith(
-          _$ElementImpl value, $Res Function(_$ElementImpl) then) =
-      __$$ElementImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      @JsonKey(name: 'fhir_comments') List<String>? fhirComments});
 }
 
-/// @nodoc
-class __$$ElementImplCopyWithImpl<$Res>
-    extends _$ElementCopyWithImpl<$Res, _$ElementImpl>
-    implements _$$ElementImplCopyWith<$Res> {
-  __$$ElementImplCopyWithImpl(
-      _$ElementImpl _value, $Res Function(_$ElementImpl) _then)
-      : super(_value, _then);
 
-  /// Create a copy of Element
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? fhirComments = freezed,
-  }) {
-    return _then(_$ElementImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      fhirComments: freezed == fhirComments
-          ? _value._fhirComments
-          : fhirComments // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-    ));
-  }
+/// Adds pattern-matching-related methods to [Element].
+extension ElementPatterns on Element {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Element value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Element() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Element value)  $default,){
+final _that = this;
+switch (_that) {
+case _Element():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Element value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Element() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Element() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.fhirComments);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments)  $default,) {final _that = this;
+switch (_that) {
+case _Element():
+return $default(_that.fhirId,_that.extension_,_that.fhirComments);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments)?  $default,) {final _that = this;
+switch (_that) {
+case _Element() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.fhirComments);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$ElementImpl extends _Element {
-  const _$ElementImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      @JsonKey(name: 'fhir_comments') final List<String>? fhirComments})
-      : _extension_ = extension_,
-        _fhirComments = fhirComments,
-        super._();
 
-  factory _$ElementImpl.fromJson(Map<String, dynamic> json) =>
-      _$$ElementImplFromJson(json);
+class _Element extends Element {
+  const _Element({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, @JsonKey(name: 'fhir_comments') final  List<String>? fhirComments}): _extension_ = extension_,_fhirComments = fhirComments,super._();
+  factory _Element.fromJson(Map<String, dynamic> json) => _$ElementFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<String>? _fhirComments;
-  @override
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments {
-    final value = _fhirComments;
-    if (value == null) return null;
-    if (_fhirComments is EqualUnmodifiableListView) return _fhirComments;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  String toString() {
-    return 'Element(fhirId: $fhirId, extension_: $extension_, fhirComments: $fhirComments)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ElementImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._fhirComments, _fhirComments));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_fhirComments));
-
-  /// Create a copy of Element
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ElementImplCopyWith<_$ElementImpl> get copyWith =>
-      __$$ElementImplCopyWithImpl<_$ElementImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$ElementImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _Element extends Element {
-  const factory _Element(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          @JsonKey(name: 'fhir_comments') final List<String>? fhirComments}) =
-      _$ElementImpl;
-  const _Element._() : super._();
-
-  factory _Element.fromJson(Map<String, dynamic> json) = _$ElementImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments;
-
-  /// Create a copy of Element
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$ElementImplCopyWith<_$ElementImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<String>? _fhirComments;
+@override@JsonKey(name: 'fhir_comments') List<String>? get fhirComments {
+  final value = _fhirComments;
+  if (value == null) return null;
+  if (_fhirComments is EqualUnmodifiableListView) return _fhirComments;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+
+/// Create a copy of Element
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ElementCopyWith<_Element> get copyWith => __$ElementCopyWithImpl<_Element>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$ElementToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Element&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._fhirComments, _fhirComments));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_fhirComments));
+
+@override
+String toString() {
+  return 'Element(fhirId: $fhirId, extension_: $extension_, fhirComments: $fhirComments)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ElementCopyWith<$Res> implements $ElementCopyWith<$Res> {
+  factory _$ElementCopyWith(_Element value, $Res Function(_Element) _then) = __$ElementCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_,@JsonKey(name: 'fhir_comments') List<String>? fhirComments
+});
+
+
+
+
+}
+/// @nodoc
+class __$ElementCopyWithImpl<$Res>
+    implements _$ElementCopyWith<$Res> {
+  __$ElementCopyWithImpl(this._self, this._then);
+
+  final _Element _self;
+  final $Res Function(_Element) _then;
+
+/// Create a copy of Element
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? fhirComments = freezed,}) {
+  return _then(_Element(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,fhirComments: freezed == fhirComments ? _self._fhirComments : fhirComments // ignore: cast_nullable_to_non_nullable
+as List<String>?,
+  ));
+}
+
+
+}
+
+// dart format on

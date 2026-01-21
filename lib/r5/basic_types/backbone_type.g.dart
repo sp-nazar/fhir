@@ -6,8 +6,8 @@ part of 'backbone_type.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$BackboneTypeImpl _$$BackboneTypeImplFromJson(Map<String, dynamic> json) =>
-    _$BackboneTypeImpl(
+_BackboneType _$BackboneTypeFromJson(Map<String, dynamic> json) =>
+    _BackboneType(
       fhirId: json['id'] as String?,
       extension_: (json['extension'] as List<dynamic>?)
           ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
@@ -17,13 +17,11 @@ _$BackboneTypeImpl _$$BackboneTypeImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$BackboneTypeImplToJson(_$BackboneTypeImpl instance) =>
+Map<String, dynamic> _$BackboneTypeToJson(_BackboneType instance) =>
     <String, dynamic>{
-      if (instance.fhirId case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
+      'id': ?instance.fhirId,
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
     };

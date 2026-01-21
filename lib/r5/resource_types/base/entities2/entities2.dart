@@ -1584,7 +1584,7 @@ class Device with Resource, _$Device {
 ///  provision of healthcare without being substantially changed through that
 ///  activity. The device may be a medical or non-medical device.
 @freezed
-class DeviceUdiCarrier with _$DeviceUdiCarrier {
+sealed class DeviceUdiCarrier with _$DeviceUdiCarrier {
   /// [DeviceUdiCarrier] A type of a manufactured item that is used in the
   ///  provision of healthcare without being substantially changed through that
   ///  activity. The device may be a medical or non-medical device.
@@ -1795,7 +1795,7 @@ class DeviceUdiCarrier with _$DeviceUdiCarrier {
 ///  healthcare without being substantially changed through that activity. The
 ///  device may be a medical or non-medical device.
 @freezed
-class DeviceName with _$DeviceName {
+sealed class DeviceName with _$DeviceName {
   /// [DeviceName] A type of a manufactured item that is used in the provision
   ///  of healthcare without being substantially changed through that activity.
   ///  The device may be a medical or non-medical device.
@@ -1930,7 +1930,7 @@ class DeviceName with _$DeviceName {
 ///  of healthcare without being substantially changed through that activity.
 ///  The device may be a medical or non-medical device.
 @freezed
-class DeviceVersion with _$DeviceVersion {
+sealed class DeviceVersion with _$DeviceVersion {
   /// [DeviceVersion] A type of a manufactured item that is used in the
   ///  provision of healthcare without being substantially changed through that
   ///  activity. The device may be a medical or non-medical device.
@@ -2067,7 +2067,7 @@ class DeviceVersion with _$DeviceVersion {
 ///  provision of healthcare without being substantially changed through that
 ///  activity. The device may be a medical or non-medical device.
 @freezed
-class DeviceConformsTo with _$DeviceConformsTo {
+sealed class DeviceConformsTo with _$DeviceConformsTo {
   /// [DeviceConformsTo] A type of a manufactured item that is used in the
   ///  provision of healthcare without being substantially changed through that
   ///  activity. The device may be a medical or non-medical device.
@@ -2200,7 +2200,7 @@ class DeviceConformsTo with _$DeviceConformsTo {
 ///  provision of healthcare without being substantially changed through that
 ///  activity. The device may be a medical or non-medical device.
 @freezed
-class DeviceProperty with _$DeviceProperty {
+sealed class DeviceProperty with _$DeviceProperty {
   /// [DeviceProperty] A type of a manufactured item that is used in the
   ///  provision of healthcare without being substantially changed through that
   ///  activity. The device may be a medical or non-medical device.
@@ -2652,7 +2652,7 @@ class DeviceMetric with Resource, _$DeviceMetric {
 /// [DeviceMetricCalibration] Describes a measurement, calculation or setting
 ///  capability of a device.
 @freezed
-class DeviceMetricCalibration with _$DeviceMetricCalibration {
+sealed class DeviceMetricCalibration with _$DeviceMetricCalibration {
   /// [DeviceMetricCalibration] Describes a measurement, calculation or setting
   ///  capability of a device.
   const DeviceMetricCalibration._();
@@ -3025,7 +3025,7 @@ class NutritionProduct with Resource, _$NutritionProduct {
 /// [NutritionProductNutrient] A food or supplement that is consumed by
 ///  patients.
 @freezed
-class NutritionProductNutrient with _$NutritionProductNutrient {
+sealed class NutritionProductNutrient with _$NutritionProductNutrient {
   /// [NutritionProductNutrient] A food or supplement that is consumed by
   ///  patients.
   const NutritionProductNutrient._();
@@ -3137,7 +3137,7 @@ class NutritionProductNutrient with _$NutritionProductNutrient {
 /// [NutritionProductIngredient] A food or supplement that is consumed by
 ///  patients.
 @freezed
-class NutritionProductIngredient with _$NutritionProductIngredient {
+sealed class NutritionProductIngredient with _$NutritionProductIngredient {
   /// [NutritionProductIngredient] A food or supplement that is consumed by
   ///  patients.
   const NutritionProductIngredient._();
@@ -3247,7 +3247,7 @@ class NutritionProductIngredient with _$NutritionProductIngredient {
 /// [NutritionProductCharacteristic] A food or supplement that is consumed by
 ///  patients.
 @freezed
-class NutritionProductCharacteristic with _$NutritionProductCharacteristic {
+sealed class NutritionProductCharacteristic with _$NutritionProductCharacteristic {
   /// [NutritionProductCharacteristic] A food or supplement that is consumed by
   ///  patients.
   const NutritionProductCharacteristic._();
@@ -3411,7 +3411,7 @@ class NutritionProductCharacteristic with _$NutritionProductCharacteristic {
 /// [NutritionProductInstance] A food or supplement that is consumed by
 ///  patients.
 @freezed
-class NutritionProductInstance with _$NutritionProductInstance {
+sealed class NutritionProductInstance with _$NutritionProductInstance {
   /// [NutritionProductInstance] A food or supplement that is consumed by
   ///  patients.
   const NutritionProductInstance._();
@@ -3826,7 +3826,7 @@ class Substance with Resource, _$Substance {
 
 /// [SubstanceIngredient] A homogeneous material with a definite composition.
 @freezed
-class SubstanceIngredient with _$SubstanceIngredient {
+sealed class SubstanceIngredient with _$SubstanceIngredient {
   /// [SubstanceIngredient] A homogeneous material with a definite composition.
   const SubstanceIngredient._();
 

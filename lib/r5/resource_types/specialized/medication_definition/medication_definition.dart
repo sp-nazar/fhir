@@ -1451,7 +1451,7 @@ class ClinicalUseDefinitionOtherTherapy
 ///  contraindication, interaction or an undesirable effect for a medicinal
 ///  product, medication, device or procedure.
 @freezed
-class ClinicalUseDefinitionIndication with _$ClinicalUseDefinitionIndication {
+sealed class ClinicalUseDefinitionIndication with _$ClinicalUseDefinitionIndication {
   /// [ClinicalUseDefinitionIndication] A single issue - either an indication,
   ///  contraindication, interaction or an undesirable effect for a medicinal
   ///  product, medication, device or procedure.
@@ -1635,7 +1635,7 @@ class ClinicalUseDefinitionIndication with _$ClinicalUseDefinitionIndication {
 ///  contraindication, interaction or an undesirable effect for a medicinal
 ///  product, medication, device or procedure.
 @freezed
-class ClinicalUseDefinitionInteraction with _$ClinicalUseDefinitionInteraction {
+sealed class ClinicalUseDefinitionInteraction with _$ClinicalUseDefinitionInteraction {
   /// [ClinicalUseDefinitionInteraction] A single issue - either an indication,
   ///  contraindication, interaction or an undesirable effect for a medicinal
   ///  product, medication, device or procedure.
@@ -1773,7 +1773,7 @@ class ClinicalUseDefinitionInteraction with _$ClinicalUseDefinitionInteraction {
 ///  contraindication, interaction or an undesirable effect for a medicinal
 ///  product, medication, device or procedure.
 @freezed
-class ClinicalUseDefinitionInteractant with _$ClinicalUseDefinitionInteractant {
+sealed class ClinicalUseDefinitionInteractant with _$ClinicalUseDefinitionInteractant {
   /// [ClinicalUseDefinitionInteractant] A single issue - either an indication,
   ///  contraindication, interaction or an undesirable effect for a medicinal
   ///  product, medication, device or procedure.
@@ -2017,7 +2017,7 @@ class ClinicalUseDefinitionUndesirableEffect
 ///  contraindication, interaction or an undesirable effect for a medicinal
 ///  product, medication, device or procedure.
 @freezed
-class ClinicalUseDefinitionWarning with _$ClinicalUseDefinitionWarning {
+sealed class ClinicalUseDefinitionWarning with _$ClinicalUseDefinitionWarning {
   /// [ClinicalUseDefinitionWarning] A single issue - either an indication,
   ///  contraindication, interaction or an undesirable effect for a medicinal
   ///  product, medication, device or procedure.
@@ -2413,7 +2413,7 @@ class Ingredient with Resource, _$Ingredient {
 /// [IngredientManufacturer] An ingredient of a manufactured item or
 ///  pharmaceutical product.
 @freezed
-class IngredientManufacturer with _$IngredientManufacturer {
+sealed class IngredientManufacturer with _$IngredientManufacturer {
   /// [IngredientManufacturer] An ingredient of a manufactured item or
   ///  pharmaceutical product.
   const IngredientManufacturer._();
@@ -2534,7 +2534,7 @@ class IngredientManufacturer with _$IngredientManufacturer {
 /// [IngredientSubstance] An ingredient of a manufactured item or
 ///  pharmaceutical product.
 @freezed
-class IngredientSubstance with _$IngredientSubstance {
+sealed class IngredientSubstance with _$IngredientSubstance {
   /// [IngredientSubstance] An ingredient of a manufactured item or
   ///  pharmaceutical product.
   const IngredientSubstance._();
@@ -2653,7 +2653,7 @@ class IngredientSubstance with _$IngredientSubstance {
 /// [IngredientStrength] An ingredient of a manufactured item or pharmaceutical
 ///  product.
 @freezed
-class IngredientStrength with _$IngredientStrength {
+sealed class IngredientStrength with _$IngredientStrength {
   /// [IngredientStrength] An ingredient of a manufactured item or
   ///  pharmaceutical product.
   const IngredientStrength._();
@@ -2918,7 +2918,7 @@ class IngredientStrength with _$IngredientStrength {
 /// [IngredientReferenceStrength] An ingredient of a manufactured item or
 ///  pharmaceutical product.
 @freezed
-class IngredientReferenceStrength with _$IngredientReferenceStrength {
+sealed class IngredientReferenceStrength with _$IngredientReferenceStrength {
   /// [IngredientReferenceStrength] An ingredient of a manufactured item or
   ///  pharmaceutical product.
   const IngredientReferenceStrength._();
@@ -4379,7 +4379,7 @@ class MedicinalProductDefinitionContact
 ///  properties, for uses other than direct patient care (e.g. regulatory use,
 ///  or drug catalogs).
 @freezed
-class MedicinalProductDefinitionName with _$MedicinalProductDefinitionName {
+sealed class MedicinalProductDefinitionName with _$MedicinalProductDefinitionName {
   /// [MedicinalProductDefinitionName] A medicinal product, being a substance
   ///  or combination of substances that is intended to treat, prevent or
   ///  diagnose a disease, or to restore, correct or modify physiological
@@ -4525,7 +4525,7 @@ class MedicinalProductDefinitionName with _$MedicinalProductDefinitionName {
 ///  properties, for uses other than direct patient care (e.g. regulatory use,
 ///  or drug catalogs).
 @freezed
-class MedicinalProductDefinitionPart with _$MedicinalProductDefinitionPart {
+sealed class MedicinalProductDefinitionPart with _$MedicinalProductDefinitionPart {
   /// [MedicinalProductDefinitionPart] A medicinal product, being a substance
   ///  or combination of substances that is intended to treat, prevent or
   ///  diagnose a disease, or to restore, correct or modify physiological
@@ -4657,7 +4657,7 @@ class MedicinalProductDefinitionPart with _$MedicinalProductDefinitionPart {
 ///  properties, for uses other than direct patient care (e.g. regulatory use,
 ///  or drug catalogs).
 @freezed
-class MedicinalProductDefinitionUsage with _$MedicinalProductDefinitionUsage {
+sealed class MedicinalProductDefinitionUsage with _$MedicinalProductDefinitionUsage {
   /// [MedicinalProductDefinitionUsage] A medicinal product, being a substance
   ///  or combination of substances that is intended to treat, prevent or
   ///  diagnose a disease, or to restore, correct or modify physiological
@@ -6497,7 +6497,7 @@ class RegulatedAuthorization with Resource, _$RegulatedAuthorization {
 ///  cited in a guidance, regulation, rule or legislative act. An example is
 ///  Market Authorization relating to a Medicinal Product.
 @freezed
-class RegulatedAuthorizationCase with _$RegulatedAuthorizationCase {
+sealed class RegulatedAuthorizationCase with _$RegulatedAuthorizationCase {
   /// [RegulatedAuthorizationCase] Regulatory approval, clearance or licencing
   ///  related to a regulated product, treatment, facility or activity that is
   ///  cited in a guidance, regulation, rule or legislative act. An example is
@@ -6975,7 +6975,7 @@ class SubstanceDefinition with Resource, _$SubstanceDefinition {
 /// [SubstanceDefinitionMoiety] The detailed description of a substance,
 ///  typically at a level beyond what is used for prescribing.
 @freezed
-class SubstanceDefinitionMoiety with _$SubstanceDefinitionMoiety {
+sealed class SubstanceDefinitionMoiety with _$SubstanceDefinitionMoiety {
   /// [SubstanceDefinitionMoiety] The detailed description of a substance,
   ///  typically at a level beyond what is used for prescribing.
   const SubstanceDefinitionMoiety._();
@@ -7284,7 +7284,7 @@ class SubstanceDefinitionCharacterization
 /// [SubstanceDefinitionProperty] The detailed description of a substance,
 ///  typically at a level beyond what is used for prescribing.
 @freezed
-class SubstanceDefinitionProperty with _$SubstanceDefinitionProperty {
+sealed class SubstanceDefinitionProperty with _$SubstanceDefinitionProperty {
   /// [SubstanceDefinitionProperty] The detailed description of a substance,
   ///  typically at a level beyond what is used for prescribing.
   const SubstanceDefinitionProperty._();
@@ -7552,7 +7552,7 @@ class SubstanceDefinitionMolecularWeight
 /// [SubstanceDefinitionStructure] The detailed description of a substance,
 ///  typically at a level beyond what is used for prescribing.
 @freezed
-class SubstanceDefinitionStructure with _$SubstanceDefinitionStructure {
+sealed class SubstanceDefinitionStructure with _$SubstanceDefinitionStructure {
   /// [SubstanceDefinitionStructure] The detailed description of a substance,
   ///  typically at a level beyond what is used for prescribing.
   const SubstanceDefinitionStructure._();
@@ -7856,7 +7856,7 @@ class SubstanceDefinitionRepresentation
 /// [SubstanceDefinitionCode] The detailed description of a substance,
 ///  typically at a level beyond what is used for prescribing.
 @freezed
-class SubstanceDefinitionCode with _$SubstanceDefinitionCode {
+sealed class SubstanceDefinitionCode with _$SubstanceDefinitionCode {
   /// [SubstanceDefinitionCode] The detailed description of a substance,
   ///  typically at a level beyond what is used for prescribing.
   const SubstanceDefinitionCode._();
@@ -7990,7 +7990,7 @@ class SubstanceDefinitionCode with _$SubstanceDefinitionCode {
 /// [SubstanceDefinitionName] The detailed description of a substance,
 ///  typically at a level beyond what is used for prescribing.
 @freezed
-class SubstanceDefinitionName with _$SubstanceDefinitionName {
+sealed class SubstanceDefinitionName with _$SubstanceDefinitionName {
   /// [SubstanceDefinitionName] The detailed description of a substance,
   ///  typically at a level beyond what is used for prescribing.
   const SubstanceDefinitionName._();
@@ -8160,7 +8160,7 @@ class SubstanceDefinitionName with _$SubstanceDefinitionName {
 /// [SubstanceDefinitionOfficial] The detailed description of a substance,
 ///  typically at a level beyond what is used for prescribing.
 @freezed
-class SubstanceDefinitionOfficial with _$SubstanceDefinitionOfficial {
+sealed class SubstanceDefinitionOfficial with _$SubstanceDefinitionOfficial {
   /// [SubstanceDefinitionOfficial] The detailed description of a substance,
   ///  typically at a level beyond what is used for prescribing.
   const SubstanceDefinitionOfficial._();
@@ -8283,7 +8283,7 @@ class SubstanceDefinitionOfficial with _$SubstanceDefinitionOfficial {
 /// [SubstanceDefinitionRelationship] The detailed description of a substance,
 ///  typically at a level beyond what is used for prescribing.
 @freezed
-class SubstanceDefinitionRelationship with _$SubstanceDefinitionRelationship {
+sealed class SubstanceDefinitionRelationship with _$SubstanceDefinitionRelationship {
   /// [SubstanceDefinitionRelationship] The detailed description of a
   ///  substance, typically at a level beyond what is used for prescribing.
   const SubstanceDefinitionRelationship._();
@@ -8852,7 +8852,7 @@ class SubstanceNucleicAcid with Resource, _$SubstanceNucleicAcid {
 ///  will be created for each of these elements. The nucleotide sequence will
 ///  be always entered in the 5’-3’ direction.
 @freezed
-class SubstanceNucleicAcidSubunit with _$SubstanceNucleicAcidSubunit {
+sealed class SubstanceNucleicAcidSubunit with _$SubstanceNucleicAcidSubunit {
   /// [SubstanceNucleicAcidSubunit] Nucleic acids are defined by three distinct
   ///  elements: the base, sugar and linkage. Individual substance/moiety IDs
   ///  will be created for each of these elements. The nucleotide sequence will
@@ -9038,7 +9038,7 @@ class SubstanceNucleicAcidSubunit with _$SubstanceNucleicAcidSubunit {
 ///  will be created for each of these elements. The nucleotide sequence will
 ///  be always entered in the 5’-3’ direction.
 @freezed
-class SubstanceNucleicAcidLinkage with _$SubstanceNucleicAcidLinkage {
+sealed class SubstanceNucleicAcidLinkage with _$SubstanceNucleicAcidLinkage {
   /// [SubstanceNucleicAcidLinkage] Nucleic acids are defined by three distinct
   ///  elements: the base, sugar and linkage. Individual substance/moiety IDs
   ///  will be created for each of these elements. The nucleotide sequence will
@@ -9193,7 +9193,7 @@ class SubstanceNucleicAcidLinkage with _$SubstanceNucleicAcidLinkage {
 ///  will be created for each of these elements. The nucleotide sequence will
 ///  be always entered in the 5’-3’ direction.
 @freezed
-class SubstanceNucleicAcidSugar with _$SubstanceNucleicAcidSugar {
+sealed class SubstanceNucleicAcidSugar with _$SubstanceNucleicAcidSugar {
   /// [SubstanceNucleicAcidSugar] Nucleic acids are defined by three distinct
   ///  elements: the base, sugar and linkage. Individual substance/moiety IDs
   ///  will be created for each of these elements. The nucleotide sequence will
@@ -9556,7 +9556,7 @@ class SubstancePolymer with Resource, _$SubstancePolymer {
 /// [SubstancePolymerMonomerSet] Properties of a substance specific to it being
 ///  a polymer.
 @freezed
-class SubstancePolymerMonomerSet with _$SubstancePolymerMonomerSet {
+sealed class SubstancePolymerMonomerSet with _$SubstancePolymerMonomerSet {
   /// [SubstancePolymerMonomerSet] Properties of a substance specific to it
   ///  being a polymer.
   const SubstancePolymerMonomerSet._();
@@ -9670,7 +9670,7 @@ class SubstancePolymerMonomerSet with _$SubstancePolymerMonomerSet {
 /// [SubstancePolymerStartingMaterial] Properties of a substance specific to it
 ///  being a polymer.
 @freezed
-class SubstancePolymerStartingMaterial with _$SubstancePolymerStartingMaterial {
+sealed class SubstancePolymerStartingMaterial with _$SubstancePolymerStartingMaterial {
   /// [SubstancePolymerStartingMaterial] Properties of a substance specific to
   ///  it being a polymer.
   const SubstancePolymerStartingMaterial._();
@@ -9800,7 +9800,7 @@ class SubstancePolymerStartingMaterial with _$SubstancePolymerStartingMaterial {
 /// [SubstancePolymerRepeat] Properties of a substance specific to it being a
 ///  polymer.
 @freezed
-class SubstancePolymerRepeat with _$SubstancePolymerRepeat {
+sealed class SubstancePolymerRepeat with _$SubstancePolymerRepeat {
   /// [SubstancePolymerRepeat] Properties of a substance specific to it being a
   ///  polymer.
   const SubstancePolymerRepeat._();
@@ -9927,7 +9927,7 @@ class SubstancePolymerRepeat with _$SubstancePolymerRepeat {
 /// [SubstancePolymerRepeatUnit] Properties of a substance specific to it being
 ///  a polymer.
 @freezed
-class SubstancePolymerRepeatUnit with _$SubstancePolymerRepeatUnit {
+sealed class SubstancePolymerRepeatUnit with _$SubstancePolymerRepeatUnit {
   /// [SubstancePolymerRepeatUnit] Properties of a substance specific to it
   ///  being a polymer.
   const SubstancePolymerRepeatUnit._();
@@ -10616,7 +10616,7 @@ class SubstanceProtein with Resource, _$SubstanceProtein {
 ///  cytokines, growth factors, peptide/SubstanceProtein hormones, enzymes,
 ///  toxins, toxoids, recombinant vaccines, and immunomodulators.
 @freezed
-class SubstanceProteinSubunit with _$SubstanceProteinSubunit {
+sealed class SubstanceProteinSubunit with _$SubstanceProteinSubunit {
   /// [SubstanceProteinSubunit] A SubstanceProtein is defined as a single unit
   ///  of a linear amino acid sequence, or a combination of subunits that are
   ///  either covalently linked or have a defined invariant stoichiometric
@@ -11966,7 +11966,7 @@ class SubstanceSourceMaterialFractionDescription
 ///  further explanation the Substance Class: Structurally Diverse and the
 ///  herbal annex.
 @freezed
-class SubstanceSourceMaterialOrganism with _$SubstanceSourceMaterialOrganism {
+sealed class SubstanceSourceMaterialOrganism with _$SubstanceSourceMaterialOrganism {
   /// [SubstanceSourceMaterialOrganism] Source material shall capture
   ///  information on the taxonomic and anatomical origins as well as the
   ///  fraction of a material that can result in or can be modified to form a
@@ -12171,7 +12171,7 @@ class SubstanceSourceMaterialOrganism with _$SubstanceSourceMaterialOrganism {
 ///  further explanation the Substance Class: Structurally Diverse and the
 ///  herbal annex.
 @freezed
-class SubstanceSourceMaterialAuthor with _$SubstanceSourceMaterialAuthor {
+sealed class SubstanceSourceMaterialAuthor with _$SubstanceSourceMaterialAuthor {
   /// [SubstanceSourceMaterialAuthor] Source material shall capture information
   ///  on the taxonomic and anatomical origins as well as the fraction of a
   ///  material that can result in or can be modified to form a substance. This
@@ -12342,7 +12342,7 @@ class SubstanceSourceMaterialAuthor with _$SubstanceSourceMaterialAuthor {
 ///  further explanation the Substance Class: Structurally Diverse and the
 ///  herbal annex.
 @freezed
-class SubstanceSourceMaterialHybrid with _$SubstanceSourceMaterialHybrid {
+sealed class SubstanceSourceMaterialHybrid with _$SubstanceSourceMaterialHybrid {
   /// [SubstanceSourceMaterialHybrid] Source material shall capture information
   ///  on the taxonomic and anatomical origins as well as the fraction of a
   ///  material that can result in or can be modified to form a substance. This

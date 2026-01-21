@@ -458,7 +458,7 @@ class AdverseEvent with Resource, _$AdverseEvent {
 ///  Resource. The implementation guides include specific extensions, value
 ///  sets and constraints.
 @freezed
-class AdverseEventParticipant with _$AdverseEventParticipant {
+sealed class AdverseEventParticipant with _$AdverseEventParticipant {
   /// [AdverseEventParticipant] An event (i.e. any change to current patient
   ///  status) that may be related to unintended effects on a patient or
   ///  research participant. The unintended effects may require additional
@@ -606,7 +606,7 @@ class AdverseEventParticipant with _$AdverseEventParticipant {
 ///  Resource. The implementation guides include specific extensions, value
 ///  sets and constraints.
 @freezed
-class AdverseEventSuspectEntity with _$AdverseEventSuspectEntity {
+sealed class AdverseEventSuspectEntity with _$AdverseEventSuspectEntity {
   /// [AdverseEventSuspectEntity] An event (i.e. any change to current patient
   ///  status) that may be related to unintended effects on a patient or
   ///  research participant. The unintended effects may require additional
@@ -765,7 +765,7 @@ class AdverseEventSuspectEntity with _$AdverseEventSuspectEntity {
 ///  Resource. The implementation guides include specific extensions, value
 ///  sets and constraints.
 @freezed
-class AdverseEventCausality with _$AdverseEventCausality {
+sealed class AdverseEventCausality with _$AdverseEventCausality {
   /// [AdverseEventCausality] An event (i.e. any change to current patient
   ///  status) that may be related to unintended effects on a patient or
   ///  research participant. The unintended effects may require additional
@@ -921,7 +921,7 @@ class AdverseEventCausality with _$AdverseEventCausality {
 ///  implementing the AdverseEvent Resource. The implementation guides include
 ///  specific extensions, value sets and constraints.
 @freezed
-class AdverseEventContributingFactor with _$AdverseEventContributingFactor {
+sealed class AdverseEventContributingFactor with _$AdverseEventContributingFactor {
   /// [AdverseEventContributingFactor] An event (i.e. any change to current
   ///  patient status) that may be related to unintended effects on a patient
   ///  or research participant. The unintended effects may require additional
@@ -1073,7 +1073,7 @@ class AdverseEventContributingFactor with _$AdverseEventContributingFactor {
 ///  Resource. The implementation guides include specific extensions, value
 ///  sets and constraints.
 @freezed
-class AdverseEventPreventiveAction with _$AdverseEventPreventiveAction {
+sealed class AdverseEventPreventiveAction with _$AdverseEventPreventiveAction {
   /// [AdverseEventPreventiveAction] An event (i.e. any change to current
   ///  patient status) that may be related to unintended effects on a patient
   ///  or research participant. The unintended effects may require additional
@@ -1223,7 +1223,7 @@ class AdverseEventPreventiveAction with _$AdverseEventPreventiveAction {
 ///  Resource. The implementation guides include specific extensions, value
 ///  sets and constraints.
 @freezed
-class AdverseEventMitigatingAction with _$AdverseEventMitigatingAction {
+sealed class AdverseEventMitigatingAction with _$AdverseEventMitigatingAction {
   /// [AdverseEventMitigatingAction] An event (i.e. any change to current
   ///  patient status) that may be related to unintended effects on a patient
   ///  or research participant. The unintended effects may require additional
@@ -1374,7 +1374,7 @@ class AdverseEventMitigatingAction with _$AdverseEventMitigatingAction {
 ///  Resource. The implementation guides include specific extensions, value
 ///  sets and constraints.
 @freezed
-class AdverseEventSupportingInfo with _$AdverseEventSupportingInfo {
+sealed class AdverseEventSupportingInfo with _$AdverseEventSupportingInfo {
   /// [AdverseEventSupportingInfo] An event (i.e. any change to current patient
   ///  status) that may be related to unintended effects on a patient or
   ///  research participant. The unintended effects may require additional
@@ -1918,7 +1918,7 @@ class AllergyIntolerance with Resource, _$AllergyIntolerance {
 ///  physiological response which is specific to an individual and associated
 ///  with exposure to a substance.
 @freezed
-class AllergyIntoleranceParticipant with _$AllergyIntoleranceParticipant {
+sealed class AllergyIntoleranceParticipant with _$AllergyIntoleranceParticipant {
   /// [AllergyIntoleranceParticipant] Risk of harmful or undesirable
   ///  physiological response which is specific to an individual and associated
   ///  with exposure to a substance.
@@ -2036,7 +2036,7 @@ class AllergyIntoleranceParticipant with _$AllergyIntoleranceParticipant {
 ///  response which is specific to an individual and associated with exposure
 ///  to a substance.
 @freezed
-class AllergyIntoleranceReaction with _$AllergyIntoleranceReaction {
+sealed class AllergyIntoleranceReaction with _$AllergyIntoleranceReaction {
   /// [AllergyIntoleranceReaction] Risk of harmful or undesirable physiological
   ///  response which is specific to an individual and associated with exposure
   ///  to a substance.
@@ -2588,7 +2588,7 @@ class ClinicalImpression with Resource, _$ClinicalImpression {
 ///  "ClinicalAssessment" to avoid confusion with the recording of assessment
 ///  tools such as Apgar score.
 @freezed
-class ClinicalImpressionFinding with _$ClinicalImpressionFinding {
+sealed class ClinicalImpressionFinding with _$ClinicalImpressionFinding {
   /// [ClinicalImpressionFinding] A record of a clinical assessment performed
   ///  to determine what problem(s) may affect the patient and before planning
   ///  the treatments or management strategies that are best to manage a
@@ -3128,7 +3128,7 @@ class Condition with Resource, _$Condition {
 ///  event, situation, issue, or clinical concept that has risen to a level of
 ///  concern.
 @freezed
-class ConditionParticipant with _$ConditionParticipant {
+sealed class ConditionParticipant with _$ConditionParticipant {
   /// [ConditionParticipant] A clinical condition, problem, diagnosis, or other
   ///  event, situation, issue, or clinical concept that has risen to a level
   ///  of concern.
@@ -3244,7 +3244,7 @@ class ConditionParticipant with _$ConditionParticipant {
 /// [ConditionStage] A clinical condition, problem, diagnosis, or other event,
 ///  situation, issue, or clinical concept that has risen to a level of concern.
 @freezed
-class ConditionStage with _$ConditionStage {
+sealed class ConditionStage with _$ConditionStage {
   /// [ConditionStage] A clinical condition, problem, diagnosis, or other
   ///  event, situation, issue, or clinical concept that has risen to a level
   ///  of concern.
@@ -3684,7 +3684,7 @@ class DetectedIssue with Resource, _$DetectedIssue {
 ///  patient; e.g. Drug-drug interaction, Ineffective treatment frequency,
 ///  Procedure-condition conflict, gaps in care, etc.
 @freezed
-class DetectedIssueEvidence with _$DetectedIssueEvidence {
+sealed class DetectedIssueEvidence with _$DetectedIssueEvidence {
   /// [DetectedIssueEvidence] Indicates an actual or potential clinical issue
   ///  with or between one or more active or proposed clinical actions for a
   ///  patient; e.g. Drug-drug interaction, Ineffective treatment frequency,
@@ -3802,7 +3802,7 @@ class DetectedIssueEvidence with _$DetectedIssueEvidence {
 ///  patient; e.g. Drug-drug interaction, Ineffective treatment frequency,
 ///  Procedure-condition conflict, gaps in care, etc.
 @freezed
-class DetectedIssueMitigation with _$DetectedIssueMitigation {
+sealed class DetectedIssueMitigation with _$DetectedIssueMitigation {
   /// [DetectedIssueMitigation] Indicates an actual or potential clinical issue
   ///  with or between one or more active or proposed clinical actions for a
   ///  patient; e.g. Drug-drug interaction, Ineffective treatment frequency,
@@ -4376,7 +4376,7 @@ class FamilyMemberHistory with Resource, _$FamilyMemberHistory {
 /// [FamilyMemberHistoryParticipant] Significant health conditions for a person
 ///  related to the patient relevant in the context of care for the patient.
 @freezed
-class FamilyMemberHistoryParticipant with _$FamilyMemberHistoryParticipant {
+sealed class FamilyMemberHistoryParticipant with _$FamilyMemberHistoryParticipant {
   /// [FamilyMemberHistoryParticipant] Significant health conditions for a
   ///  person related to the patient relevant in the context of care for the
   ///  patient.
@@ -4494,7 +4494,7 @@ class FamilyMemberHistoryParticipant with _$FamilyMemberHistoryParticipant {
 /// [FamilyMemberHistoryCondition] Significant health conditions for a person
 ///  related to the patient relevant in the context of care for the patient.
 @freezed
-class FamilyMemberHistoryCondition with _$FamilyMemberHistoryCondition {
+sealed class FamilyMemberHistoryCondition with _$FamilyMemberHistoryCondition {
   /// [FamilyMemberHistoryCondition] Significant health conditions for a person
   ///  related to the patient relevant in the context of care for the patient.
   const FamilyMemberHistoryCondition._();
@@ -4677,7 +4677,7 @@ class FamilyMemberHistoryCondition with _$FamilyMemberHistoryCondition {
 /// [FamilyMemberHistoryProcedure] Significant health conditions for a person
 ///  related to the patient relevant in the context of care for the patient.
 @freezed
-class FamilyMemberHistoryProcedure with _$FamilyMemberHistoryProcedure {
+sealed class FamilyMemberHistoryProcedure with _$FamilyMemberHistoryProcedure {
   /// [FamilyMemberHistoryProcedure] Significant health conditions for a person
   ///  related to the patient relevant in the context of care for the patient.
   const FamilyMemberHistoryProcedure._();
@@ -5438,7 +5438,7 @@ class Procedure with Resource, _$Procedure {
 ///  device.  This can be an accreditation procedure on a practitioner for
 ///  licensing.
 @freezed
-class ProcedurePerformer with _$ProcedurePerformer {
+sealed class ProcedurePerformer with _$ProcedurePerformer {
   /// [ProcedurePerformer] An action that is or was performed on or for a
   ///  patient, practitioner, device, organization, or location. For example,
   ///  this can be a physical intervention on a patient like an operation, or
@@ -5579,7 +5579,7 @@ class ProcedurePerformer with _$ProcedurePerformer {
 ///  device.  This can be an accreditation procedure on a practitioner for
 ///  licensing.
 @freezed
-class ProcedureFocalDevice with _$ProcedureFocalDevice {
+sealed class ProcedureFocalDevice with _$ProcedureFocalDevice {
   /// [ProcedureFocalDevice] An action that is or was performed on or for a
   ///  patient, practitioner, device, organization, or location. For example,
   ///  this can be a physical intervention on a patient like an operation, or

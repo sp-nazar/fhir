@@ -175,7 +175,7 @@ class CapabilityStatement with Resource, _$CapabilityStatement {
 }
 
 @freezed
-class ConformanceContact with _$ConformanceContact {
+sealed class ConformanceContact with _$ConformanceContact {
   const ConformanceContact._();
   const factory ConformanceContact({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -299,7 +299,7 @@ class ConformanceContact with _$ConformanceContact {
 }
 
 @freezed
-class ConformanceSoftware with _$ConformanceSoftware {
+sealed class ConformanceSoftware with _$ConformanceSoftware {
   const ConformanceSoftware._();
   const factory ConformanceSoftware({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -346,7 +346,7 @@ class ConformanceSoftware with _$ConformanceSoftware {
 }
 
 @freezed
-class ConformanceImplementation with _$ConformanceImplementation {
+sealed class ConformanceImplementation with _$ConformanceImplementation {
   const ConformanceImplementation._();
   const factory ConformanceImplementation({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -392,7 +392,7 @@ class ConformanceImplementation with _$ConformanceImplementation {
 }
 
 @freezed
-class ConformanceRest with _$ConformanceRest {
+sealed class ConformanceRest with _$ConformanceRest {
   const ConformanceRest._();
   const factory ConformanceRest({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -448,7 +448,7 @@ class ConformanceRest with _$ConformanceRest {
 }
 
 @freezed
-class ConformanceMessaging with _$ConformanceMessaging {
+sealed class ConformanceMessaging with _$ConformanceMessaging {
   const ConformanceMessaging._();
   const factory ConformanceMessaging({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -497,7 +497,7 @@ class ConformanceMessaging with _$ConformanceMessaging {
 }
 
 @freezed
-class ConformanceDocument with _$ConformanceDocument {
+sealed class ConformanceDocument with _$ConformanceDocument {
   const ConformanceDocument._();
   const factory ConformanceDocument({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -545,7 +545,7 @@ class ConformanceDocument with _$ConformanceDocument {
 }
 
 @freezed
-class ConformanceRestSecurity with _$ConformanceRestSecurity {
+sealed class ConformanceRestSecurity with _$ConformanceRestSecurity {
   const ConformanceRestSecurity._();
   const factory ConformanceRestSecurity({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -594,7 +594,7 @@ class ConformanceRestSecurity with _$ConformanceRestSecurity {
 }
 
 @freezed
-class ConformanceRestResource with _$ConformanceRestResource {
+sealed class ConformanceRestResource with _$ConformanceRestResource {
   const ConformanceRestResource._();
   const factory ConformanceRestResource({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -658,7 +658,7 @@ class ConformanceRestResource with _$ConformanceRestResource {
 }
 
 @freezed
-class ConformanceResourceInteraction with _$ConformanceResourceInteraction {
+sealed class ConformanceResourceInteraction with _$ConformanceResourceInteraction {
   const ConformanceResourceInteraction._();
   const factory ConformanceResourceInteraction({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -706,7 +706,7 @@ class ConformanceResourceInteraction with _$ConformanceResourceInteraction {
 }
 
 @freezed
-class ConformanceRestOperation with _$ConformanceRestOperation {
+sealed class ConformanceRestOperation with _$ConformanceRestOperation {
   const ConformanceRestOperation._();
   const factory ConformanceRestOperation({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -753,7 +753,7 @@ class ConformanceRestOperation with _$ConformanceRestOperation {
 }
 
 @freezed
-class ConformanceMessagingEndpoint with _$ConformanceMessagingEndpoint {
+sealed class ConformanceMessagingEndpoint with _$ConformanceMessagingEndpoint {
   const ConformanceMessagingEndpoint._();
   const factory ConformanceMessagingEndpoint({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -800,7 +800,7 @@ class ConformanceMessagingEndpoint with _$ConformanceMessagingEndpoint {
 }
 
 @freezed
-class ConformanceMessagingEvent with _$ConformanceMessagingEvent {
+sealed class ConformanceMessagingEvent with _$ConformanceMessagingEvent {
   const ConformanceMessagingEvent._();
   const factory ConformanceMessagingEvent({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -852,7 +852,7 @@ class ConformanceMessagingEvent with _$ConformanceMessagingEvent {
 }
 
 @freezed
-class ConformanceSecurityCertificate with _$ConformanceSecurityCertificate {
+sealed class ConformanceSecurityCertificate with _$ConformanceSecurityCertificate {
   const ConformanceSecurityCertificate._();
   const factory ConformanceSecurityCertificate({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -900,7 +900,7 @@ class ConformanceSecurityCertificate with _$ConformanceSecurityCertificate {
 }
 
 @freezed
-class ConformanceRestInteraction with _$ConformanceRestInteraction {
+sealed class ConformanceRestInteraction with _$ConformanceRestInteraction {
   const ConformanceRestInteraction._();
   const factory ConformanceRestInteraction({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -947,7 +947,7 @@ class ConformanceRestInteraction with _$ConformanceRestInteraction {
 }
 
 @freezed
-class ConformanceResourceSearchParam with _$ConformanceResourceSearchParam {
+sealed class ConformanceResourceSearchParam with _$ConformanceResourceSearchParam {
   const ConformanceResourceSearchParam._();
   const factory ConformanceResourceSearchParam({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1076,7 +1076,7 @@ class OperationDefinition with Resource, _$OperationDefinition {
 }
 
 @freezed
-class OperationDefinitionContact with _$OperationDefinitionContact {
+sealed class OperationDefinitionContact with _$OperationDefinitionContact {
   const OperationDefinitionContact._();
   const factory OperationDefinitionContact({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1202,7 +1202,7 @@ class OperationDefinitionContact with _$OperationDefinitionContact {
 }
 
 @freezed
-class OperationDefinitionParameter with _$OperationDefinitionParameter {
+sealed class OperationDefinitionParameter with _$OperationDefinitionParameter {
   const OperationDefinitionParameter._();
   const factory OperationDefinitionParameter({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1365,7 +1365,7 @@ class SearchParameter with Resource, _$SearchParameter {
 }
 
 @freezed
-class SearchParameterContact with _$SearchParameterContact {
+sealed class SearchParameterContact with _$SearchParameterContact {
   const SearchParameterContact._();
   const factory SearchParameterContact({
     @JsonKey(name: 'id') FhirId? fhirId,

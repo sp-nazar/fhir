@@ -151,7 +151,7 @@ class PaymentReconciliation with Resource, _$PaymentReconciliation {
 }
 
 @freezed
-class PaymentReconciliationDetail with _$PaymentReconciliationDetail {
+sealed class PaymentReconciliationDetail with _$PaymentReconciliationDetail {
   const PaymentReconciliationDetail._();
   const factory PaymentReconciliationDetail({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -203,7 +203,7 @@ class PaymentReconciliationDetail with _$PaymentReconciliationDetail {
 }
 
 @freezed
-class PaymentReconciliationNote with _$PaymentReconciliationNote {
+sealed class PaymentReconciliationNote with _$PaymentReconciliationNote {
   const PaymentReconciliationNote._();
   const factory PaymentReconciliationNote({
     @JsonKey(name: 'id') FhirId? fhirId,

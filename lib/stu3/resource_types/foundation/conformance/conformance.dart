@@ -114,7 +114,7 @@ class CapabilityStatement with Resource, _$CapabilityStatement {
 }
 
 @freezed
-class CapabilityStatementSoftware with _$CapabilityStatementSoftware {
+sealed class CapabilityStatementSoftware with _$CapabilityStatementSoftware {
   const CapabilityStatementSoftware._();
   const factory CapabilityStatementSoftware({
     String? name,
@@ -192,7 +192,7 @@ class CapabilityStatementImplementation
 }
 
 @freezed
-class CapabilityStatementRest with _$CapabilityStatementRest {
+sealed class CapabilityStatementRest with _$CapabilityStatementRest {
   const CapabilityStatementRest._();
   const factory CapabilityStatementRest({
     CapabilityStatementRestMode? mode,
@@ -244,7 +244,7 @@ class CapabilityStatementRest with _$CapabilityStatementRest {
 }
 
 @freezed
-class CapabilityStatementSecurity with _$CapabilityStatementSecurity {
+sealed class CapabilityStatementSecurity with _$CapabilityStatementSecurity {
   const CapabilityStatementSecurity._();
   const factory CapabilityStatementSecurity({
     @JsonKey(name: 'extension') List<FhirExtension>? extension_,
@@ -292,7 +292,7 @@ class CapabilityStatementSecurity with _$CapabilityStatementSecurity {
 }
 
 @freezed
-class CapabilityStatementCertificate with _$CapabilityStatementCertificate {
+sealed class CapabilityStatementCertificate with _$CapabilityStatementCertificate {
   const CapabilityStatementCertificate._();
   const factory CapabilityStatementCertificate({
     String? type,
@@ -338,7 +338,7 @@ class CapabilityStatementCertificate with _$CapabilityStatementCertificate {
 }
 
 @freezed
-class CapabilityStatementResource with _$CapabilityStatementResource {
+sealed class CapabilityStatementResource with _$CapabilityStatementResource {
   const CapabilityStatementResource._();
   const factory CapabilityStatementResource({
     String? type,
@@ -406,7 +406,7 @@ class CapabilityStatementResource with _$CapabilityStatementResource {
 }
 
 @freezed
-class CapabilityStatementInteraction with _$CapabilityStatementInteraction {
+sealed class CapabilityStatementInteraction with _$CapabilityStatementInteraction {
   const CapabilityStatementInteraction._();
   const factory CapabilityStatementInteraction({
     CapabilityStatementInteractionCode? code,
@@ -452,7 +452,7 @@ class CapabilityStatementInteraction with _$CapabilityStatementInteraction {
 }
 
 @freezed
-class CapabilityStatementSearchParam with _$CapabilityStatementSearchParam {
+sealed class CapabilityStatementSearchParam with _$CapabilityStatementSearchParam {
   const CapabilityStatementSearchParam._();
   const factory CapabilityStatementSearchParam({
     String? name,
@@ -502,7 +502,7 @@ class CapabilityStatementSearchParam with _$CapabilityStatementSearchParam {
 }
 
 @freezed
-class CapabilityStatementInteraction1 with _$CapabilityStatementInteraction1 {
+sealed class CapabilityStatementInteraction1 with _$CapabilityStatementInteraction1 {
   const CapabilityStatementInteraction1._();
   const factory CapabilityStatementInteraction1({
     CapabilityStatementInteraction1Code? code,
@@ -548,7 +548,7 @@ class CapabilityStatementInteraction1 with _$CapabilityStatementInteraction1 {
 }
 
 @freezed
-class CapabilityStatementOperation with _$CapabilityStatementOperation {
+sealed class CapabilityStatementOperation with _$CapabilityStatementOperation {
   const CapabilityStatementOperation._();
   const factory CapabilityStatementOperation({
     String? name,
@@ -592,7 +592,7 @@ class CapabilityStatementOperation with _$CapabilityStatementOperation {
 }
 
 @freezed
-class CapabilityStatementMessaging with _$CapabilityStatementMessaging {
+sealed class CapabilityStatementMessaging with _$CapabilityStatementMessaging {
   const CapabilityStatementMessaging._();
   const factory CapabilityStatementMessaging({
     List<CapabilityStatementEndpoint>? endpoint,
@@ -640,7 +640,7 @@ class CapabilityStatementMessaging with _$CapabilityStatementMessaging {
 }
 
 @freezed
-class CapabilityStatementEndpoint with _$CapabilityStatementEndpoint {
+sealed class CapabilityStatementEndpoint with _$CapabilityStatementEndpoint {
   const CapabilityStatementEndpoint._();
   const factory CapabilityStatementEndpoint({
     required Coding protocol,
@@ -714,7 +714,7 @@ class CapabilityStatementSupportedMessage
 }
 
 @freezed
-class CapabilityStatementEvent with _$CapabilityStatementEvent {
+sealed class CapabilityStatementEvent with _$CapabilityStatementEvent {
   const CapabilityStatementEvent._();
   const factory CapabilityStatementEvent({
     required Coding code,
@@ -766,7 +766,7 @@ class CapabilityStatementEvent with _$CapabilityStatementEvent {
 }
 
 @freezed
-class CapabilityStatementDocument with _$CapabilityStatementDocument {
+sealed class CapabilityStatementDocument with _$CapabilityStatementDocument {
   const CapabilityStatementDocument._();
   const factory CapabilityStatementDocument({
     CapabilityStatementDocumentMode? mode,
@@ -891,7 +891,7 @@ class CompartmentDefinition with Resource, _$CompartmentDefinition {
 }
 
 @freezed
-class CompartmentDefinitionResource with _$CompartmentDefinitionResource {
+sealed class CompartmentDefinitionResource with _$CompartmentDefinitionResource {
   const CompartmentDefinitionResource._();
   const factory CompartmentDefinitionResource({
     FhirCode? code,
@@ -1017,7 +1017,7 @@ class DataElement with Resource, _$DataElement {
 }
 
 @freezed
-class DataElementMapping with _$DataElementMapping {
+sealed class DataElementMapping with _$DataElementMapping {
   const DataElementMapping._();
   const factory DataElementMapping({
     FhirId? identity,
@@ -1145,7 +1145,7 @@ class GraphDefinition with Resource, _$GraphDefinition {
 }
 
 @freezed
-class GraphDefinitionLink with _$GraphDefinitionLink {
+sealed class GraphDefinitionLink with _$GraphDefinitionLink {
   const GraphDefinitionLink._();
   const factory GraphDefinitionLink({
     String? path,
@@ -1197,7 +1197,7 @@ class GraphDefinitionLink with _$GraphDefinitionLink {
 }
 
 @freezed
-class GraphDefinitionTarget with _$GraphDefinitionTarget {
+sealed class GraphDefinitionTarget with _$GraphDefinitionTarget {
   const GraphDefinitionTarget._();
   const factory GraphDefinitionTarget({
     String? type,
@@ -1244,7 +1244,7 @@ class GraphDefinitionTarget with _$GraphDefinitionTarget {
 }
 
 @freezed
-class GraphDefinitionCompartment with _$GraphDefinitionCompartment {
+sealed class GraphDefinitionCompartment with _$GraphDefinitionCompartment {
   const GraphDefinitionCompartment._();
   const factory GraphDefinitionCompartment({
     FhirCode? code,
@@ -1375,7 +1375,7 @@ class ImplementationGuide with Resource, _$ImplementationGuide {
 }
 
 @freezed
-class ImplementationGuideDependency with _$ImplementationGuideDependency {
+sealed class ImplementationGuideDependency with _$ImplementationGuideDependency {
   const ImplementationGuideDependency._();
   const factory ImplementationGuideDependency({
     ImplementationGuideDependencyType? type,
@@ -1420,7 +1420,7 @@ class ImplementationGuideDependency with _$ImplementationGuideDependency {
 }
 
 @freezed
-class ImplementationGuidePackage with _$ImplementationGuidePackage {
+sealed class ImplementationGuidePackage with _$ImplementationGuidePackage {
   const ImplementationGuidePackage._();
   const factory ImplementationGuidePackage({
     String? name,
@@ -1466,7 +1466,7 @@ class ImplementationGuidePackage with _$ImplementationGuidePackage {
 }
 
 @freezed
-class ImplementationGuideResource with _$ImplementationGuideResource {
+sealed class ImplementationGuideResource with _$ImplementationGuideResource {
   const ImplementationGuideResource._();
   const factory ImplementationGuideResource({
     FhirBoolean? example,
@@ -1519,7 +1519,7 @@ class ImplementationGuideResource with _$ImplementationGuideResource {
 }
 
 @freezed
-class ImplementationGuideGlobal with _$ImplementationGuideGlobal {
+sealed class ImplementationGuideGlobal with _$ImplementationGuideGlobal {
   const ImplementationGuideGlobal._();
   const factory ImplementationGuideGlobal({
     String? type,
@@ -1563,7 +1563,7 @@ class ImplementationGuideGlobal with _$ImplementationGuideGlobal {
 }
 
 @freezed
-class ImplementationGuidePage with _$ImplementationGuidePage {
+sealed class ImplementationGuidePage with _$ImplementationGuidePage {
   const ImplementationGuidePage._();
   const factory ImplementationGuidePage({
     String? source,
@@ -1706,7 +1706,7 @@ class MessageDefinition with Resource, _$MessageDefinition {
 }
 
 @freezed
-class MessageDefinitionFocus with _$MessageDefinitionFocus {
+sealed class MessageDefinitionFocus with _$MessageDefinitionFocus {
   const MessageDefinitionFocus._();
   const factory MessageDefinitionFocus({
     FhirCode? code,
@@ -1754,7 +1754,7 @@ class MessageDefinitionFocus with _$MessageDefinitionFocus {
 }
 
 @freezed
-class MessageDefinitionAllowedResponse with _$MessageDefinitionAllowedResponse {
+sealed class MessageDefinitionAllowedResponse with _$MessageDefinitionAllowedResponse {
   const MessageDefinitionAllowedResponse._();
   const factory MessageDefinitionAllowedResponse({
     required Reference message,
@@ -1876,7 +1876,7 @@ class OperationDefinition with Resource, _$OperationDefinition {
 }
 
 @freezed
-class OperationDefinitionParameter with _$OperationDefinitionParameter {
+sealed class OperationDefinitionParameter with _$OperationDefinitionParameter {
   const OperationDefinitionParameter._();
   const factory OperationDefinitionParameter({
     String? name,
@@ -1934,7 +1934,7 @@ class OperationDefinitionParameter with _$OperationDefinitionParameter {
 }
 
 @freezed
-class OperationDefinitionBinding with _$OperationDefinitionBinding {
+sealed class OperationDefinitionBinding with _$OperationDefinitionBinding {
   const OperationDefinitionBinding._();
   const factory OperationDefinitionBinding({
     @JsonKey(name: 'extension') List<FhirExtension>? extension_,
@@ -1981,7 +1981,7 @@ class OperationDefinitionBinding with _$OperationDefinitionBinding {
 }
 
 @freezed
-class OperationDefinitionOverload with _$OperationDefinitionOverload {
+sealed class OperationDefinitionOverload with _$OperationDefinitionOverload {
   const OperationDefinitionOverload._();
   const factory OperationDefinitionOverload({
     List<String>? parameterName,
@@ -2123,7 +2123,7 @@ class SearchParameter with Resource, _$SearchParameter {
 }
 
 @freezed
-class SearchParameterComponent with _$SearchParameterComponent {
+sealed class SearchParameterComponent with _$SearchParameterComponent {
   const SearchParameterComponent._();
   const factory SearchParameterComponent({
     required Reference definition,
@@ -2268,7 +2268,7 @@ class StructureDefinition with Resource, _$StructureDefinition {
 }
 
 @freezed
-class StructureDefinitionMapping with _$StructureDefinitionMapping {
+sealed class StructureDefinitionMapping with _$StructureDefinitionMapping {
   const StructureDefinitionMapping._();
   const factory StructureDefinitionMapping({
     FhirId? identity,
@@ -2317,7 +2317,7 @@ class StructureDefinitionMapping with _$StructureDefinitionMapping {
 }
 
 @freezed
-class StructureDefinitionSnapshot with _$StructureDefinitionSnapshot {
+sealed class StructureDefinitionSnapshot with _$StructureDefinitionSnapshot {
   const StructureDefinitionSnapshot._();
   const factory StructureDefinitionSnapshot({
     required List<ElementDefinition> element,
@@ -2359,7 +2359,7 @@ class StructureDefinitionSnapshot with _$StructureDefinitionSnapshot {
 }
 
 @freezed
-class StructureDefinitionDifferential with _$StructureDefinitionDifferential {
+sealed class StructureDefinitionDifferential with _$StructureDefinitionDifferential {
   const StructureDefinitionDifferential._();
   const factory StructureDefinitionDifferential({
     required List<ElementDefinition> element,
@@ -2485,7 +2485,7 @@ class StructureMap with Resource, _$StructureMap {
 }
 
 @freezed
-class StructureMapStructure with _$StructureMapStructure {
+sealed class StructureMapStructure with _$StructureMapStructure {
   const StructureMapStructure._();
   const factory StructureMapStructure({
     String? url,
@@ -2534,7 +2534,7 @@ class StructureMapStructure with _$StructureMapStructure {
 }
 
 @freezed
-class StructureMapGroup with _$StructureMapGroup {
+sealed class StructureMapGroup with _$StructureMapGroup {
   const StructureMapGroup._();
   const factory StructureMapGroup({
     String? name,
@@ -2585,7 +2585,7 @@ class StructureMapGroup with _$StructureMapGroup {
 }
 
 @freezed
-class StructureMapInput with _$StructureMapInput {
+sealed class StructureMapInput with _$StructureMapInput {
   const StructureMapInput._();
   const factory StructureMapInput({
     String? name,
@@ -2634,7 +2634,7 @@ class StructureMapInput with _$StructureMapInput {
 }
 
 @freezed
-class StructureMapRule with _$StructureMapRule {
+sealed class StructureMapRule with _$StructureMapRule {
   const StructureMapRule._();
   const factory StructureMapRule({
     String? name,
@@ -2683,7 +2683,7 @@ class StructureMapRule with _$StructureMapRule {
 }
 
 @freezed
-class StructureMapSource with _$StructureMapSource {
+sealed class StructureMapSource with _$StructureMapSource {
   const StructureMapSource._();
   const factory StructureMapSource({
     String? context,
@@ -2817,7 +2817,7 @@ class StructureMapSource with _$StructureMapSource {
 }
 
 @freezed
-class StructureMapTarget with _$StructureMapTarget {
+sealed class StructureMapTarget with _$StructureMapTarget {
   const StructureMapTarget._();
   const factory StructureMapTarget({
     String? context,
@@ -2873,7 +2873,7 @@ class StructureMapTarget with _$StructureMapTarget {
 }
 
 @freezed
-class StructureMapParameter with _$StructureMapParameter {
+sealed class StructureMapParameter with _$StructureMapParameter {
   const StructureMapParameter._();
   const factory StructureMapParameter({
     FhirId? valueId,
@@ -2924,7 +2924,7 @@ class StructureMapParameter with _$StructureMapParameter {
 }
 
 @freezed
-class StructureMapDependent with _$StructureMapDependent {
+sealed class StructureMapDependent with _$StructureMapDependent {
   const StructureMapDependent._();
   const factory StructureMapDependent({
     String? name,

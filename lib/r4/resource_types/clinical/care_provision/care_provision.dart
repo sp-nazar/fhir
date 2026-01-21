@@ -376,7 +376,7 @@ class CarePlan with Resource, _$CarePlan {
 
 /// [CarePlanActivity] Describes the intention of how one or more
 @freezed
-class CarePlanActivity with _$CarePlanActivity {
+sealed class CarePlanActivity with _$CarePlanActivity {
   /// [CarePlanActivity] Describes the intention of how one or more
   const CarePlanActivity._();
 
@@ -517,7 +517,7 @@ class CarePlanActivity with _$CarePlanActivity {
 
 /// [CarePlanDetail] Describes the intention of how one or more
 @freezed
-class CarePlanDetail with _$CarePlanDetail {
+sealed class CarePlanDetail with _$CarePlanDetail {
   /// [CarePlanDetail] Describes the intention of how one or more
   const CarePlanDetail._();
 
@@ -1143,7 +1143,7 @@ class CareTeam with Resource, _$CareTeam {
 
 /// [CareTeamParticipant] The Care Team includes all the people and
 @freezed
-class CareTeamParticipant with _$CareTeamParticipant {
+sealed class CareTeamParticipant with _$CareTeamParticipant {
   /// [CareTeamParticipant] The Care Team includes all the people and
   const CareTeamParticipant._();
 
@@ -1563,7 +1563,7 @@ class Goal with Resource, _$Goal {
 
 /// [GoalTarget] Describes the intended objective(s) for a patient, group or
 @freezed
-class GoalTarget with _$GoalTarget {
+sealed class GoalTarget with _$GoalTarget {
   /// [GoalTarget] Describes the intended objective(s) for a patient, group or
   const GoalTarget._();
 
@@ -2145,7 +2145,7 @@ class NutritionOrder with Resource, _$NutritionOrder {
 
 /// [NutritionOrderOralDiet] A request to supply a diet, formula feeding
 @freezed
-class NutritionOrderOralDiet with _$NutritionOrderOralDiet {
+sealed class NutritionOrderOralDiet with _$NutritionOrderOralDiet {
   /// [NutritionOrderOralDiet] A request to supply a diet, formula feeding
   const NutritionOrderOralDiet._();
 
@@ -2294,7 +2294,7 @@ class NutritionOrderOralDiet with _$NutritionOrderOralDiet {
 
 /// [NutritionOrderNutrient] A request to supply a diet, formula feeding
 @freezed
-class NutritionOrderNutrient with _$NutritionOrderNutrient {
+sealed class NutritionOrderNutrient with _$NutritionOrderNutrient {
   /// [NutritionOrderNutrient] A request to supply a diet, formula feeding
   const NutritionOrderNutrient._();
 
@@ -2402,7 +2402,7 @@ class NutritionOrderNutrient with _$NutritionOrderNutrient {
 
 /// [NutritionOrderTexture] A request to supply a diet, formula feeding
 @freezed
-class NutritionOrderTexture with _$NutritionOrderTexture {
+sealed class NutritionOrderTexture with _$NutritionOrderTexture {
   /// [NutritionOrderTexture] A request to supply a diet, formula feeding
   const NutritionOrderTexture._();
 
@@ -2512,7 +2512,7 @@ class NutritionOrderTexture with _$NutritionOrderTexture {
 
 /// [NutritionOrderSupplement] A request to supply a diet, formula feeding
 @freezed
-class NutritionOrderSupplement with _$NutritionOrderSupplement {
+sealed class NutritionOrderSupplement with _$NutritionOrderSupplement {
   /// [NutritionOrderSupplement] A request to supply a diet, formula feeding
   const NutritionOrderSupplement._();
 
@@ -2653,7 +2653,7 @@ class NutritionOrderSupplement with _$NutritionOrderSupplement {
 
 /// [NutritionOrderEnteralFormula] A request to supply a diet, formula
 @freezed
-class NutritionOrderEnteralFormula with _$NutritionOrderEnteralFormula {
+sealed class NutritionOrderEnteralFormula with _$NutritionOrderEnteralFormula {
   /// [NutritionOrderEnteralFormula] A request to supply a diet, formula
   const NutritionOrderEnteralFormula._();
 
@@ -2845,7 +2845,7 @@ class NutritionOrderEnteralFormula with _$NutritionOrderEnteralFormula {
 
 /// [NutritionOrderAdministration] A request to supply a diet, formula
 @freezed
-class NutritionOrderAdministration with _$NutritionOrderAdministration {
+sealed class NutritionOrderAdministration with _$NutritionOrderAdministration {
   /// [NutritionOrderAdministration] A request to supply a diet, formula
   const NutritionOrderAdministration._();
 
@@ -3285,7 +3285,7 @@ class RequestGroup with Resource, _$RequestGroup {
 
 /// [RequestGroupAction] A group of related requests that can be used to
 @freezed
-class RequestGroupAction with _$RequestGroupAction {
+sealed class RequestGroupAction with _$RequestGroupAction {
   /// [RequestGroupAction] A group of related requests that can be used to
   const RequestGroupAction._();
 
@@ -3605,7 +3605,7 @@ class RequestGroupAction with _$RequestGroupAction {
 
 /// [RequestGroupCondition] A group of related requests that can be used to
 @freezed
-class RequestGroupCondition with _$RequestGroupCondition {
+sealed class RequestGroupCondition with _$RequestGroupCondition {
   /// [RequestGroupCondition] A group of related requests that can be used to
   const RequestGroupCondition._();
 
@@ -3719,7 +3719,7 @@ class RequestGroupCondition with _$RequestGroupCondition {
 
 /// [RequestGroupRelatedAction] A group of related requests that can be used
 @freezed
-class RequestGroupRelatedAction with _$RequestGroupRelatedAction {
+sealed class RequestGroupRelatedAction with _$RequestGroupRelatedAction {
   /// [RequestGroupRelatedAction] A group of related requests that can be used
   const RequestGroupRelatedAction._();
 
@@ -4139,7 +4139,7 @@ class RiskAssessment with Resource, _$RiskAssessment {
 
 /// [RiskAssessmentPrediction] An assessment of the likely outcome(s) for a
 @freezed
-class RiskAssessmentPrediction with _$RiskAssessmentPrediction {
+sealed class RiskAssessmentPrediction with _$RiskAssessmentPrediction {
   /// [RiskAssessmentPrediction] An assessment of the likely outcome(s) for a
   const RiskAssessmentPrediction._();
 
@@ -5266,7 +5266,7 @@ class VisionPrescriptionLensSpecification
 
 /// [VisionPrescriptionPrism] An authorization for the provision of glasses
 @freezed
-class VisionPrescriptionPrism with _$VisionPrescriptionPrism {
+sealed class VisionPrescriptionPrism with _$VisionPrescriptionPrism {
   /// [VisionPrescriptionPrism] An authorization for the provision of glasses
   const VisionPrescriptionPrism._();
 

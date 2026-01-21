@@ -86,7 +86,7 @@ class TestReport with Resource, _$TestReport {
 }
 
 @freezed
-class TestReportParticipant with _$TestReportParticipant {
+sealed class TestReportParticipant with _$TestReportParticipant {
   const TestReportParticipant._();
   const factory TestReportParticipant({
     TestReportParticipantType? type,
@@ -133,7 +133,7 @@ class TestReportParticipant with _$TestReportParticipant {
 }
 
 @freezed
-class TestReportSetup with _$TestReportSetup {
+sealed class TestReportSetup with _$TestReportSetup {
   const TestReportSetup._();
   const factory TestReportSetup({
     required List<TestReportAction> action,
@@ -175,7 +175,7 @@ class TestReportSetup with _$TestReportSetup {
 }
 
 @freezed
-class TestReportAction with _$TestReportAction {
+sealed class TestReportAction with _$TestReportAction {
   const TestReportAction._();
   const factory TestReportAction({
     TestReportOperation? operation,
@@ -218,7 +218,7 @@ class TestReportAction with _$TestReportAction {
 }
 
 @freezed
-class TestReportOperation with _$TestReportOperation {
+sealed class TestReportOperation with _$TestReportOperation {
   const TestReportOperation._();
   const factory TestReportOperation({
     TestReportOperationResult? result,
@@ -265,7 +265,7 @@ class TestReportOperation with _$TestReportOperation {
 }
 
 @freezed
-class TestReportAssert with _$TestReportAssert {
+sealed class TestReportAssert with _$TestReportAssert {
   const TestReportAssert._();
   const factory TestReportAssert({
     TestReportAssertResult? result,
@@ -312,7 +312,7 @@ class TestReportAssert with _$TestReportAssert {
 }
 
 @freezed
-class TestReportTest with _$TestReportTest {
+sealed class TestReportTest with _$TestReportTest {
   const TestReportTest._();
   const factory TestReportTest({
     String? name,
@@ -358,7 +358,7 @@ class TestReportTest with _$TestReportTest {
 }
 
 @freezed
-class TestReportAction1 with _$TestReportAction1 {
+sealed class TestReportAction1 with _$TestReportAction1 {
   const TestReportAction1._();
   const factory TestReportAction1({
     TestReportOperation? operation,
@@ -401,7 +401,7 @@ class TestReportAction1 with _$TestReportAction1 {
 }
 
 @freezed
-class TestReportTeardown with _$TestReportTeardown {
+sealed class TestReportTeardown with _$TestReportTeardown {
   const TestReportTeardown._();
   const factory TestReportTeardown({
     required List<TestReportAction2> action,
@@ -443,7 +443,7 @@ class TestReportTeardown with _$TestReportTeardown {
 }
 
 @freezed
-class TestReportAction2 with _$TestReportAction2 {
+sealed class TestReportAction2 with _$TestReportAction2 {
   const TestReportAction2._();
   const factory TestReportAction2({
     required TestReportOperation operation,
@@ -575,7 +575,7 @@ class TestScript with Resource, _$TestScript {
 }
 
 @freezed
-class TestScriptOrigin with _$TestScriptOrigin {
+sealed class TestScriptOrigin with _$TestScriptOrigin {
   const TestScriptOrigin._();
   const factory TestScriptOrigin({
     FhirDecimal? index,
@@ -619,7 +619,7 @@ class TestScriptOrigin with _$TestScriptOrigin {
 }
 
 @freezed
-class TestScriptDestination with _$TestScriptDestination {
+sealed class TestScriptDestination with _$TestScriptDestination {
   const TestScriptDestination._();
   const factory TestScriptDestination({
     FhirDecimal? index,
@@ -663,7 +663,7 @@ class TestScriptDestination with _$TestScriptDestination {
 }
 
 @freezed
-class TestScriptMetadata with _$TestScriptMetadata {
+sealed class TestScriptMetadata with _$TestScriptMetadata {
   const TestScriptMetadata._();
   const factory TestScriptMetadata({
     List<TestScriptLink>? link,
@@ -706,7 +706,7 @@ class TestScriptMetadata with _$TestScriptMetadata {
 }
 
 @freezed
-class TestScriptLink with _$TestScriptLink {
+sealed class TestScriptLink with _$TestScriptLink {
   const TestScriptLink._();
   const factory TestScriptLink({
     String? url,
@@ -751,7 +751,7 @@ class TestScriptLink with _$TestScriptLink {
 }
 
 @freezed
-class TestScriptCapability with _$TestScriptCapability {
+sealed class TestScriptCapability with _$TestScriptCapability {
   const TestScriptCapability._();
   const factory TestScriptCapability({
     @JsonKey(name: 'required') FhirBoolean? required_,
@@ -805,7 +805,7 @@ class TestScriptCapability with _$TestScriptCapability {
 }
 
 @freezed
-class TestScriptFixture with _$TestScriptFixture {
+sealed class TestScriptFixture with _$TestScriptFixture {
   const TestScriptFixture._();
   const factory TestScriptFixture({
     FhirBoolean? autocreate,
@@ -851,7 +851,7 @@ class TestScriptFixture with _$TestScriptFixture {
 }
 
 @freezed
-class TestScriptVariable with _$TestScriptVariable {
+sealed class TestScriptVariable with _$TestScriptVariable {
   const TestScriptVariable._();
   const factory TestScriptVariable({
     String? name,
@@ -908,7 +908,7 @@ class TestScriptVariable with _$TestScriptVariable {
 }
 
 @freezed
-class TestScriptRule with _$TestScriptRule {
+sealed class TestScriptRule with _$TestScriptRule {
   const TestScriptRule._();
   const factory TestScriptRule({
     required Reference resource,
@@ -951,7 +951,7 @@ class TestScriptRule with _$TestScriptRule {
 }
 
 @freezed
-class TestScriptParam with _$TestScriptParam {
+sealed class TestScriptParam with _$TestScriptParam {
   const TestScriptParam._();
   const factory TestScriptParam({
     String? name,
@@ -996,7 +996,7 @@ class TestScriptParam with _$TestScriptParam {
 }
 
 @freezed
-class TestScriptRuleset with _$TestScriptRuleset {
+sealed class TestScriptRuleset with _$TestScriptRuleset {
   const TestScriptRuleset._();
   const factory TestScriptRuleset({
     required Reference resource,
@@ -1039,7 +1039,7 @@ class TestScriptRuleset with _$TestScriptRuleset {
 }
 
 @freezed
-class TestScriptRule1 with _$TestScriptRule1 {
+sealed class TestScriptRule1 with _$TestScriptRule1 {
   const TestScriptRule1._();
   const factory TestScriptRule1({
     FhirId? ruleId,
@@ -1083,7 +1083,7 @@ class TestScriptRule1 with _$TestScriptRule1 {
 }
 
 @freezed
-class TestScriptParam1 with _$TestScriptParam1 {
+sealed class TestScriptParam1 with _$TestScriptParam1 {
   const TestScriptParam1._();
   const factory TestScriptParam1({
     String? name,
@@ -1128,7 +1128,7 @@ class TestScriptParam1 with _$TestScriptParam1 {
 }
 
 @freezed
-class TestScriptSetup with _$TestScriptSetup {
+sealed class TestScriptSetup with _$TestScriptSetup {
   const TestScriptSetup._();
   const factory TestScriptSetup({
     required List<TestScriptAction> action,
@@ -1170,7 +1170,7 @@ class TestScriptSetup with _$TestScriptSetup {
 }
 
 @freezed
-class TestScriptAction with _$TestScriptAction {
+sealed class TestScriptAction with _$TestScriptAction {
   const TestScriptAction._();
   const factory TestScriptAction({
     TestScriptOperation? operation,
@@ -1213,7 +1213,7 @@ class TestScriptAction with _$TestScriptAction {
 }
 
 @freezed
-class TestScriptOperation with _$TestScriptOperation {
+sealed class TestScriptOperation with _$TestScriptOperation {
   const TestScriptOperation._();
   const factory TestScriptOperation({
     Coding? type,
@@ -1284,7 +1284,7 @@ class TestScriptOperation with _$TestScriptOperation {
 }
 
 @freezed
-class TestScriptRequestHeader with _$TestScriptRequestHeader {
+sealed class TestScriptRequestHeader with _$TestScriptRequestHeader {
   const TestScriptRequestHeader._();
   const factory TestScriptRequestHeader({
     String? field,
@@ -1329,7 +1329,7 @@ class TestScriptRequestHeader with _$TestScriptRequestHeader {
 }
 
 @freezed
-class TestScriptAssert with _$TestScriptAssert {
+sealed class TestScriptAssert with _$TestScriptAssert {
   const TestScriptAssert._();
   const factory TestScriptAssert({
     String? label,
@@ -1417,7 +1417,7 @@ class TestScriptAssert with _$TestScriptAssert {
 }
 
 @freezed
-class TestScriptRule2 with _$TestScriptRule2 {
+sealed class TestScriptRule2 with _$TestScriptRule2 {
   const TestScriptRule2._();
   const factory TestScriptRule2({
     FhirId? ruleId,
@@ -1461,7 +1461,7 @@ class TestScriptRule2 with _$TestScriptRule2 {
 }
 
 @freezed
-class TestScriptParam2 with _$TestScriptParam2 {
+sealed class TestScriptParam2 with _$TestScriptParam2 {
   const TestScriptParam2._();
   const factory TestScriptParam2({
     String? name,
@@ -1506,7 +1506,7 @@ class TestScriptParam2 with _$TestScriptParam2 {
 }
 
 @freezed
-class TestScriptRuleset1 with _$TestScriptRuleset1 {
+sealed class TestScriptRuleset1 with _$TestScriptRuleset1 {
   const TestScriptRuleset1._();
   const factory TestScriptRuleset1({
     FhirId? rulesetId,
@@ -1550,7 +1550,7 @@ class TestScriptRuleset1 with _$TestScriptRuleset1 {
 }
 
 @freezed
-class TestScriptRule3 with _$TestScriptRule3 {
+sealed class TestScriptRule3 with _$TestScriptRule3 {
   const TestScriptRule3._();
   const factory TestScriptRule3({
     FhirId? ruleId,
@@ -1594,7 +1594,7 @@ class TestScriptRule3 with _$TestScriptRule3 {
 }
 
 @freezed
-class TestScriptParam3 with _$TestScriptParam3 {
+sealed class TestScriptParam3 with _$TestScriptParam3 {
   const TestScriptParam3._();
   const factory TestScriptParam3({
     String? name,
@@ -1639,7 +1639,7 @@ class TestScriptParam3 with _$TestScriptParam3 {
 }
 
 @freezed
-class TestScriptTest with _$TestScriptTest {
+sealed class TestScriptTest with _$TestScriptTest {
   const TestScriptTest._();
   const factory TestScriptTest({
     String? name,
@@ -1685,7 +1685,7 @@ class TestScriptTest with _$TestScriptTest {
 }
 
 @freezed
-class TestScriptAction1 with _$TestScriptAction1 {
+sealed class TestScriptAction1 with _$TestScriptAction1 {
   const TestScriptAction1._();
   const factory TestScriptAction1({
     TestScriptOperation? operation,
@@ -1728,7 +1728,7 @@ class TestScriptAction1 with _$TestScriptAction1 {
 }
 
 @freezed
-class TestScriptTeardown with _$TestScriptTeardown {
+sealed class TestScriptTeardown with _$TestScriptTeardown {
   const TestScriptTeardown._();
   const factory TestScriptTeardown({
     required List<TestScriptAction2> action,
@@ -1770,7 +1770,7 @@ class TestScriptTeardown with _$TestScriptTeardown {
 }
 
 @freezed
-class TestScriptAction2 with _$TestScriptAction2 {
+sealed class TestScriptAction2 with _$TestScriptAction2 {
   const TestScriptAction2._();
   const factory TestScriptAction2({
     required TestScriptOperation operation,

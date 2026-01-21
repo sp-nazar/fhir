@@ -543,7 +543,7 @@ class PaymentReconciliation with Resource, _$PaymentReconciliation {
 
 /// [PaymentReconciliationDetail] This resource provides the details
 @freezed
-class PaymentReconciliationDetail with _$PaymentReconciliationDetail {
+sealed class PaymentReconciliationDetail with _$PaymentReconciliationDetail {
   /// [PaymentReconciliationDetail] This resource provides the details
   const PaymentReconciliationDetail._();
 
@@ -708,7 +708,7 @@ class PaymentReconciliationDetail with _$PaymentReconciliationDetail {
 
 /// [PaymentReconciliationProcessNote] This resource provides the details
 @freezed
-class PaymentReconciliationProcessNote with _$PaymentReconciliationProcessNote {
+sealed class PaymentReconciliationProcessNote with _$PaymentReconciliationProcessNote {
   /// [PaymentReconciliationProcessNote] This resource provides the details
   const PaymentReconciliationProcessNote._();
 

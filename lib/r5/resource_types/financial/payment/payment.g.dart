@@ -6,11 +6,14 @@ part of 'payment.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$PaymentNoticeImpl _$$PaymentNoticeImplFromJson(Map<String, dynamic> json) =>
-    _$PaymentNoticeImpl(
-      resourceType: $enumDecodeNullable(
-              _$R5ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: R5ResourceType.PaymentNotice) ??
+_PaymentNotice _$PaymentNoticeFromJson(Map<String, dynamic> json) =>
+    _PaymentNotice(
+      resourceType:
+          $enumDecodeNullable(
+            _$R5ResourceTypeEnumMap,
+            json['resourceType'],
+            unknownValue: R5ResourceType.PaymentNotice,
+          ) ??
           R5ResourceType.PaymentNotice,
       dbId: (json['dbId'] as num?)?.toInt(),
       fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
@@ -23,8 +26,9 @@ _$PaymentNoticeImpl _$$PaymentNoticeImplFromJson(Map<String, dynamic> json) =>
       implicitRulesElement: json['_implicitRules'] == null
           ? null
           : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
+      language: json['language'] == null
+          ? null
+          : FhirCode.fromJson(json['language']),
       languageElement: json['_language'] == null
           ? null
           : Element.fromJson(json['_language'] as Map<String, dynamic>),
@@ -79,51 +83,40 @@ _$PaymentNoticeImpl _$$PaymentNoticeImplFromJson(Map<String, dynamic> json) =>
       paymentStatus: json['paymentStatus'] == null
           ? null
           : CodeableConcept.fromJson(
-              json['paymentStatus'] as Map<String, dynamic>),
+              json['paymentStatus'] as Map<String, dynamic>,
+            ),
     );
 
-Map<String, dynamic> _$$PaymentNoticeImplToJson(_$PaymentNoticeImpl instance) =>
+Map<String, dynamic> _$PaymentNoticeToJson(_PaymentNotice instance) =>
     <String, dynamic>{
       'resourceType': _$R5ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      if (instance.status?.toJson() case final value?) 'status': value,
-      if (instance.statusElement?.toJson() case final value?) '_status': value,
-      if (instance.request?.toJson() case final value?) 'request': value,
-      if (instance.response?.toJson() case final value?) 'response': value,
-      if (instance.created?.toJson() case final value?) 'created': value,
-      if (instance.createdElement?.toJson() case final value?)
-        '_created': value,
-      if (instance.reporter?.toJson() case final value?) 'reporter': value,
-      if (instance.payment?.toJson() case final value?) 'payment': value,
-      if (instance.paymentDate?.toJson() case final value?)
-        'paymentDate': value,
-      if (instance.paymentDateElement?.toJson() case final value?)
-        '_paymentDate': value,
-      if (instance.payee?.toJson() case final value?) 'payee': value,
+      'id': ?instance.fhirId?.toJson(),
+      'meta': ?instance.meta?.toJson(),
+      'implicitRules': ?instance.implicitRules?.toJson(),
+      '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+      'language': ?instance.language?.toJson(),
+      '_language': ?instance.languageElement?.toJson(),
+      'text': ?instance.text?.toJson(),
+      'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+      'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+      'modifierExtension': ?instance.modifierExtension
+          ?.map((e) => e.toJson())
+          .toList(),
+      'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+      'status': ?instance.status?.toJson(),
+      '_status': ?instance.statusElement?.toJson(),
+      'request': ?instance.request?.toJson(),
+      'response': ?instance.response?.toJson(),
+      'created': ?instance.created?.toJson(),
+      '_created': ?instance.createdElement?.toJson(),
+      'reporter': ?instance.reporter?.toJson(),
+      'payment': ?instance.payment?.toJson(),
+      'paymentDate': ?instance.paymentDate?.toJson(),
+      '_paymentDate': ?instance.paymentDateElement?.toJson(),
+      'payee': ?instance.payee?.toJson(),
       'recipient': instance.recipient.toJson(),
       'amount': instance.amount.toJson(),
-      if (instance.paymentStatus?.toJson() case final value?)
-        'paymentStatus': value,
+      'paymentStatus': ?instance.paymentStatus?.toJson(),
     };
 
 const _$R5ResourceTypeEnumMap = {
@@ -289,370 +282,334 @@ const _$R5ResourceTypeEnumMap = {
   R5ResourceType.VisionPrescription: 'VisionPrescription',
 };
 
-_$PaymentReconciliationImpl _$$PaymentReconciliationImplFromJson(
-        Map<String, dynamic> json) =>
-    _$PaymentReconciliationImpl(
-      resourceType: $enumDecodeNullable(
-              _$R5ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: R5ResourceType.PaymentReconciliation) ??
-          R5ResourceType.PaymentReconciliation,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      identifier: (json['identifier'] as List<dynamic>?)
-          ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      type: CodeableConcept.fromJson(json['type'] as Map<String, dynamic>),
-      status: json['status'] == null ? null : FhirCode.fromJson(json['status']),
-      statusElement: json['_status'] == null
-          ? null
-          : Element.fromJson(json['_status'] as Map<String, dynamic>),
-      kind: json['kind'] == null
-          ? null
-          : CodeableConcept.fromJson(json['kind'] as Map<String, dynamic>),
-      period: json['period'] == null
-          ? null
-          : Period.fromJson(json['period'] as Map<String, dynamic>),
-      created: json['created'] == null
-          ? null
-          : FhirDateTime.fromJson(json['created'] as String),
-      createdElement: json['_created'] == null
-          ? null
-          : Element.fromJson(json['_created'] as Map<String, dynamic>),
-      enterer: json['enterer'] == null
-          ? null
-          : Reference.fromJson(json['enterer'] as Map<String, dynamic>),
-      issuerType: json['issuerType'] == null
-          ? null
-          : CodeableConcept.fromJson(
-              json['issuerType'] as Map<String, dynamic>),
-      paymentIssuer: json['paymentIssuer'] == null
-          ? null
-          : Reference.fromJson(json['paymentIssuer'] as Map<String, dynamic>),
-      request: json['request'] == null
-          ? null
-          : Reference.fromJson(json['request'] as Map<String, dynamic>),
-      requestor: json['requestor'] == null
-          ? null
-          : Reference.fromJson(json['requestor'] as Map<String, dynamic>),
-      outcome:
-          json['outcome'] == null ? null : FhirCode.fromJson(json['outcome']),
-      outcomeElement: json['_outcome'] == null
-          ? null
-          : Element.fromJson(json['_outcome'] as Map<String, dynamic>),
-      disposition: json['disposition'] as String?,
-      dispositionElement: json['_disposition'] == null
-          ? null
-          : Element.fromJson(json['_disposition'] as Map<String, dynamic>),
-      date: json['date'] == null
-          ? null
-          : FhirDate.fromJson(json['date'] as String),
-      dateElement: json['_date'] == null
-          ? null
-          : Element.fromJson(json['_date'] as Map<String, dynamic>),
-      location: json['location'] == null
-          ? null
-          : Reference.fromJson(json['location'] as Map<String, dynamic>),
-      method: json['method'] == null
-          ? null
-          : CodeableConcept.fromJson(json['method'] as Map<String, dynamic>),
-      cardBrand: json['cardBrand'] as String?,
-      cardBrandElement: json['_cardBrand'] == null
-          ? null
-          : Element.fromJson(json['_cardBrand'] as Map<String, dynamic>),
-      accountNumber: json['accountNumber'] as String?,
-      accountNumberElement: json['_accountNumber'] == null
-          ? null
-          : Element.fromJson(json['_accountNumber'] as Map<String, dynamic>),
-      expirationDate: json['expirationDate'] == null
-          ? null
-          : FhirDate.fromJson(json['expirationDate'] as String),
-      expirationDateElement: json['_expirationDate'] == null
-          ? null
-          : Element.fromJson(json['_expirationDate'] as Map<String, dynamic>),
-      processor: json['processor'] as String?,
-      processorElement: json['_processor'] == null
-          ? null
-          : Element.fromJson(json['_processor'] as Map<String, dynamic>),
-      referenceNumber: json['referenceNumber'] as String?,
-      referenceNumberElement: json['_referenceNumber'] == null
-          ? null
-          : Element.fromJson(json['_referenceNumber'] as Map<String, dynamic>),
-      authorization: json['authorization'] as String?,
-      authorizationElement: json['_authorization'] == null
-          ? null
-          : Element.fromJson(json['_authorization'] as Map<String, dynamic>),
-      tenderedAmount: json['tenderedAmount'] == null
-          ? null
-          : Money.fromJson(json['tenderedAmount'] as Map<String, dynamic>),
-      returnedAmount: json['returnedAmount'] == null
-          ? null
-          : Money.fromJson(json['returnedAmount'] as Map<String, dynamic>),
-      amount: Money.fromJson(json['amount'] as Map<String, dynamic>),
-      paymentIdentifier: json['paymentIdentifier'] == null
-          ? null
-          : Identifier.fromJson(
-              json['paymentIdentifier'] as Map<String, dynamic>),
-      allocation: (json['allocation'] as List<dynamic>?)
-          ?.map((e) => PaymentReconciliationAllocation.fromJson(
-              e as Map<String, dynamic>))
-          .toList(),
-      formCode: json['formCode'] == null
-          ? null
-          : CodeableConcept.fromJson(json['formCode'] as Map<String, dynamic>),
-      processNote: (json['processNote'] as List<dynamic>?)
-          ?.map((e) => PaymentReconciliationProcessNote.fromJson(
-              e as Map<String, dynamic>))
-          .toList(),
-    );
+_PaymentReconciliation _$PaymentReconciliationFromJson(
+  Map<String, dynamic> json,
+) => _PaymentReconciliation(
+  resourceType:
+      $enumDecodeNullable(
+        _$R5ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: R5ResourceType.PaymentReconciliation,
+      ) ??
+      R5ResourceType.PaymentReconciliation,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  identifier: (json['identifier'] as List<dynamic>?)
+      ?.map((e) => Identifier.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  type: CodeableConcept.fromJson(json['type'] as Map<String, dynamic>),
+  status: json['status'] == null ? null : FhirCode.fromJson(json['status']),
+  statusElement: json['_status'] == null
+      ? null
+      : Element.fromJson(json['_status'] as Map<String, dynamic>),
+  kind: json['kind'] == null
+      ? null
+      : CodeableConcept.fromJson(json['kind'] as Map<String, dynamic>),
+  period: json['period'] == null
+      ? null
+      : Period.fromJson(json['period'] as Map<String, dynamic>),
+  created: json['created'] == null
+      ? null
+      : FhirDateTime.fromJson(json['created'] as String),
+  createdElement: json['_created'] == null
+      ? null
+      : Element.fromJson(json['_created'] as Map<String, dynamic>),
+  enterer: json['enterer'] == null
+      ? null
+      : Reference.fromJson(json['enterer'] as Map<String, dynamic>),
+  issuerType: json['issuerType'] == null
+      ? null
+      : CodeableConcept.fromJson(json['issuerType'] as Map<String, dynamic>),
+  paymentIssuer: json['paymentIssuer'] == null
+      ? null
+      : Reference.fromJson(json['paymentIssuer'] as Map<String, dynamic>),
+  request: json['request'] == null
+      ? null
+      : Reference.fromJson(json['request'] as Map<String, dynamic>),
+  requestor: json['requestor'] == null
+      ? null
+      : Reference.fromJson(json['requestor'] as Map<String, dynamic>),
+  outcome: json['outcome'] == null ? null : FhirCode.fromJson(json['outcome']),
+  outcomeElement: json['_outcome'] == null
+      ? null
+      : Element.fromJson(json['_outcome'] as Map<String, dynamic>),
+  disposition: json['disposition'] as String?,
+  dispositionElement: json['_disposition'] == null
+      ? null
+      : Element.fromJson(json['_disposition'] as Map<String, dynamic>),
+  date: json['date'] == null ? null : FhirDate.fromJson(json['date'] as String),
+  dateElement: json['_date'] == null
+      ? null
+      : Element.fromJson(json['_date'] as Map<String, dynamic>),
+  location: json['location'] == null
+      ? null
+      : Reference.fromJson(json['location'] as Map<String, dynamic>),
+  method: json['method'] == null
+      ? null
+      : CodeableConcept.fromJson(json['method'] as Map<String, dynamic>),
+  cardBrand: json['cardBrand'] as String?,
+  cardBrandElement: json['_cardBrand'] == null
+      ? null
+      : Element.fromJson(json['_cardBrand'] as Map<String, dynamic>),
+  accountNumber: json['accountNumber'] as String?,
+  accountNumberElement: json['_accountNumber'] == null
+      ? null
+      : Element.fromJson(json['_accountNumber'] as Map<String, dynamic>),
+  expirationDate: json['expirationDate'] == null
+      ? null
+      : FhirDate.fromJson(json['expirationDate'] as String),
+  expirationDateElement: json['_expirationDate'] == null
+      ? null
+      : Element.fromJson(json['_expirationDate'] as Map<String, dynamic>),
+  processor: json['processor'] as String?,
+  processorElement: json['_processor'] == null
+      ? null
+      : Element.fromJson(json['_processor'] as Map<String, dynamic>),
+  referenceNumber: json['referenceNumber'] as String?,
+  referenceNumberElement: json['_referenceNumber'] == null
+      ? null
+      : Element.fromJson(json['_referenceNumber'] as Map<String, dynamic>),
+  authorization: json['authorization'] as String?,
+  authorizationElement: json['_authorization'] == null
+      ? null
+      : Element.fromJson(json['_authorization'] as Map<String, dynamic>),
+  tenderedAmount: json['tenderedAmount'] == null
+      ? null
+      : Money.fromJson(json['tenderedAmount'] as Map<String, dynamic>),
+  returnedAmount: json['returnedAmount'] == null
+      ? null
+      : Money.fromJson(json['returnedAmount'] as Map<String, dynamic>),
+  amount: Money.fromJson(json['amount'] as Map<String, dynamic>),
+  paymentIdentifier: json['paymentIdentifier'] == null
+      ? null
+      : Identifier.fromJson(json['paymentIdentifier'] as Map<String, dynamic>),
+  allocation: (json['allocation'] as List<dynamic>?)
+      ?.map(
+        (e) =>
+            PaymentReconciliationAllocation.fromJson(e as Map<String, dynamic>),
+      )
+      .toList(),
+  formCode: json['formCode'] == null
+      ? null
+      : CodeableConcept.fromJson(json['formCode'] as Map<String, dynamic>),
+  processNote: (json['processNote'] as List<dynamic>?)
+      ?.map(
+        (e) => PaymentReconciliationProcessNote.fromJson(
+          e as Map<String, dynamic>,
+        ),
+      )
+      .toList(),
+);
 
-Map<String, dynamic> _$$PaymentReconciliationImplToJson(
-        _$PaymentReconciliationImpl instance) =>
-    <String, dynamic>{
-      'resourceType': _$R5ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.identifier?.map((e) => e.toJson()).toList()
-          case final value?)
-        'identifier': value,
-      'type': instance.type.toJson(),
-      if (instance.status?.toJson() case final value?) 'status': value,
-      if (instance.statusElement?.toJson() case final value?) '_status': value,
-      if (instance.kind?.toJson() case final value?) 'kind': value,
-      if (instance.period?.toJson() case final value?) 'period': value,
-      if (instance.created?.toJson() case final value?) 'created': value,
-      if (instance.createdElement?.toJson() case final value?)
-        '_created': value,
-      if (instance.enterer?.toJson() case final value?) 'enterer': value,
-      if (instance.issuerType?.toJson() case final value?) 'issuerType': value,
-      if (instance.paymentIssuer?.toJson() case final value?)
-        'paymentIssuer': value,
-      if (instance.request?.toJson() case final value?) 'request': value,
-      if (instance.requestor?.toJson() case final value?) 'requestor': value,
-      if (instance.outcome?.toJson() case final value?) 'outcome': value,
-      if (instance.outcomeElement?.toJson() case final value?)
-        '_outcome': value,
-      if (instance.disposition case final value?) 'disposition': value,
-      if (instance.dispositionElement?.toJson() case final value?)
-        '_disposition': value,
-      if (instance.date?.toJson() case final value?) 'date': value,
-      if (instance.dateElement?.toJson() case final value?) '_date': value,
-      if (instance.location?.toJson() case final value?) 'location': value,
-      if (instance.method?.toJson() case final value?) 'method': value,
-      if (instance.cardBrand case final value?) 'cardBrand': value,
-      if (instance.cardBrandElement?.toJson() case final value?)
-        '_cardBrand': value,
-      if (instance.accountNumber case final value?) 'accountNumber': value,
-      if (instance.accountNumberElement?.toJson() case final value?)
-        '_accountNumber': value,
-      if (instance.expirationDate?.toJson() case final value?)
-        'expirationDate': value,
-      if (instance.expirationDateElement?.toJson() case final value?)
-        '_expirationDate': value,
-      if (instance.processor case final value?) 'processor': value,
-      if (instance.processorElement?.toJson() case final value?)
-        '_processor': value,
-      if (instance.referenceNumber case final value?) 'referenceNumber': value,
-      if (instance.referenceNumberElement?.toJson() case final value?)
-        '_referenceNumber': value,
-      if (instance.authorization case final value?) 'authorization': value,
-      if (instance.authorizationElement?.toJson() case final value?)
-        '_authorization': value,
-      if (instance.tenderedAmount?.toJson() case final value?)
-        'tenderedAmount': value,
-      if (instance.returnedAmount?.toJson() case final value?)
-        'returnedAmount': value,
-      'amount': instance.amount.toJson(),
-      if (instance.paymentIdentifier?.toJson() case final value?)
-        'paymentIdentifier': value,
-      if (instance.allocation?.map((e) => e.toJson()).toList()
-          case final value?)
-        'allocation': value,
-      if (instance.formCode?.toJson() case final value?) 'formCode': value,
-      if (instance.processNote?.map((e) => e.toJson()).toList()
-          case final value?)
-        'processNote': value,
-    };
+Map<String, dynamic> _$PaymentReconciliationToJson(
+  _PaymentReconciliation instance,
+) => <String, dynamic>{
+  'resourceType': _$R5ResourceTypeEnumMap[instance.resourceType]!,
+  'id': ?instance.fhirId?.toJson(),
+  'meta': ?instance.meta?.toJson(),
+  'implicitRules': ?instance.implicitRules?.toJson(),
+  '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+  'language': ?instance.language?.toJson(),
+  '_language': ?instance.languageElement?.toJson(),
+  'text': ?instance.text?.toJson(),
+  'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'identifier': ?instance.identifier?.map((e) => e.toJson()).toList(),
+  'type': instance.type.toJson(),
+  'status': ?instance.status?.toJson(),
+  '_status': ?instance.statusElement?.toJson(),
+  'kind': ?instance.kind?.toJson(),
+  'period': ?instance.period?.toJson(),
+  'created': ?instance.created?.toJson(),
+  '_created': ?instance.createdElement?.toJson(),
+  'enterer': ?instance.enterer?.toJson(),
+  'issuerType': ?instance.issuerType?.toJson(),
+  'paymentIssuer': ?instance.paymentIssuer?.toJson(),
+  'request': ?instance.request?.toJson(),
+  'requestor': ?instance.requestor?.toJson(),
+  'outcome': ?instance.outcome?.toJson(),
+  '_outcome': ?instance.outcomeElement?.toJson(),
+  'disposition': ?instance.disposition,
+  '_disposition': ?instance.dispositionElement?.toJson(),
+  'date': ?instance.date?.toJson(),
+  '_date': ?instance.dateElement?.toJson(),
+  'location': ?instance.location?.toJson(),
+  'method': ?instance.method?.toJson(),
+  'cardBrand': ?instance.cardBrand,
+  '_cardBrand': ?instance.cardBrandElement?.toJson(),
+  'accountNumber': ?instance.accountNumber,
+  '_accountNumber': ?instance.accountNumberElement?.toJson(),
+  'expirationDate': ?instance.expirationDate?.toJson(),
+  '_expirationDate': ?instance.expirationDateElement?.toJson(),
+  'processor': ?instance.processor,
+  '_processor': ?instance.processorElement?.toJson(),
+  'referenceNumber': ?instance.referenceNumber,
+  '_referenceNumber': ?instance.referenceNumberElement?.toJson(),
+  'authorization': ?instance.authorization,
+  '_authorization': ?instance.authorizationElement?.toJson(),
+  'tenderedAmount': ?instance.tenderedAmount?.toJson(),
+  'returnedAmount': ?instance.returnedAmount?.toJson(),
+  'amount': instance.amount.toJson(),
+  'paymentIdentifier': ?instance.paymentIdentifier?.toJson(),
+  'allocation': ?instance.allocation?.map((e) => e.toJson()).toList(),
+  'formCode': ?instance.formCode?.toJson(),
+  'processNote': ?instance.processNote?.map((e) => e.toJson()).toList(),
+};
 
-_$PaymentReconciliationAllocationImpl
-    _$$PaymentReconciliationAllocationImplFromJson(Map<String, dynamic> json) =>
-        _$PaymentReconciliationAllocationImpl(
-          fhirId: json['id'] as String?,
-          extension_: (json['extension'] as List<dynamic>?)
-              ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-              .toList(),
-          modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-              ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-              .toList(),
-          identifier: json['identifier'] == null
-              ? null
-              : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
-          predecessor: json['predecessor'] == null
-              ? null
-              : Identifier.fromJson(
-                  json['predecessor'] as Map<String, dynamic>),
-          target: json['target'] == null
-              ? null
-              : Reference.fromJson(json['target'] as Map<String, dynamic>),
-          targetItemString: json['targetItemString'] as String?,
-          targetItemStringElement: json['_targetItemString'] == null
-              ? null
-              : Element.fromJson(
-                  json['_targetItemString'] as Map<String, dynamic>),
-          targetItemIdentifier: json['targetItemIdentifier'] == null
-              ? null
-              : Identifier.fromJson(
-                  json['targetItemIdentifier'] as Map<String, dynamic>),
-          targetItemPositiveInt: json['targetItemPositiveInt'] == null
-              ? null
-              : FhirPositiveInt.fromJson(json['targetItemPositiveInt']),
-          targetItemPositiveIntElement: json['_targetItemPositiveInt'] == null
-              ? null
-              : Element.fromJson(
-                  json['_targetItemPositiveInt'] as Map<String, dynamic>),
-          encounter: json['encounter'] == null
-              ? null
-              : Reference.fromJson(json['encounter'] as Map<String, dynamic>),
-          account: json['account'] == null
-              ? null
-              : Reference.fromJson(json['account'] as Map<String, dynamic>),
-          type: json['type'] == null
-              ? null
-              : CodeableConcept.fromJson(json['type'] as Map<String, dynamic>),
-          submitter: json['submitter'] == null
-              ? null
-              : Reference.fromJson(json['submitter'] as Map<String, dynamic>),
-          response: json['response'] == null
-              ? null
-              : Reference.fromJson(json['response'] as Map<String, dynamic>),
-          date: json['date'] == null
-              ? null
-              : FhirDate.fromJson(json['date'] as String),
-          dateElement: json['_date'] == null
-              ? null
-              : Element.fromJson(json['_date'] as Map<String, dynamic>),
-          responsible: json['responsible'] == null
-              ? null
-              : Reference.fromJson(json['responsible'] as Map<String, dynamic>),
-          payee: json['payee'] == null
-              ? null
-              : Reference.fromJson(json['payee'] as Map<String, dynamic>),
-          amount: json['amount'] == null
-              ? null
-              : Money.fromJson(json['amount'] as Map<String, dynamic>),
-        );
+_PaymentReconciliationAllocation _$PaymentReconciliationAllocationFromJson(
+  Map<String, dynamic> json,
+) => _PaymentReconciliationAllocation(
+  fhirId: json['id'] as String?,
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  identifier: json['identifier'] == null
+      ? null
+      : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
+  predecessor: json['predecessor'] == null
+      ? null
+      : Identifier.fromJson(json['predecessor'] as Map<String, dynamic>),
+  target: json['target'] == null
+      ? null
+      : Reference.fromJson(json['target'] as Map<String, dynamic>),
+  targetItemString: json['targetItemString'] as String?,
+  targetItemStringElement: json['_targetItemString'] == null
+      ? null
+      : Element.fromJson(json['_targetItemString'] as Map<String, dynamic>),
+  targetItemIdentifier: json['targetItemIdentifier'] == null
+      ? null
+      : Identifier.fromJson(
+          json['targetItemIdentifier'] as Map<String, dynamic>,
+        ),
+  targetItemPositiveInt: json['targetItemPositiveInt'] == null
+      ? null
+      : FhirPositiveInt.fromJson(json['targetItemPositiveInt']),
+  targetItemPositiveIntElement: json['_targetItemPositiveInt'] == null
+      ? null
+      : Element.fromJson(
+          json['_targetItemPositiveInt'] as Map<String, dynamic>,
+        ),
+  encounter: json['encounter'] == null
+      ? null
+      : Reference.fromJson(json['encounter'] as Map<String, dynamic>),
+  account: json['account'] == null
+      ? null
+      : Reference.fromJson(json['account'] as Map<String, dynamic>),
+  type: json['type'] == null
+      ? null
+      : CodeableConcept.fromJson(json['type'] as Map<String, dynamic>),
+  submitter: json['submitter'] == null
+      ? null
+      : Reference.fromJson(json['submitter'] as Map<String, dynamic>),
+  response: json['response'] == null
+      ? null
+      : Reference.fromJson(json['response'] as Map<String, dynamic>),
+  date: json['date'] == null ? null : FhirDate.fromJson(json['date'] as String),
+  dateElement: json['_date'] == null
+      ? null
+      : Element.fromJson(json['_date'] as Map<String, dynamic>),
+  responsible: json['responsible'] == null
+      ? null
+      : Reference.fromJson(json['responsible'] as Map<String, dynamic>),
+  payee: json['payee'] == null
+      ? null
+      : Reference.fromJson(json['payee'] as Map<String, dynamic>),
+  amount: json['amount'] == null
+      ? null
+      : Money.fromJson(json['amount'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$PaymentReconciliationAllocationImplToJson(
-        _$PaymentReconciliationAllocationImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      if (instance.predecessor?.toJson() case final value?)
-        'predecessor': value,
-      if (instance.target?.toJson() case final value?) 'target': value,
-      if (instance.targetItemString case final value?)
-        'targetItemString': value,
-      if (instance.targetItemStringElement?.toJson() case final value?)
-        '_targetItemString': value,
-      if (instance.targetItemIdentifier?.toJson() case final value?)
-        'targetItemIdentifier': value,
-      if (instance.targetItemPositiveInt?.toJson() case final value?)
-        'targetItemPositiveInt': value,
-      if (instance.targetItemPositiveIntElement?.toJson() case final value?)
-        '_targetItemPositiveInt': value,
-      if (instance.encounter?.toJson() case final value?) 'encounter': value,
-      if (instance.account?.toJson() case final value?) 'account': value,
-      if (instance.type?.toJson() case final value?) 'type': value,
-      if (instance.submitter?.toJson() case final value?) 'submitter': value,
-      if (instance.response?.toJson() case final value?) 'response': value,
-      if (instance.date?.toJson() case final value?) 'date': value,
-      if (instance.dateElement?.toJson() case final value?) '_date': value,
-      if (instance.responsible?.toJson() case final value?)
-        'responsible': value,
-      if (instance.payee?.toJson() case final value?) 'payee': value,
-      if (instance.amount?.toJson() case final value?) 'amount': value,
-    };
+Map<String, dynamic> _$PaymentReconciliationAllocationToJson(
+  _PaymentReconciliationAllocation instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId,
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'identifier': ?instance.identifier?.toJson(),
+  'predecessor': ?instance.predecessor?.toJson(),
+  'target': ?instance.target?.toJson(),
+  'targetItemString': ?instance.targetItemString,
+  '_targetItemString': ?instance.targetItemStringElement?.toJson(),
+  'targetItemIdentifier': ?instance.targetItemIdentifier?.toJson(),
+  'targetItemPositiveInt': ?instance.targetItemPositiveInt?.toJson(),
+  '_targetItemPositiveInt': ?instance.targetItemPositiveIntElement?.toJson(),
+  'encounter': ?instance.encounter?.toJson(),
+  'account': ?instance.account?.toJson(),
+  'type': ?instance.type?.toJson(),
+  'submitter': ?instance.submitter?.toJson(),
+  'response': ?instance.response?.toJson(),
+  'date': ?instance.date?.toJson(),
+  '_date': ?instance.dateElement?.toJson(),
+  'responsible': ?instance.responsible?.toJson(),
+  'payee': ?instance.payee?.toJson(),
+  'amount': ?instance.amount?.toJson(),
+};
 
-_$PaymentReconciliationProcessNoteImpl
-    _$$PaymentReconciliationProcessNoteImplFromJson(
-            Map<String, dynamic> json) =>
-        _$PaymentReconciliationProcessNoteImpl(
-          fhirId: json['id'] as String?,
-          extension_: (json['extension'] as List<dynamic>?)
-              ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-              .toList(),
-          modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-              ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-              .toList(),
-          type: json['type'] == null ? null : FhirCode.fromJson(json['type']),
-          typeElement: json['_type'] == null
-              ? null
-              : Element.fromJson(json['_type'] as Map<String, dynamic>),
-          text: json['text'] as String?,
-          textElement: json['_text'] == null
-              ? null
-              : Element.fromJson(json['_text'] as Map<String, dynamic>),
-        );
+_PaymentReconciliationProcessNote _$PaymentReconciliationProcessNoteFromJson(
+  Map<String, dynamic> json,
+) => _PaymentReconciliationProcessNote(
+  fhirId: json['id'] as String?,
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  type: json['type'] == null ? null : FhirCode.fromJson(json['type']),
+  typeElement: json['_type'] == null
+      ? null
+      : Element.fromJson(json['_type'] as Map<String, dynamic>),
+  text: json['text'] as String?,
+  textElement: json['_text'] == null
+      ? null
+      : Element.fromJson(json['_text'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$PaymentReconciliationProcessNoteImplToJson(
-        _$PaymentReconciliationProcessNoteImpl instance) =>
-    <String, dynamic>{
-      if (instance.fhirId case final value?) 'id': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.type?.toJson() case final value?) 'type': value,
-      if (instance.typeElement?.toJson() case final value?) '_type': value,
-      if (instance.text case final value?) 'text': value,
-      if (instance.textElement?.toJson() case final value?) '_text': value,
-    };
+Map<String, dynamic> _$PaymentReconciliationProcessNoteToJson(
+  _PaymentReconciliationProcessNote instance,
+) => <String, dynamic>{
+  'id': ?instance.fhirId,
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'type': ?instance.type?.toJson(),
+  '_type': ?instance.typeElement?.toJson(),
+  'text': ?instance.text,
+  '_text': ?instance.textElement?.toJson(),
+};

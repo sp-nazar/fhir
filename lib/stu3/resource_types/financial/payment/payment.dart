@@ -151,7 +151,7 @@ class PaymentReconciliation with Resource, _$PaymentReconciliation {
 }
 
 @freezed
-class PaymentReconciliationDetail with _$PaymentReconciliationDetail {
+sealed class PaymentReconciliationDetail with _$PaymentReconciliationDetail {
   const PaymentReconciliationDetail._();
   const factory PaymentReconciliationDetail({
     required CodeableConcept type,
@@ -200,7 +200,7 @@ class PaymentReconciliationDetail with _$PaymentReconciliationDetail {
 }
 
 @freezed
-class PaymentReconciliationProcessNote with _$PaymentReconciliationProcessNote {
+sealed class PaymentReconciliationProcessNote with _$PaymentReconciliationProcessNote {
   const PaymentReconciliationProcessNote._();
   const factory PaymentReconciliationProcessNote({
     CodeableConcept? type,

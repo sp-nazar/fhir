@@ -6,149 +6,136 @@ part of 'clinical_decision_support.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$GuidanceResponseImpl _$$GuidanceResponseImplFromJson(
-        Map<String, dynamic> json) =>
-    _$GuidanceResponseImpl(
-      resourceType: $enumDecodeNullable(
-              _$Stu3ResourceTypeEnumMap, json['resourceType'],
-              unknownValue: Stu3ResourceType.GuidanceResponse) ??
-          Stu3ResourceType.GuidanceResponse,
-      dbId: (json['dbId'] as num?)?.toInt(),
-      fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
-      meta: json['meta'] == null
-          ? null
-          : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
-      implicitRules: json['implicitRules'] == null
-          ? null
-          : FhirUri.fromJson(json['implicitRules']),
-      implicitRulesElement: json['_implicitRules'] == null
-          ? null
-          : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
-      language:
-          json['language'] == null ? null : FhirCode.fromJson(json['language']),
-      languageElement: json['_language'] == null
-          ? null
-          : Element.fromJson(json['_language'] as Map<String, dynamic>),
-      text: json['text'] == null
-          ? null
-          : Narrative.fromJson(json['text'] as Map<String, dynamic>),
-      contained: (json['contained'] as List<dynamic>?)
-          ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      extension_: (json['extension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      modifierExtension: (json['modifierExtension'] as List<dynamic>?)
-          ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      requestId:
-          json['requestId'] == null ? null : FhirId.fromJson(json['requestId']),
-      requestIdElement: json['_requestId'] == null
-          ? null
-          : Element.fromJson(json['_requestId'] as Map<String, dynamic>),
-      identifier: json['identifier'] == null
-          ? null
-          : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
-      module: Reference.fromJson(json['module'] as Map<String, dynamic>),
-      status:
-          $enumDecodeNullable(_$GuidanceResponseStatusEnumMap, json['status']),
-      statusElement: json['_status'] == null
-          ? null
-          : Element.fromJson(json['_status'] as Map<String, dynamic>),
-      subject: json['subject'] == null
-          ? null
-          : Reference.fromJson(json['subject'] as Map<String, dynamic>),
-      context: json['context'] == null
-          ? null
-          : Reference.fromJson(json['context'] as Map<String, dynamic>),
-      occurrenceDateTime: json['occurrenceDateTime'] == null
-          ? null
-          : FhirDateTime.fromJson(json['occurrenceDateTime'] as String),
-      occurrenceDateTimeElement: json['_occurrenceDateTime'] == null
-          ? null
-          : Element.fromJson(
-              json['_occurrenceDateTime'] as Map<String, dynamic>),
-      performer: json['performer'] == null
-          ? null
-          : Reference.fromJson(json['performer'] as Map<String, dynamic>),
-      reasonCodeableConcept: json['reasonCodeableConcept'] == null
-          ? null
-          : CodeableConcept.fromJson(
-              json['reasonCodeableConcept'] as Map<String, dynamic>),
-      reasonReference: json['reasonReference'] == null
-          ? null
-          : Reference.fromJson(json['reasonReference'] as Map<String, dynamic>),
-      note: (json['note'] as List<dynamic>?)
-          ?.map((e) => Annotation.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      evaluationMessage: (json['evaluationMessage'] as List<dynamic>?)
-          ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      outputParameters: json['outputParameters'] == null
-          ? null
-          : Reference.fromJson(
-              json['outputParameters'] as Map<String, dynamic>),
-      result: json['result'] == null
-          ? null
-          : Reference.fromJson(json['result'] as Map<String, dynamic>),
-      dataRequirement: (json['dataRequirement'] as List<dynamic>?)
-          ?.map((e) => DataRequirement.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_GuidanceResponse _$GuidanceResponseFromJson(
+  Map<String, dynamic> json,
+) => _GuidanceResponse(
+  resourceType:
+      $enumDecodeNullable(
+        _$Stu3ResourceTypeEnumMap,
+        json['resourceType'],
+        unknownValue: Stu3ResourceType.GuidanceResponse,
+      ) ??
+      Stu3ResourceType.GuidanceResponse,
+  dbId: (json['dbId'] as num?)?.toInt(),
+  fhirId: json['id'] == null ? null : FhirId.fromJson(json['id']),
+  meta: json['meta'] == null
+      ? null
+      : FhirMeta.fromJson(json['meta'] as Map<String, dynamic>),
+  implicitRules: json['implicitRules'] == null
+      ? null
+      : FhirUri.fromJson(json['implicitRules']),
+  implicitRulesElement: json['_implicitRules'] == null
+      ? null
+      : Element.fromJson(json['_implicitRules'] as Map<String, dynamic>),
+  language: json['language'] == null
+      ? null
+      : FhirCode.fromJson(json['language']),
+  languageElement: json['_language'] == null
+      ? null
+      : Element.fromJson(json['_language'] as Map<String, dynamic>),
+  text: json['text'] == null
+      ? null
+      : Narrative.fromJson(json['text'] as Map<String, dynamic>),
+  contained: (json['contained'] as List<dynamic>?)
+      ?.map((e) => Resource.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  extension_: (json['extension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  modifierExtension: (json['modifierExtension'] as List<dynamic>?)
+      ?.map((e) => FhirExtension.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  requestId: json['requestId'] == null
+      ? null
+      : FhirId.fromJson(json['requestId']),
+  requestIdElement: json['_requestId'] == null
+      ? null
+      : Element.fromJson(json['_requestId'] as Map<String, dynamic>),
+  identifier: json['identifier'] == null
+      ? null
+      : Identifier.fromJson(json['identifier'] as Map<String, dynamic>),
+  module: Reference.fromJson(json['module'] as Map<String, dynamic>),
+  status: $enumDecodeNullable(_$GuidanceResponseStatusEnumMap, json['status']),
+  statusElement: json['_status'] == null
+      ? null
+      : Element.fromJson(json['_status'] as Map<String, dynamic>),
+  subject: json['subject'] == null
+      ? null
+      : Reference.fromJson(json['subject'] as Map<String, dynamic>),
+  context: json['context'] == null
+      ? null
+      : Reference.fromJson(json['context'] as Map<String, dynamic>),
+  occurrenceDateTime: json['occurrenceDateTime'] == null
+      ? null
+      : FhirDateTime.fromJson(json['occurrenceDateTime'] as String),
+  occurrenceDateTimeElement: json['_occurrenceDateTime'] == null
+      ? null
+      : Element.fromJson(json['_occurrenceDateTime'] as Map<String, dynamic>),
+  performer: json['performer'] == null
+      ? null
+      : Reference.fromJson(json['performer'] as Map<String, dynamic>),
+  reasonCodeableConcept: json['reasonCodeableConcept'] == null
+      ? null
+      : CodeableConcept.fromJson(
+          json['reasonCodeableConcept'] as Map<String, dynamic>,
+        ),
+  reasonReference: json['reasonReference'] == null
+      ? null
+      : Reference.fromJson(json['reasonReference'] as Map<String, dynamic>),
+  note: (json['note'] as List<dynamic>?)
+      ?.map((e) => Annotation.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  evaluationMessage: (json['evaluationMessage'] as List<dynamic>?)
+      ?.map((e) => Reference.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  outputParameters: json['outputParameters'] == null
+      ? null
+      : Reference.fromJson(json['outputParameters'] as Map<String, dynamic>),
+  result: json['result'] == null
+      ? null
+      : Reference.fromJson(json['result'] as Map<String, dynamic>),
+  dataRequirement: (json['dataRequirement'] as List<dynamic>?)
+      ?.map((e) => DataRequirement.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$GuidanceResponseImplToJson(
-        _$GuidanceResponseImpl instance) =>
-    <String, dynamic>{
-      'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
-      if (instance.fhirId?.toJson() case final value?) 'id': value,
-      if (instance.meta?.toJson() case final value?) 'meta': value,
-      if (instance.implicitRules?.toJson() case final value?)
-        'implicitRules': value,
-      if (instance.implicitRulesElement?.toJson() case final value?)
-        '_implicitRules': value,
-      if (instance.language?.toJson() case final value?) 'language': value,
-      if (instance.languageElement?.toJson() case final value?)
-        '_language': value,
-      if (instance.text?.toJson() case final value?) 'text': value,
-      if (instance.contained?.map((e) => e.toJson()).toList() case final value?)
-        'contained': value,
-      if (instance.extension_?.map((e) => e.toJson()).toList()
-          case final value?)
-        'extension': value,
-      if (instance.modifierExtension?.map((e) => e.toJson()).toList()
-          case final value?)
-        'modifierExtension': value,
-      if (instance.requestId?.toJson() case final value?) 'requestId': value,
-      if (instance.requestIdElement?.toJson() case final value?)
-        '_requestId': value,
-      if (instance.identifier?.toJson() case final value?) 'identifier': value,
-      'module': instance.module.toJson(),
-      if (_$GuidanceResponseStatusEnumMap[instance.status] case final value?)
-        'status': value,
-      if (instance.statusElement?.toJson() case final value?) '_status': value,
-      if (instance.subject?.toJson() case final value?) 'subject': value,
-      if (instance.context?.toJson() case final value?) 'context': value,
-      if (instance.occurrenceDateTime?.toJson() case final value?)
-        'occurrenceDateTime': value,
-      if (instance.occurrenceDateTimeElement?.toJson() case final value?)
-        '_occurrenceDateTime': value,
-      if (instance.performer?.toJson() case final value?) 'performer': value,
-      if (instance.reasonCodeableConcept?.toJson() case final value?)
-        'reasonCodeableConcept': value,
-      if (instance.reasonReference?.toJson() case final value?)
-        'reasonReference': value,
-      if (instance.note?.map((e) => e.toJson()).toList() case final value?)
-        'note': value,
-      if (instance.evaluationMessage?.map((e) => e.toJson()).toList()
-          case final value?)
-        'evaluationMessage': value,
-      if (instance.outputParameters?.toJson() case final value?)
-        'outputParameters': value,
-      if (instance.result?.toJson() case final value?) 'result': value,
-      if (instance.dataRequirement?.map((e) => e.toJson()).toList()
-          case final value?)
-        'dataRequirement': value,
-    };
+Map<String, dynamic> _$GuidanceResponseToJson(
+  _GuidanceResponse instance,
+) => <String, dynamic>{
+  'resourceType': _$Stu3ResourceTypeEnumMap[instance.resourceType]!,
+  'id': ?instance.fhirId?.toJson(),
+  'meta': ?instance.meta?.toJson(),
+  'implicitRules': ?instance.implicitRules?.toJson(),
+  '_implicitRules': ?instance.implicitRulesElement?.toJson(),
+  'language': ?instance.language?.toJson(),
+  '_language': ?instance.languageElement?.toJson(),
+  'text': ?instance.text?.toJson(),
+  'contained': ?instance.contained?.map((e) => e.toJson()).toList(),
+  'extension': ?instance.extension_?.map((e) => e.toJson()).toList(),
+  'modifierExtension': ?instance.modifierExtension
+      ?.map((e) => e.toJson())
+      .toList(),
+  'requestId': ?instance.requestId?.toJson(),
+  '_requestId': ?instance.requestIdElement?.toJson(),
+  'identifier': ?instance.identifier?.toJson(),
+  'module': instance.module.toJson(),
+  'status': ?_$GuidanceResponseStatusEnumMap[instance.status],
+  '_status': ?instance.statusElement?.toJson(),
+  'subject': ?instance.subject?.toJson(),
+  'context': ?instance.context?.toJson(),
+  'occurrenceDateTime': ?instance.occurrenceDateTime?.toJson(),
+  '_occurrenceDateTime': ?instance.occurrenceDateTimeElement?.toJson(),
+  'performer': ?instance.performer?.toJson(),
+  'reasonCodeableConcept': ?instance.reasonCodeableConcept?.toJson(),
+  'reasonReference': ?instance.reasonReference?.toJson(),
+  'note': ?instance.note?.map((e) => e.toJson()).toList(),
+  'evaluationMessage': ?instance.evaluationMessage
+      ?.map((e) => e.toJson())
+      .toList(),
+  'outputParameters': ?instance.outputParameters?.toJson(),
+  'result': ?instance.result?.toJson(),
+  'dataRequirement': ?instance.dataRequirement?.map((e) => e.toJson()).toList(),
+};
 
 const _$Stu3ResourceTypeEnumMap = {
   Stu3ResourceType.Account: 'Account',

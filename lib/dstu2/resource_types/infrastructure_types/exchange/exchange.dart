@@ -79,7 +79,7 @@ class MessageHeader with Resource, _$MessageHeader {
 }
 
 @freezed
-class MessageHeaderResponse with _$MessageHeaderResponse {
+sealed class MessageHeaderResponse with _$MessageHeaderResponse {
   const MessageHeaderResponse._();
   const factory MessageHeaderResponse({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -128,7 +128,7 @@ class MessageHeaderResponse with _$MessageHeaderResponse {
 }
 
 @freezed
-class MessageHeaderSource with _$MessageHeaderSource {
+sealed class MessageHeaderSource with _$MessageHeaderSource {
   const MessageHeaderSource._();
   const factory MessageHeaderSource({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -216,7 +216,7 @@ class MessageHeaderSource with _$MessageHeaderSource {
 }
 
 @freezed
-class MessageHeaderDestination with _$MessageHeaderDestination {
+sealed class MessageHeaderDestination with _$MessageHeaderDestination {
   const MessageHeaderDestination._();
   const factory MessageHeaderDestination({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -323,7 +323,7 @@ class OperationOutcome with Resource, _$OperationOutcome {
 }
 
 @freezed
-class OperationOutcomeIssue with _$OperationOutcomeIssue {
+sealed class OperationOutcomeIssue with _$OperationOutcomeIssue {
   const OperationOutcomeIssue._();
   const factory OperationOutcomeIssue({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -427,7 +427,7 @@ class Parameters with Resource, _$Parameters {
 }
 
 @freezed
-class ParametersParameter with _$ParametersParameter {
+sealed class ParametersParameter with _$ParametersParameter {
   const ParametersParameter._();
   const factory ParametersParameter({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -651,7 +651,7 @@ class Subscription with Resource, _$Subscription {
 }
 
 @freezed
-class SubscriptionChannel with _$SubscriptionChannel {
+sealed class SubscriptionChannel with _$SubscriptionChannel {
   const SubscriptionChannel._();
   const factory SubscriptionChannel({
     @JsonKey(name: 'id') FhirId? fhirId,

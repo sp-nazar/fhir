@@ -587,7 +587,7 @@ class Bundle with Resource, _$Bundle {
 
 /// [BundleLink] A container for a collection of resources.
 @freezed
-class BundleLink with _$BundleLink {
+sealed class BundleLink with _$BundleLink {
   /// [BundleLink] A container for a collection of resources.
   const BundleLink._();
 
@@ -704,7 +704,7 @@ class BundleLink with _$BundleLink {
 
 /// [BundleEntry] A container for a collection of resources.
 @freezed
-class BundleEntry with _$BundleEntry {
+sealed class BundleEntry with _$BundleEntry {
   /// [BundleEntry] A container for a collection of resources.
   const BundleEntry._();
 
@@ -916,7 +916,7 @@ class BundleEntry with _$BundleEntry {
 
 /// [BundleSearch] A container for a collection of resources.
 @freezed
-class BundleSearch with _$BundleSearch {
+sealed class BundleSearch with _$BundleSearch {
   /// [BundleSearch] A container for a collection of resources.
   const BundleSearch._();
 
@@ -1035,7 +1035,7 @@ class BundleSearch with _$BundleSearch {
 
 /// [BundleRequest] A container for a collection of resources.
 @freezed
-class BundleRequest with _$BundleRequest {
+sealed class BundleRequest with _$BundleRequest {
   /// [BundleRequest] A container for a collection of resources.
   const BundleRequest._();
 
@@ -1214,7 +1214,7 @@ class BundleRequest with _$BundleRequest {
 
 /// [BundleResponse] A container for a collection of resources.
 @freezed
-class BundleResponse with _$BundleResponse {
+sealed class BundleResponse with _$BundleResponse {
   /// [BundleResponse] A container for a collection of resources.
   const BundleResponse._();
 
@@ -1564,7 +1564,7 @@ class Linkage with Resource, _$Linkage {
 
 /// [LinkageItem] Identifies two or more records (resource instances) that
 @freezed
-class LinkageItem with _$LinkageItem {
+sealed class LinkageItem with _$LinkageItem {
   /// [LinkageItem] Identifies two or more records (resource instances) that
   const LinkageItem._();
 
@@ -1949,7 +1949,7 @@ class MessageHeader with Resource, _$MessageHeader {
 
 /// [MessageHeaderDestination] The header for a message exchange that is
 @freezed
-class MessageHeaderDestination with _$MessageHeaderDestination {
+sealed class MessageHeaderDestination with _$MessageHeaderDestination {
   /// [MessageHeaderDestination] The header for a message exchange that is
   const MessageHeaderDestination._();
 
@@ -2084,7 +2084,7 @@ class MessageHeaderDestination with _$MessageHeaderDestination {
 
 /// [MessageHeaderSource] The header for a message exchange that is either
 @freezed
-class MessageHeaderSource with _$MessageHeaderSource {
+sealed class MessageHeaderSource with _$MessageHeaderSource {
   /// [MessageHeaderSource] The header for a message exchange that is either
   const MessageHeaderSource._();
 
@@ -2269,7 +2269,7 @@ class MessageHeaderSource with _$MessageHeaderSource {
 
 /// [MessageHeaderResponse] The header for a message exchange that is either
 @freezed
-class MessageHeaderResponse with _$MessageHeaderResponse {
+sealed class MessageHeaderResponse with _$MessageHeaderResponse {
   /// [MessageHeaderResponse] The header for a message exchange that is either
   const MessageHeaderResponse._();
 
@@ -2571,7 +2571,7 @@ class OperationOutcome with Resource, _$OperationOutcome {
 
 /// [OperationOutcomeIssue] A collection of error, warning, or information
 @freezed
-class OperationOutcomeIssue with _$OperationOutcomeIssue {
+sealed class OperationOutcomeIssue with _$OperationOutcomeIssue {
   /// [OperationOutcomeIssue] A collection of error, warning, or information
   const OperationOutcomeIssue._();
 
@@ -2887,7 +2887,7 @@ class Parameters with Resource, _$Parameters {
 
 /// [ParametersParameter] This resource is a non-persisted resource used to
 @freezed
-class ParametersParameter with _$ParametersParameter {
+sealed class ParametersParameter with _$ParametersParameter {
   /// [ParametersParameter] This resource is a non-persisted resource used to
   const ParametersParameter._();
 
@@ -3663,7 +3663,7 @@ class Subscription with Resource, _$Subscription {
 
 /// [SubscriptionChannel] The subscription resource is used to define a
 @freezed
-class SubscriptionChannel with _$SubscriptionChannel {
+sealed class SubscriptionChannel with _$SubscriptionChannel {
   /// [SubscriptionChannel] The subscription resource is used to define a
   const SubscriptionChannel._();
 
@@ -4311,7 +4311,7 @@ class SubscriptionTopic with Resource, _$SubscriptionTopic {
 
 /// [SubscriptionTopicResourceTrigger] Describes a stream of resource state changes or events and annotated with labels useful to filter projections from this topic.
 @freezed
-class SubscriptionTopicResourceTrigger with _$SubscriptionTopicResourceTrigger {
+sealed class SubscriptionTopicResourceTrigger with _$SubscriptionTopicResourceTrigger {
   /// [SubscriptionTopicResourceTrigger] Describes a stream of resource state changes or events and annotated with labels useful to filter projections from this topic.
   const SubscriptionTopicResourceTrigger._();
 
@@ -4398,7 +4398,7 @@ class SubscriptionTopicResourceTrigger with _$SubscriptionTopicResourceTrigger {
 
 /// [SubscriptionTopicQueryCriteria] Describes a stream of resource state changes or events and annotated with labels useful to filter projections from this topic.
 @freezed
-class SubscriptionTopicQueryCriteria with _$SubscriptionTopicQueryCriteria {
+sealed class SubscriptionTopicQueryCriteria with _$SubscriptionTopicQueryCriteria {
   /// [SubscriptionTopicQueryCriteria] Describes a stream of resource state changes or events and annotated with labels useful to filter projections from this topic.
   const SubscriptionTopicQueryCriteria._();
 
@@ -4486,7 +4486,7 @@ class SubscriptionTopicQueryCriteria with _$SubscriptionTopicQueryCriteria {
 
 /// [SubscriptionTopicEventTrigger] Describes a stream of resource state changes or events and annotated with labels useful to filter projections from this topic.
 @freezed
-class SubscriptionTopicEventTrigger with _$SubscriptionTopicEventTrigger {
+sealed class SubscriptionTopicEventTrigger with _$SubscriptionTopicEventTrigger {
   /// [SubscriptionTopicEventTrigger] Describes a stream of resource state changes or events and annotated with labels useful to filter projections from this topic.
   const SubscriptionTopicEventTrigger._();
 
@@ -4558,7 +4558,7 @@ class SubscriptionTopicEventTrigger with _$SubscriptionTopicEventTrigger {
 
 /// [SubscriptionTopicCanFilterBy] Describes a stream of resource state changes or events and annotated with labels useful to filter projections from this topic.
 @freezed
-class SubscriptionTopicCanFilterBy with _$SubscriptionTopicCanFilterBy {
+sealed class SubscriptionTopicCanFilterBy with _$SubscriptionTopicCanFilterBy {
   /// [SubscriptionTopicCanFilterBy] Describes a stream of resource state changes or events and annotated with labels useful to filter projections from this topic.
   const SubscriptionTopicCanFilterBy._();
 

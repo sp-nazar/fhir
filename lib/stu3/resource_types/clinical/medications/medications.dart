@@ -95,7 +95,7 @@ class Immunization with Resource, _$Immunization {
 }
 
 @freezed
-class ImmunizationPractitioner with _$ImmunizationPractitioner {
+sealed class ImmunizationPractitioner with _$ImmunizationPractitioner {
   const ImmunizationPractitioner._();
   const factory ImmunizationPractitioner({
     CodeableConcept? role,
@@ -138,7 +138,7 @@ class ImmunizationPractitioner with _$ImmunizationPractitioner {
 }
 
 @freezed
-class ImmunizationExplanation with _$ImmunizationExplanation {
+sealed class ImmunizationExplanation with _$ImmunizationExplanation {
   const ImmunizationExplanation._();
   const factory ImmunizationExplanation({
     List<CodeableConcept>? reason,
@@ -181,7 +181,7 @@ class ImmunizationExplanation with _$ImmunizationExplanation {
 }
 
 @freezed
-class ImmunizationReaction with _$ImmunizationReaction {
+sealed class ImmunizationReaction with _$ImmunizationReaction {
   const ImmunizationReaction._();
   const factory ImmunizationReaction({
     FhirDate? date,
@@ -227,7 +227,7 @@ class ImmunizationReaction with _$ImmunizationReaction {
 }
 
 @freezed
-class ImmunizationVaccinationProtocol with _$ImmunizationVaccinationProtocol {
+sealed class ImmunizationVaccinationProtocol with _$ImmunizationVaccinationProtocol {
   const ImmunizationVaccinationProtocol._();
   const factory ImmunizationVaccinationProtocol({
     FhirDecimal? doseSequence,
@@ -504,7 +504,7 @@ class Medication with Resource, _$Medication {
 }
 
 @freezed
-class MedicationIngredient with _$MedicationIngredient {
+sealed class MedicationIngredient with _$MedicationIngredient {
   const MedicationIngredient._();
   const factory MedicationIngredient({
     CodeableConcept? itemCodeableConcept,
@@ -550,7 +550,7 @@ class MedicationIngredient with _$MedicationIngredient {
 }
 
 @freezed
-class MedicationPackage with _$MedicationPackage {
+sealed class MedicationPackage with _$MedicationPackage {
   const MedicationPackage._();
   const factory MedicationPackage({
     CodeableConcept? container,
@@ -594,7 +594,7 @@ class MedicationPackage with _$MedicationPackage {
 }
 
 @freezed
-class MedicationContent with _$MedicationContent {
+sealed class MedicationContent with _$MedicationContent {
   const MedicationContent._();
   const factory MedicationContent({
     CodeableConcept? itemCodeableConcept,
@@ -638,7 +638,7 @@ class MedicationContent with _$MedicationContent {
 }
 
 @freezed
-class MedicationBatch with _$MedicationBatch {
+sealed class MedicationBatch with _$MedicationBatch {
   const MedicationBatch._();
   const factory MedicationBatch({
     String? lotNumber,
@@ -790,7 +790,7 @@ class MedicationAdministrationPerformer
 }
 
 @freezed
-class MedicationAdministrationDosage with _$MedicationAdministrationDosage {
+sealed class MedicationAdministrationDosage with _$MedicationAdministrationDosage {
   const MedicationAdministrationDosage._();
   const factory MedicationAdministrationDosage({
     String? text,
@@ -923,7 +923,7 @@ class MedicationDispense with Resource, _$MedicationDispense {
 }
 
 @freezed
-class MedicationDispensePerformer with _$MedicationDispensePerformer {
+sealed class MedicationDispensePerformer with _$MedicationDispensePerformer {
   const MedicationDispensePerformer._();
   const factory MedicationDispensePerformer({
     required Reference actor,
@@ -966,7 +966,7 @@ class MedicationDispensePerformer with _$MedicationDispensePerformer {
 }
 
 @freezed
-class MedicationDispenseSubstitution with _$MedicationDispenseSubstitution {
+sealed class MedicationDispenseSubstitution with _$MedicationDispenseSubstitution {
   const MedicationDispenseSubstitution._();
   const factory MedicationDispenseSubstitution({
     FhirBoolean? wasSubstituted,
@@ -1095,7 +1095,7 @@ class MedicationRequest with Resource, _$MedicationRequest {
 }
 
 @freezed
-class MedicationRequestRequester with _$MedicationRequestRequester {
+sealed class MedicationRequestRequester with _$MedicationRequestRequester {
   const MedicationRequestRequester._();
   const factory MedicationRequestRequester({
     required Reference agent,
@@ -1138,7 +1138,7 @@ class MedicationRequestRequester with _$MedicationRequestRequester {
 }
 
 @freezed
-class MedicationRequestDispenseRequest with _$MedicationRequestDispenseRequest {
+sealed class MedicationRequestDispenseRequest with _$MedicationRequestDispenseRequest {
   const MedicationRequestDispenseRequest._();
   const factory MedicationRequestDispenseRequest({
     Period? validityPeriod,
@@ -1171,7 +1171,7 @@ class MedicationRequestDispenseRequest with _$MedicationRequestDispenseRequest {
 }
 
 @freezed
-class MedicationRequestSubstitution with _$MedicationRequestSubstitution {
+sealed class MedicationRequestSubstitution with _$MedicationRequestSubstitution {
   const MedicationRequestSubstitution._();
   const factory MedicationRequestSubstitution({
     FhirBoolean? allowed,

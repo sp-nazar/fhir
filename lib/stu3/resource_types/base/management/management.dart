@@ -92,7 +92,7 @@ class Encounter with Resource, _$Encounter {
 }
 
 @freezed
-class EncounterStatusHistory with _$EncounterStatusHistory {
+sealed class EncounterStatusHistory with _$EncounterStatusHistory {
   const EncounterStatusHistory._();
   const factory EncounterStatusHistory({
     EncounterStatusHistoryStatus? status,
@@ -136,7 +136,7 @@ class EncounterStatusHistory with _$EncounterStatusHistory {
 }
 
 @freezed
-class EncounterClassHistory with _$EncounterClassHistory {
+sealed class EncounterClassHistory with _$EncounterClassHistory {
   const EncounterClassHistory._();
   const factory EncounterClassHistory({
     @JsonKey(name: 'class') required Coding class_,
@@ -179,7 +179,7 @@ class EncounterClassHistory with _$EncounterClassHistory {
 }
 
 @freezed
-class EncounterParticipant with _$EncounterParticipant {
+sealed class EncounterParticipant with _$EncounterParticipant {
   const EncounterParticipant._();
   const factory EncounterParticipant({
     List<CodeableConcept>? type,
@@ -223,7 +223,7 @@ class EncounterParticipant with _$EncounterParticipant {
 }
 
 @freezed
-class EncounterDiagnosis with _$EncounterDiagnosis {
+sealed class EncounterDiagnosis with _$EncounterDiagnosis {
   const EncounterDiagnosis._();
   const factory EncounterDiagnosis({
     required Reference condition,
@@ -268,7 +268,7 @@ class EncounterDiagnosis with _$EncounterDiagnosis {
 }
 
 @freezed
-class EncounterHospitalization with _$EncounterHospitalization {
+sealed class EncounterHospitalization with _$EncounterHospitalization {
   const EncounterHospitalization._();
   const factory EncounterHospitalization({
     Identifier? preAdmissionIdentifier,
@@ -318,7 +318,7 @@ class EncounterHospitalization with _$EncounterHospitalization {
 }
 
 @freezed
-class EncounterLocation with _$EncounterLocation {
+sealed class EncounterLocation with _$EncounterLocation {
   const EncounterLocation._();
   const factory EncounterLocation({
     required Reference location,
@@ -429,7 +429,7 @@ class EpisodeOfCare with Resource, _$EpisodeOfCare {
 }
 
 @freezed
-class EpisodeOfCareStatusHistory with _$EpisodeOfCareStatusHistory {
+sealed class EpisodeOfCareStatusHistory with _$EpisodeOfCareStatusHistory {
   const EpisodeOfCareStatusHistory._();
   const factory EpisodeOfCareStatusHistory({
     EpisodeOfCareStatusHistoryStatus? status,
@@ -473,7 +473,7 @@ class EpisodeOfCareStatusHistory with _$EpisodeOfCareStatusHistory {
 }
 
 @freezed
-class EpisodeOfCareDiagnosis with _$EpisodeOfCareDiagnosis {
+sealed class EpisodeOfCareDiagnosis with _$EpisodeOfCareDiagnosis {
   const EpisodeOfCareDiagnosis._();
   const factory EpisodeOfCareDiagnosis({
     required Reference condition,
@@ -741,7 +741,7 @@ class FhirList with Resource, _$FhirList {
 }
 
 @freezed
-class FhirListEntry with _$FhirListEntry {
+sealed class FhirListEntry with _$FhirListEntry {
   const FhirListEntry._();
   const factory FhirListEntry({
     CodeableConcept? flag,

@@ -122,7 +122,7 @@ class ActivityDefinition with Resource, _$ActivityDefinition {
 }
 
 @freezed
-class ActivityDefinitionParticipant with _$ActivityDefinitionParticipant {
+sealed class ActivityDefinitionParticipant with _$ActivityDefinitionParticipant {
   const ActivityDefinitionParticipant._();
   const factory ActivityDefinitionParticipant({
     String? type,
@@ -166,7 +166,7 @@ class ActivityDefinitionParticipant with _$ActivityDefinitionParticipant {
 }
 
 @freezed
-class ActivityDefinitionDynamicValue with _$ActivityDefinitionDynamicValue {
+sealed class ActivityDefinitionDynamicValue with _$ActivityDefinitionDynamicValue {
   const ActivityDefinitionDynamicValue._();
   const factory ActivityDefinitionDynamicValue({
     String? description,
@@ -309,7 +309,7 @@ class PlanDefinition with Resource, _$PlanDefinition {
 }
 
 @freezed
-class PlanDefinitionGoal with _$PlanDefinitionGoal {
+sealed class PlanDefinitionGoal with _$PlanDefinitionGoal {
   const PlanDefinitionGoal._();
   const factory PlanDefinitionGoal({
     CodeableConcept? category,
@@ -357,7 +357,7 @@ class PlanDefinitionGoal with _$PlanDefinitionGoal {
 }
 
 @freezed
-class PlanDefinitionTarget with _$PlanDefinitionTarget {
+sealed class PlanDefinitionTarget with _$PlanDefinitionTarget {
   const PlanDefinitionTarget._();
   const factory PlanDefinitionTarget({
     CodeableConcept? measure,
@@ -403,7 +403,7 @@ class PlanDefinitionTarget with _$PlanDefinitionTarget {
 }
 
 @freezed
-class PlanDefinitionAction with _$PlanDefinitionAction {
+sealed class PlanDefinitionAction with _$PlanDefinitionAction {
   const PlanDefinitionAction._();
   const factory PlanDefinitionAction({
     String? label,
@@ -484,7 +484,7 @@ class PlanDefinitionAction with _$PlanDefinitionAction {
 }
 
 @freezed
-class PlanDefinitionCondition with _$PlanDefinitionCondition {
+sealed class PlanDefinitionCondition with _$PlanDefinitionCondition {
   const PlanDefinitionCondition._();
   const factory PlanDefinitionCondition({
     PlanDefinitionConditionKind? kind,
@@ -533,7 +533,7 @@ class PlanDefinitionCondition with _$PlanDefinitionCondition {
 }
 
 @freezed
-class PlanDefinitionRelatedAction with _$PlanDefinitionRelatedAction {
+sealed class PlanDefinitionRelatedAction with _$PlanDefinitionRelatedAction {
   const PlanDefinitionRelatedAction._();
   const factory PlanDefinitionRelatedAction({
     FhirId? actionId,
@@ -580,7 +580,7 @@ class PlanDefinitionRelatedAction with _$PlanDefinitionRelatedAction {
 }
 
 @freezed
-class PlanDefinitionParticipant with _$PlanDefinitionParticipant {
+sealed class PlanDefinitionParticipant with _$PlanDefinitionParticipant {
   const PlanDefinitionParticipant._();
   const factory PlanDefinitionParticipant({
     PlanDefinitionParticipantType? type,
@@ -624,7 +624,7 @@ class PlanDefinitionParticipant with _$PlanDefinitionParticipant {
 }
 
 @freezed
-class PlanDefinitionDynamicValue with _$PlanDefinitionDynamicValue {
+sealed class PlanDefinitionDynamicValue with _$PlanDefinitionDynamicValue {
   const PlanDefinitionDynamicValue._();
   const factory PlanDefinitionDynamicValue({
     String? description,
@@ -761,7 +761,7 @@ class Questionnaire with Resource, _$Questionnaire {
 }
 
 @freezed
-class QuestionnaireItem with _$QuestionnaireItem {
+sealed class QuestionnaireItem with _$QuestionnaireItem {
   const QuestionnaireItem._();
   const factory QuestionnaireItem({
     String? linkId,
@@ -846,7 +846,7 @@ class QuestionnaireItem with _$QuestionnaireItem {
 }
 
 @freezed
-class QuestionnaireEnableWhen with _$QuestionnaireEnableWhen {
+sealed class QuestionnaireEnableWhen with _$QuestionnaireEnableWhen {
   const QuestionnaireEnableWhen._();
   const factory QuestionnaireEnableWhen({
     String? question,
@@ -911,7 +911,7 @@ class QuestionnaireEnableWhen with _$QuestionnaireEnableWhen {
 }
 
 @freezed
-class QuestionnaireOption with _$QuestionnaireOption {
+sealed class QuestionnaireOption with _$QuestionnaireOption {
   const QuestionnaireOption._();
   const factory QuestionnaireOption({
     FhirDecimal? valueInteger,

@@ -6,8 +6,8 @@ part of 'metadata_types.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$ContactDetailImpl _$$ContactDetailImplFromJson(Map<String, dynamic> json) =>
-    _$ContactDetailImpl(
+_ContactDetail _$ContactDetailFromJson(Map<String, dynamic> json) =>
+    _ContactDetail(
       name: json['name'] as String?,
       nameElement: json['_name'] == null
           ? null
@@ -17,38 +17,34 @@ _$ContactDetailImpl _$$ContactDetailImplFromJson(Map<String, dynamic> json) =>
           .toList(),
     );
 
-Map<String, dynamic> _$$ContactDetailImplToJson(_$ContactDetailImpl instance) =>
+Map<String, dynamic> _$ContactDetailToJson(_ContactDetail instance) =>
     <String, dynamic>{
-      if (instance.name case final value?) 'name': value,
-      if (instance.nameElement?.toJson() case final value?) '_name': value,
-      if (instance.telecom?.map((e) => e.toJson()).toList() case final value?)
-        'telecom': value,
+      'name': ?instance.name,
+      '_name': ?instance.nameElement?.toJson(),
+      'telecom': ?instance.telecom?.map((e) => e.toJson()).toList(),
     };
 
-_$ContributorImpl _$$ContributorImplFromJson(Map<String, dynamic> json) =>
-    _$ContributorImpl(
-      type: $enumDecodeNullable(_$ContributorTypeEnumMap, json['type']),
-      typeElement: json['_type'] == null
-          ? null
-          : Element.fromJson(json['_type'] as Map<String, dynamic>),
-      name: json['name'] as String?,
-      nameElement: json['_name'] == null
-          ? null
-          : Element.fromJson(json['_name'] as Map<String, dynamic>),
-      contact: (json['contact'] as List<dynamic>?)
-          ?.map((e) => ContactDetail.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_Contributor _$ContributorFromJson(Map<String, dynamic> json) => _Contributor(
+  type: $enumDecodeNullable(_$ContributorTypeEnumMap, json['type']),
+  typeElement: json['_type'] == null
+      ? null
+      : Element.fromJson(json['_type'] as Map<String, dynamic>),
+  name: json['name'] as String?,
+  nameElement: json['_name'] == null
+      ? null
+      : Element.fromJson(json['_name'] as Map<String, dynamic>),
+  contact: (json['contact'] as List<dynamic>?)
+      ?.map((e) => ContactDetail.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$ContributorImplToJson(_$ContributorImpl instance) =>
+Map<String, dynamic> _$ContributorToJson(_Contributor instance) =>
     <String, dynamic>{
-      if (_$ContributorTypeEnumMap[instance.type] case final value?)
-        'type': value,
-      if (instance.typeElement?.toJson() case final value?) '_type': value,
-      if (instance.name case final value?) 'name': value,
-      if (instance.nameElement?.toJson() case final value?) '_name': value,
-      if (instance.contact?.map((e) => e.toJson()).toList() case final value?)
-        'contact': value,
+      'type': ?_$ContributorTypeEnumMap[instance.type],
+      '_type': ?instance.typeElement?.toJson(),
+      'name': ?instance.name,
+      '_name': ?instance.nameElement?.toJson(),
+      'contact': ?instance.contact?.map((e) => e.toJson()).toList(),
     };
 
 const _$ContributorTypeEnumMap = {
@@ -59,9 +55,8 @@ const _$ContributorTypeEnumMap = {
   ContributorType.unknown: 'unknown',
 };
 
-_$RelatedArtifactImpl _$$RelatedArtifactImplFromJson(
-        Map<String, dynamic> json) =>
-    _$RelatedArtifactImpl(
+_RelatedArtifact _$RelatedArtifactFromJson(Map<String, dynamic> json) =>
+    _RelatedArtifact(
       type: $enumDecodeNullable(_$RelatedArtifactTypeEnumMap, json['type']),
       typeElement: json['_type'] == null
           ? null
@@ -86,22 +81,18 @@ _$RelatedArtifactImpl _$$RelatedArtifactImplFromJson(
           : Reference.fromJson(json['resource'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$RelatedArtifactImplToJson(
-        _$RelatedArtifactImpl instance) =>
+Map<String, dynamic> _$RelatedArtifactToJson(_RelatedArtifact instance) =>
     <String, dynamic>{
-      if (_$RelatedArtifactTypeEnumMap[instance.type] case final value?)
-        'type': value,
-      if (instance.typeElement?.toJson() case final value?) '_type': value,
-      if (instance.display case final value?) 'display': value,
-      if (instance.displayElement?.toJson() case final value?)
-        '_display': value,
-      if (instance.citation case final value?) 'citation': value,
-      if (instance.citationElement?.toJson() case final value?)
-        '_citation': value,
-      if (instance.url case final value?) 'url': value,
-      if (instance.urlElement?.toJson() case final value?) '_url': value,
-      if (instance.document?.toJson() case final value?) 'document': value,
-      if (instance.resource?.toJson() case final value?) 'resource': value,
+      'type': ?_$RelatedArtifactTypeEnumMap[instance.type],
+      '_type': ?instance.typeElement?.toJson(),
+      'display': ?instance.display,
+      '_display': ?instance.displayElement?.toJson(),
+      'citation': ?instance.citation,
+      '_citation': ?instance.citationElement?.toJson(),
+      'url': ?instance.url,
+      '_url': ?instance.urlElement?.toJson(),
+      'document': ?instance.document?.toJson(),
+      'resource': ?instance.resource?.toJson(),
     };
 
 const _$RelatedArtifactTypeEnumMap = {
@@ -116,13 +107,14 @@ const _$RelatedArtifactTypeEnumMap = {
   RelatedArtifactType.unknown: 'unknown',
 };
 
-_$UsageContextImpl _$$UsageContextImplFromJson(Map<String, dynamic> json) =>
-    _$UsageContextImpl(
+_UsageContext _$UsageContextFromJson(Map<String, dynamic> json) =>
+    _UsageContext(
       code: Coding.fromJson(json['code'] as Map<String, dynamic>),
       valueCodeableConcept: json['valueCodeableConcept'] == null
           ? null
           : CodeableConcept.fromJson(
-              json['valueCodeableConcept'] as Map<String, dynamic>),
+              json['valueCodeableConcept'] as Map<String, dynamic>,
+            ),
       valueQuantity: json['valueQuantity'] == null
           ? null
           : Quantity.fromJson(json['valueQuantity'] as Map<String, dynamic>),
@@ -131,160 +123,146 @@ _$UsageContextImpl _$$UsageContextImplFromJson(Map<String, dynamic> json) =>
           : Range.fromJson(json['valueRange'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$UsageContextImplToJson(_$UsageContextImpl instance) =>
+Map<String, dynamic> _$UsageContextToJson(_UsageContext instance) =>
     <String, dynamic>{
       'code': instance.code.toJson(),
-      if (instance.valueCodeableConcept?.toJson() case final value?)
-        'valueCodeableConcept': value,
-      if (instance.valueQuantity?.toJson() case final value?)
-        'valueQuantity': value,
-      if (instance.valueRange?.toJson() case final value?) 'valueRange': value,
+      'valueCodeableConcept': ?instance.valueCodeableConcept?.toJson(),
+      'valueQuantity': ?instance.valueQuantity?.toJson(),
+      'valueRange': ?instance.valueRange?.toJson(),
     };
 
-_$DataRequirementImpl _$$DataRequirementImplFromJson(
-        Map<String, dynamic> json) =>
-    _$DataRequirementImpl(
+_DataRequirement _$DataRequirementFromJson(Map<String, dynamic> json) =>
+    _DataRequirement(
       type: json['type'] as String?,
       typeElement: json['_type'] == null
           ? null
           : Element.fromJson(json['_type'] as Map<String, dynamic>),
-      profile:
-          (json['profile'] as List<dynamic>?)?.map((e) => e as String).toList(),
+      profile: (json['profile'] as List<dynamic>?)
+          ?.map((e) => e as String)
+          .toList(),
       profileElement: (json['_profile'] as List<dynamic>?)
-          ?.map((e) =>
-              e == null ? null : Element.fromJson(e as Map<String, dynamic>))
+          ?.map(
+            (e) =>
+                e == null ? null : Element.fromJson(e as Map<String, dynamic>),
+          )
           .toList(),
       mustSupport: (json['mustSupport'] as List<dynamic>?)
           ?.map((e) => e as String)
           .toList(),
       mustSupportElement: (json['_mustSupport'] as List<dynamic>?)
-          ?.map((e) =>
-              e == null ? null : Element.fromJson(e as Map<String, dynamic>))
+          ?.map(
+            (e) =>
+                e == null ? null : Element.fromJson(e as Map<String, dynamic>),
+          )
           .toList(),
       codeFilter: (json['codeFilter'] as List<dynamic>?)
-          ?.map((e) =>
-              DataRequirementCodeFilter.fromJson(e as Map<String, dynamic>))
+          ?.map(
+            (e) =>
+                DataRequirementCodeFilter.fromJson(e as Map<String, dynamic>),
+          )
           .toList(),
       dateFilter: (json['dateFilter'] as List<dynamic>?)
-          ?.map((e) =>
-              DataRequirementDateFilter.fromJson(e as Map<String, dynamic>))
+          ?.map(
+            (e) =>
+                DataRequirementDateFilter.fromJson(e as Map<String, dynamic>),
+          )
           .toList(),
     );
 
-Map<String, dynamic> _$$DataRequirementImplToJson(
-        _$DataRequirementImpl instance) =>
+Map<String, dynamic> _$DataRequirementToJson(_DataRequirement instance) =>
     <String, dynamic>{
-      if (instance.type case final value?) 'type': value,
-      if (instance.typeElement?.toJson() case final value?) '_type': value,
-      if (instance.profile case final value?) 'profile': value,
-      if (instance.profileElement?.map((e) => e?.toJson()).toList()
-          case final value?)
-        '_profile': value,
-      if (instance.mustSupport case final value?) 'mustSupport': value,
-      if (instance.mustSupportElement?.map((e) => e?.toJson()).toList()
-          case final value?)
-        '_mustSupport': value,
-      if (instance.codeFilter?.map((e) => e.toJson()).toList()
-          case final value?)
-        'codeFilter': value,
-      if (instance.dateFilter?.map((e) => e.toJson()).toList()
-          case final value?)
-        'dateFilter': value,
+      'type': ?instance.type,
+      '_type': ?instance.typeElement?.toJson(),
+      'profile': ?instance.profile,
+      '_profile': ?instance.profileElement?.map((e) => e?.toJson()).toList(),
+      'mustSupport': ?instance.mustSupport,
+      '_mustSupport': ?instance.mustSupportElement
+          ?.map((e) => e?.toJson())
+          .toList(),
+      'codeFilter': ?instance.codeFilter?.map((e) => e.toJson()).toList(),
+      'dateFilter': ?instance.dateFilter?.map((e) => e.toJson()).toList(),
     };
 
-_$DataRequirementCodeFilterImpl _$$DataRequirementCodeFilterImplFromJson(
-        Map<String, dynamic> json) =>
-    _$DataRequirementCodeFilterImpl(
-      path: json['path'] as String?,
-      pathElement: json['_path'] == null
-          ? null
-          : Element.fromJson(json['_path'] as Map<String, dynamic>),
-      valueSetString: json['valueSetString'] as String?,
-      valueSetStringElement: json['_valueSetString'] == null
-          ? null
-          : Element.fromJson(json['_valueSetString'] as Map<String, dynamic>),
-      valueSetReference: json['valueSetReference'] == null
-          ? null
-          : Reference.fromJson(
-              json['valueSetReference'] as Map<String, dynamic>),
-      valueCode: (json['valueCode'] as List<dynamic>?)
-          ?.map(FhirCode.fromJson)
-          .toList(),
-      valueCodeElement: (json['_valueCode'] as List<dynamic>?)
-          ?.map((e) =>
-              e == null ? null : Element.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      valueCoding: (json['valueCoding'] as List<dynamic>?)
-          ?.map((e) => Coding.fromJson(e as Map<String, dynamic>))
-          .toList(),
-      valueCodeableConcept: (json['valueCodeableConcept'] as List<dynamic>?)
-          ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
+_DataRequirementCodeFilter _$DataRequirementCodeFilterFromJson(
+  Map<String, dynamic> json,
+) => _DataRequirementCodeFilter(
+  path: json['path'] as String?,
+  pathElement: json['_path'] == null
+      ? null
+      : Element.fromJson(json['_path'] as Map<String, dynamic>),
+  valueSetString: json['valueSetString'] as String?,
+  valueSetStringElement: json['_valueSetString'] == null
+      ? null
+      : Element.fromJson(json['_valueSetString'] as Map<String, dynamic>),
+  valueSetReference: json['valueSetReference'] == null
+      ? null
+      : Reference.fromJson(json['valueSetReference'] as Map<String, dynamic>),
+  valueCode: (json['valueCode'] as List<dynamic>?)
+      ?.map(FhirCode.fromJson)
+      .toList(),
+  valueCodeElement: (json['_valueCode'] as List<dynamic>?)
+      ?.map(
+        (e) => e == null ? null : Element.fromJson(e as Map<String, dynamic>),
+      )
+      .toList(),
+  valueCoding: (json['valueCoding'] as List<dynamic>?)
+      ?.map((e) => Coding.fromJson(e as Map<String, dynamic>))
+      .toList(),
+  valueCodeableConcept: (json['valueCodeableConcept'] as List<dynamic>?)
+      ?.map((e) => CodeableConcept.fromJson(e as Map<String, dynamic>))
+      .toList(),
+);
 
-Map<String, dynamic> _$$DataRequirementCodeFilterImplToJson(
-        _$DataRequirementCodeFilterImpl instance) =>
-    <String, dynamic>{
-      if (instance.path case final value?) 'path': value,
-      if (instance.pathElement?.toJson() case final value?) '_path': value,
-      if (instance.valueSetString case final value?) 'valueSetString': value,
-      if (instance.valueSetStringElement?.toJson() case final value?)
-        '_valueSetString': value,
-      if (instance.valueSetReference?.toJson() case final value?)
-        'valueSetReference': value,
-      if (instance.valueCode?.map((e) => e.toJson()).toList() case final value?)
-        'valueCode': value,
-      if (instance.valueCodeElement?.map((e) => e?.toJson()).toList()
-          case final value?)
-        '_valueCode': value,
-      if (instance.valueCoding?.map((e) => e.toJson()).toList()
-          case final value?)
-        'valueCoding': value,
-      if (instance.valueCodeableConcept?.map((e) => e.toJson()).toList()
-          case final value?)
-        'valueCodeableConcept': value,
-    };
+Map<String, dynamic> _$DataRequirementCodeFilterToJson(
+  _DataRequirementCodeFilter instance,
+) => <String, dynamic>{
+  'path': ?instance.path,
+  '_path': ?instance.pathElement?.toJson(),
+  'valueSetString': ?instance.valueSetString,
+  '_valueSetString': ?instance.valueSetStringElement?.toJson(),
+  'valueSetReference': ?instance.valueSetReference?.toJson(),
+  'valueCode': ?instance.valueCode?.map((e) => e.toJson()).toList(),
+  '_valueCode': ?instance.valueCodeElement?.map((e) => e?.toJson()).toList(),
+  'valueCoding': ?instance.valueCoding?.map((e) => e.toJson()).toList(),
+  'valueCodeableConcept': ?instance.valueCodeableConcept
+      ?.map((e) => e.toJson())
+      .toList(),
+};
 
-_$DataRequirementDateFilterImpl _$$DataRequirementDateFilterImplFromJson(
-        Map<String, dynamic> json) =>
-    _$DataRequirementDateFilterImpl(
-      path: json['path'] as String?,
-      pathElement: json['_path'] == null
-          ? null
-          : Element.fromJson(json['_path'] as Map<String, dynamic>),
-      valueDateTime: json['valueDateTime'] == null
-          ? null
-          : FhirDateTime.fromJson(json['valueDateTime'] as String),
-      valueDateTimeElement: json['_valueDateTime'] == null
-          ? null
-          : Element.fromJson(json['_valueDateTime'] as Map<String, dynamic>),
-      valuePeriod: json['valuePeriod'] == null
-          ? null
-          : Period.fromJson(json['valuePeriod'] as Map<String, dynamic>),
-      valueDuration: json['valueDuration'] == null
-          ? null
-          : FhirDuration.fromJson(
-              json['valueDuration'] as Map<String, dynamic>),
-    );
+_DataRequirementDateFilter _$DataRequirementDateFilterFromJson(
+  Map<String, dynamic> json,
+) => _DataRequirementDateFilter(
+  path: json['path'] as String?,
+  pathElement: json['_path'] == null
+      ? null
+      : Element.fromJson(json['_path'] as Map<String, dynamic>),
+  valueDateTime: json['valueDateTime'] == null
+      ? null
+      : FhirDateTime.fromJson(json['valueDateTime'] as String),
+  valueDateTimeElement: json['_valueDateTime'] == null
+      ? null
+      : Element.fromJson(json['_valueDateTime'] as Map<String, dynamic>),
+  valuePeriod: json['valuePeriod'] == null
+      ? null
+      : Period.fromJson(json['valuePeriod'] as Map<String, dynamic>),
+  valueDuration: json['valueDuration'] == null
+      ? null
+      : FhirDuration.fromJson(json['valueDuration'] as Map<String, dynamic>),
+);
 
-Map<String, dynamic> _$$DataRequirementDateFilterImplToJson(
-        _$DataRequirementDateFilterImpl instance) =>
-    <String, dynamic>{
-      if (instance.path case final value?) 'path': value,
-      if (instance.pathElement?.toJson() case final value?) '_path': value,
-      if (instance.valueDateTime?.toJson() case final value?)
-        'valueDateTime': value,
-      if (instance.valueDateTimeElement?.toJson() case final value?)
-        '_valueDateTime': value,
-      if (instance.valuePeriod?.toJson() case final value?)
-        'valuePeriod': value,
-      if (instance.valueDuration?.toJson() case final value?)
-        'valueDuration': value,
-    };
+Map<String, dynamic> _$DataRequirementDateFilterToJson(
+  _DataRequirementDateFilter instance,
+) => <String, dynamic>{
+  'path': ?instance.path,
+  '_path': ?instance.pathElement?.toJson(),
+  'valueDateTime': ?instance.valueDateTime?.toJson(),
+  '_valueDateTime': ?instance.valueDateTimeElement?.toJson(),
+  'valuePeriod': ?instance.valuePeriod?.toJson(),
+  'valueDuration': ?instance.valueDuration?.toJson(),
+};
 
-_$ParameterDefinitionImpl _$$ParameterDefinitionImplFromJson(
-        Map<String, dynamic> json) =>
-    _$ParameterDefinitionImpl(
+_ParameterDefinition _$ParameterDefinitionFromJson(Map<String, dynamic> json) =>
+    _ParameterDefinition(
       name: json['name'] as String?,
       nameElement: json['_name'] == null
           ? null
@@ -314,28 +292,26 @@ _$ParameterDefinitionImpl _$$ParameterDefinitionImplFromJson(
           : Reference.fromJson(json['profile'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$ParameterDefinitionImplToJson(
-        _$ParameterDefinitionImpl instance) =>
-    <String, dynamic>{
-      if (instance.name case final value?) 'name': value,
-      if (instance.nameElement?.toJson() case final value?) '_name': value,
-      if (instance.use case final value?) 'use': value,
-      if (instance.useElement?.toJson() case final value?) '_use': value,
-      if (instance.min?.toJson() case final value?) 'min': value,
-      if (instance.minElement?.toJson() case final value?) '_min': value,
-      if (instance.max case final value?) 'max': value,
-      if (instance.maxElement?.toJson() case final value?) '_max': value,
-      if (instance.documentation case final value?) 'documentation': value,
-      if (instance.documentationElement?.toJson() case final value?)
-        '_documentation': value,
-      if (instance.type case final value?) 'type': value,
-      if (instance.typeElement?.toJson() case final value?) '_type': value,
-      if (instance.profile?.toJson() case final value?) 'profile': value,
-    };
+Map<String, dynamic> _$ParameterDefinitionToJson(
+  _ParameterDefinition instance,
+) => <String, dynamic>{
+  'name': ?instance.name,
+  '_name': ?instance.nameElement?.toJson(),
+  'use': ?instance.use,
+  '_use': ?instance.useElement?.toJson(),
+  'min': ?instance.min?.toJson(),
+  '_min': ?instance.minElement?.toJson(),
+  'max': ?instance.max,
+  '_max': ?instance.maxElement?.toJson(),
+  'documentation': ?instance.documentation,
+  '_documentation': ?instance.documentationElement?.toJson(),
+  'type': ?instance.type,
+  '_type': ?instance.typeElement?.toJson(),
+  'profile': ?instance.profile?.toJson(),
+};
 
-_$TriggerDefinitionImpl _$$TriggerDefinitionImplFromJson(
-        Map<String, dynamic> json) =>
-    _$TriggerDefinitionImpl(
+_TriggerDefinition _$TriggerDefinitionFromJson(Map<String, dynamic> json) =>
+    _TriggerDefinition(
       type: $enumDecodeNullable(_$TriggerDefinitionTypeEnumMap, json['type']),
       typeElement: json['_type'] == null
           ? null
@@ -350,7 +326,8 @@ _$TriggerDefinitionImpl _$$TriggerDefinitionImplFromJson(
       eventTimingReference: json['eventTimingReference'] == null
           ? null
           : Reference.fromJson(
-              json['eventTimingReference'] as Map<String, dynamic>),
+              json['eventTimingReference'] as Map<String, dynamic>,
+            ),
       eventTimingDate: json['eventTimingDate'] == null
           ? null
           : FhirDate.fromJson(json['eventTimingDate'] as String),
@@ -363,34 +340,26 @@ _$TriggerDefinitionImpl _$$TriggerDefinitionImplFromJson(
       eventTimingDateTimeElement: json['_eventTimingDateTime'] == null
           ? null
           : Element.fromJson(
-              json['_eventTimingDateTime'] as Map<String, dynamic>),
+              json['_eventTimingDateTime'] as Map<String, dynamic>,
+            ),
       eventData: json['eventData'] == null
           ? null
           : DataRequirement.fromJson(json['eventData'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$TriggerDefinitionImplToJson(
-        _$TriggerDefinitionImpl instance) =>
+Map<String, dynamic> _$TriggerDefinitionToJson(_TriggerDefinition instance) =>
     <String, dynamic>{
-      if (_$TriggerDefinitionTypeEnumMap[instance.type] case final value?)
-        'type': value,
-      if (instance.typeElement?.toJson() case final value?) '_type': value,
-      if (instance.eventName case final value?) 'eventName': value,
-      if (instance.eventNameElement?.toJson() case final value?)
-        '_eventName': value,
-      if (instance.eventTimingTiming?.toJson() case final value?)
-        'eventTimingTiming': value,
-      if (instance.eventTimingReference?.toJson() case final value?)
-        'eventTimingReference': value,
-      if (instance.eventTimingDate?.toJson() case final value?)
-        'eventTimingDate': value,
-      if (instance.eventTimingDateElement?.toJson() case final value?)
-        '_eventTimingDate': value,
-      if (instance.eventTimingDateTime?.toJson() case final value?)
-        'eventTimingDateTime': value,
-      if (instance.eventTimingDateTimeElement?.toJson() case final value?)
-        '_eventTimingDateTime': value,
-      if (instance.eventData?.toJson() case final value?) 'eventData': value,
+      'type': ?_$TriggerDefinitionTypeEnumMap[instance.type],
+      '_type': ?instance.typeElement?.toJson(),
+      'eventName': ?instance.eventName,
+      '_eventName': ?instance.eventNameElement?.toJson(),
+      'eventTimingTiming': ?instance.eventTimingTiming?.toJson(),
+      'eventTimingReference': ?instance.eventTimingReference?.toJson(),
+      'eventTimingDate': ?instance.eventTimingDate?.toJson(),
+      '_eventTimingDate': ?instance.eventTimingDateElement?.toJson(),
+      'eventTimingDateTime': ?instance.eventTimingDateTime?.toJson(),
+      '_eventTimingDateTime': ?instance.eventTimingDateTimeElement?.toJson(),
+      'eventData': ?instance.eventData?.toJson(),
     };
 
 const _$TriggerDefinitionTypeEnumMap = {

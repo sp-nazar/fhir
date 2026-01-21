@@ -129,7 +129,7 @@ class Measure with Resource, _$Measure {
 }
 
 @freezed
-class MeasureGroup with _$MeasureGroup {
+sealed class MeasureGroup with _$MeasureGroup {
   const MeasureGroup._();
   const factory MeasureGroup({
     required Identifier identifier,
@@ -177,7 +177,7 @@ class MeasureGroup with _$MeasureGroup {
 }
 
 @freezed
-class MeasurePopulation with _$MeasurePopulation {
+sealed class MeasurePopulation with _$MeasurePopulation {
   const MeasurePopulation._();
   const factory MeasurePopulation({
     Identifier? identifier,
@@ -226,7 +226,7 @@ class MeasurePopulation with _$MeasurePopulation {
 }
 
 @freezed
-class MeasureStratifier with _$MeasureStratifier {
+sealed class MeasureStratifier with _$MeasureStratifier {
   const MeasureStratifier._();
   const factory MeasureStratifier({
     Identifier? identifier,
@@ -272,7 +272,7 @@ class MeasureStratifier with _$MeasureStratifier {
 }
 
 @freezed
-class MeasureSupplementalData with _$MeasureSupplementalData {
+sealed class MeasureSupplementalData with _$MeasureSupplementalData {
   const MeasureSupplementalData._();
   const factory MeasureSupplementalData({
     Identifier? identifier,
@@ -385,7 +385,7 @@ class MeasureReport with Resource, _$MeasureReport {
 }
 
 @freezed
-class MeasureReportGroup with _$MeasureReportGroup {
+sealed class MeasureReportGroup with _$MeasureReportGroup {
   const MeasureReportGroup._();
   const factory MeasureReportGroup({
     required Identifier identifier,
@@ -431,7 +431,7 @@ class MeasureReportGroup with _$MeasureReportGroup {
 }
 
 @freezed
-class MeasureReportPopulation with _$MeasureReportPopulation {
+sealed class MeasureReportPopulation with _$MeasureReportPopulation {
   const MeasureReportPopulation._();
   const factory MeasureReportPopulation({
     Identifier? identifier,
@@ -477,7 +477,7 @@ class MeasureReportPopulation with _$MeasureReportPopulation {
 }
 
 @freezed
-class MeasureReportStratifier with _$MeasureReportStratifier {
+sealed class MeasureReportStratifier with _$MeasureReportStratifier {
   const MeasureReportStratifier._();
   const factory MeasureReportStratifier({
     Identifier? identifier,
@@ -520,7 +520,7 @@ class MeasureReportStratifier with _$MeasureReportStratifier {
 }
 
 @freezed
-class MeasureReportStratum with _$MeasureReportStratum {
+sealed class MeasureReportStratum with _$MeasureReportStratum {
   const MeasureReportStratum._();
   const factory MeasureReportStratum({
     String? value,
@@ -566,7 +566,7 @@ class MeasureReportStratum with _$MeasureReportStratum {
 }
 
 @freezed
-class MeasureReportPopulation1 with _$MeasureReportPopulation1 {
+sealed class MeasureReportPopulation1 with _$MeasureReportPopulation1 {
   const MeasureReportPopulation1._();
   const factory MeasureReportPopulation1({
     Identifier? identifier,

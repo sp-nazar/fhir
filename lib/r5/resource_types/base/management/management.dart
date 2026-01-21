@@ -441,7 +441,7 @@ class Encounter with Resource, _$Encounter {
 ///  record information about the actual activities that occurred, where
 ///  Appointment is used to record planned activities.
 @freezed
-class EncounterParticipant with _$EncounterParticipant {
+sealed class EncounterParticipant with _$EncounterParticipant {
   /// [EncounterParticipant] An interaction between a patient and healthcare
   ///  provider(s) for the purpose of providing healthcare service(s) or
   ///  assessing the health status of a patient.  Encounter is primarily used
@@ -576,7 +576,7 @@ class EncounterParticipant with _$EncounterParticipant {
 ///  record information about the actual activities that occurred, where
 ///  Appointment is used to record planned activities.
 @freezed
-class EncounterReason with _$EncounterReason {
+sealed class EncounterReason with _$EncounterReason {
   /// [EncounterReason] An interaction between a patient and healthcare
   ///  provider(s) for the purpose of providing healthcare service(s) or
   ///  assessing the health status of a patient.  Encounter is primarily used
@@ -701,7 +701,7 @@ class EncounterReason with _$EncounterReason {
 ///  record information about the actual activities that occurred, where
 ///  Appointment is used to record planned activities.
 @freezed
-class EncounterDiagnosis with _$EncounterDiagnosis {
+sealed class EncounterDiagnosis with _$EncounterDiagnosis {
   /// [EncounterDiagnosis] An interaction between a patient and healthcare
   ///  provider(s) for the purpose of providing healthcare service(s) or
   ///  assessing the health status of a patient.  Encounter is primarily used
@@ -826,7 +826,7 @@ class EncounterDiagnosis with _$EncounterDiagnosis {
 ///  record information about the actual activities that occurred, where
 ///  Appointment is used to record planned activities.
 @freezed
-class EncounterAdmission with _$EncounterAdmission {
+sealed class EncounterAdmission with _$EncounterAdmission {
   /// [EncounterAdmission] An interaction between a patient and healthcare
   ///  provider(s) for the purpose of providing healthcare service(s) or
   ///  assessing the health status of a patient.  Encounter is primarily used
@@ -973,7 +973,7 @@ class EncounterAdmission with _$EncounterAdmission {
 ///  record information about the actual activities that occurred, where
 ///  Appointment is used to record planned activities.
 @freezed
-class EncounterLocation with _$EncounterLocation {
+sealed class EncounterLocation with _$EncounterLocation {
   /// [EncounterLocation] An interaction between a patient and healthcare
   ///  provider(s) for the purpose of providing healthcare service(s) or
   ///  assessing the health status of a patient.  Encounter is primarily used
@@ -1411,7 +1411,7 @@ class EncounterHistory with Resource, _$EncounterHistory {
 ///  data throughout the history of an Encounter, often tracked for specific
 ///  purposes such as billing.
 @freezed
-class EncounterHistoryLocation with _$EncounterHistoryLocation {
+sealed class EncounterHistoryLocation with _$EncounterHistoryLocation {
   /// [EncounterHistoryLocation] A record of significant events/milestones key
   ///  data throughout the history of an Encounter, often tracked for specific
   ///  purposes such as billing.
@@ -1806,7 +1806,7 @@ class EpisodeOfCare with Resource, _$EpisodeOfCare {
 ///  occur. The managing organization assumes a level of responsibility for the
 ///  patient during this time.
 @freezed
-class EpisodeOfCareStatusHistory with _$EpisodeOfCareStatusHistory {
+sealed class EpisodeOfCareStatusHistory with _$EpisodeOfCareStatusHistory {
   /// [EpisodeOfCareStatusHistory] An association between a patient and an
   ///  organization / healthcare provider(s) during which time encounters may
   ///  occur. The managing organization assumes a level of responsibility for
@@ -1929,7 +1929,7 @@ class EpisodeOfCareStatusHistory with _$EpisodeOfCareStatusHistory {
 ///  managing organization assumes a level of responsibility for the patient
 ///  during this time.
 @freezed
-class EpisodeOfCareReason with _$EpisodeOfCareReason {
+sealed class EpisodeOfCareReason with _$EpisodeOfCareReason {
   /// [EpisodeOfCareReason] An association between a patient and an
   ///  organization / healthcare provider(s) during which time encounters may
   ///  occur. The managing organization assumes a level of responsibility for
@@ -2051,7 +2051,7 @@ class EpisodeOfCareReason with _$EpisodeOfCareReason {
 ///  occur. The managing organization assumes a level of responsibility for the
 ///  patient during this time.
 @freezed
-class EpisodeOfCareDiagnosis with _$EpisodeOfCareDiagnosis {
+sealed class EpisodeOfCareDiagnosis with _$EpisodeOfCareDiagnosis {
   /// [EpisodeOfCareDiagnosis] An association between a patient and an
   ///  organization / healthcare provider(s) during which time encounters may
   ///  occur. The managing organization assumes a level of responsibility for
@@ -3260,7 +3260,7 @@ class FhirList with Resource, _$FhirList {
 /// [FhirListEntry] A List is a curated collection of resources, for things such as
 ///  problem lists, allergy lists, facility list, organization list, etc.
 @freezed
-class FhirListEntry with _$FhirListEntry {
+sealed class FhirListEntry with _$FhirListEntry {
   /// [FhirListEntry] A List is a curated collection of resources, for things such
   ///  as problem lists, allergy lists, facility list, organization list, etc.
   const FhirListEntry._();

@@ -82,7 +82,7 @@ class AuditEvent with Resource, _$AuditEvent {
 }
 
 @freezed
-class AuditEventAgent with _$AuditEventAgent {
+sealed class AuditEventAgent with _$AuditEventAgent {
   const AuditEventAgent._();
   const factory AuditEventAgent({
     List<CodeableConcept>? role,
@@ -138,7 +138,7 @@ class AuditEventAgent with _$AuditEventAgent {
 }
 
 @freezed
-class AuditEventNetwork with _$AuditEventNetwork {
+sealed class AuditEventNetwork with _$AuditEventNetwork {
   const AuditEventNetwork._();
   const factory AuditEventNetwork({
     String? address,
@@ -183,7 +183,7 @@ class AuditEventNetwork with _$AuditEventNetwork {
 }
 
 @freezed
-class AuditEventSource with _$AuditEventSource {
+sealed class AuditEventSource with _$AuditEventSource {
   const AuditEventSource._();
   const factory AuditEventSource({
     String? site,
@@ -228,7 +228,7 @@ class AuditEventSource with _$AuditEventSource {
 }
 
 @freezed
-class AuditEventEntity with _$AuditEventEntity {
+sealed class AuditEventEntity with _$AuditEventEntity {
   const AuditEventEntity._();
   const factory AuditEventEntity({
     Identifier? identifier,
@@ -282,7 +282,7 @@ class AuditEventEntity with _$AuditEventEntity {
 }
 
 @freezed
-class AuditEventDetail with _$AuditEventDetail {
+sealed class AuditEventDetail with _$AuditEventDetail {
   const AuditEventDetail._();
   const factory AuditEventDetail({
     String? type,
@@ -403,7 +403,7 @@ class Consent with Resource, _$Consent {
 }
 
 @freezed
-class ConsentActor with _$ConsentActor {
+sealed class ConsentActor with _$ConsentActor {
   const ConsentActor._();
   const factory ConsentActor({
     required CodeableConcept role,
@@ -446,7 +446,7 @@ class ConsentActor with _$ConsentActor {
 }
 
 @freezed
-class ConsentPolicy with _$ConsentPolicy {
+sealed class ConsentPolicy with _$ConsentPolicy {
   const ConsentPolicy._();
   const factory ConsentPolicy({
     String? authority,
@@ -491,7 +491,7 @@ class ConsentPolicy with _$ConsentPolicy {
 }
 
 @freezed
-class ConsentData with _$ConsentData {
+sealed class ConsentData with _$ConsentData {
   const ConsentData._();
   const factory ConsentData({
     ConsentDataMeaning? meaning,
@@ -535,7 +535,7 @@ class ConsentData with _$ConsentData {
 }
 
 @freezed
-class ConsentExcept with _$ConsentExcept {
+sealed class ConsentExcept with _$ConsentExcept {
   const ConsentExcept._();
   const factory ConsentExcept({
     ConsentExceptType? type,
@@ -587,7 +587,7 @@ class ConsentExcept with _$ConsentExcept {
 }
 
 @freezed
-class ConsentActor1 with _$ConsentActor1 {
+sealed class ConsentActor1 with _$ConsentActor1 {
   const ConsentActor1._();
   const factory ConsentActor1({
     required CodeableConcept role,
@@ -630,7 +630,7 @@ class ConsentActor1 with _$ConsentActor1 {
 }
 
 @freezed
-class ConsentData1 with _$ConsentData1 {
+sealed class ConsentData1 with _$ConsentData1 {
   const ConsentData1._();
   const factory ConsentData1({
     ConsentData1Meaning? meaning,
@@ -739,7 +739,7 @@ class Provenance with Resource, _$Provenance {
 }
 
 @freezed
-class ProvenanceAgent with _$ProvenanceAgent {
+sealed class ProvenanceAgent with _$ProvenanceAgent {
   const ProvenanceAgent._();
   const factory ProvenanceAgent({
     List<CodeableConcept>? role,
@@ -788,7 +788,7 @@ class ProvenanceAgent with _$ProvenanceAgent {
 }
 
 @freezed
-class ProvenanceEntity with _$ProvenanceEntity {
+sealed class ProvenanceEntity with _$ProvenanceEntity {
   const ProvenanceEntity._();
   const factory ProvenanceEntity({
     ProvenanceEntityRole? role,

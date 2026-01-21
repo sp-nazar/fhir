@@ -1,5 +1,5 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
+// coverage:ignore-file
 // ignore_for_file: type=lint
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
@@ -9,8326 +9,6553 @@ part of 'documents_and_lists.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-Composition _$CompositionFromJson(Map<String, dynamic> json) {
-  return _Composition.fromJson(json);
-}
 
 /// @nodoc
 mixin _$Composition {
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.Composition)
-  Dstu2ResourceType get resourceType => throw _privateConstructorUsedError;
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  int? get dbId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  FhirMeta? get meta => throw _privateConstructorUsedError;
-  FhirUri? get implicitRules => throw _privateConstructorUsedError;
-  @JsonKey(name: '_implicitRules')
-  Element? get implicitRulesElement => throw _privateConstructorUsedError;
-  FhirCode? get language => throw _privateConstructorUsedError;
-  @JsonKey(name: '_language')
-  Element? get languageElement => throw _privateConstructorUsedError;
-  Narrative? get text => throw _privateConstructorUsedError;
-  List<Resource>? get contained => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  Identifier? get identifier => throw _privateConstructorUsedError;
-  FhirDateTime get date => throw _privateConstructorUsedError;
-  @JsonKey(name: '_date')
-  Element? get dateElement => throw _privateConstructorUsedError;
-  CodeableConcept get type => throw _privateConstructorUsedError;
-  @JsonKey(name: 'class')
-  CodeableConcept? get class_ => throw _privateConstructorUsedError;
-  String get title => throw _privateConstructorUsedError;
-  @JsonKey(name: '_title')
-  Element? get titleElement => throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: CompositionStatus.unknown)
-  CompositionStatus get status => throw _privateConstructorUsedError;
-  @JsonKey(name: '_status')
-  Element? get statusElement => throw _privateConstructorUsedError;
-  FhirCode? get confidentiality => throw _privateConstructorUsedError;
-  @JsonKey(name: '_confidentiality')
-  Element? get confidentialityElement => throw _privateConstructorUsedError;
-  Reference get subject => throw _privateConstructorUsedError;
-  List<Reference> get author => throw _privateConstructorUsedError;
-  List<CompositionAttester>? get attester => throw _privateConstructorUsedError;
-  Reference? get custodian => throw _privateConstructorUsedError;
-  List<CompositionEvent>? get event => throw _privateConstructorUsedError;
-  Reference? get encounter => throw _privateConstructorUsedError;
-  List<CompositionSection>? get section => throw _privateConstructorUsedError;
+
+@JsonKey(unknownEnumValue: Dstu2ResourceType.Composition) Dstu2ResourceType get resourceType;@JsonKey(includeFromJson: true, includeToJson: false) int? get dbId;@JsonKey(name: 'id') FhirId? get fhirId; FhirMeta? get meta; FhirUri? get implicitRules;@JsonKey(name: '_implicitRules') Element? get implicitRulesElement; FhirCode? get language;@JsonKey(name: '_language') Element? get languageElement; Narrative? get text; List<Resource>? get contained;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; Identifier? get identifier; FhirDateTime get date;@JsonKey(name: '_date') Element? get dateElement; CodeableConcept get type;@JsonKey(name: 'class') CodeableConcept? get class_; String get title;@JsonKey(name: '_title') Element? get titleElement;@JsonKey(unknownEnumValue: CompositionStatus.unknown) CompositionStatus get status;@JsonKey(name: '_status') Element? get statusElement; FhirCode? get confidentiality;@JsonKey(name: '_confidentiality') Element? get confidentialityElement; Reference get subject; List<Reference> get author; List<CompositionAttester>? get attester; Reference? get custodian; List<CompositionEvent>? get event; Reference? get encounter; List<CompositionSection>? get section;
+/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CompositionCopyWith<Composition> get copyWith => _$CompositionCopyWithImpl<Composition>(this as Composition, _$identity);
 
   /// Serializes this Composition to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $CompositionCopyWith<Composition> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Composition&&(identical(other.resourceType, resourceType) || other.resourceType == resourceType)&&(identical(other.dbId, dbId) || other.dbId == dbId)&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&(identical(other.meta, meta) || other.meta == meta)&&(identical(other.implicitRules, implicitRules) || other.implicitRules == implicitRules)&&(identical(other.implicitRulesElement, implicitRulesElement) || other.implicitRulesElement == implicitRulesElement)&&(identical(other.language, language) || other.language == language)&&(identical(other.languageElement, languageElement) || other.languageElement == languageElement)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other.contained, contained)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.identifier, identifier) || other.identifier == identifier)&&(identical(other.date, date) || other.date == date)&&(identical(other.dateElement, dateElement) || other.dateElement == dateElement)&&(identical(other.type, type) || other.type == type)&&(identical(other.class_, class_) || other.class_ == class_)&&(identical(other.title, title) || other.title == title)&&(identical(other.titleElement, titleElement) || other.titleElement == titleElement)&&(identical(other.status, status) || other.status == status)&&(identical(other.statusElement, statusElement) || other.statusElement == statusElement)&&(identical(other.confidentiality, confidentiality) || other.confidentiality == confidentiality)&&(identical(other.confidentialityElement, confidentialityElement) || other.confidentialityElement == confidentialityElement)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.author, author)&&const DeepCollectionEquality().equals(other.attester, attester)&&(identical(other.custodian, custodian) || other.custodian == custodian)&&const DeepCollectionEquality().equals(other.event, event)&&(identical(other.encounter, encounter) || other.encounter == encounter)&&const DeepCollectionEquality().equals(other.section, section));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,resourceType,dbId,fhirId,meta,implicitRules,implicitRulesElement,language,languageElement,text,const DeepCollectionEquality().hash(contained),const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),identifier,date,dateElement,type,class_,title,titleElement,status,statusElement,confidentiality,confidentialityElement,subject,const DeepCollectionEquality().hash(author),const DeepCollectionEquality().hash(attester),custodian,const DeepCollectionEquality().hash(event),encounter,const DeepCollectionEquality().hash(section)]);
+
+@override
+String toString() {
+  return 'Composition(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, identifier: $identifier, date: $date, dateElement: $dateElement, type: $type, class_: $class_, title: $title, titleElement: $titleElement, status: $status, statusElement: $statusElement, confidentiality: $confidentiality, confidentialityElement: $confidentialityElement, subject: $subject, author: $author, attester: $attester, custodian: $custodian, event: $event, encounter: $encounter, section: $section)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $CompositionCopyWith<$Res> {
-  factory $CompositionCopyWith(
-          Composition value, $Res Function(Composition) then) =
-      _$CompositionCopyWithImpl<$Res, Composition>;
-  @useResult
-  $Res call(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.Composition)
-      Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) int? dbId,
-      @JsonKey(name: 'id') FhirId? fhirId,
-      FhirMeta? meta,
-      FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') Element? implicitRulesElement,
-      FhirCode? language,
-      @JsonKey(name: '_language') Element? languageElement,
-      Narrative? text,
-      List<Resource>? contained,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Identifier? identifier,
-      FhirDateTime date,
-      @JsonKey(name: '_date') Element? dateElement,
-      CodeableConcept type,
-      @JsonKey(name: 'class') CodeableConcept? class_,
-      String title,
-      @JsonKey(name: '_title') Element? titleElement,
-      @JsonKey(unknownEnumValue: CompositionStatus.unknown)
-      CompositionStatus status,
-      @JsonKey(name: '_status') Element? statusElement,
-      FhirCode? confidentiality,
-      @JsonKey(name: '_confidentiality') Element? confidentialityElement,
-      Reference subject,
-      List<Reference> author,
-      List<CompositionAttester>? attester,
-      Reference? custodian,
-      List<CompositionEvent>? event,
-      Reference? encounter,
-      List<CompositionSection>? section});
+abstract mixin class $CompositionCopyWith<$Res>  {
+  factory $CompositionCopyWith(Composition value, $Res Function(Composition) _then) = _$CompositionCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(unknownEnumValue: Dstu2ResourceType.Composition) Dstu2ResourceType resourceType,@JsonKey(includeFromJson: true, includeToJson: false) int? dbId,@JsonKey(name: 'id') FhirId? fhirId, FhirMeta? meta, FhirUri? implicitRules,@JsonKey(name: '_implicitRules') Element? implicitRulesElement, FhirCode? language,@JsonKey(name: '_language') Element? languageElement, Narrative? text, List<Resource>? contained,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Identifier? identifier, FhirDateTime date,@JsonKey(name: '_date') Element? dateElement, CodeableConcept type,@JsonKey(name: 'class') CodeableConcept? class_, String title,@JsonKey(name: '_title') Element? titleElement,@JsonKey(unknownEnumValue: CompositionStatus.unknown) CompositionStatus status,@JsonKey(name: '_status') Element? statusElement, FhirCode? confidentiality,@JsonKey(name: '_confidentiality') Element? confidentialityElement, Reference subject, List<Reference> author, List<CompositionAttester>? attester, Reference? custodian, List<CompositionEvent>? event, Reference? encounter, List<CompositionSection>? section
+});
 
-  $FhirMetaCopyWith<$Res>? get meta;
-  $ElementCopyWith<$Res>? get implicitRulesElement;
-  $ElementCopyWith<$Res>? get languageElement;
-  $NarrativeCopyWith<$Res>? get text;
-  $IdentifierCopyWith<$Res>? get identifier;
-  $ElementCopyWith<$Res>? get dateElement;
-  $CodeableConceptCopyWith<$Res> get type;
-  $CodeableConceptCopyWith<$Res>? get class_;
-  $ElementCopyWith<$Res>? get titleElement;
-  $ElementCopyWith<$Res>? get statusElement;
-  $ElementCopyWith<$Res>? get confidentialityElement;
-  $ReferenceCopyWith<$Res> get subject;
-  $ReferenceCopyWith<$Res>? get custodian;
-  $ReferenceCopyWith<$Res>? get encounter;
+
+$FhirMetaCopyWith<$Res>? get meta;$ElementCopyWith<$Res>? get implicitRulesElement;$ElementCopyWith<$Res>? get languageElement;$NarrativeCopyWith<$Res>? get text;$IdentifierCopyWith<$Res>? get identifier;$ElementCopyWith<$Res>? get dateElement;$CodeableConceptCopyWith<$Res> get type;$CodeableConceptCopyWith<$Res>? get class_;$ElementCopyWith<$Res>? get titleElement;$ElementCopyWith<$Res>? get statusElement;$ElementCopyWith<$Res>? get confidentialityElement;$ReferenceCopyWith<$Res> get subject;$ReferenceCopyWith<$Res>? get custodian;$ReferenceCopyWith<$Res>? get encounter;
+
 }
-
 /// @nodoc
-class _$CompositionCopyWithImpl<$Res, $Val extends Composition>
+class _$CompositionCopyWithImpl<$Res>
     implements $CompositionCopyWith<$Res> {
-  _$CompositionCopyWithImpl(this._value, this._then);
+  _$CompositionCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Composition _self;
+  final $Res Function(Composition) _then;
 
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? resourceType = null,
-    Object? dbId = freezed,
-    Object? fhirId = freezed,
-    Object? meta = freezed,
-    Object? implicitRules = freezed,
-    Object? implicitRulesElement = freezed,
-    Object? language = freezed,
-    Object? languageElement = freezed,
-    Object? text = freezed,
-    Object? contained = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? identifier = freezed,
-    Object? date = null,
-    Object? dateElement = freezed,
-    Object? type = null,
-    Object? class_ = freezed,
-    Object? title = null,
-    Object? titleElement = freezed,
-    Object? status = null,
-    Object? statusElement = freezed,
-    Object? confidentiality = freezed,
-    Object? confidentialityElement = freezed,
-    Object? subject = null,
-    Object? author = null,
-    Object? attester = freezed,
-    Object? custodian = freezed,
-    Object? event = freezed,
-    Object? encounter = freezed,
-    Object? section = freezed,
-  }) {
-    return _then(_value.copyWith(
-      resourceType: null == resourceType
-          ? _value.resourceType
-          : resourceType // ignore: cast_nullable_to_non_nullable
-              as Dstu2ResourceType,
-      dbId: freezed == dbId
-          ? _value.dbId
-          : dbId // ignore: cast_nullable_to_non_nullable
-              as int?,
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      meta: freezed == meta
-          ? _value.meta
-          : meta // ignore: cast_nullable_to_non_nullable
-              as FhirMeta?,
-      implicitRules: freezed == implicitRules
-          ? _value.implicitRules
-          : implicitRules // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      implicitRulesElement: freezed == implicitRulesElement
-          ? _value.implicitRulesElement
-          : implicitRulesElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      languageElement: freezed == languageElement
-          ? _value.languageElement
-          : languageElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as Narrative?,
-      contained: freezed == contained
-          ? _value.contained
-          : contained // ignore: cast_nullable_to_non_nullable
-              as List<Resource>?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      identifier: freezed == identifier
-          ? _value.identifier
-          : identifier // ignore: cast_nullable_to_non_nullable
-              as Identifier?,
-      date: null == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime,
-      dateElement: freezed == dateElement
-          ? _value.dateElement
-          : dateElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept,
-      class_: freezed == class_
-          ? _value.class_
-          : class_ // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      title: null == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String,
-      titleElement: freezed == titleElement
-          ? _value.titleElement
-          : titleElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as CompositionStatus,
-      statusElement: freezed == statusElement
-          ? _value.statusElement
-          : statusElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      confidentiality: freezed == confidentiality
-          ? _value.confidentiality
-          : confidentiality // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      confidentialityElement: freezed == confidentialityElement
-          ? _value.confidentialityElement
-          : confidentialityElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      subject: null == subject
-          ? _value.subject
-          : subject // ignore: cast_nullable_to_non_nullable
-              as Reference,
-      author: null == author
-          ? _value.author
-          : author // ignore: cast_nullable_to_non_nullable
-              as List<Reference>,
-      attester: freezed == attester
-          ? _value.attester
-          : attester // ignore: cast_nullable_to_non_nullable
-              as List<CompositionAttester>?,
-      custodian: freezed == custodian
-          ? _value.custodian
-          : custodian // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      event: freezed == event
-          ? _value.event
-          : event // ignore: cast_nullable_to_non_nullable
-              as List<CompositionEvent>?,
-      encounter: freezed == encounter
-          ? _value.encounter
-          : encounter // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      section: freezed == section
-          ? _value.section
-          : section // ignore: cast_nullable_to_non_nullable
-              as List<CompositionSection>?,
-    ) as $Val);
+/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? resourceType = null,Object? dbId = freezed,Object? fhirId = freezed,Object? meta = freezed,Object? implicitRules = freezed,Object? implicitRulesElement = freezed,Object? language = freezed,Object? languageElement = freezed,Object? text = freezed,Object? contained = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? identifier = freezed,Object? date = null,Object? dateElement = freezed,Object? type = null,Object? class_ = freezed,Object? title = null,Object? titleElement = freezed,Object? status = null,Object? statusElement = freezed,Object? confidentiality = freezed,Object? confidentialityElement = freezed,Object? subject = null,Object? author = null,Object? attester = freezed,Object? custodian = freezed,Object? event = freezed,Object? encounter = freezed,Object? section = freezed,}) {
+  return _then(_self.copyWith(
+resourceType: null == resourceType ? _self.resourceType : resourceType // ignore: cast_nullable_to_non_nullable
+as Dstu2ResourceType,dbId: freezed == dbId ? _self.dbId : dbId // ignore: cast_nullable_to_non_nullable
+as int?,fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,meta: freezed == meta ? _self.meta : meta // ignore: cast_nullable_to_non_nullable
+as FhirMeta?,implicitRules: freezed == implicitRules ? _self.implicitRules : implicitRules // ignore: cast_nullable_to_non_nullable
+as FhirUri?,implicitRulesElement: freezed == implicitRulesElement ? _self.implicitRulesElement : implicitRulesElement // ignore: cast_nullable_to_non_nullable
+as Element?,language: freezed == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
+as FhirCode?,languageElement: freezed == languageElement ? _self.languageElement : languageElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as Narrative?,contained: freezed == contained ? _self.contained : contained // ignore: cast_nullable_to_non_nullable
+as List<Resource>?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,identifier: freezed == identifier ? _self.identifier : identifier // ignore: cast_nullable_to_non_nullable
+as Identifier?,date: null == date ? _self.date : date // ignore: cast_nullable_to_non_nullable
+as FhirDateTime,dateElement: freezed == dateElement ? _self.dateElement : dateElement // ignore: cast_nullable_to_non_nullable
+as Element?,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as CodeableConcept,class_: freezed == class_ ? _self.class_ : class_ // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String,titleElement: freezed == titleElement ? _self.titleElement : titleElement // ignore: cast_nullable_to_non_nullable
+as Element?,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as CompositionStatus,statusElement: freezed == statusElement ? _self.statusElement : statusElement // ignore: cast_nullable_to_non_nullable
+as Element?,confidentiality: freezed == confidentiality ? _self.confidentiality : confidentiality // ignore: cast_nullable_to_non_nullable
+as FhirCode?,confidentialityElement: freezed == confidentialityElement ? _self.confidentialityElement : confidentialityElement // ignore: cast_nullable_to_non_nullable
+as Element?,subject: null == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
+as Reference,author: null == author ? _self.author : author // ignore: cast_nullable_to_non_nullable
+as List<Reference>,attester: freezed == attester ? _self.attester : attester // ignore: cast_nullable_to_non_nullable
+as List<CompositionAttester>?,custodian: freezed == custodian ? _self.custodian : custodian // ignore: cast_nullable_to_non_nullable
+as Reference?,event: freezed == event ? _self.event : event // ignore: cast_nullable_to_non_nullable
+as List<CompositionEvent>?,encounter: freezed == encounter ? _self.encounter : encounter // ignore: cast_nullable_to_non_nullable
+as Reference?,section: freezed == section ? _self.section : section // ignore: cast_nullable_to_non_nullable
+as List<CompositionSection>?,
+  ));
+}
+/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirMetaCopyWith<$Res>? get meta {
+    if (_self.meta == null) {
+    return null;
   }
 
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $FhirMetaCopyWith<$Res>? get meta {
-    if (_value.meta == null) {
-      return null;
-    }
-
-    return $FhirMetaCopyWith<$Res>(_value.meta!, (value) {
-      return _then(_value.copyWith(meta: value) as $Val);
-    });
+  return $FhirMetaCopyWith<$Res>(_self.meta!, (value) {
+    return _then(_self.copyWith(meta: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get implicitRulesElement {
+    if (_self.implicitRulesElement == null) {
+    return null;
   }
 
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get implicitRulesElement {
-    if (_value.implicitRulesElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.implicitRulesElement!, (value) {
-      return _then(_value.copyWith(implicitRulesElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.implicitRulesElement!, (value) {
+    return _then(_self.copyWith(implicitRulesElement: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get languageElement {
+    if (_self.languageElement == null) {
+    return null;
   }
 
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get languageElement {
-    if (_value.languageElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.languageElement!, (value) {
-      return _then(_value.copyWith(languageElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.languageElement!, (value) {
+    return _then(_self.copyWith(languageElement: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NarrativeCopyWith<$Res>? get text {
+    if (_self.text == null) {
+    return null;
   }
 
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $NarrativeCopyWith<$Res>? get text {
-    if (_value.text == null) {
-      return null;
-    }
-
-    return $NarrativeCopyWith<$Res>(_value.text!, (value) {
-      return _then(_value.copyWith(text: value) as $Val);
-    });
+  return $NarrativeCopyWith<$Res>(_self.text!, (value) {
+    return _then(_self.copyWith(text: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$IdentifierCopyWith<$Res>? get identifier {
+    if (_self.identifier == null) {
+    return null;
   }
 
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $IdentifierCopyWith<$Res>? get identifier {
-    if (_value.identifier == null) {
-      return null;
-    }
-
-    return $IdentifierCopyWith<$Res>(_value.identifier!, (value) {
-      return _then(_value.copyWith(identifier: value) as $Val);
-    });
+  return $IdentifierCopyWith<$Res>(_self.identifier!, (value) {
+    return _then(_self.copyWith(identifier: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dateElement {
+    if (_self.dateElement == null) {
+    return null;
   }
 
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get dateElement {
-    if (_value.dateElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.dateElement!, (value) {
-      return _then(_value.copyWith(dateElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.dateElement!, (value) {
+    return _then(_self.copyWith(dateElement: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res> get type {
+  
+  return $CodeableConceptCopyWith<$Res>(_self.type, (value) {
+    return _then(_self.copyWith(type: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get class_ {
+    if (_self.class_ == null) {
+    return null;
   }
 
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res> get type {
-    return $CodeableConceptCopyWith<$Res>(_value.type, (value) {
-      return _then(_value.copyWith(type: value) as $Val);
-    });
+  return $CodeableConceptCopyWith<$Res>(_self.class_!, (value) {
+    return _then(_self.copyWith(class_: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get titleElement {
+    if (_self.titleElement == null) {
+    return null;
   }
 
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get class_ {
-    if (_value.class_ == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.class_!, (value) {
-      return _then(_value.copyWith(class_: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.titleElement!, (value) {
+    return _then(_self.copyWith(titleElement: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get statusElement {
+    if (_self.statusElement == null) {
+    return null;
   }
 
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get titleElement {
-    if (_value.titleElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.titleElement!, (value) {
-      return _then(_value.copyWith(titleElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.statusElement!, (value) {
+    return _then(_self.copyWith(statusElement: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get confidentialityElement {
+    if (_self.confidentialityElement == null) {
+    return null;
   }
 
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get statusElement {
-    if (_value.statusElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.statusElement!, (value) {
-      return _then(_value.copyWith(statusElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.confidentialityElement!, (value) {
+    return _then(_self.copyWith(confidentialityElement: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res> get subject {
+  
+  return $ReferenceCopyWith<$Res>(_self.subject, (value) {
+    return _then(_self.copyWith(subject: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get custodian {
+    if (_self.custodian == null) {
+    return null;
   }
 
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get confidentialityElement {
-    if (_value.confidentialityElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.confidentialityElement!, (value) {
-      return _then(_value.copyWith(confidentialityElement: value) as $Val);
-    });
+  return $ReferenceCopyWith<$Res>(_self.custodian!, (value) {
+    return _then(_self.copyWith(custodian: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get encounter {
+    if (_self.encounter == null) {
+    return null;
   }
 
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res> get subject {
-    return $ReferenceCopyWith<$Res>(_value.subject, (value) {
-      return _then(_value.copyWith(subject: value) as $Val);
-    });
-  }
-
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get custodian {
-    if (_value.custodian == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.custodian!, (value) {
-      return _then(_value.copyWith(custodian: value) as $Val);
-    });
-  }
-
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get encounter {
-    if (_value.encounter == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.encounter!, (value) {
-      return _then(_value.copyWith(encounter: value) as $Val);
-    });
-  }
+  return $ReferenceCopyWith<$Res>(_self.encounter!, (value) {
+    return _then(_self.copyWith(encounter: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$CompositionImplCopyWith<$Res>
-    implements $CompositionCopyWith<$Res> {
-  factory _$$CompositionImplCopyWith(
-          _$CompositionImpl value, $Res Function(_$CompositionImpl) then) =
-      __$$CompositionImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.Composition)
-      Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) int? dbId,
-      @JsonKey(name: 'id') FhirId? fhirId,
-      FhirMeta? meta,
-      FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') Element? implicitRulesElement,
-      FhirCode? language,
-      @JsonKey(name: '_language') Element? languageElement,
-      Narrative? text,
-      List<Resource>? contained,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Identifier? identifier,
-      FhirDateTime date,
-      @JsonKey(name: '_date') Element? dateElement,
-      CodeableConcept type,
-      @JsonKey(name: 'class') CodeableConcept? class_,
-      String title,
-      @JsonKey(name: '_title') Element? titleElement,
-      @JsonKey(unknownEnumValue: CompositionStatus.unknown)
-      CompositionStatus status,
-      @JsonKey(name: '_status') Element? statusElement,
-      FhirCode? confidentiality,
-      @JsonKey(name: '_confidentiality') Element? confidentialityElement,
-      Reference subject,
-      List<Reference> author,
-      List<CompositionAttester>? attester,
-      Reference? custodian,
-      List<CompositionEvent>? event,
-      Reference? encounter,
-      List<CompositionSection>? section});
 
-  @override
-  $FhirMetaCopyWith<$Res>? get meta;
-  @override
-  $ElementCopyWith<$Res>? get implicitRulesElement;
-  @override
-  $ElementCopyWith<$Res>? get languageElement;
-  @override
-  $NarrativeCopyWith<$Res>? get text;
-  @override
-  $IdentifierCopyWith<$Res>? get identifier;
-  @override
-  $ElementCopyWith<$Res>? get dateElement;
-  @override
-  $CodeableConceptCopyWith<$Res> get type;
-  @override
-  $CodeableConceptCopyWith<$Res>? get class_;
-  @override
-  $ElementCopyWith<$Res>? get titleElement;
-  @override
-  $ElementCopyWith<$Res>? get statusElement;
-  @override
-  $ElementCopyWith<$Res>? get confidentialityElement;
-  @override
-  $ReferenceCopyWith<$Res> get subject;
-  @override
-  $ReferenceCopyWith<$Res>? get custodian;
-  @override
-  $ReferenceCopyWith<$Res>? get encounter;
+/// Adds pattern-matching-related methods to [Composition].
+extension CompositionPatterns on Composition {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Composition value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Composition() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Composition value)  $default,){
+final _that = this;
+switch (_that) {
+case _Composition():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Composition value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Composition() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.Composition)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? identifier,  FhirDateTime date, @JsonKey(name: '_date')  Element? dateElement,  CodeableConcept type, @JsonKey(name: 'class')  CodeableConcept? class_,  String title, @JsonKey(name: '_title')  Element? titleElement, @JsonKey(unknownEnumValue: CompositionStatus.unknown)  CompositionStatus status, @JsonKey(name: '_status')  Element? statusElement,  FhirCode? confidentiality, @JsonKey(name: '_confidentiality')  Element? confidentialityElement,  Reference subject,  List<Reference> author,  List<CompositionAttester>? attester,  Reference? custodian,  List<CompositionEvent>? event,  Reference? encounter,  List<CompositionSection>? section)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Composition() when $default != null:
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.identifier,_that.date,_that.dateElement,_that.type,_that.class_,_that.title,_that.titleElement,_that.status,_that.statusElement,_that.confidentiality,_that.confidentialityElement,_that.subject,_that.author,_that.attester,_that.custodian,_that.event,_that.encounter,_that.section);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.Composition)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? identifier,  FhirDateTime date, @JsonKey(name: '_date')  Element? dateElement,  CodeableConcept type, @JsonKey(name: 'class')  CodeableConcept? class_,  String title, @JsonKey(name: '_title')  Element? titleElement, @JsonKey(unknownEnumValue: CompositionStatus.unknown)  CompositionStatus status, @JsonKey(name: '_status')  Element? statusElement,  FhirCode? confidentiality, @JsonKey(name: '_confidentiality')  Element? confidentialityElement,  Reference subject,  List<Reference> author,  List<CompositionAttester>? attester,  Reference? custodian,  List<CompositionEvent>? event,  Reference? encounter,  List<CompositionSection>? section)  $default,) {final _that = this;
+switch (_that) {
+case _Composition():
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.identifier,_that.date,_that.dateElement,_that.type,_that.class_,_that.title,_that.titleElement,_that.status,_that.statusElement,_that.confidentiality,_that.confidentialityElement,_that.subject,_that.author,_that.attester,_that.custodian,_that.event,_that.encounter,_that.section);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.Composition)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? identifier,  FhirDateTime date, @JsonKey(name: '_date')  Element? dateElement,  CodeableConcept type, @JsonKey(name: 'class')  CodeableConcept? class_,  String title, @JsonKey(name: '_title')  Element? titleElement, @JsonKey(unknownEnumValue: CompositionStatus.unknown)  CompositionStatus status, @JsonKey(name: '_status')  Element? statusElement,  FhirCode? confidentiality, @JsonKey(name: '_confidentiality')  Element? confidentialityElement,  Reference subject,  List<Reference> author,  List<CompositionAttester>? attester,  Reference? custodian,  List<CompositionEvent>? event,  Reference? encounter,  List<CompositionSection>? section)?  $default,) {final _that = this;
+switch (_that) {
+case _Composition() when $default != null:
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.identifier,_that.date,_that.dateElement,_that.type,_that.class_,_that.title,_that.titleElement,_that.status,_that.statusElement,_that.confidentiality,_that.confidentialityElement,_that.subject,_that.author,_that.attester,_that.custodian,_that.event,_that.encounter,_that.section);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$CompositionImplCopyWithImpl<$Res>
-    extends _$CompositionCopyWithImpl<$Res, _$CompositionImpl>
-    implements _$$CompositionImplCopyWith<$Res> {
-  __$$CompositionImplCopyWithImpl(
-      _$CompositionImpl _value, $Res Function(_$CompositionImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? resourceType = null,
-    Object? dbId = freezed,
-    Object? fhirId = freezed,
-    Object? meta = freezed,
-    Object? implicitRules = freezed,
-    Object? implicitRulesElement = freezed,
-    Object? language = freezed,
-    Object? languageElement = freezed,
-    Object? text = freezed,
-    Object? contained = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? identifier = freezed,
-    Object? date = null,
-    Object? dateElement = freezed,
-    Object? type = null,
-    Object? class_ = freezed,
-    Object? title = null,
-    Object? titleElement = freezed,
-    Object? status = null,
-    Object? statusElement = freezed,
-    Object? confidentiality = freezed,
-    Object? confidentialityElement = freezed,
-    Object? subject = null,
-    Object? author = null,
-    Object? attester = freezed,
-    Object? custodian = freezed,
-    Object? event = freezed,
-    Object? encounter = freezed,
-    Object? section = freezed,
-  }) {
-    return _then(_$CompositionImpl(
-      resourceType: null == resourceType
-          ? _value.resourceType
-          : resourceType // ignore: cast_nullable_to_non_nullable
-              as Dstu2ResourceType,
-      dbId: freezed == dbId
-          ? _value.dbId
-          : dbId // ignore: cast_nullable_to_non_nullable
-              as int?,
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      meta: freezed == meta
-          ? _value.meta
-          : meta // ignore: cast_nullable_to_non_nullable
-              as FhirMeta?,
-      implicitRules: freezed == implicitRules
-          ? _value.implicitRules
-          : implicitRules // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      implicitRulesElement: freezed == implicitRulesElement
-          ? _value.implicitRulesElement
-          : implicitRulesElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      languageElement: freezed == languageElement
-          ? _value.languageElement
-          : languageElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as Narrative?,
-      contained: freezed == contained
-          ? _value._contained
-          : contained // ignore: cast_nullable_to_non_nullable
-              as List<Resource>?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      identifier: freezed == identifier
-          ? _value.identifier
-          : identifier // ignore: cast_nullable_to_non_nullable
-              as Identifier?,
-      date: null == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime,
-      dateElement: freezed == dateElement
-          ? _value.dateElement
-          : dateElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept,
-      class_: freezed == class_
-          ? _value.class_
-          : class_ // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      title: null == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String,
-      titleElement: freezed == titleElement
-          ? _value.titleElement
-          : titleElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as CompositionStatus,
-      statusElement: freezed == statusElement
-          ? _value.statusElement
-          : statusElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      confidentiality: freezed == confidentiality
-          ? _value.confidentiality
-          : confidentiality // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      confidentialityElement: freezed == confidentialityElement
-          ? _value.confidentialityElement
-          : confidentialityElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      subject: null == subject
-          ? _value.subject
-          : subject // ignore: cast_nullable_to_non_nullable
-              as Reference,
-      author: null == author
-          ? _value._author
-          : author // ignore: cast_nullable_to_non_nullable
-              as List<Reference>,
-      attester: freezed == attester
-          ? _value._attester
-          : attester // ignore: cast_nullable_to_non_nullable
-              as List<CompositionAttester>?,
-      custodian: freezed == custodian
-          ? _value.custodian
-          : custodian // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      event: freezed == event
-          ? _value._event
-          : event // ignore: cast_nullable_to_non_nullable
-              as List<CompositionEvent>?,
-      encounter: freezed == encounter
-          ? _value.encounter
-          : encounter // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      section: freezed == section
-          ? _value._section
-          : section // ignore: cast_nullable_to_non_nullable
-              as List<CompositionSection>?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$CompositionImpl extends _Composition {
-  const _$CompositionImpl(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.Composition)
-      this.resourceType = Dstu2ResourceType.Composition,
-      @JsonKey(includeFromJson: true, includeToJson: false) this.dbId,
-      @JsonKey(name: 'id') this.fhirId,
-      this.meta,
-      this.implicitRules,
-      @JsonKey(name: '_implicitRules') this.implicitRulesElement,
-      this.language,
-      @JsonKey(name: '_language') this.languageElement,
-      this.text,
-      final List<Resource>? contained,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      this.identifier,
-      required this.date,
-      @JsonKey(name: '_date') this.dateElement,
-      required this.type,
-      @JsonKey(name: 'class') this.class_,
-      required this.title,
-      @JsonKey(name: '_title') this.titleElement,
-      @JsonKey(unknownEnumValue: CompositionStatus.unknown)
-      required this.status,
-      @JsonKey(name: '_status') this.statusElement,
-      this.confidentiality,
-      @JsonKey(name: '_confidentiality') this.confidentialityElement,
-      required this.subject,
-      required final List<Reference> author,
-      final List<CompositionAttester>? attester,
-      this.custodian,
-      final List<CompositionEvent>? event,
-      this.encounter,
-      final List<CompositionSection>? section})
-      : _contained = contained,
-        _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _author = author,
-        _attester = attester,
-        _event = event,
-        _section = section,
-        super._();
 
-  factory _$CompositionImpl.fromJson(Map<String, dynamic> json) =>
-      _$$CompositionImplFromJson(json);
+class _Composition extends Composition {
+  const _Composition({@JsonKey(unknownEnumValue: Dstu2ResourceType.Composition) this.resourceType = Dstu2ResourceType.Composition, @JsonKey(includeFromJson: true, includeToJson: false) this.dbId, @JsonKey(name: 'id') this.fhirId, this.meta, this.implicitRules, @JsonKey(name: '_implicitRules') this.implicitRulesElement, this.language, @JsonKey(name: '_language') this.languageElement, this.text, final  List<Resource>? contained, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, this.identifier, required this.date, @JsonKey(name: '_date') this.dateElement, required this.type, @JsonKey(name: 'class') this.class_, required this.title, @JsonKey(name: '_title') this.titleElement, @JsonKey(unknownEnumValue: CompositionStatus.unknown) required this.status, @JsonKey(name: '_status') this.statusElement, this.confidentiality, @JsonKey(name: '_confidentiality') this.confidentialityElement, required this.subject, required final  List<Reference> author, final  List<CompositionAttester>? attester, this.custodian, final  List<CompositionEvent>? event, this.encounter, final  List<CompositionSection>? section}): _contained = contained,_extension_ = extension_,_modifierExtension = modifierExtension,_author = author,_attester = attester,_event = event,_section = section,super._();
+  factory _Composition.fromJson(Map<String, dynamic> json) => _$CompositionFromJson(json);
 
-  @override
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.Composition)
-  final Dstu2ResourceType resourceType;
-  @override
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  final int? dbId;
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  @override
-  final FhirMeta? meta;
-  @override
-  final FhirUri? implicitRules;
-  @override
-  @JsonKey(name: '_implicitRules')
-  final Element? implicitRulesElement;
-  @override
-  final FhirCode? language;
-  @override
-  @JsonKey(name: '_language')
-  final Element? languageElement;
-  @override
-  final Narrative? text;
-  final List<Resource>? _contained;
-  @override
-  List<Resource>? get contained {
-    final value = _contained;
-    if (value == null) return null;
-    if (_contained is EqualUnmodifiableListView) return _contained;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Identifier? identifier;
-  @override
-  final FhirDateTime date;
-  @override
-  @JsonKey(name: '_date')
-  final Element? dateElement;
-  @override
-  final CodeableConcept type;
-  @override
-  @JsonKey(name: 'class')
-  final CodeableConcept? class_;
-  @override
-  final String title;
-  @override
-  @JsonKey(name: '_title')
-  final Element? titleElement;
-  @override
-  @JsonKey(unknownEnumValue: CompositionStatus.unknown)
-  final CompositionStatus status;
-  @override
-  @JsonKey(name: '_status')
-  final Element? statusElement;
-  @override
-  final FhirCode? confidentiality;
-  @override
-  @JsonKey(name: '_confidentiality')
-  final Element? confidentialityElement;
-  @override
-  final Reference subject;
-  final List<Reference> _author;
-  @override
-  List<Reference> get author {
-    if (_author is EqualUnmodifiableListView) return _author;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_author);
-  }
-
-  final List<CompositionAttester>? _attester;
-  @override
-  List<CompositionAttester>? get attester {
-    final value = _attester;
-    if (value == null) return null;
-    if (_attester is EqualUnmodifiableListView) return _attester;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Reference? custodian;
-  final List<CompositionEvent>? _event;
-  @override
-  List<CompositionEvent>? get event {
-    final value = _event;
-    if (value == null) return null;
-    if (_event is EqualUnmodifiableListView) return _event;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Reference? encounter;
-  final List<CompositionSection>? _section;
-  @override
-  List<CompositionSection>? get section {
-    final value = _section;
-    if (value == null) return null;
-    if (_section is EqualUnmodifiableListView) return _section;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  String toString() {
-    return 'Composition(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, identifier: $identifier, date: $date, dateElement: $dateElement, type: $type, class_: $class_, title: $title, titleElement: $titleElement, status: $status, statusElement: $statusElement, confidentiality: $confidentiality, confidentialityElement: $confidentialityElement, subject: $subject, author: $author, attester: $attester, custodian: $custodian, event: $event, encounter: $encounter, section: $section)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$CompositionImpl &&
-            (identical(other.resourceType, resourceType) ||
-                other.resourceType == resourceType) &&
-            (identical(other.dbId, dbId) || other.dbId == dbId) &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            (identical(other.meta, meta) || other.meta == meta) &&
-            (identical(other.implicitRules, implicitRules) ||
-                other.implicitRules == implicitRules) &&
-            (identical(other.implicitRulesElement, implicitRulesElement) ||
-                other.implicitRulesElement == implicitRulesElement) &&
-            (identical(other.language, language) ||
-                other.language == language) &&
-            (identical(other.languageElement, languageElement) ||
-                other.languageElement == languageElement) &&
-            (identical(other.text, text) || other.text == text) &&
-            const DeepCollectionEquality()
-                .equals(other._contained, _contained) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.identifier, identifier) ||
-                other.identifier == identifier) &&
-            (identical(other.date, date) || other.date == date) &&
-            (identical(other.dateElement, dateElement) ||
-                other.dateElement == dateElement) &&
-            (identical(other.type, type) || other.type == type) &&
-            (identical(other.class_, class_) || other.class_ == class_) &&
-            (identical(other.title, title) || other.title == title) &&
-            (identical(other.titleElement, titleElement) ||
-                other.titleElement == titleElement) &&
-            (identical(other.status, status) || other.status == status) &&
-            (identical(other.statusElement, statusElement) ||
-                other.statusElement == statusElement) &&
-            (identical(other.confidentiality, confidentiality) ||
-                other.confidentiality == confidentiality) &&
-            (identical(other.confidentialityElement, confidentialityElement) ||
-                other.confidentialityElement == confidentialityElement) &&
-            (identical(other.subject, subject) || other.subject == subject) &&
-            const DeepCollectionEquality().equals(other._author, _author) &&
-            const DeepCollectionEquality().equals(other._attester, _attester) &&
-            (identical(other.custodian, custodian) ||
-                other.custodian == custodian) &&
-            const DeepCollectionEquality().equals(other._event, _event) &&
-            (identical(other.encounter, encounter) ||
-                other.encounter == encounter) &&
-            const DeepCollectionEquality().equals(other._section, _section));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hashAll([
-        runtimeType,
-        resourceType,
-        dbId,
-        fhirId,
-        meta,
-        implicitRules,
-        implicitRulesElement,
-        language,
-        languageElement,
-        text,
-        const DeepCollectionEquality().hash(_contained),
-        const DeepCollectionEquality().hash(_extension_),
-        const DeepCollectionEquality().hash(_modifierExtension),
-        identifier,
-        date,
-        dateElement,
-        type,
-        class_,
-        title,
-        titleElement,
-        status,
-        statusElement,
-        confidentiality,
-        confidentialityElement,
-        subject,
-        const DeepCollectionEquality().hash(_author),
-        const DeepCollectionEquality().hash(_attester),
-        custodian,
-        const DeepCollectionEquality().hash(_event),
-        encounter,
-        const DeepCollectionEquality().hash(_section)
-      ]);
-
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CompositionImplCopyWith<_$CompositionImpl> get copyWith =>
-      __$$CompositionImplCopyWithImpl<_$CompositionImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$CompositionImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(unknownEnumValue: Dstu2ResourceType.Composition) final  Dstu2ResourceType resourceType;
+@override@JsonKey(includeFromJson: true, includeToJson: false) final  int? dbId;
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+@override final  FhirMeta? meta;
+@override final  FhirUri? implicitRules;
+@override@JsonKey(name: '_implicitRules') final  Element? implicitRulesElement;
+@override final  FhirCode? language;
+@override@JsonKey(name: '_language') final  Element? languageElement;
+@override final  Narrative? text;
+ final  List<Resource>? _contained;
+@override List<Resource>? get contained {
+  final value = _contained;
+  if (value == null) return null;
+  if (_contained is EqualUnmodifiableListView) return _contained;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _Composition extends Composition {
-  const factory _Composition(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.Composition)
-      final Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) final int? dbId,
-      @JsonKey(name: 'id') final FhirId? fhirId,
-      final FhirMeta? meta,
-      final FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') final Element? implicitRulesElement,
-      final FhirCode? language,
-      @JsonKey(name: '_language') final Element? languageElement,
-      final Narrative? text,
-      final List<Resource>? contained,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final Identifier? identifier,
-      required final FhirDateTime date,
-      @JsonKey(name: '_date') final Element? dateElement,
-      required final CodeableConcept type,
-      @JsonKey(name: 'class') final CodeableConcept? class_,
-      required final String title,
-      @JsonKey(name: '_title') final Element? titleElement,
-      @JsonKey(unknownEnumValue: CompositionStatus.unknown)
-      required final CompositionStatus status,
-      @JsonKey(name: '_status') final Element? statusElement,
-      final FhirCode? confidentiality,
-      @JsonKey(name: '_confidentiality') final Element? confidentialityElement,
-      required final Reference subject,
-      required final List<Reference> author,
-      final List<CompositionAttester>? attester,
-      final Reference? custodian,
-      final List<CompositionEvent>? event,
-      final Reference? encounter,
-      final List<CompositionSection>? section}) = _$CompositionImpl;
-  const _Composition._() : super._();
-
-  factory _Composition.fromJson(Map<String, dynamic> json) =
-      _$CompositionImpl.fromJson;
-
-  @override
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.Composition)
-  Dstu2ResourceType get resourceType;
-  @override
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  int? get dbId;
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  FhirMeta? get meta;
-  @override
-  FhirUri? get implicitRules;
-  @override
-  @JsonKey(name: '_implicitRules')
-  Element? get implicitRulesElement;
-  @override
-  FhirCode? get language;
-  @override
-  @JsonKey(name: '_language')
-  Element? get languageElement;
-  @override
-  Narrative? get text;
-  @override
-  List<Resource>? get contained;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  Identifier? get identifier;
-  @override
-  FhirDateTime get date;
-  @override
-  @JsonKey(name: '_date')
-  Element? get dateElement;
-  @override
-  CodeableConcept get type;
-  @override
-  @JsonKey(name: 'class')
-  CodeableConcept? get class_;
-  @override
-  String get title;
-  @override
-  @JsonKey(name: '_title')
-  Element? get titleElement;
-  @override
-  @JsonKey(unknownEnumValue: CompositionStatus.unknown)
-  CompositionStatus get status;
-  @override
-  @JsonKey(name: '_status')
-  Element? get statusElement;
-  @override
-  FhirCode? get confidentiality;
-  @override
-  @JsonKey(name: '_confidentiality')
-  Element? get confidentialityElement;
-  @override
-  Reference get subject;
-  @override
-  List<Reference> get author;
-  @override
-  List<CompositionAttester>? get attester;
-  @override
-  Reference? get custodian;
-  @override
-  List<CompositionEvent>? get event;
-  @override
-  Reference? get encounter;
-  @override
-  List<CompositionSection>? get section;
-
-  /// Create a copy of Composition
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$CompositionImplCopyWith<_$CompositionImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-CompositionAttester _$CompositionAttesterFromJson(Map<String, dynamic> json) {
-  return _CompositionAttester.fromJson(json);
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+@override final  Identifier? identifier;
+@override final  FhirDateTime date;
+@override@JsonKey(name: '_date') final  Element? dateElement;
+@override final  CodeableConcept type;
+@override@JsonKey(name: 'class') final  CodeableConcept? class_;
+@override final  String title;
+@override@JsonKey(name: '_title') final  Element? titleElement;
+@override@JsonKey(unknownEnumValue: CompositionStatus.unknown) final  CompositionStatus status;
+@override@JsonKey(name: '_status') final  Element? statusElement;
+@override final  FhirCode? confidentiality;
+@override@JsonKey(name: '_confidentiality') final  Element? confidentialityElement;
+@override final  Reference subject;
+ final  List<Reference> _author;
+@override List<Reference> get author {
+  if (_author is EqualUnmodifiableListView) return _author;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_author);
+}
+
+ final  List<CompositionAttester>? _attester;
+@override List<CompositionAttester>? get attester {
+  final value = _attester;
+  if (value == null) return null;
+  if (_attester is EqualUnmodifiableListView) return _attester;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  Reference? custodian;
+ final  List<CompositionEvent>? _event;
+@override List<CompositionEvent>? get event {
+  final value = _event;
+  if (value == null) return null;
+  if (_event is EqualUnmodifiableListView) return _event;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  Reference? encounter;
+ final  List<CompositionSection>? _section;
+@override List<CompositionSection>? get section {
+  final value = _section;
+  if (value == null) return null;
+  if (_section is EqualUnmodifiableListView) return _section;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+
+/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CompositionCopyWith<_Composition> get copyWith => __$CompositionCopyWithImpl<_Composition>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$CompositionToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Composition&&(identical(other.resourceType, resourceType) || other.resourceType == resourceType)&&(identical(other.dbId, dbId) || other.dbId == dbId)&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&(identical(other.meta, meta) || other.meta == meta)&&(identical(other.implicitRules, implicitRules) || other.implicitRules == implicitRules)&&(identical(other.implicitRulesElement, implicitRulesElement) || other.implicitRulesElement == implicitRulesElement)&&(identical(other.language, language) || other.language == language)&&(identical(other.languageElement, languageElement) || other.languageElement == languageElement)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other._contained, _contained)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.identifier, identifier) || other.identifier == identifier)&&(identical(other.date, date) || other.date == date)&&(identical(other.dateElement, dateElement) || other.dateElement == dateElement)&&(identical(other.type, type) || other.type == type)&&(identical(other.class_, class_) || other.class_ == class_)&&(identical(other.title, title) || other.title == title)&&(identical(other.titleElement, titleElement) || other.titleElement == titleElement)&&(identical(other.status, status) || other.status == status)&&(identical(other.statusElement, statusElement) || other.statusElement == statusElement)&&(identical(other.confidentiality, confidentiality) || other.confidentiality == confidentiality)&&(identical(other.confidentialityElement, confidentialityElement) || other.confidentialityElement == confidentialityElement)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other._author, _author)&&const DeepCollectionEquality().equals(other._attester, _attester)&&(identical(other.custodian, custodian) || other.custodian == custodian)&&const DeepCollectionEquality().equals(other._event, _event)&&(identical(other.encounter, encounter) || other.encounter == encounter)&&const DeepCollectionEquality().equals(other._section, _section));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,resourceType,dbId,fhirId,meta,implicitRules,implicitRulesElement,language,languageElement,text,const DeepCollectionEquality().hash(_contained),const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),identifier,date,dateElement,type,class_,title,titleElement,status,statusElement,confidentiality,confidentialityElement,subject,const DeepCollectionEquality().hash(_author),const DeepCollectionEquality().hash(_attester),custodian,const DeepCollectionEquality().hash(_event),encounter,const DeepCollectionEquality().hash(_section)]);
+
+@override
+String toString() {
+  return 'Composition(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, identifier: $identifier, date: $date, dateElement: $dateElement, type: $type, class_: $class_, title: $title, titleElement: $titleElement, status: $status, statusElement: $statusElement, confidentiality: $confidentiality, confidentialityElement: $confidentialityElement, subject: $subject, author: $author, attester: $attester, custodian: $custodian, event: $event, encounter: $encounter, section: $section)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$CompositionCopyWith<$Res> implements $CompositionCopyWith<$Res> {
+  factory _$CompositionCopyWith(_Composition value, $Res Function(_Composition) _then) = __$CompositionCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(unknownEnumValue: Dstu2ResourceType.Composition) Dstu2ResourceType resourceType,@JsonKey(includeFromJson: true, includeToJson: false) int? dbId,@JsonKey(name: 'id') FhirId? fhirId, FhirMeta? meta, FhirUri? implicitRules,@JsonKey(name: '_implicitRules') Element? implicitRulesElement, FhirCode? language,@JsonKey(name: '_language') Element? languageElement, Narrative? text, List<Resource>? contained,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Identifier? identifier, FhirDateTime date,@JsonKey(name: '_date') Element? dateElement, CodeableConcept type,@JsonKey(name: 'class') CodeableConcept? class_, String title,@JsonKey(name: '_title') Element? titleElement,@JsonKey(unknownEnumValue: CompositionStatus.unknown) CompositionStatus status,@JsonKey(name: '_status') Element? statusElement, FhirCode? confidentiality,@JsonKey(name: '_confidentiality') Element? confidentialityElement, Reference subject, List<Reference> author, List<CompositionAttester>? attester, Reference? custodian, List<CompositionEvent>? event, Reference? encounter, List<CompositionSection>? section
+});
+
+
+@override $FhirMetaCopyWith<$Res>? get meta;@override $ElementCopyWith<$Res>? get implicitRulesElement;@override $ElementCopyWith<$Res>? get languageElement;@override $NarrativeCopyWith<$Res>? get text;@override $IdentifierCopyWith<$Res>? get identifier;@override $ElementCopyWith<$Res>? get dateElement;@override $CodeableConceptCopyWith<$Res> get type;@override $CodeableConceptCopyWith<$Res>? get class_;@override $ElementCopyWith<$Res>? get titleElement;@override $ElementCopyWith<$Res>? get statusElement;@override $ElementCopyWith<$Res>? get confidentialityElement;@override $ReferenceCopyWith<$Res> get subject;@override $ReferenceCopyWith<$Res>? get custodian;@override $ReferenceCopyWith<$Res>? get encounter;
+
+}
+/// @nodoc
+class __$CompositionCopyWithImpl<$Res>
+    implements _$CompositionCopyWith<$Res> {
+  __$CompositionCopyWithImpl(this._self, this._then);
+
+  final _Composition _self;
+  final $Res Function(_Composition) _then;
+
+/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? resourceType = null,Object? dbId = freezed,Object? fhirId = freezed,Object? meta = freezed,Object? implicitRules = freezed,Object? implicitRulesElement = freezed,Object? language = freezed,Object? languageElement = freezed,Object? text = freezed,Object? contained = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? identifier = freezed,Object? date = null,Object? dateElement = freezed,Object? type = null,Object? class_ = freezed,Object? title = null,Object? titleElement = freezed,Object? status = null,Object? statusElement = freezed,Object? confidentiality = freezed,Object? confidentialityElement = freezed,Object? subject = null,Object? author = null,Object? attester = freezed,Object? custodian = freezed,Object? event = freezed,Object? encounter = freezed,Object? section = freezed,}) {
+  return _then(_Composition(
+resourceType: null == resourceType ? _self.resourceType : resourceType // ignore: cast_nullable_to_non_nullable
+as Dstu2ResourceType,dbId: freezed == dbId ? _self.dbId : dbId // ignore: cast_nullable_to_non_nullable
+as int?,fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,meta: freezed == meta ? _self.meta : meta // ignore: cast_nullable_to_non_nullable
+as FhirMeta?,implicitRules: freezed == implicitRules ? _self.implicitRules : implicitRules // ignore: cast_nullable_to_non_nullable
+as FhirUri?,implicitRulesElement: freezed == implicitRulesElement ? _self.implicitRulesElement : implicitRulesElement // ignore: cast_nullable_to_non_nullable
+as Element?,language: freezed == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
+as FhirCode?,languageElement: freezed == languageElement ? _self.languageElement : languageElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as Narrative?,contained: freezed == contained ? _self._contained : contained // ignore: cast_nullable_to_non_nullable
+as List<Resource>?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,identifier: freezed == identifier ? _self.identifier : identifier // ignore: cast_nullable_to_non_nullable
+as Identifier?,date: null == date ? _self.date : date // ignore: cast_nullable_to_non_nullable
+as FhirDateTime,dateElement: freezed == dateElement ? _self.dateElement : dateElement // ignore: cast_nullable_to_non_nullable
+as Element?,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as CodeableConcept,class_: freezed == class_ ? _self.class_ : class_ // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String,titleElement: freezed == titleElement ? _self.titleElement : titleElement // ignore: cast_nullable_to_non_nullable
+as Element?,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as CompositionStatus,statusElement: freezed == statusElement ? _self.statusElement : statusElement // ignore: cast_nullable_to_non_nullable
+as Element?,confidentiality: freezed == confidentiality ? _self.confidentiality : confidentiality // ignore: cast_nullable_to_non_nullable
+as FhirCode?,confidentialityElement: freezed == confidentialityElement ? _self.confidentialityElement : confidentialityElement // ignore: cast_nullable_to_non_nullable
+as Element?,subject: null == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
+as Reference,author: null == author ? _self._author : author // ignore: cast_nullable_to_non_nullable
+as List<Reference>,attester: freezed == attester ? _self._attester : attester // ignore: cast_nullable_to_non_nullable
+as List<CompositionAttester>?,custodian: freezed == custodian ? _self.custodian : custodian // ignore: cast_nullable_to_non_nullable
+as Reference?,event: freezed == event ? _self._event : event // ignore: cast_nullable_to_non_nullable
+as List<CompositionEvent>?,encounter: freezed == encounter ? _self.encounter : encounter // ignore: cast_nullable_to_non_nullable
+as Reference?,section: freezed == section ? _self._section : section // ignore: cast_nullable_to_non_nullable
+as List<CompositionSection>?,
+  ));
+}
+
+/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirMetaCopyWith<$Res>? get meta {
+    if (_self.meta == null) {
+    return null;
+  }
+
+  return $FhirMetaCopyWith<$Res>(_self.meta!, (value) {
+    return _then(_self.copyWith(meta: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get implicitRulesElement {
+    if (_self.implicitRulesElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.implicitRulesElement!, (value) {
+    return _then(_self.copyWith(implicitRulesElement: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get languageElement {
+    if (_self.languageElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.languageElement!, (value) {
+    return _then(_self.copyWith(languageElement: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NarrativeCopyWith<$Res>? get text {
+    if (_self.text == null) {
+    return null;
+  }
+
+  return $NarrativeCopyWith<$Res>(_self.text!, (value) {
+    return _then(_self.copyWith(text: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$IdentifierCopyWith<$Res>? get identifier {
+    if (_self.identifier == null) {
+    return null;
+  }
+
+  return $IdentifierCopyWith<$Res>(_self.identifier!, (value) {
+    return _then(_self.copyWith(identifier: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dateElement {
+    if (_self.dateElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.dateElement!, (value) {
+    return _then(_self.copyWith(dateElement: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res> get type {
+  
+  return $CodeableConceptCopyWith<$Res>(_self.type, (value) {
+    return _then(_self.copyWith(type: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get class_ {
+    if (_self.class_ == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.class_!, (value) {
+    return _then(_self.copyWith(class_: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get titleElement {
+    if (_self.titleElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.titleElement!, (value) {
+    return _then(_self.copyWith(titleElement: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get statusElement {
+    if (_self.statusElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.statusElement!, (value) {
+    return _then(_self.copyWith(statusElement: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get confidentialityElement {
+    if (_self.confidentialityElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.confidentialityElement!, (value) {
+    return _then(_self.copyWith(confidentialityElement: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res> get subject {
+  
+  return $ReferenceCopyWith<$Res>(_self.subject, (value) {
+    return _then(_self.copyWith(subject: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get custodian {
+    if (_self.custodian == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.custodian!, (value) {
+    return _then(_self.copyWith(custodian: value));
+  });
+}/// Create a copy of Composition
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get encounter {
+    if (_self.encounter == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.encounter!, (value) {
+    return _then(_self.copyWith(encounter: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$CompositionAttester {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  List<AttesterMode> get mode => throw _privateConstructorUsedError;
-  @JsonKey(name: '_mode')
-  Element? get modeElement => throw _privateConstructorUsedError;
-  FhirDateTime? get time => throw _privateConstructorUsedError;
-  @JsonKey(name: '_time')
-  Element? get timeElement => throw _privateConstructorUsedError;
-  Reference? get party => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; List<AttesterMode> get mode;@JsonKey(name: '_mode') Element? get modeElement; FhirDateTime? get time;@JsonKey(name: '_time') Element? get timeElement; Reference? get party;
+/// Create a copy of CompositionAttester
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CompositionAttesterCopyWith<CompositionAttester> get copyWith => _$CompositionAttesterCopyWithImpl<CompositionAttester>(this as CompositionAttester, _$identity);
 
   /// Serializes this CompositionAttester to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of CompositionAttester
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $CompositionAttesterCopyWith<CompositionAttester> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CompositionAttester&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&const DeepCollectionEquality().equals(other.mode, mode)&&(identical(other.modeElement, modeElement) || other.modeElement == modeElement)&&(identical(other.time, time) || other.time == time)&&(identical(other.timeElement, timeElement) || other.timeElement == timeElement)&&(identical(other.party, party) || other.party == party));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),const DeepCollectionEquality().hash(mode),modeElement,time,timeElement,party);
+
+@override
+String toString() {
+  return 'CompositionAttester(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, mode: $mode, modeElement: $modeElement, time: $time, timeElement: $timeElement, party: $party)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $CompositionAttesterCopyWith<$Res> {
-  factory $CompositionAttesterCopyWith(
-          CompositionAttester value, $Res Function(CompositionAttester) then) =
-      _$CompositionAttesterCopyWithImpl<$Res, CompositionAttester>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      List<AttesterMode> mode,
-      @JsonKey(name: '_mode') Element? modeElement,
-      FhirDateTime? time,
-      @JsonKey(name: '_time') Element? timeElement,
-      Reference? party});
+abstract mixin class $CompositionAttesterCopyWith<$Res>  {
+  factory $CompositionAttesterCopyWith(CompositionAttester value, $Res Function(CompositionAttester) _then) = _$CompositionAttesterCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, List<AttesterMode> mode,@JsonKey(name: '_mode') Element? modeElement, FhirDateTime? time,@JsonKey(name: '_time') Element? timeElement, Reference? party
+});
 
-  $ElementCopyWith<$Res>? get modeElement;
-  $ElementCopyWith<$Res>? get timeElement;
-  $ReferenceCopyWith<$Res>? get party;
+
+$ElementCopyWith<$Res>? get modeElement;$ElementCopyWith<$Res>? get timeElement;$ReferenceCopyWith<$Res>? get party;
+
 }
-
 /// @nodoc
-class _$CompositionAttesterCopyWithImpl<$Res, $Val extends CompositionAttester>
+class _$CompositionAttesterCopyWithImpl<$Res>
     implements $CompositionAttesterCopyWith<$Res> {
-  _$CompositionAttesterCopyWithImpl(this._value, this._then);
+  _$CompositionAttesterCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final CompositionAttester _self;
+  final $Res Function(CompositionAttester) _then;
 
-  /// Create a copy of CompositionAttester
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? mode = null,
-    Object? modeElement = freezed,
-    Object? time = freezed,
-    Object? timeElement = freezed,
-    Object? party = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      mode: null == mode
-          ? _value.mode
-          : mode // ignore: cast_nullable_to_non_nullable
-              as List<AttesterMode>,
-      modeElement: freezed == modeElement
-          ? _value.modeElement
-          : modeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      time: freezed == time
-          ? _value.time
-          : time // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime?,
-      timeElement: freezed == timeElement
-          ? _value.timeElement
-          : timeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      party: freezed == party
-          ? _value.party
-          : party // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-    ) as $Val);
+/// Create a copy of CompositionAttester
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? mode = null,Object? modeElement = freezed,Object? time = freezed,Object? timeElement = freezed,Object? party = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,mode: null == mode ? _self.mode : mode // ignore: cast_nullable_to_non_nullable
+as List<AttesterMode>,modeElement: freezed == modeElement ? _self.modeElement : modeElement // ignore: cast_nullable_to_non_nullable
+as Element?,time: freezed == time ? _self.time : time // ignore: cast_nullable_to_non_nullable
+as FhirDateTime?,timeElement: freezed == timeElement ? _self.timeElement : timeElement // ignore: cast_nullable_to_non_nullable
+as Element?,party: freezed == party ? _self.party : party // ignore: cast_nullable_to_non_nullable
+as Reference?,
+  ));
+}
+/// Create a copy of CompositionAttester
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get modeElement {
+    if (_self.modeElement == null) {
+    return null;
   }
 
-  /// Create a copy of CompositionAttester
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get modeElement {
-    if (_value.modeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.modeElement!, (value) {
-      return _then(_value.copyWith(modeElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.modeElement!, (value) {
+    return _then(_self.copyWith(modeElement: value));
+  });
+}/// Create a copy of CompositionAttester
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get timeElement {
+    if (_self.timeElement == null) {
+    return null;
   }
 
-  /// Create a copy of CompositionAttester
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get timeElement {
-    if (_value.timeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.timeElement!, (value) {
-      return _then(_value.copyWith(timeElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.timeElement!, (value) {
+    return _then(_self.copyWith(timeElement: value));
+  });
+}/// Create a copy of CompositionAttester
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get party {
+    if (_self.party == null) {
+    return null;
   }
 
-  /// Create a copy of CompositionAttester
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get party {
-    if (_value.party == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.party!, (value) {
-      return _then(_value.copyWith(party: value) as $Val);
-    });
-  }
+  return $ReferenceCopyWith<$Res>(_self.party!, (value) {
+    return _then(_self.copyWith(party: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$CompositionAttesterImplCopyWith<$Res>
-    implements $CompositionAttesterCopyWith<$Res> {
-  factory _$$CompositionAttesterImplCopyWith(_$CompositionAttesterImpl value,
-          $Res Function(_$CompositionAttesterImpl) then) =
-      __$$CompositionAttesterImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      List<AttesterMode> mode,
-      @JsonKey(name: '_mode') Element? modeElement,
-      FhirDateTime? time,
-      @JsonKey(name: '_time') Element? timeElement,
-      Reference? party});
 
-  @override
-  $ElementCopyWith<$Res>? get modeElement;
-  @override
-  $ElementCopyWith<$Res>? get timeElement;
-  @override
-  $ReferenceCopyWith<$Res>? get party;
+/// Adds pattern-matching-related methods to [CompositionAttester].
+extension CompositionAttesterPatterns on CompositionAttester {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _CompositionAttester value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _CompositionAttester() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _CompositionAttester value)  $default,){
+final _that = this;
+switch (_that) {
+case _CompositionAttester():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _CompositionAttester value)?  $default,){
+final _that = this;
+switch (_that) {
+case _CompositionAttester() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<AttesterMode> mode, @JsonKey(name: '_mode')  Element? modeElement,  FhirDateTime? time, @JsonKey(name: '_time')  Element? timeElement,  Reference? party)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _CompositionAttester() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.mode,_that.modeElement,_that.time,_that.timeElement,_that.party);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<AttesterMode> mode, @JsonKey(name: '_mode')  Element? modeElement,  FhirDateTime? time, @JsonKey(name: '_time')  Element? timeElement,  Reference? party)  $default,) {final _that = this;
+switch (_that) {
+case _CompositionAttester():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.mode,_that.modeElement,_that.time,_that.timeElement,_that.party);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<AttesterMode> mode, @JsonKey(name: '_mode')  Element? modeElement,  FhirDateTime? time, @JsonKey(name: '_time')  Element? timeElement,  Reference? party)?  $default,) {final _that = this;
+switch (_that) {
+case _CompositionAttester() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.mode,_that.modeElement,_that.time,_that.timeElement,_that.party);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$CompositionAttesterImplCopyWithImpl<$Res>
-    extends _$CompositionAttesterCopyWithImpl<$Res, _$CompositionAttesterImpl>
-    implements _$$CompositionAttesterImplCopyWith<$Res> {
-  __$$CompositionAttesterImplCopyWithImpl(_$CompositionAttesterImpl _value,
-      $Res Function(_$CompositionAttesterImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of CompositionAttester
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? mode = null,
-    Object? modeElement = freezed,
-    Object? time = freezed,
-    Object? timeElement = freezed,
-    Object? party = freezed,
-  }) {
-    return _then(_$CompositionAttesterImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      mode: null == mode
-          ? _value._mode
-          : mode // ignore: cast_nullable_to_non_nullable
-              as List<AttesterMode>,
-      modeElement: freezed == modeElement
-          ? _value.modeElement
-          : modeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      time: freezed == time
-          ? _value.time
-          : time // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime?,
-      timeElement: freezed == timeElement
-          ? _value.timeElement
-          : timeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      party: freezed == party
-          ? _value.party
-          : party // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$CompositionAttesterImpl extends _CompositionAttester {
-  const _$CompositionAttesterImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required final List<AttesterMode> mode,
-      @JsonKey(name: '_mode') this.modeElement,
-      this.time,
-      @JsonKey(name: '_time') this.timeElement,
-      this.party})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _mode = mode,
-        super._();
 
-  factory _$CompositionAttesterImpl.fromJson(Map<String, dynamic> json) =>
-      _$$CompositionAttesterImplFromJson(json);
+class _CompositionAttester extends CompositionAttester {
+  const _CompositionAttester({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, required final  List<AttesterMode> mode, @JsonKey(name: '_mode') this.modeElement, this.time, @JsonKey(name: '_time') this.timeElement, this.party}): _extension_ = extension_,_modifierExtension = modifierExtension,_mode = mode,super._();
+  factory _CompositionAttester.fromJson(Map<String, dynamic> json) => _$CompositionAttesterFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<AttesterMode> _mode;
-  @override
-  List<AttesterMode> get mode {
-    if (_mode is EqualUnmodifiableListView) return _mode;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_mode);
-  }
-
-  @override
-  @JsonKey(name: '_mode')
-  final Element? modeElement;
-  @override
-  final FhirDateTime? time;
-  @override
-  @JsonKey(name: '_time')
-  final Element? timeElement;
-  @override
-  final Reference? party;
-
-  @override
-  String toString() {
-    return 'CompositionAttester(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, mode: $mode, modeElement: $modeElement, time: $time, timeElement: $timeElement, party: $party)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$CompositionAttesterImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            const DeepCollectionEquality().equals(other._mode, _mode) &&
-            (identical(other.modeElement, modeElement) ||
-                other.modeElement == modeElement) &&
-            (identical(other.time, time) || other.time == time) &&
-            (identical(other.timeElement, timeElement) ||
-                other.timeElement == timeElement) &&
-            (identical(other.party, party) || other.party == party));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      const DeepCollectionEquality().hash(_mode),
-      modeElement,
-      time,
-      timeElement,
-      party);
-
-  /// Create a copy of CompositionAttester
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CompositionAttesterImplCopyWith<_$CompositionAttesterImpl> get copyWith =>
-      __$$CompositionAttesterImplCopyWithImpl<_$CompositionAttesterImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$CompositionAttesterImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _CompositionAttester extends CompositionAttester {
-  const factory _CompositionAttester(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required final List<AttesterMode> mode,
-      @JsonKey(name: '_mode') final Element? modeElement,
-      final FhirDateTime? time,
-      @JsonKey(name: '_time') final Element? timeElement,
-      final Reference? party}) = _$CompositionAttesterImpl;
-  const _CompositionAttester._() : super._();
-
-  factory _CompositionAttester.fromJson(Map<String, dynamic> json) =
-      _$CompositionAttesterImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  List<AttesterMode> get mode;
-  @override
-  @JsonKey(name: '_mode')
-  Element? get modeElement;
-  @override
-  FhirDateTime? get time;
-  @override
-  @JsonKey(name: '_time')
-  Element? get timeElement;
-  @override
-  Reference? get party;
-
-  /// Create a copy of CompositionAttester
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$CompositionAttesterImplCopyWith<_$CompositionAttesterImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-CompositionEvent _$CompositionEventFromJson(Map<String, dynamic> json) {
-  return _CompositionEvent.fromJson(json);
+ final  List<AttesterMode> _mode;
+@override List<AttesterMode> get mode {
+  if (_mode is EqualUnmodifiableListView) return _mode;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_mode);
 }
+
+@override@JsonKey(name: '_mode') final  Element? modeElement;
+@override final  FhirDateTime? time;
+@override@JsonKey(name: '_time') final  Element? timeElement;
+@override final  Reference? party;
+
+/// Create a copy of CompositionAttester
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CompositionAttesterCopyWith<_CompositionAttester> get copyWith => __$CompositionAttesterCopyWithImpl<_CompositionAttester>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$CompositionAttesterToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CompositionAttester&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&const DeepCollectionEquality().equals(other._mode, _mode)&&(identical(other.modeElement, modeElement) || other.modeElement == modeElement)&&(identical(other.time, time) || other.time == time)&&(identical(other.timeElement, timeElement) || other.timeElement == timeElement)&&(identical(other.party, party) || other.party == party));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),const DeepCollectionEquality().hash(_mode),modeElement,time,timeElement,party);
+
+@override
+String toString() {
+  return 'CompositionAttester(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, mode: $mode, modeElement: $modeElement, time: $time, timeElement: $timeElement, party: $party)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$CompositionAttesterCopyWith<$Res> implements $CompositionAttesterCopyWith<$Res> {
+  factory _$CompositionAttesterCopyWith(_CompositionAttester value, $Res Function(_CompositionAttester) _then) = __$CompositionAttesterCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, List<AttesterMode> mode,@JsonKey(name: '_mode') Element? modeElement, FhirDateTime? time,@JsonKey(name: '_time') Element? timeElement, Reference? party
+});
+
+
+@override $ElementCopyWith<$Res>? get modeElement;@override $ElementCopyWith<$Res>? get timeElement;@override $ReferenceCopyWith<$Res>? get party;
+
+}
+/// @nodoc
+class __$CompositionAttesterCopyWithImpl<$Res>
+    implements _$CompositionAttesterCopyWith<$Res> {
+  __$CompositionAttesterCopyWithImpl(this._self, this._then);
+
+  final _CompositionAttester _self;
+  final $Res Function(_CompositionAttester) _then;
+
+/// Create a copy of CompositionAttester
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? mode = null,Object? modeElement = freezed,Object? time = freezed,Object? timeElement = freezed,Object? party = freezed,}) {
+  return _then(_CompositionAttester(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,mode: null == mode ? _self._mode : mode // ignore: cast_nullable_to_non_nullable
+as List<AttesterMode>,modeElement: freezed == modeElement ? _self.modeElement : modeElement // ignore: cast_nullable_to_non_nullable
+as Element?,time: freezed == time ? _self.time : time // ignore: cast_nullable_to_non_nullable
+as FhirDateTime?,timeElement: freezed == timeElement ? _self.timeElement : timeElement // ignore: cast_nullable_to_non_nullable
+as Element?,party: freezed == party ? _self.party : party // ignore: cast_nullable_to_non_nullable
+as Reference?,
+  ));
+}
+
+/// Create a copy of CompositionAttester
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get modeElement {
+    if (_self.modeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.modeElement!, (value) {
+    return _then(_self.copyWith(modeElement: value));
+  });
+}/// Create a copy of CompositionAttester
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get timeElement {
+    if (_self.timeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.timeElement!, (value) {
+    return _then(_self.copyWith(timeElement: value));
+  });
+}/// Create a copy of CompositionAttester
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get party {
+    if (_self.party == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.party!, (value) {
+    return _then(_self.copyWith(party: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$CompositionEvent {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  List<CodeableConcept>? get code => throw _privateConstructorUsedError;
-  Period? get period => throw _privateConstructorUsedError;
-  List<Reference>? get detail => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; List<CodeableConcept>? get code; Period? get period; List<Reference>? get detail;
+/// Create a copy of CompositionEvent
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CompositionEventCopyWith<CompositionEvent> get copyWith => _$CompositionEventCopyWithImpl<CompositionEvent>(this as CompositionEvent, _$identity);
 
   /// Serializes this CompositionEvent to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of CompositionEvent
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $CompositionEventCopyWith<CompositionEvent> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CompositionEvent&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&const DeepCollectionEquality().equals(other.code, code)&&(identical(other.period, period) || other.period == period)&&const DeepCollectionEquality().equals(other.detail, detail));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),const DeepCollectionEquality().hash(code),period,const DeepCollectionEquality().hash(detail));
+
+@override
+String toString() {
+  return 'CompositionEvent(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, code: $code, period: $period, detail: $detail)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $CompositionEventCopyWith<$Res> {
-  factory $CompositionEventCopyWith(
-          CompositionEvent value, $Res Function(CompositionEvent) then) =
-      _$CompositionEventCopyWithImpl<$Res, CompositionEvent>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      List<CodeableConcept>? code,
-      Period? period,
-      List<Reference>? detail});
+abstract mixin class $CompositionEventCopyWith<$Res>  {
+  factory $CompositionEventCopyWith(CompositionEvent value, $Res Function(CompositionEvent) _then) = _$CompositionEventCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, List<CodeableConcept>? code, Period? period, List<Reference>? detail
+});
 
-  $PeriodCopyWith<$Res>? get period;
+
+$PeriodCopyWith<$Res>? get period;
+
 }
-
 /// @nodoc
-class _$CompositionEventCopyWithImpl<$Res, $Val extends CompositionEvent>
+class _$CompositionEventCopyWithImpl<$Res>
     implements $CompositionEventCopyWith<$Res> {
-  _$CompositionEventCopyWithImpl(this._value, this._then);
+  _$CompositionEventCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final CompositionEvent _self;
+  final $Res Function(CompositionEvent) _then;
 
-  /// Create a copy of CompositionEvent
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? code = freezed,
-    Object? period = freezed,
-    Object? detail = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as List<CodeableConcept>?,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as Period?,
-      detail: freezed == detail
-          ? _value.detail
-          : detail // ignore: cast_nullable_to_non_nullable
-              as List<Reference>?,
-    ) as $Val);
+/// Create a copy of CompositionEvent
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? code = freezed,Object? period = freezed,Object? detail = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as List<CodeableConcept>?,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as Period?,detail: freezed == detail ? _self.detail : detail // ignore: cast_nullable_to_non_nullable
+as List<Reference>?,
+  ));
+}
+/// Create a copy of CompositionEvent
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<$Res>? get period {
+    if (_self.period == null) {
+    return null;
   }
 
-  /// Create a copy of CompositionEvent
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $PeriodCopyWith<$Res>? get period {
-    if (_value.period == null) {
-      return null;
-    }
-
-    return $PeriodCopyWith<$Res>(_value.period!, (value) {
-      return _then(_value.copyWith(period: value) as $Val);
-    });
-  }
+  return $PeriodCopyWith<$Res>(_self.period!, (value) {
+    return _then(_self.copyWith(period: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$CompositionEventImplCopyWith<$Res>
-    implements $CompositionEventCopyWith<$Res> {
-  factory _$$CompositionEventImplCopyWith(_$CompositionEventImpl value,
-          $Res Function(_$CompositionEventImpl) then) =
-      __$$CompositionEventImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      List<CodeableConcept>? code,
-      Period? period,
-      List<Reference>? detail});
 
-  @override
-  $PeriodCopyWith<$Res>? get period;
+/// Adds pattern-matching-related methods to [CompositionEvent].
+extension CompositionEventPatterns on CompositionEvent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _CompositionEvent value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _CompositionEvent() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _CompositionEvent value)  $default,){
+final _that = this;
+switch (_that) {
+case _CompositionEvent():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _CompositionEvent value)?  $default,){
+final _that = this;
+switch (_that) {
+case _CompositionEvent() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<CodeableConcept>? code,  Period? period,  List<Reference>? detail)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _CompositionEvent() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.code,_that.period,_that.detail);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<CodeableConcept>? code,  Period? period,  List<Reference>? detail)  $default,) {final _that = this;
+switch (_that) {
+case _CompositionEvent():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.code,_that.period,_that.detail);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<CodeableConcept>? code,  Period? period,  List<Reference>? detail)?  $default,) {final _that = this;
+switch (_that) {
+case _CompositionEvent() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.code,_that.period,_that.detail);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$CompositionEventImplCopyWithImpl<$Res>
-    extends _$CompositionEventCopyWithImpl<$Res, _$CompositionEventImpl>
-    implements _$$CompositionEventImplCopyWith<$Res> {
-  __$$CompositionEventImplCopyWithImpl(_$CompositionEventImpl _value,
-      $Res Function(_$CompositionEventImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of CompositionEvent
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? code = freezed,
-    Object? period = freezed,
-    Object? detail = freezed,
-  }) {
-    return _then(_$CompositionEventImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      code: freezed == code
-          ? _value._code
-          : code // ignore: cast_nullable_to_non_nullable
-              as List<CodeableConcept>?,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as Period?,
-      detail: freezed == detail
-          ? _value._detail
-          : detail // ignore: cast_nullable_to_non_nullable
-              as List<Reference>?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$CompositionEventImpl extends _CompositionEvent {
-  const _$CompositionEventImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final List<CodeableConcept>? code,
-      this.period,
-      final List<Reference>? detail})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _code = code,
-        _detail = detail,
-        super._();
 
-  factory _$CompositionEventImpl.fromJson(Map<String, dynamic> json) =>
-      _$$CompositionEventImplFromJson(json);
+class _CompositionEvent extends CompositionEvent {
+  const _CompositionEvent({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, final  List<CodeableConcept>? code, this.period, final  List<Reference>? detail}): _extension_ = extension_,_modifierExtension = modifierExtension,_code = code,_detail = detail,super._();
+  factory _CompositionEvent.fromJson(Map<String, dynamic> json) => _$CompositionEventFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<CodeableConcept>? _code;
-  @override
-  List<CodeableConcept>? get code {
-    final value = _code;
-    if (value == null) return null;
-    if (_code is EqualUnmodifiableListView) return _code;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Period? period;
-  final List<Reference>? _detail;
-  @override
-  List<Reference>? get detail {
-    final value = _detail;
-    if (value == null) return null;
-    if (_detail is EqualUnmodifiableListView) return _detail;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  String toString() {
-    return 'CompositionEvent(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, code: $code, period: $period, detail: $detail)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$CompositionEventImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            const DeepCollectionEquality().equals(other._code, _code) &&
-            (identical(other.period, period) || other.period == period) &&
-            const DeepCollectionEquality().equals(other._detail, _detail));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      const DeepCollectionEquality().hash(_code),
-      period,
-      const DeepCollectionEquality().hash(_detail));
-
-  /// Create a copy of CompositionEvent
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CompositionEventImplCopyWith<_$CompositionEventImpl> get copyWith =>
-      __$$CompositionEventImplCopyWithImpl<_$CompositionEventImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$CompositionEventImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _CompositionEvent extends CompositionEvent {
-  const factory _CompositionEvent(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final List<CodeableConcept>? code,
-      final Period? period,
-      final List<Reference>? detail}) = _$CompositionEventImpl;
-  const _CompositionEvent._() : super._();
-
-  factory _CompositionEvent.fromJson(Map<String, dynamic> json) =
-      _$CompositionEventImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  List<CodeableConcept>? get code;
-  @override
-  Period? get period;
-  @override
-  List<Reference>? get detail;
-
-  /// Create a copy of CompositionEvent
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$CompositionEventImplCopyWith<_$CompositionEventImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-CompositionSection _$CompositionSectionFromJson(Map<String, dynamic> json) {
-  return _CompositionSection.fromJson(json);
+ final  List<CodeableConcept>? _code;
+@override List<CodeableConcept>? get code {
+  final value = _code;
+  if (value == null) return null;
+  if (_code is EqualUnmodifiableListView) return _code;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+@override final  Period? period;
+ final  List<Reference>? _detail;
+@override List<Reference>? get detail {
+  final value = _detail;
+  if (value == null) return null;
+  if (_detail is EqualUnmodifiableListView) return _detail;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+
+/// Create a copy of CompositionEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CompositionEventCopyWith<_CompositionEvent> get copyWith => __$CompositionEventCopyWithImpl<_CompositionEvent>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$CompositionEventToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CompositionEvent&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&const DeepCollectionEquality().equals(other._code, _code)&&(identical(other.period, period) || other.period == period)&&const DeepCollectionEquality().equals(other._detail, _detail));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),const DeepCollectionEquality().hash(_code),period,const DeepCollectionEquality().hash(_detail));
+
+@override
+String toString() {
+  return 'CompositionEvent(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, code: $code, period: $period, detail: $detail)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$CompositionEventCopyWith<$Res> implements $CompositionEventCopyWith<$Res> {
+  factory _$CompositionEventCopyWith(_CompositionEvent value, $Res Function(_CompositionEvent) _then) = __$CompositionEventCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, List<CodeableConcept>? code, Period? period, List<Reference>? detail
+});
+
+
+@override $PeriodCopyWith<$Res>? get period;
+
+}
+/// @nodoc
+class __$CompositionEventCopyWithImpl<$Res>
+    implements _$CompositionEventCopyWith<$Res> {
+  __$CompositionEventCopyWithImpl(this._self, this._then);
+
+  final _CompositionEvent _self;
+  final $Res Function(_CompositionEvent) _then;
+
+/// Create a copy of CompositionEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? code = freezed,Object? period = freezed,Object? detail = freezed,}) {
+  return _then(_CompositionEvent(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,code: freezed == code ? _self._code : code // ignore: cast_nullable_to_non_nullable
+as List<CodeableConcept>?,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as Period?,detail: freezed == detail ? _self._detail : detail // ignore: cast_nullable_to_non_nullable
+as List<Reference>?,
+  ));
+}
+
+/// Create a copy of CompositionEvent
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<$Res>? get period {
+    if (_self.period == null) {
+    return null;
+  }
+
+  return $PeriodCopyWith<$Res>(_self.period!, (value) {
+    return _then(_self.copyWith(period: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$CompositionSection {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments => throw _privateConstructorUsedError;
-  String? get title => throw _privateConstructorUsedError;
-  @JsonKey(name: '_title')
-  Element? get titleElement => throw _privateConstructorUsedError;
-  CodeableConcept? get code => throw _privateConstructorUsedError;
-  Narrative? get text => throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: SectionMode.unknown)
-  SectionMode? get mode => throw _privateConstructorUsedError;
-  @JsonKey(name: '_mode')
-  Element? get modeElement => throw _privateConstructorUsedError;
-  CodeableConcept? get orderedBy => throw _privateConstructorUsedError;
-  List<Reference>? get entry => throw _privateConstructorUsedError;
-  CodeableConcept? get emptyReason => throw _privateConstructorUsedError;
-  List<CompositionSection>? get section => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension;@JsonKey(name: 'fhir_comments') List<String>? get fhirComments; String? get title;@JsonKey(name: '_title') Element? get titleElement; CodeableConcept? get code; Narrative? get text;@JsonKey(unknownEnumValue: SectionMode.unknown) SectionMode? get mode;@JsonKey(name: '_mode') Element? get modeElement; CodeableConcept? get orderedBy; List<Reference>? get entry; CodeableConcept? get emptyReason; List<CompositionSection>? get section;
+/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CompositionSectionCopyWith<CompositionSection> get copyWith => _$CompositionSectionCopyWithImpl<CompositionSection>(this as CompositionSection, _$identity);
 
   /// Serializes this CompositionSection to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of CompositionSection
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $CompositionSectionCopyWith<CompositionSection> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CompositionSection&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&const DeepCollectionEquality().equals(other.fhirComments, fhirComments)&&(identical(other.title, title) || other.title == title)&&(identical(other.titleElement, titleElement) || other.titleElement == titleElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.text, text) || other.text == text)&&(identical(other.mode, mode) || other.mode == mode)&&(identical(other.modeElement, modeElement) || other.modeElement == modeElement)&&(identical(other.orderedBy, orderedBy) || other.orderedBy == orderedBy)&&const DeepCollectionEquality().equals(other.entry, entry)&&(identical(other.emptyReason, emptyReason) || other.emptyReason == emptyReason)&&const DeepCollectionEquality().equals(other.section, section));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),const DeepCollectionEquality().hash(fhirComments),title,titleElement,code,text,mode,modeElement,orderedBy,const DeepCollectionEquality().hash(entry),emptyReason,const DeepCollectionEquality().hash(section));
+
+@override
+String toString() {
+  return 'CompositionSection(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, title: $title, titleElement: $titleElement, code: $code, text: $text, mode: $mode, modeElement: $modeElement, orderedBy: $orderedBy, entry: $entry, emptyReason: $emptyReason, section: $section)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $CompositionSectionCopyWith<$Res> {
-  factory $CompositionSectionCopyWith(
-          CompositionSection value, $Res Function(CompositionSection) then) =
-      _$CompositionSectionCopyWithImpl<$Res, CompositionSection>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') List<String>? fhirComments,
-      String? title,
-      @JsonKey(name: '_title') Element? titleElement,
-      CodeableConcept? code,
-      Narrative? text,
-      @JsonKey(unknownEnumValue: SectionMode.unknown) SectionMode? mode,
-      @JsonKey(name: '_mode') Element? modeElement,
-      CodeableConcept? orderedBy,
-      List<Reference>? entry,
-      CodeableConcept? emptyReason,
-      List<CompositionSection>? section});
+abstract mixin class $CompositionSectionCopyWith<$Res>  {
+  factory $CompositionSectionCopyWith(CompositionSection value, $Res Function(CompositionSection) _then) = _$CompositionSectionCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(name: 'fhir_comments') List<String>? fhirComments, String? title,@JsonKey(name: '_title') Element? titleElement, CodeableConcept? code, Narrative? text,@JsonKey(unknownEnumValue: SectionMode.unknown) SectionMode? mode,@JsonKey(name: '_mode') Element? modeElement, CodeableConcept? orderedBy, List<Reference>? entry, CodeableConcept? emptyReason, List<CompositionSection>? section
+});
 
-  $ElementCopyWith<$Res>? get titleElement;
-  $CodeableConceptCopyWith<$Res>? get code;
-  $NarrativeCopyWith<$Res>? get text;
-  $ElementCopyWith<$Res>? get modeElement;
-  $CodeableConceptCopyWith<$Res>? get orderedBy;
-  $CodeableConceptCopyWith<$Res>? get emptyReason;
+
+$ElementCopyWith<$Res>? get titleElement;$CodeableConceptCopyWith<$Res>? get code;$NarrativeCopyWith<$Res>? get text;$ElementCopyWith<$Res>? get modeElement;$CodeableConceptCopyWith<$Res>? get orderedBy;$CodeableConceptCopyWith<$Res>? get emptyReason;
+
 }
-
 /// @nodoc
-class _$CompositionSectionCopyWithImpl<$Res, $Val extends CompositionSection>
+class _$CompositionSectionCopyWithImpl<$Res>
     implements $CompositionSectionCopyWith<$Res> {
-  _$CompositionSectionCopyWithImpl(this._value, this._then);
+  _$CompositionSectionCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final CompositionSection _self;
+  final $Res Function(CompositionSection) _then;
 
-  /// Create a copy of CompositionSection
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? fhirComments = freezed,
-    Object? title = freezed,
-    Object? titleElement = freezed,
-    Object? code = freezed,
-    Object? text = freezed,
-    Object? mode = freezed,
-    Object? modeElement = freezed,
-    Object? orderedBy = freezed,
-    Object? entry = freezed,
-    Object? emptyReason = freezed,
-    Object? section = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      fhirComments: freezed == fhirComments
-          ? _value.fhirComments
-          : fhirComments // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      title: freezed == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String?,
-      titleElement: freezed == titleElement
-          ? _value.titleElement
-          : titleElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as Narrative?,
-      mode: freezed == mode
-          ? _value.mode
-          : mode // ignore: cast_nullable_to_non_nullable
-              as SectionMode?,
-      modeElement: freezed == modeElement
-          ? _value.modeElement
-          : modeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      orderedBy: freezed == orderedBy
-          ? _value.orderedBy
-          : orderedBy // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      entry: freezed == entry
-          ? _value.entry
-          : entry // ignore: cast_nullable_to_non_nullable
-              as List<Reference>?,
-      emptyReason: freezed == emptyReason
-          ? _value.emptyReason
-          : emptyReason // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      section: freezed == section
-          ? _value.section
-          : section // ignore: cast_nullable_to_non_nullable
-              as List<CompositionSection>?,
-    ) as $Val);
+/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? fhirComments = freezed,Object? title = freezed,Object? titleElement = freezed,Object? code = freezed,Object? text = freezed,Object? mode = freezed,Object? modeElement = freezed,Object? orderedBy = freezed,Object? entry = freezed,Object? emptyReason = freezed,Object? section = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,fhirComments: freezed == fhirComments ? _self.fhirComments : fhirComments // ignore: cast_nullable_to_non_nullable
+as List<String>?,title: freezed == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String?,titleElement: freezed == titleElement ? _self.titleElement : titleElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as Narrative?,mode: freezed == mode ? _self.mode : mode // ignore: cast_nullable_to_non_nullable
+as SectionMode?,modeElement: freezed == modeElement ? _self.modeElement : modeElement // ignore: cast_nullable_to_non_nullable
+as Element?,orderedBy: freezed == orderedBy ? _self.orderedBy : orderedBy // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,entry: freezed == entry ? _self.entry : entry // ignore: cast_nullable_to_non_nullable
+as List<Reference>?,emptyReason: freezed == emptyReason ? _self.emptyReason : emptyReason // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,section: freezed == section ? _self.section : section // ignore: cast_nullable_to_non_nullable
+as List<CompositionSection>?,
+  ));
+}
+/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get titleElement {
+    if (_self.titleElement == null) {
+    return null;
   }
 
-  /// Create a copy of CompositionSection
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get titleElement {
-    if (_value.titleElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.titleElement!, (value) {
-      return _then(_value.copyWith(titleElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.titleElement!, (value) {
+    return _then(_self.copyWith(titleElement: value));
+  });
+}/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get code {
+    if (_self.code == null) {
+    return null;
   }
 
-  /// Create a copy of CompositionSection
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get code {
-    if (_value.code == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.code!, (value) {
-      return _then(_value.copyWith(code: value) as $Val);
-    });
+  return $CodeableConceptCopyWith<$Res>(_self.code!, (value) {
+    return _then(_self.copyWith(code: value));
+  });
+}/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NarrativeCopyWith<$Res>? get text {
+    if (_self.text == null) {
+    return null;
   }
 
-  /// Create a copy of CompositionSection
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $NarrativeCopyWith<$Res>? get text {
-    if (_value.text == null) {
-      return null;
-    }
-
-    return $NarrativeCopyWith<$Res>(_value.text!, (value) {
-      return _then(_value.copyWith(text: value) as $Val);
-    });
+  return $NarrativeCopyWith<$Res>(_self.text!, (value) {
+    return _then(_self.copyWith(text: value));
+  });
+}/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get modeElement {
+    if (_self.modeElement == null) {
+    return null;
   }
 
-  /// Create a copy of CompositionSection
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get modeElement {
-    if (_value.modeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.modeElement!, (value) {
-      return _then(_value.copyWith(modeElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.modeElement!, (value) {
+    return _then(_self.copyWith(modeElement: value));
+  });
+}/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get orderedBy {
+    if (_self.orderedBy == null) {
+    return null;
   }
 
-  /// Create a copy of CompositionSection
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get orderedBy {
-    if (_value.orderedBy == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.orderedBy!, (value) {
-      return _then(_value.copyWith(orderedBy: value) as $Val);
-    });
+  return $CodeableConceptCopyWith<$Res>(_self.orderedBy!, (value) {
+    return _then(_self.copyWith(orderedBy: value));
+  });
+}/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get emptyReason {
+    if (_self.emptyReason == null) {
+    return null;
   }
 
-  /// Create a copy of CompositionSection
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get emptyReason {
-    if (_value.emptyReason == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.emptyReason!, (value) {
-      return _then(_value.copyWith(emptyReason: value) as $Val);
-    });
-  }
+  return $CodeableConceptCopyWith<$Res>(_self.emptyReason!, (value) {
+    return _then(_self.copyWith(emptyReason: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$CompositionSectionImplCopyWith<$Res>
-    implements $CompositionSectionCopyWith<$Res> {
-  factory _$$CompositionSectionImplCopyWith(_$CompositionSectionImpl value,
-          $Res Function(_$CompositionSectionImpl) then) =
-      __$$CompositionSectionImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') List<String>? fhirComments,
-      String? title,
-      @JsonKey(name: '_title') Element? titleElement,
-      CodeableConcept? code,
-      Narrative? text,
-      @JsonKey(unknownEnumValue: SectionMode.unknown) SectionMode? mode,
-      @JsonKey(name: '_mode') Element? modeElement,
-      CodeableConcept? orderedBy,
-      List<Reference>? entry,
-      CodeableConcept? emptyReason,
-      List<CompositionSection>? section});
 
-  @override
-  $ElementCopyWith<$Res>? get titleElement;
-  @override
-  $CodeableConceptCopyWith<$Res>? get code;
-  @override
-  $NarrativeCopyWith<$Res>? get text;
-  @override
-  $ElementCopyWith<$Res>? get modeElement;
-  @override
-  $CodeableConceptCopyWith<$Res>? get orderedBy;
-  @override
-  $CodeableConceptCopyWith<$Res>? get emptyReason;
+/// Adds pattern-matching-related methods to [CompositionSection].
+extension CompositionSectionPatterns on CompositionSection {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _CompositionSection value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _CompositionSection() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _CompositionSection value)  $default,){
+final _that = this;
+switch (_that) {
+case _CompositionSection():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _CompositionSection value)?  $default,){
+final _that = this;
+switch (_that) {
+case _CompositionSection() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  String? title, @JsonKey(name: '_title')  Element? titleElement,  CodeableConcept? code,  Narrative? text, @JsonKey(unknownEnumValue: SectionMode.unknown)  SectionMode? mode, @JsonKey(name: '_mode')  Element? modeElement,  CodeableConcept? orderedBy,  List<Reference>? entry,  CodeableConcept? emptyReason,  List<CompositionSection>? section)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _CompositionSection() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.title,_that.titleElement,_that.code,_that.text,_that.mode,_that.modeElement,_that.orderedBy,_that.entry,_that.emptyReason,_that.section);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  String? title, @JsonKey(name: '_title')  Element? titleElement,  CodeableConcept? code,  Narrative? text, @JsonKey(unknownEnumValue: SectionMode.unknown)  SectionMode? mode, @JsonKey(name: '_mode')  Element? modeElement,  CodeableConcept? orderedBy,  List<Reference>? entry,  CodeableConcept? emptyReason,  List<CompositionSection>? section)  $default,) {final _that = this;
+switch (_that) {
+case _CompositionSection():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.title,_that.titleElement,_that.code,_that.text,_that.mode,_that.modeElement,_that.orderedBy,_that.entry,_that.emptyReason,_that.section);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  String? title, @JsonKey(name: '_title')  Element? titleElement,  CodeableConcept? code,  Narrative? text, @JsonKey(unknownEnumValue: SectionMode.unknown)  SectionMode? mode, @JsonKey(name: '_mode')  Element? modeElement,  CodeableConcept? orderedBy,  List<Reference>? entry,  CodeableConcept? emptyReason,  List<CompositionSection>? section)?  $default,) {final _that = this;
+switch (_that) {
+case _CompositionSection() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.title,_that.titleElement,_that.code,_that.text,_that.mode,_that.modeElement,_that.orderedBy,_that.entry,_that.emptyReason,_that.section);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$CompositionSectionImplCopyWithImpl<$Res>
-    extends _$CompositionSectionCopyWithImpl<$Res, _$CompositionSectionImpl>
-    implements _$$CompositionSectionImplCopyWith<$Res> {
-  __$$CompositionSectionImplCopyWithImpl(_$CompositionSectionImpl _value,
-      $Res Function(_$CompositionSectionImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of CompositionSection
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? fhirComments = freezed,
-    Object? title = freezed,
-    Object? titleElement = freezed,
-    Object? code = freezed,
-    Object? text = freezed,
-    Object? mode = freezed,
-    Object? modeElement = freezed,
-    Object? orderedBy = freezed,
-    Object? entry = freezed,
-    Object? emptyReason = freezed,
-    Object? section = freezed,
-  }) {
-    return _then(_$CompositionSectionImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      fhirComments: freezed == fhirComments
-          ? _value._fhirComments
-          : fhirComments // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      title: freezed == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String?,
-      titleElement: freezed == titleElement
-          ? _value.titleElement
-          : titleElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as Narrative?,
-      mode: freezed == mode
-          ? _value.mode
-          : mode // ignore: cast_nullable_to_non_nullable
-              as SectionMode?,
-      modeElement: freezed == modeElement
-          ? _value.modeElement
-          : modeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      orderedBy: freezed == orderedBy
-          ? _value.orderedBy
-          : orderedBy // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      entry: freezed == entry
-          ? _value._entry
-          : entry // ignore: cast_nullable_to_non_nullable
-              as List<Reference>?,
-      emptyReason: freezed == emptyReason
-          ? _value.emptyReason
-          : emptyReason // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      section: freezed == section
-          ? _value._section
-          : section // ignore: cast_nullable_to_non_nullable
-              as List<CompositionSection>?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$CompositionSectionImpl extends _CompositionSection {
-  const _$CompositionSectionImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') final List<String>? fhirComments,
-      this.title,
-      @JsonKey(name: '_title') this.titleElement,
-      this.code,
-      this.text,
-      @JsonKey(unknownEnumValue: SectionMode.unknown) this.mode,
-      @JsonKey(name: '_mode') this.modeElement,
-      this.orderedBy,
-      final List<Reference>? entry,
-      this.emptyReason,
-      final List<CompositionSection>? section})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _fhirComments = fhirComments,
-        _entry = entry,
-        _section = section,
-        super._();
 
-  factory _$CompositionSectionImpl.fromJson(Map<String, dynamic> json) =>
-      _$$CompositionSectionImplFromJson(json);
+class _CompositionSection extends CompositionSection {
+  const _CompositionSection({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments') final  List<String>? fhirComments, this.title, @JsonKey(name: '_title') this.titleElement, this.code, this.text, @JsonKey(unknownEnumValue: SectionMode.unknown) this.mode, @JsonKey(name: '_mode') this.modeElement, this.orderedBy, final  List<Reference>? entry, this.emptyReason, final  List<CompositionSection>? section}): _extension_ = extension_,_modifierExtension = modifierExtension,_fhirComments = fhirComments,_entry = entry,_section = section,super._();
+  factory _CompositionSection.fromJson(Map<String, dynamic> json) => _$CompositionSectionFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<String>? _fhirComments;
-  @override
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments {
-    final value = _fhirComments;
-    if (value == null) return null;
-    if (_fhirComments is EqualUnmodifiableListView) return _fhirComments;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final String? title;
-  @override
-  @JsonKey(name: '_title')
-  final Element? titleElement;
-  @override
-  final CodeableConcept? code;
-  @override
-  final Narrative? text;
-  @override
-  @JsonKey(unknownEnumValue: SectionMode.unknown)
-  final SectionMode? mode;
-  @override
-  @JsonKey(name: '_mode')
-  final Element? modeElement;
-  @override
-  final CodeableConcept? orderedBy;
-  final List<Reference>? _entry;
-  @override
-  List<Reference>? get entry {
-    final value = _entry;
-    if (value == null) return null;
-    if (_entry is EqualUnmodifiableListView) return _entry;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final CodeableConcept? emptyReason;
-  final List<CompositionSection>? _section;
-  @override
-  List<CompositionSection>? get section {
-    final value = _section;
-    if (value == null) return null;
-    if (_section is EqualUnmodifiableListView) return _section;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  String toString() {
-    return 'CompositionSection(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, title: $title, titleElement: $titleElement, code: $code, text: $text, mode: $mode, modeElement: $modeElement, orderedBy: $orderedBy, entry: $entry, emptyReason: $emptyReason, section: $section)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$CompositionSectionImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            const DeepCollectionEquality()
-                .equals(other._fhirComments, _fhirComments) &&
-            (identical(other.title, title) || other.title == title) &&
-            (identical(other.titleElement, titleElement) ||
-                other.titleElement == titleElement) &&
-            (identical(other.code, code) || other.code == code) &&
-            (identical(other.text, text) || other.text == text) &&
-            (identical(other.mode, mode) || other.mode == mode) &&
-            (identical(other.modeElement, modeElement) ||
-                other.modeElement == modeElement) &&
-            (identical(other.orderedBy, orderedBy) ||
-                other.orderedBy == orderedBy) &&
-            const DeepCollectionEquality().equals(other._entry, _entry) &&
-            (identical(other.emptyReason, emptyReason) ||
-                other.emptyReason == emptyReason) &&
-            const DeepCollectionEquality().equals(other._section, _section));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      const DeepCollectionEquality().hash(_fhirComments),
-      title,
-      titleElement,
-      code,
-      text,
-      mode,
-      modeElement,
-      orderedBy,
-      const DeepCollectionEquality().hash(_entry),
-      emptyReason,
-      const DeepCollectionEquality().hash(_section));
-
-  /// Create a copy of CompositionSection
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CompositionSectionImplCopyWith<_$CompositionSectionImpl> get copyWith =>
-      __$$CompositionSectionImplCopyWithImpl<_$CompositionSectionImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$CompositionSectionImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _CompositionSection extends CompositionSection {
-  const factory _CompositionSection(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') final List<String>? fhirComments,
-      final String? title,
-      @JsonKey(name: '_title') final Element? titleElement,
-      final CodeableConcept? code,
-      final Narrative? text,
-      @JsonKey(unknownEnumValue: SectionMode.unknown) final SectionMode? mode,
-      @JsonKey(name: '_mode') final Element? modeElement,
-      final CodeableConcept? orderedBy,
-      final List<Reference>? entry,
-      final CodeableConcept? emptyReason,
-      final List<CompositionSection>? section}) = _$CompositionSectionImpl;
-  const _CompositionSection._() : super._();
-
-  factory _CompositionSection.fromJson(Map<String, dynamic> json) =
-      _$CompositionSectionImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments;
-  @override
-  String? get title;
-  @override
-  @JsonKey(name: '_title')
-  Element? get titleElement;
-  @override
-  CodeableConcept? get code;
-  @override
-  Narrative? get text;
-  @override
-  @JsonKey(unknownEnumValue: SectionMode.unknown)
-  SectionMode? get mode;
-  @override
-  @JsonKey(name: '_mode')
-  Element? get modeElement;
-  @override
-  CodeableConcept? get orderedBy;
-  @override
-  List<Reference>? get entry;
-  @override
-  CodeableConcept? get emptyReason;
-  @override
-  List<CompositionSection>? get section;
-
-  /// Create a copy of CompositionSection
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$CompositionSectionImplCopyWith<_$CompositionSectionImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-DocumentManifest _$DocumentManifestFromJson(Map<String, dynamic> json) {
-  return _DocumentManifest.fromJson(json);
+ final  List<String>? _fhirComments;
+@override@JsonKey(name: 'fhir_comments') List<String>? get fhirComments {
+  final value = _fhirComments;
+  if (value == null) return null;
+  if (_fhirComments is EqualUnmodifiableListView) return _fhirComments;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+@override final  String? title;
+@override@JsonKey(name: '_title') final  Element? titleElement;
+@override final  CodeableConcept? code;
+@override final  Narrative? text;
+@override@JsonKey(unknownEnumValue: SectionMode.unknown) final  SectionMode? mode;
+@override@JsonKey(name: '_mode') final  Element? modeElement;
+@override final  CodeableConcept? orderedBy;
+ final  List<Reference>? _entry;
+@override List<Reference>? get entry {
+  final value = _entry;
+  if (value == null) return null;
+  if (_entry is EqualUnmodifiableListView) return _entry;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  CodeableConcept? emptyReason;
+ final  List<CompositionSection>? _section;
+@override List<CompositionSection>? get section {
+  final value = _section;
+  if (value == null) return null;
+  if (_section is EqualUnmodifiableListView) return _section;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+
+/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CompositionSectionCopyWith<_CompositionSection> get copyWith => __$CompositionSectionCopyWithImpl<_CompositionSection>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$CompositionSectionToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CompositionSection&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&const DeepCollectionEquality().equals(other._fhirComments, _fhirComments)&&(identical(other.title, title) || other.title == title)&&(identical(other.titleElement, titleElement) || other.titleElement == titleElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.text, text) || other.text == text)&&(identical(other.mode, mode) || other.mode == mode)&&(identical(other.modeElement, modeElement) || other.modeElement == modeElement)&&(identical(other.orderedBy, orderedBy) || other.orderedBy == orderedBy)&&const DeepCollectionEquality().equals(other._entry, _entry)&&(identical(other.emptyReason, emptyReason) || other.emptyReason == emptyReason)&&const DeepCollectionEquality().equals(other._section, _section));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),const DeepCollectionEquality().hash(_fhirComments),title,titleElement,code,text,mode,modeElement,orderedBy,const DeepCollectionEquality().hash(_entry),emptyReason,const DeepCollectionEquality().hash(_section));
+
+@override
+String toString() {
+  return 'CompositionSection(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, title: $title, titleElement: $titleElement, code: $code, text: $text, mode: $mode, modeElement: $modeElement, orderedBy: $orderedBy, entry: $entry, emptyReason: $emptyReason, section: $section)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$CompositionSectionCopyWith<$Res> implements $CompositionSectionCopyWith<$Res> {
+  factory _$CompositionSectionCopyWith(_CompositionSection value, $Res Function(_CompositionSection) _then) = __$CompositionSectionCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(name: 'fhir_comments') List<String>? fhirComments, String? title,@JsonKey(name: '_title') Element? titleElement, CodeableConcept? code, Narrative? text,@JsonKey(unknownEnumValue: SectionMode.unknown) SectionMode? mode,@JsonKey(name: '_mode') Element? modeElement, CodeableConcept? orderedBy, List<Reference>? entry, CodeableConcept? emptyReason, List<CompositionSection>? section
+});
+
+
+@override $ElementCopyWith<$Res>? get titleElement;@override $CodeableConceptCopyWith<$Res>? get code;@override $NarrativeCopyWith<$Res>? get text;@override $ElementCopyWith<$Res>? get modeElement;@override $CodeableConceptCopyWith<$Res>? get orderedBy;@override $CodeableConceptCopyWith<$Res>? get emptyReason;
+
+}
+/// @nodoc
+class __$CompositionSectionCopyWithImpl<$Res>
+    implements _$CompositionSectionCopyWith<$Res> {
+  __$CompositionSectionCopyWithImpl(this._self, this._then);
+
+  final _CompositionSection _self;
+  final $Res Function(_CompositionSection) _then;
+
+/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? fhirComments = freezed,Object? title = freezed,Object? titleElement = freezed,Object? code = freezed,Object? text = freezed,Object? mode = freezed,Object? modeElement = freezed,Object? orderedBy = freezed,Object? entry = freezed,Object? emptyReason = freezed,Object? section = freezed,}) {
+  return _then(_CompositionSection(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,fhirComments: freezed == fhirComments ? _self._fhirComments : fhirComments // ignore: cast_nullable_to_non_nullable
+as List<String>?,title: freezed == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String?,titleElement: freezed == titleElement ? _self.titleElement : titleElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as Narrative?,mode: freezed == mode ? _self.mode : mode // ignore: cast_nullable_to_non_nullable
+as SectionMode?,modeElement: freezed == modeElement ? _self.modeElement : modeElement // ignore: cast_nullable_to_non_nullable
+as Element?,orderedBy: freezed == orderedBy ? _self.orderedBy : orderedBy // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,entry: freezed == entry ? _self._entry : entry // ignore: cast_nullable_to_non_nullable
+as List<Reference>?,emptyReason: freezed == emptyReason ? _self.emptyReason : emptyReason // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,section: freezed == section ? _self._section : section // ignore: cast_nullable_to_non_nullable
+as List<CompositionSection>?,
+  ));
+}
+
+/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get titleElement {
+    if (_self.titleElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.titleElement!, (value) {
+    return _then(_self.copyWith(titleElement: value));
+  });
+}/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get code {
+    if (_self.code == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.code!, (value) {
+    return _then(_self.copyWith(code: value));
+  });
+}/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NarrativeCopyWith<$Res>? get text {
+    if (_self.text == null) {
+    return null;
+  }
+
+  return $NarrativeCopyWith<$Res>(_self.text!, (value) {
+    return _then(_self.copyWith(text: value));
+  });
+}/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get modeElement {
+    if (_self.modeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.modeElement!, (value) {
+    return _then(_self.copyWith(modeElement: value));
+  });
+}/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get orderedBy {
+    if (_self.orderedBy == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.orderedBy!, (value) {
+    return _then(_self.copyWith(orderedBy: value));
+  });
+}/// Create a copy of CompositionSection
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get emptyReason {
+    if (_self.emptyReason == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.emptyReason!, (value) {
+    return _then(_self.copyWith(emptyReason: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$DocumentManifest {
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest)
-  Dstu2ResourceType get resourceType => throw _privateConstructorUsedError;
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  int? get dbId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  FhirMeta? get meta => throw _privateConstructorUsedError;
-  FhirUri? get implicitRules => throw _privateConstructorUsedError;
-  @JsonKey(name: '_implicitRules')
-  Element? get implicitRulesElement => throw _privateConstructorUsedError;
-  FhirCode? get language => throw _privateConstructorUsedError;
-  @JsonKey(name: '_language')
-  Element? get languageElement => throw _privateConstructorUsedError;
-  Narrative? get text => throw _privateConstructorUsedError;
-  List<Resource>? get contained => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  Identifier? get masterIdentifier => throw _privateConstructorUsedError;
-  List<Identifier>? get identifier => throw _privateConstructorUsedError;
-  Reference? get subject => throw _privateConstructorUsedError;
-  List<Reference>? get recipient => throw _privateConstructorUsedError;
-  CodeableConcept? get type => throw _privateConstructorUsedError;
-  List<Reference>? get author => throw _privateConstructorUsedError;
-  FhirDateTime? get created => throw _privateConstructorUsedError;
-  @JsonKey(name: '_created')
-  Element? get createdElement => throw _privateConstructorUsedError;
-  FhirUri? get source => throw _privateConstructorUsedError;
-  @JsonKey(name: '_source')
-  Element? get sourceElement => throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: DocumentManifestStatus.unknown)
-  DocumentManifestStatus get status => throw _privateConstructorUsedError;
-  @JsonKey(name: '_status')
-  Element? get statusElement => throw _privateConstructorUsedError;
-  String? get description => throw _privateConstructorUsedError;
-  @JsonKey(name: '_description')
-  Element? get descriptionElement => throw _privateConstructorUsedError;
-  List<DocumentManifestContent> get content =>
-      throw _privateConstructorUsedError;
-  List<DocumentManifestRelated>? get related =>
-      throw _privateConstructorUsedError;
+
+@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest) Dstu2ResourceType get resourceType;@JsonKey(includeFromJson: true, includeToJson: false) int? get dbId;@JsonKey(name: 'id') FhirId? get fhirId; FhirMeta? get meta; FhirUri? get implicitRules;@JsonKey(name: '_implicitRules') Element? get implicitRulesElement; FhirCode? get language;@JsonKey(name: '_language') Element? get languageElement; Narrative? get text; List<Resource>? get contained;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; Identifier? get masterIdentifier; List<Identifier>? get identifier; Reference? get subject; List<Reference>? get recipient; CodeableConcept? get type; List<Reference>? get author; FhirDateTime? get created;@JsonKey(name: '_created') Element? get createdElement; FhirUri? get source;@JsonKey(name: '_source') Element? get sourceElement;@JsonKey(unknownEnumValue: DocumentManifestStatus.unknown) DocumentManifestStatus get status;@JsonKey(name: '_status') Element? get statusElement; String? get description;@JsonKey(name: '_description') Element? get descriptionElement; List<DocumentManifestContent> get content; List<DocumentManifestRelated>? get related;
+/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$DocumentManifestCopyWith<DocumentManifest> get copyWith => _$DocumentManifestCopyWithImpl<DocumentManifest>(this as DocumentManifest, _$identity);
 
   /// Serializes this DocumentManifest to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $DocumentManifestCopyWith<DocumentManifest> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DocumentManifest&&(identical(other.resourceType, resourceType) || other.resourceType == resourceType)&&(identical(other.dbId, dbId) || other.dbId == dbId)&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&(identical(other.meta, meta) || other.meta == meta)&&(identical(other.implicitRules, implicitRules) || other.implicitRules == implicitRules)&&(identical(other.implicitRulesElement, implicitRulesElement) || other.implicitRulesElement == implicitRulesElement)&&(identical(other.language, language) || other.language == language)&&(identical(other.languageElement, languageElement) || other.languageElement == languageElement)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other.contained, contained)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.masterIdentifier, masterIdentifier) || other.masterIdentifier == masterIdentifier)&&const DeepCollectionEquality().equals(other.identifier, identifier)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other.recipient, recipient)&&(identical(other.type, type) || other.type == type)&&const DeepCollectionEquality().equals(other.author, author)&&(identical(other.created, created) || other.created == created)&&(identical(other.createdElement, createdElement) || other.createdElement == createdElement)&&(identical(other.source, source) || other.source == source)&&(identical(other.sourceElement, sourceElement) || other.sourceElement == sourceElement)&&(identical(other.status, status) || other.status == status)&&(identical(other.statusElement, statusElement) || other.statusElement == statusElement)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&const DeepCollectionEquality().equals(other.content, content)&&const DeepCollectionEquality().equals(other.related, related));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,resourceType,dbId,fhirId,meta,implicitRules,implicitRulesElement,language,languageElement,text,const DeepCollectionEquality().hash(contained),const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),masterIdentifier,const DeepCollectionEquality().hash(identifier),subject,const DeepCollectionEquality().hash(recipient),type,const DeepCollectionEquality().hash(author),created,createdElement,source,sourceElement,status,statusElement,description,descriptionElement,const DeepCollectionEquality().hash(content),const DeepCollectionEquality().hash(related)]);
+
+@override
+String toString() {
+  return 'DocumentManifest(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, masterIdentifier: $masterIdentifier, identifier: $identifier, subject: $subject, recipient: $recipient, type: $type, author: $author, created: $created, createdElement: $createdElement, source: $source, sourceElement: $sourceElement, status: $status, statusElement: $statusElement, description: $description, descriptionElement: $descriptionElement, content: $content, related: $related)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $DocumentManifestCopyWith<$Res> {
-  factory $DocumentManifestCopyWith(
-          DocumentManifest value, $Res Function(DocumentManifest) then) =
-      _$DocumentManifestCopyWithImpl<$Res, DocumentManifest>;
-  @useResult
-  $Res call(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest)
-      Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) int? dbId,
-      @JsonKey(name: 'id') FhirId? fhirId,
-      FhirMeta? meta,
-      FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') Element? implicitRulesElement,
-      FhirCode? language,
-      @JsonKey(name: '_language') Element? languageElement,
-      Narrative? text,
-      List<Resource>? contained,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Identifier? masterIdentifier,
-      List<Identifier>? identifier,
-      Reference? subject,
-      List<Reference>? recipient,
-      CodeableConcept? type,
-      List<Reference>? author,
-      FhirDateTime? created,
-      @JsonKey(name: '_created') Element? createdElement,
-      FhirUri? source,
-      @JsonKey(name: '_source') Element? sourceElement,
-      @JsonKey(unknownEnumValue: DocumentManifestStatus.unknown)
-      DocumentManifestStatus status,
-      @JsonKey(name: '_status') Element? statusElement,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      List<DocumentManifestContent> content,
-      List<DocumentManifestRelated>? related});
+abstract mixin class $DocumentManifestCopyWith<$Res>  {
+  factory $DocumentManifestCopyWith(DocumentManifest value, $Res Function(DocumentManifest) _then) = _$DocumentManifestCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest) Dstu2ResourceType resourceType,@JsonKey(includeFromJson: true, includeToJson: false) int? dbId,@JsonKey(name: 'id') FhirId? fhirId, FhirMeta? meta, FhirUri? implicitRules,@JsonKey(name: '_implicitRules') Element? implicitRulesElement, FhirCode? language,@JsonKey(name: '_language') Element? languageElement, Narrative? text, List<Resource>? contained,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Identifier? masterIdentifier, List<Identifier>? identifier, Reference? subject, List<Reference>? recipient, CodeableConcept? type, List<Reference>? author, FhirDateTime? created,@JsonKey(name: '_created') Element? createdElement, FhirUri? source,@JsonKey(name: '_source') Element? sourceElement,@JsonKey(unknownEnumValue: DocumentManifestStatus.unknown) DocumentManifestStatus status,@JsonKey(name: '_status') Element? statusElement, String? description,@JsonKey(name: '_description') Element? descriptionElement, List<DocumentManifestContent> content, List<DocumentManifestRelated>? related
+});
 
-  $FhirMetaCopyWith<$Res>? get meta;
-  $ElementCopyWith<$Res>? get implicitRulesElement;
-  $ElementCopyWith<$Res>? get languageElement;
-  $NarrativeCopyWith<$Res>? get text;
-  $IdentifierCopyWith<$Res>? get masterIdentifier;
-  $ReferenceCopyWith<$Res>? get subject;
-  $CodeableConceptCopyWith<$Res>? get type;
-  $ElementCopyWith<$Res>? get createdElement;
-  $ElementCopyWith<$Res>? get sourceElement;
-  $ElementCopyWith<$Res>? get statusElement;
-  $ElementCopyWith<$Res>? get descriptionElement;
+
+$FhirMetaCopyWith<$Res>? get meta;$ElementCopyWith<$Res>? get implicitRulesElement;$ElementCopyWith<$Res>? get languageElement;$NarrativeCopyWith<$Res>? get text;$IdentifierCopyWith<$Res>? get masterIdentifier;$ReferenceCopyWith<$Res>? get subject;$CodeableConceptCopyWith<$Res>? get type;$ElementCopyWith<$Res>? get createdElement;$ElementCopyWith<$Res>? get sourceElement;$ElementCopyWith<$Res>? get statusElement;$ElementCopyWith<$Res>? get descriptionElement;
+
 }
-
 /// @nodoc
-class _$DocumentManifestCopyWithImpl<$Res, $Val extends DocumentManifest>
+class _$DocumentManifestCopyWithImpl<$Res>
     implements $DocumentManifestCopyWith<$Res> {
-  _$DocumentManifestCopyWithImpl(this._value, this._then);
+  _$DocumentManifestCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final DocumentManifest _self;
+  final $Res Function(DocumentManifest) _then;
 
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? resourceType = null,
-    Object? dbId = freezed,
-    Object? fhirId = freezed,
-    Object? meta = freezed,
-    Object? implicitRules = freezed,
-    Object? implicitRulesElement = freezed,
-    Object? language = freezed,
-    Object? languageElement = freezed,
-    Object? text = freezed,
-    Object? contained = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? masterIdentifier = freezed,
-    Object? identifier = freezed,
-    Object? subject = freezed,
-    Object? recipient = freezed,
-    Object? type = freezed,
-    Object? author = freezed,
-    Object? created = freezed,
-    Object? createdElement = freezed,
-    Object? source = freezed,
-    Object? sourceElement = freezed,
-    Object? status = null,
-    Object? statusElement = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? content = null,
-    Object? related = freezed,
-  }) {
-    return _then(_value.copyWith(
-      resourceType: null == resourceType
-          ? _value.resourceType
-          : resourceType // ignore: cast_nullable_to_non_nullable
-              as Dstu2ResourceType,
-      dbId: freezed == dbId
-          ? _value.dbId
-          : dbId // ignore: cast_nullable_to_non_nullable
-              as int?,
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      meta: freezed == meta
-          ? _value.meta
-          : meta // ignore: cast_nullable_to_non_nullable
-              as FhirMeta?,
-      implicitRules: freezed == implicitRules
-          ? _value.implicitRules
-          : implicitRules // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      implicitRulesElement: freezed == implicitRulesElement
-          ? _value.implicitRulesElement
-          : implicitRulesElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      languageElement: freezed == languageElement
-          ? _value.languageElement
-          : languageElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as Narrative?,
-      contained: freezed == contained
-          ? _value.contained
-          : contained // ignore: cast_nullable_to_non_nullable
-              as List<Resource>?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      masterIdentifier: freezed == masterIdentifier
-          ? _value.masterIdentifier
-          : masterIdentifier // ignore: cast_nullable_to_non_nullable
-              as Identifier?,
-      identifier: freezed == identifier
-          ? _value.identifier
-          : identifier // ignore: cast_nullable_to_non_nullable
-              as List<Identifier>?,
-      subject: freezed == subject
-          ? _value.subject
-          : subject // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      recipient: freezed == recipient
-          ? _value.recipient
-          : recipient // ignore: cast_nullable_to_non_nullable
-              as List<Reference>?,
-      type: freezed == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      author: freezed == author
-          ? _value.author
-          : author // ignore: cast_nullable_to_non_nullable
-              as List<Reference>?,
-      created: freezed == created
-          ? _value.created
-          : created // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime?,
-      createdElement: freezed == createdElement
-          ? _value.createdElement
-          : createdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      source: freezed == source
-          ? _value.source
-          : source // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      sourceElement: freezed == sourceElement
-          ? _value.sourceElement
-          : sourceElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as DocumentManifestStatus,
-      statusElement: freezed == statusElement
-          ? _value.statusElement
-          : statusElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      content: null == content
-          ? _value.content
-          : content // ignore: cast_nullable_to_non_nullable
-              as List<DocumentManifestContent>,
-      related: freezed == related
-          ? _value.related
-          : related // ignore: cast_nullable_to_non_nullable
-              as List<DocumentManifestRelated>?,
-    ) as $Val);
+/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? resourceType = null,Object? dbId = freezed,Object? fhirId = freezed,Object? meta = freezed,Object? implicitRules = freezed,Object? implicitRulesElement = freezed,Object? language = freezed,Object? languageElement = freezed,Object? text = freezed,Object? contained = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? masterIdentifier = freezed,Object? identifier = freezed,Object? subject = freezed,Object? recipient = freezed,Object? type = freezed,Object? author = freezed,Object? created = freezed,Object? createdElement = freezed,Object? source = freezed,Object? sourceElement = freezed,Object? status = null,Object? statusElement = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? content = null,Object? related = freezed,}) {
+  return _then(_self.copyWith(
+resourceType: null == resourceType ? _self.resourceType : resourceType // ignore: cast_nullable_to_non_nullable
+as Dstu2ResourceType,dbId: freezed == dbId ? _self.dbId : dbId // ignore: cast_nullable_to_non_nullable
+as int?,fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,meta: freezed == meta ? _self.meta : meta // ignore: cast_nullable_to_non_nullable
+as FhirMeta?,implicitRules: freezed == implicitRules ? _self.implicitRules : implicitRules // ignore: cast_nullable_to_non_nullable
+as FhirUri?,implicitRulesElement: freezed == implicitRulesElement ? _self.implicitRulesElement : implicitRulesElement // ignore: cast_nullable_to_non_nullable
+as Element?,language: freezed == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
+as FhirCode?,languageElement: freezed == languageElement ? _self.languageElement : languageElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as Narrative?,contained: freezed == contained ? _self.contained : contained // ignore: cast_nullable_to_non_nullable
+as List<Resource>?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,masterIdentifier: freezed == masterIdentifier ? _self.masterIdentifier : masterIdentifier // ignore: cast_nullable_to_non_nullable
+as Identifier?,identifier: freezed == identifier ? _self.identifier : identifier // ignore: cast_nullable_to_non_nullable
+as List<Identifier>?,subject: freezed == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
+as Reference?,recipient: freezed == recipient ? _self.recipient : recipient // ignore: cast_nullable_to_non_nullable
+as List<Reference>?,type: freezed == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,author: freezed == author ? _self.author : author // ignore: cast_nullable_to_non_nullable
+as List<Reference>?,created: freezed == created ? _self.created : created // ignore: cast_nullable_to_non_nullable
+as FhirDateTime?,createdElement: freezed == createdElement ? _self.createdElement : createdElement // ignore: cast_nullable_to_non_nullable
+as Element?,source: freezed == source ? _self.source : source // ignore: cast_nullable_to_non_nullable
+as FhirUri?,sourceElement: freezed == sourceElement ? _self.sourceElement : sourceElement // ignore: cast_nullable_to_non_nullable
+as Element?,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as DocumentManifestStatus,statusElement: freezed == statusElement ? _self.statusElement : statusElement // ignore: cast_nullable_to_non_nullable
+as Element?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,content: null == content ? _self.content : content // ignore: cast_nullable_to_non_nullable
+as List<DocumentManifestContent>,related: freezed == related ? _self.related : related // ignore: cast_nullable_to_non_nullable
+as List<DocumentManifestRelated>?,
+  ));
+}
+/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirMetaCopyWith<$Res>? get meta {
+    if (_self.meta == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $FhirMetaCopyWith<$Res>? get meta {
-    if (_value.meta == null) {
-      return null;
-    }
-
-    return $FhirMetaCopyWith<$Res>(_value.meta!, (value) {
-      return _then(_value.copyWith(meta: value) as $Val);
-    });
+  return $FhirMetaCopyWith<$Res>(_self.meta!, (value) {
+    return _then(_self.copyWith(meta: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get implicitRulesElement {
+    if (_self.implicitRulesElement == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get implicitRulesElement {
-    if (_value.implicitRulesElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.implicitRulesElement!, (value) {
-      return _then(_value.copyWith(implicitRulesElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.implicitRulesElement!, (value) {
+    return _then(_self.copyWith(implicitRulesElement: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get languageElement {
+    if (_self.languageElement == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get languageElement {
-    if (_value.languageElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.languageElement!, (value) {
-      return _then(_value.copyWith(languageElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.languageElement!, (value) {
+    return _then(_self.copyWith(languageElement: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NarrativeCopyWith<$Res>? get text {
+    if (_self.text == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $NarrativeCopyWith<$Res>? get text {
-    if (_value.text == null) {
-      return null;
-    }
-
-    return $NarrativeCopyWith<$Res>(_value.text!, (value) {
-      return _then(_value.copyWith(text: value) as $Val);
-    });
+  return $NarrativeCopyWith<$Res>(_self.text!, (value) {
+    return _then(_self.copyWith(text: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$IdentifierCopyWith<$Res>? get masterIdentifier {
+    if (_self.masterIdentifier == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $IdentifierCopyWith<$Res>? get masterIdentifier {
-    if (_value.masterIdentifier == null) {
-      return null;
-    }
-
-    return $IdentifierCopyWith<$Res>(_value.masterIdentifier!, (value) {
-      return _then(_value.copyWith(masterIdentifier: value) as $Val);
-    });
+  return $IdentifierCopyWith<$Res>(_self.masterIdentifier!, (value) {
+    return _then(_self.copyWith(masterIdentifier: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get subject {
+    if (_self.subject == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get subject {
-    if (_value.subject == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.subject!, (value) {
-      return _then(_value.copyWith(subject: value) as $Val);
-    });
+  return $ReferenceCopyWith<$Res>(_self.subject!, (value) {
+    return _then(_self.copyWith(subject: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get type {
+    if (_self.type == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get type {
-    if (_value.type == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.type!, (value) {
-      return _then(_value.copyWith(type: value) as $Val);
-    });
+  return $CodeableConceptCopyWith<$Res>(_self.type!, (value) {
+    return _then(_self.copyWith(type: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get createdElement {
+    if (_self.createdElement == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get createdElement {
-    if (_value.createdElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.createdElement!, (value) {
-      return _then(_value.copyWith(createdElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.createdElement!, (value) {
+    return _then(_self.copyWith(createdElement: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get sourceElement {
+    if (_self.sourceElement == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get sourceElement {
-    if (_value.sourceElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.sourceElement!, (value) {
-      return _then(_value.copyWith(sourceElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.sourceElement!, (value) {
+    return _then(_self.copyWith(sourceElement: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get statusElement {
+    if (_self.statusElement == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get statusElement {
-    if (_value.statusElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.statusElement!, (value) {
-      return _then(_value.copyWith(statusElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.statusElement!, (value) {
+    return _then(_self.copyWith(statusElement: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get descriptionElement {
-    if (_value.descriptionElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.descriptionElement!, (value) {
-      return _then(_value.copyWith(descriptionElement: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$DocumentManifestImplCopyWith<$Res>
-    implements $DocumentManifestCopyWith<$Res> {
-  factory _$$DocumentManifestImplCopyWith(_$DocumentManifestImpl value,
-          $Res Function(_$DocumentManifestImpl) then) =
-      __$$DocumentManifestImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest)
-      Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) int? dbId,
-      @JsonKey(name: 'id') FhirId? fhirId,
-      FhirMeta? meta,
-      FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') Element? implicitRulesElement,
-      FhirCode? language,
-      @JsonKey(name: '_language') Element? languageElement,
-      Narrative? text,
-      List<Resource>? contained,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Identifier? masterIdentifier,
-      List<Identifier>? identifier,
-      Reference? subject,
-      List<Reference>? recipient,
-      CodeableConcept? type,
-      List<Reference>? author,
-      FhirDateTime? created,
-      @JsonKey(name: '_created') Element? createdElement,
-      FhirUri? source,
-      @JsonKey(name: '_source') Element? sourceElement,
-      @JsonKey(unknownEnumValue: DocumentManifestStatus.unknown)
-      DocumentManifestStatus status,
-      @JsonKey(name: '_status') Element? statusElement,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      List<DocumentManifestContent> content,
-      List<DocumentManifestRelated>? related});
 
-  @override
-  $FhirMetaCopyWith<$Res>? get meta;
-  @override
-  $ElementCopyWith<$Res>? get implicitRulesElement;
-  @override
-  $ElementCopyWith<$Res>? get languageElement;
-  @override
-  $NarrativeCopyWith<$Res>? get text;
-  @override
-  $IdentifierCopyWith<$Res>? get masterIdentifier;
-  @override
-  $ReferenceCopyWith<$Res>? get subject;
-  @override
-  $CodeableConceptCopyWith<$Res>? get type;
-  @override
-  $ElementCopyWith<$Res>? get createdElement;
-  @override
-  $ElementCopyWith<$Res>? get sourceElement;
-  @override
-  $ElementCopyWith<$Res>? get statusElement;
-  @override
-  $ElementCopyWith<$Res>? get descriptionElement;
+/// Adds pattern-matching-related methods to [DocumentManifest].
+extension DocumentManifestPatterns on DocumentManifest {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _DocumentManifest value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _DocumentManifest() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _DocumentManifest value)  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentManifest():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _DocumentManifest value)?  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentManifest() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? masterIdentifier,  List<Identifier>? identifier,  Reference? subject,  List<Reference>? recipient,  CodeableConcept? type,  List<Reference>? author,  FhirDateTime? created, @JsonKey(name: '_created')  Element? createdElement,  FhirUri? source, @JsonKey(name: '_source')  Element? sourceElement, @JsonKey(unknownEnumValue: DocumentManifestStatus.unknown)  DocumentManifestStatus status, @JsonKey(name: '_status')  Element? statusElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  List<DocumentManifestContent> content,  List<DocumentManifestRelated>? related)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _DocumentManifest() when $default != null:
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.masterIdentifier,_that.identifier,_that.subject,_that.recipient,_that.type,_that.author,_that.created,_that.createdElement,_that.source,_that.sourceElement,_that.status,_that.statusElement,_that.description,_that.descriptionElement,_that.content,_that.related);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? masterIdentifier,  List<Identifier>? identifier,  Reference? subject,  List<Reference>? recipient,  CodeableConcept? type,  List<Reference>? author,  FhirDateTime? created, @JsonKey(name: '_created')  Element? createdElement,  FhirUri? source, @JsonKey(name: '_source')  Element? sourceElement, @JsonKey(unknownEnumValue: DocumentManifestStatus.unknown)  DocumentManifestStatus status, @JsonKey(name: '_status')  Element? statusElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  List<DocumentManifestContent> content,  List<DocumentManifestRelated>? related)  $default,) {final _that = this;
+switch (_that) {
+case _DocumentManifest():
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.masterIdentifier,_that.identifier,_that.subject,_that.recipient,_that.type,_that.author,_that.created,_that.createdElement,_that.source,_that.sourceElement,_that.status,_that.statusElement,_that.description,_that.descriptionElement,_that.content,_that.related);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? masterIdentifier,  List<Identifier>? identifier,  Reference? subject,  List<Reference>? recipient,  CodeableConcept? type,  List<Reference>? author,  FhirDateTime? created, @JsonKey(name: '_created')  Element? createdElement,  FhirUri? source, @JsonKey(name: '_source')  Element? sourceElement, @JsonKey(unknownEnumValue: DocumentManifestStatus.unknown)  DocumentManifestStatus status, @JsonKey(name: '_status')  Element? statusElement,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  List<DocumentManifestContent> content,  List<DocumentManifestRelated>? related)?  $default,) {final _that = this;
+switch (_that) {
+case _DocumentManifest() when $default != null:
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.masterIdentifier,_that.identifier,_that.subject,_that.recipient,_that.type,_that.author,_that.created,_that.createdElement,_that.source,_that.sourceElement,_that.status,_that.statusElement,_that.description,_that.descriptionElement,_that.content,_that.related);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$DocumentManifestImplCopyWithImpl<$Res>
-    extends _$DocumentManifestCopyWithImpl<$Res, _$DocumentManifestImpl>
-    implements _$$DocumentManifestImplCopyWith<$Res> {
-  __$$DocumentManifestImplCopyWithImpl(_$DocumentManifestImpl _value,
-      $Res Function(_$DocumentManifestImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? resourceType = null,
-    Object? dbId = freezed,
-    Object? fhirId = freezed,
-    Object? meta = freezed,
-    Object? implicitRules = freezed,
-    Object? implicitRulesElement = freezed,
-    Object? language = freezed,
-    Object? languageElement = freezed,
-    Object? text = freezed,
-    Object? contained = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? masterIdentifier = freezed,
-    Object? identifier = freezed,
-    Object? subject = freezed,
-    Object? recipient = freezed,
-    Object? type = freezed,
-    Object? author = freezed,
-    Object? created = freezed,
-    Object? createdElement = freezed,
-    Object? source = freezed,
-    Object? sourceElement = freezed,
-    Object? status = null,
-    Object? statusElement = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? content = null,
-    Object? related = freezed,
-  }) {
-    return _then(_$DocumentManifestImpl(
-      resourceType: null == resourceType
-          ? _value.resourceType
-          : resourceType // ignore: cast_nullable_to_non_nullable
-              as Dstu2ResourceType,
-      dbId: freezed == dbId
-          ? _value.dbId
-          : dbId // ignore: cast_nullable_to_non_nullable
-              as int?,
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      meta: freezed == meta
-          ? _value.meta
-          : meta // ignore: cast_nullable_to_non_nullable
-              as FhirMeta?,
-      implicitRules: freezed == implicitRules
-          ? _value.implicitRules
-          : implicitRules // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      implicitRulesElement: freezed == implicitRulesElement
-          ? _value.implicitRulesElement
-          : implicitRulesElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      languageElement: freezed == languageElement
-          ? _value.languageElement
-          : languageElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as Narrative?,
-      contained: freezed == contained
-          ? _value._contained
-          : contained // ignore: cast_nullable_to_non_nullable
-              as List<Resource>?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      masterIdentifier: freezed == masterIdentifier
-          ? _value.masterIdentifier
-          : masterIdentifier // ignore: cast_nullable_to_non_nullable
-              as Identifier?,
-      identifier: freezed == identifier
-          ? _value._identifier
-          : identifier // ignore: cast_nullable_to_non_nullable
-              as List<Identifier>?,
-      subject: freezed == subject
-          ? _value.subject
-          : subject // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      recipient: freezed == recipient
-          ? _value._recipient
-          : recipient // ignore: cast_nullable_to_non_nullable
-              as List<Reference>?,
-      type: freezed == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      author: freezed == author
-          ? _value._author
-          : author // ignore: cast_nullable_to_non_nullable
-              as List<Reference>?,
-      created: freezed == created
-          ? _value.created
-          : created // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime?,
-      createdElement: freezed == createdElement
-          ? _value.createdElement
-          : createdElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      source: freezed == source
-          ? _value.source
-          : source // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      sourceElement: freezed == sourceElement
-          ? _value.sourceElement
-          : sourceElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as DocumentManifestStatus,
-      statusElement: freezed == statusElement
-          ? _value.statusElement
-          : statusElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      content: null == content
-          ? _value._content
-          : content // ignore: cast_nullable_to_non_nullable
-              as List<DocumentManifestContent>,
-      related: freezed == related
-          ? _value._related
-          : related // ignore: cast_nullable_to_non_nullable
-              as List<DocumentManifestRelated>?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$DocumentManifestImpl extends _DocumentManifest {
-  const _$DocumentManifestImpl(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest)
-      this.resourceType = Dstu2ResourceType.DocumentManifest,
-      @JsonKey(includeFromJson: true, includeToJson: false) this.dbId,
-      @JsonKey(name: 'id') this.fhirId,
-      this.meta,
-      this.implicitRules,
-      @JsonKey(name: '_implicitRules') this.implicitRulesElement,
-      this.language,
-      @JsonKey(name: '_language') this.languageElement,
-      this.text,
-      final List<Resource>? contained,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      this.masterIdentifier,
-      final List<Identifier>? identifier,
-      this.subject,
-      final List<Reference>? recipient,
-      this.type,
-      final List<Reference>? author,
-      this.created,
-      @JsonKey(name: '_created') this.createdElement,
-      this.source,
-      @JsonKey(name: '_source') this.sourceElement,
-      @JsonKey(unknownEnumValue: DocumentManifestStatus.unknown)
-      required this.status,
-      @JsonKey(name: '_status') this.statusElement,
-      this.description,
-      @JsonKey(name: '_description') this.descriptionElement,
-      required final List<DocumentManifestContent> content,
-      final List<DocumentManifestRelated>? related})
-      : _contained = contained,
-        _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _identifier = identifier,
-        _recipient = recipient,
-        _author = author,
-        _content = content,
-        _related = related,
-        super._();
 
-  factory _$DocumentManifestImpl.fromJson(Map<String, dynamic> json) =>
-      _$$DocumentManifestImplFromJson(json);
+class _DocumentManifest extends DocumentManifest {
+  const _DocumentManifest({@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest) this.resourceType = Dstu2ResourceType.DocumentManifest, @JsonKey(includeFromJson: true, includeToJson: false) this.dbId, @JsonKey(name: 'id') this.fhirId, this.meta, this.implicitRules, @JsonKey(name: '_implicitRules') this.implicitRulesElement, this.language, @JsonKey(name: '_language') this.languageElement, this.text, final  List<Resource>? contained, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, this.masterIdentifier, final  List<Identifier>? identifier, this.subject, final  List<Reference>? recipient, this.type, final  List<Reference>? author, this.created, @JsonKey(name: '_created') this.createdElement, this.source, @JsonKey(name: '_source') this.sourceElement, @JsonKey(unknownEnumValue: DocumentManifestStatus.unknown) required this.status, @JsonKey(name: '_status') this.statusElement, this.description, @JsonKey(name: '_description') this.descriptionElement, required final  List<DocumentManifestContent> content, final  List<DocumentManifestRelated>? related}): _contained = contained,_extension_ = extension_,_modifierExtension = modifierExtension,_identifier = identifier,_recipient = recipient,_author = author,_content = content,_related = related,super._();
+  factory _DocumentManifest.fromJson(Map<String, dynamic> json) => _$DocumentManifestFromJson(json);
 
-  @override
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest)
-  final Dstu2ResourceType resourceType;
-  @override
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  final int? dbId;
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  @override
-  final FhirMeta? meta;
-  @override
-  final FhirUri? implicitRules;
-  @override
-  @JsonKey(name: '_implicitRules')
-  final Element? implicitRulesElement;
-  @override
-  final FhirCode? language;
-  @override
-  @JsonKey(name: '_language')
-  final Element? languageElement;
-  @override
-  final Narrative? text;
-  final List<Resource>? _contained;
-  @override
-  List<Resource>? get contained {
-    final value = _contained;
-    if (value == null) return null;
-    if (_contained is EqualUnmodifiableListView) return _contained;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Identifier? masterIdentifier;
-  final List<Identifier>? _identifier;
-  @override
-  List<Identifier>? get identifier {
-    final value = _identifier;
-    if (value == null) return null;
-    if (_identifier is EqualUnmodifiableListView) return _identifier;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Reference? subject;
-  final List<Reference>? _recipient;
-  @override
-  List<Reference>? get recipient {
-    final value = _recipient;
-    if (value == null) return null;
-    if (_recipient is EqualUnmodifiableListView) return _recipient;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final CodeableConcept? type;
-  final List<Reference>? _author;
-  @override
-  List<Reference>? get author {
-    final value = _author;
-    if (value == null) return null;
-    if (_author is EqualUnmodifiableListView) return _author;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final FhirDateTime? created;
-  @override
-  @JsonKey(name: '_created')
-  final Element? createdElement;
-  @override
-  final FhirUri? source;
-  @override
-  @JsonKey(name: '_source')
-  final Element? sourceElement;
-  @override
-  @JsonKey(unknownEnumValue: DocumentManifestStatus.unknown)
-  final DocumentManifestStatus status;
-  @override
-  @JsonKey(name: '_status')
-  final Element? statusElement;
-  @override
-  final String? description;
-  @override
-  @JsonKey(name: '_description')
-  final Element? descriptionElement;
-  final List<DocumentManifestContent> _content;
-  @override
-  List<DocumentManifestContent> get content {
-    if (_content is EqualUnmodifiableListView) return _content;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_content);
-  }
-
-  final List<DocumentManifestRelated>? _related;
-  @override
-  List<DocumentManifestRelated>? get related {
-    final value = _related;
-    if (value == null) return null;
-    if (_related is EqualUnmodifiableListView) return _related;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  String toString() {
-    return 'DocumentManifest(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, masterIdentifier: $masterIdentifier, identifier: $identifier, subject: $subject, recipient: $recipient, type: $type, author: $author, created: $created, createdElement: $createdElement, source: $source, sourceElement: $sourceElement, status: $status, statusElement: $statusElement, description: $description, descriptionElement: $descriptionElement, content: $content, related: $related)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$DocumentManifestImpl &&
-            (identical(other.resourceType, resourceType) ||
-                other.resourceType == resourceType) &&
-            (identical(other.dbId, dbId) || other.dbId == dbId) &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            (identical(other.meta, meta) || other.meta == meta) &&
-            (identical(other.implicitRules, implicitRules) ||
-                other.implicitRules == implicitRules) &&
-            (identical(other.implicitRulesElement, implicitRulesElement) ||
-                other.implicitRulesElement == implicitRulesElement) &&
-            (identical(other.language, language) ||
-                other.language == language) &&
-            (identical(other.languageElement, languageElement) ||
-                other.languageElement == languageElement) &&
-            (identical(other.text, text) || other.text == text) &&
-            const DeepCollectionEquality()
-                .equals(other._contained, _contained) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.masterIdentifier, masterIdentifier) ||
-                other.masterIdentifier == masterIdentifier) &&
-            const DeepCollectionEquality()
-                .equals(other._identifier, _identifier) &&
-            (identical(other.subject, subject) || other.subject == subject) &&
-            const DeepCollectionEquality()
-                .equals(other._recipient, _recipient) &&
-            (identical(other.type, type) || other.type == type) &&
-            const DeepCollectionEquality().equals(other._author, _author) &&
-            (identical(other.created, created) || other.created == created) &&
-            (identical(other.createdElement, createdElement) ||
-                other.createdElement == createdElement) &&
-            (identical(other.source, source) || other.source == source) &&
-            (identical(other.sourceElement, sourceElement) ||
-                other.sourceElement == sourceElement) &&
-            (identical(other.status, status) || other.status == status) &&
-            (identical(other.statusElement, statusElement) ||
-                other.statusElement == statusElement) &&
-            (identical(other.description, description) ||
-                other.description == description) &&
-            (identical(other.descriptionElement, descriptionElement) ||
-                other.descriptionElement == descriptionElement) &&
-            const DeepCollectionEquality().equals(other._content, _content) &&
-            const DeepCollectionEquality().equals(other._related, _related));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hashAll([
-        runtimeType,
-        resourceType,
-        dbId,
-        fhirId,
-        meta,
-        implicitRules,
-        implicitRulesElement,
-        language,
-        languageElement,
-        text,
-        const DeepCollectionEquality().hash(_contained),
-        const DeepCollectionEquality().hash(_extension_),
-        const DeepCollectionEquality().hash(_modifierExtension),
-        masterIdentifier,
-        const DeepCollectionEquality().hash(_identifier),
-        subject,
-        const DeepCollectionEquality().hash(_recipient),
-        type,
-        const DeepCollectionEquality().hash(_author),
-        created,
-        createdElement,
-        source,
-        sourceElement,
-        status,
-        statusElement,
-        description,
-        descriptionElement,
-        const DeepCollectionEquality().hash(_content),
-        const DeepCollectionEquality().hash(_related)
-      ]);
-
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$DocumentManifestImplCopyWith<_$DocumentManifestImpl> get copyWith =>
-      __$$DocumentManifestImplCopyWithImpl<_$DocumentManifestImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$DocumentManifestImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest) final  Dstu2ResourceType resourceType;
+@override@JsonKey(includeFromJson: true, includeToJson: false) final  int? dbId;
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+@override final  FhirMeta? meta;
+@override final  FhirUri? implicitRules;
+@override@JsonKey(name: '_implicitRules') final  Element? implicitRulesElement;
+@override final  FhirCode? language;
+@override@JsonKey(name: '_language') final  Element? languageElement;
+@override final  Narrative? text;
+ final  List<Resource>? _contained;
+@override List<Resource>? get contained {
+  final value = _contained;
+  if (value == null) return null;
+  if (_contained is EqualUnmodifiableListView) return _contained;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _DocumentManifest extends DocumentManifest {
-  const factory _DocumentManifest(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest)
-      final Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) final int? dbId,
-      @JsonKey(name: 'id') final FhirId? fhirId,
-      final FhirMeta? meta,
-      final FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') final Element? implicitRulesElement,
-      final FhirCode? language,
-      @JsonKey(name: '_language') final Element? languageElement,
-      final Narrative? text,
-      final List<Resource>? contained,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final Identifier? masterIdentifier,
-      final List<Identifier>? identifier,
-      final Reference? subject,
-      final List<Reference>? recipient,
-      final CodeableConcept? type,
-      final List<Reference>? author,
-      final FhirDateTime? created,
-      @JsonKey(name: '_created') final Element? createdElement,
-      final FhirUri? source,
-      @JsonKey(name: '_source') final Element? sourceElement,
-      @JsonKey(unknownEnumValue: DocumentManifestStatus.unknown)
-      required final DocumentManifestStatus status,
-      @JsonKey(name: '_status') final Element? statusElement,
-      final String? description,
-      @JsonKey(name: '_description') final Element? descriptionElement,
-      required final List<DocumentManifestContent> content,
-      final List<DocumentManifestRelated>? related}) = _$DocumentManifestImpl;
-  const _DocumentManifest._() : super._();
-
-  factory _DocumentManifest.fromJson(Map<String, dynamic> json) =
-      _$DocumentManifestImpl.fromJson;
-
-  @override
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest)
-  Dstu2ResourceType get resourceType;
-  @override
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  int? get dbId;
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  FhirMeta? get meta;
-  @override
-  FhirUri? get implicitRules;
-  @override
-  @JsonKey(name: '_implicitRules')
-  Element? get implicitRulesElement;
-  @override
-  FhirCode? get language;
-  @override
-  @JsonKey(name: '_language')
-  Element? get languageElement;
-  @override
-  Narrative? get text;
-  @override
-  List<Resource>? get contained;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  Identifier? get masterIdentifier;
-  @override
-  List<Identifier>? get identifier;
-  @override
-  Reference? get subject;
-  @override
-  List<Reference>? get recipient;
-  @override
-  CodeableConcept? get type;
-  @override
-  List<Reference>? get author;
-  @override
-  FhirDateTime? get created;
-  @override
-  @JsonKey(name: '_created')
-  Element? get createdElement;
-  @override
-  FhirUri? get source;
-  @override
-  @JsonKey(name: '_source')
-  Element? get sourceElement;
-  @override
-  @JsonKey(unknownEnumValue: DocumentManifestStatus.unknown)
-  DocumentManifestStatus get status;
-  @override
-  @JsonKey(name: '_status')
-  Element? get statusElement;
-  @override
-  String? get description;
-  @override
-  @JsonKey(name: '_description')
-  Element? get descriptionElement;
-  @override
-  List<DocumentManifestContent> get content;
-  @override
-  List<DocumentManifestRelated>? get related;
-
-  /// Create a copy of DocumentManifest
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$DocumentManifestImplCopyWith<_$DocumentManifestImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-DocumentManifestContent _$DocumentManifestContentFromJson(
-    Map<String, dynamic> json) {
-  return _DocumentManifestContent.fromJson(json);
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+@override final  Identifier? masterIdentifier;
+ final  List<Identifier>? _identifier;
+@override List<Identifier>? get identifier {
+  final value = _identifier;
+  if (value == null) return null;
+  if (_identifier is EqualUnmodifiableListView) return _identifier;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  Reference? subject;
+ final  List<Reference>? _recipient;
+@override List<Reference>? get recipient {
+  final value = _recipient;
+  if (value == null) return null;
+  if (_recipient is EqualUnmodifiableListView) return _recipient;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  CodeableConcept? type;
+ final  List<Reference>? _author;
+@override List<Reference>? get author {
+  final value = _author;
+  if (value == null) return null;
+  if (_author is EqualUnmodifiableListView) return _author;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  FhirDateTime? created;
+@override@JsonKey(name: '_created') final  Element? createdElement;
+@override final  FhirUri? source;
+@override@JsonKey(name: '_source') final  Element? sourceElement;
+@override@JsonKey(unknownEnumValue: DocumentManifestStatus.unknown) final  DocumentManifestStatus status;
+@override@JsonKey(name: '_status') final  Element? statusElement;
+@override final  String? description;
+@override@JsonKey(name: '_description') final  Element? descriptionElement;
+ final  List<DocumentManifestContent> _content;
+@override List<DocumentManifestContent> get content {
+  if (_content is EqualUnmodifiableListView) return _content;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_content);
+}
+
+ final  List<DocumentManifestRelated>? _related;
+@override List<DocumentManifestRelated>? get related {
+  final value = _related;
+  if (value == null) return null;
+  if (_related is EqualUnmodifiableListView) return _related;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+
+/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$DocumentManifestCopyWith<_DocumentManifest> get copyWith => __$DocumentManifestCopyWithImpl<_DocumentManifest>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$DocumentManifestToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DocumentManifest&&(identical(other.resourceType, resourceType) || other.resourceType == resourceType)&&(identical(other.dbId, dbId) || other.dbId == dbId)&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&(identical(other.meta, meta) || other.meta == meta)&&(identical(other.implicitRules, implicitRules) || other.implicitRules == implicitRules)&&(identical(other.implicitRulesElement, implicitRulesElement) || other.implicitRulesElement == implicitRulesElement)&&(identical(other.language, language) || other.language == language)&&(identical(other.languageElement, languageElement) || other.languageElement == languageElement)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other._contained, _contained)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.masterIdentifier, masterIdentifier) || other.masterIdentifier == masterIdentifier)&&const DeepCollectionEquality().equals(other._identifier, _identifier)&&(identical(other.subject, subject) || other.subject == subject)&&const DeepCollectionEquality().equals(other._recipient, _recipient)&&(identical(other.type, type) || other.type == type)&&const DeepCollectionEquality().equals(other._author, _author)&&(identical(other.created, created) || other.created == created)&&(identical(other.createdElement, createdElement) || other.createdElement == createdElement)&&(identical(other.source, source) || other.source == source)&&(identical(other.sourceElement, sourceElement) || other.sourceElement == sourceElement)&&(identical(other.status, status) || other.status == status)&&(identical(other.statusElement, statusElement) || other.statusElement == statusElement)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&const DeepCollectionEquality().equals(other._content, _content)&&const DeepCollectionEquality().equals(other._related, _related));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,resourceType,dbId,fhirId,meta,implicitRules,implicitRulesElement,language,languageElement,text,const DeepCollectionEquality().hash(_contained),const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),masterIdentifier,const DeepCollectionEquality().hash(_identifier),subject,const DeepCollectionEquality().hash(_recipient),type,const DeepCollectionEquality().hash(_author),created,createdElement,source,sourceElement,status,statusElement,description,descriptionElement,const DeepCollectionEquality().hash(_content),const DeepCollectionEquality().hash(_related)]);
+
+@override
+String toString() {
+  return 'DocumentManifest(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, masterIdentifier: $masterIdentifier, identifier: $identifier, subject: $subject, recipient: $recipient, type: $type, author: $author, created: $created, createdElement: $createdElement, source: $source, sourceElement: $sourceElement, status: $status, statusElement: $statusElement, description: $description, descriptionElement: $descriptionElement, content: $content, related: $related)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$DocumentManifestCopyWith<$Res> implements $DocumentManifestCopyWith<$Res> {
+  factory _$DocumentManifestCopyWith(_DocumentManifest value, $Res Function(_DocumentManifest) _then) = __$DocumentManifestCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentManifest) Dstu2ResourceType resourceType,@JsonKey(includeFromJson: true, includeToJson: false) int? dbId,@JsonKey(name: 'id') FhirId? fhirId, FhirMeta? meta, FhirUri? implicitRules,@JsonKey(name: '_implicitRules') Element? implicitRulesElement, FhirCode? language,@JsonKey(name: '_language') Element? languageElement, Narrative? text, List<Resource>? contained,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Identifier? masterIdentifier, List<Identifier>? identifier, Reference? subject, List<Reference>? recipient, CodeableConcept? type, List<Reference>? author, FhirDateTime? created,@JsonKey(name: '_created') Element? createdElement, FhirUri? source,@JsonKey(name: '_source') Element? sourceElement,@JsonKey(unknownEnumValue: DocumentManifestStatus.unknown) DocumentManifestStatus status,@JsonKey(name: '_status') Element? statusElement, String? description,@JsonKey(name: '_description') Element? descriptionElement, List<DocumentManifestContent> content, List<DocumentManifestRelated>? related
+});
+
+
+@override $FhirMetaCopyWith<$Res>? get meta;@override $ElementCopyWith<$Res>? get implicitRulesElement;@override $ElementCopyWith<$Res>? get languageElement;@override $NarrativeCopyWith<$Res>? get text;@override $IdentifierCopyWith<$Res>? get masterIdentifier;@override $ReferenceCopyWith<$Res>? get subject;@override $CodeableConceptCopyWith<$Res>? get type;@override $ElementCopyWith<$Res>? get createdElement;@override $ElementCopyWith<$Res>? get sourceElement;@override $ElementCopyWith<$Res>? get statusElement;@override $ElementCopyWith<$Res>? get descriptionElement;
+
+}
+/// @nodoc
+class __$DocumentManifestCopyWithImpl<$Res>
+    implements _$DocumentManifestCopyWith<$Res> {
+  __$DocumentManifestCopyWithImpl(this._self, this._then);
+
+  final _DocumentManifest _self;
+  final $Res Function(_DocumentManifest) _then;
+
+/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? resourceType = null,Object? dbId = freezed,Object? fhirId = freezed,Object? meta = freezed,Object? implicitRules = freezed,Object? implicitRulesElement = freezed,Object? language = freezed,Object? languageElement = freezed,Object? text = freezed,Object? contained = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? masterIdentifier = freezed,Object? identifier = freezed,Object? subject = freezed,Object? recipient = freezed,Object? type = freezed,Object? author = freezed,Object? created = freezed,Object? createdElement = freezed,Object? source = freezed,Object? sourceElement = freezed,Object? status = null,Object? statusElement = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? content = null,Object? related = freezed,}) {
+  return _then(_DocumentManifest(
+resourceType: null == resourceType ? _self.resourceType : resourceType // ignore: cast_nullable_to_non_nullable
+as Dstu2ResourceType,dbId: freezed == dbId ? _self.dbId : dbId // ignore: cast_nullable_to_non_nullable
+as int?,fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,meta: freezed == meta ? _self.meta : meta // ignore: cast_nullable_to_non_nullable
+as FhirMeta?,implicitRules: freezed == implicitRules ? _self.implicitRules : implicitRules // ignore: cast_nullable_to_non_nullable
+as FhirUri?,implicitRulesElement: freezed == implicitRulesElement ? _self.implicitRulesElement : implicitRulesElement // ignore: cast_nullable_to_non_nullable
+as Element?,language: freezed == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
+as FhirCode?,languageElement: freezed == languageElement ? _self.languageElement : languageElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as Narrative?,contained: freezed == contained ? _self._contained : contained // ignore: cast_nullable_to_non_nullable
+as List<Resource>?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,masterIdentifier: freezed == masterIdentifier ? _self.masterIdentifier : masterIdentifier // ignore: cast_nullable_to_non_nullable
+as Identifier?,identifier: freezed == identifier ? _self._identifier : identifier // ignore: cast_nullable_to_non_nullable
+as List<Identifier>?,subject: freezed == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
+as Reference?,recipient: freezed == recipient ? _self._recipient : recipient // ignore: cast_nullable_to_non_nullable
+as List<Reference>?,type: freezed == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,author: freezed == author ? _self._author : author // ignore: cast_nullable_to_non_nullable
+as List<Reference>?,created: freezed == created ? _self.created : created // ignore: cast_nullable_to_non_nullable
+as FhirDateTime?,createdElement: freezed == createdElement ? _self.createdElement : createdElement // ignore: cast_nullable_to_non_nullable
+as Element?,source: freezed == source ? _self.source : source // ignore: cast_nullable_to_non_nullable
+as FhirUri?,sourceElement: freezed == sourceElement ? _self.sourceElement : sourceElement // ignore: cast_nullable_to_non_nullable
+as Element?,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as DocumentManifestStatus,statusElement: freezed == statusElement ? _self.statusElement : statusElement // ignore: cast_nullable_to_non_nullable
+as Element?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,content: null == content ? _self._content : content // ignore: cast_nullable_to_non_nullable
+as List<DocumentManifestContent>,related: freezed == related ? _self._related : related // ignore: cast_nullable_to_non_nullable
+as List<DocumentManifestRelated>?,
+  ));
+}
+
+/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirMetaCopyWith<$Res>? get meta {
+    if (_self.meta == null) {
+    return null;
+  }
+
+  return $FhirMetaCopyWith<$Res>(_self.meta!, (value) {
+    return _then(_self.copyWith(meta: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get implicitRulesElement {
+    if (_self.implicitRulesElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.implicitRulesElement!, (value) {
+    return _then(_self.copyWith(implicitRulesElement: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get languageElement {
+    if (_self.languageElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.languageElement!, (value) {
+    return _then(_self.copyWith(languageElement: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NarrativeCopyWith<$Res>? get text {
+    if (_self.text == null) {
+    return null;
+  }
+
+  return $NarrativeCopyWith<$Res>(_self.text!, (value) {
+    return _then(_self.copyWith(text: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$IdentifierCopyWith<$Res>? get masterIdentifier {
+    if (_self.masterIdentifier == null) {
+    return null;
+  }
+
+  return $IdentifierCopyWith<$Res>(_self.masterIdentifier!, (value) {
+    return _then(_self.copyWith(masterIdentifier: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get subject {
+    if (_self.subject == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.subject!, (value) {
+    return _then(_self.copyWith(subject: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get type {
+    if (_self.type == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.type!, (value) {
+    return _then(_self.copyWith(type: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get createdElement {
+    if (_self.createdElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.createdElement!, (value) {
+    return _then(_self.copyWith(createdElement: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get sourceElement {
+    if (_self.sourceElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.sourceElement!, (value) {
+    return _then(_self.copyWith(sourceElement: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get statusElement {
+    if (_self.statusElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.statusElement!, (value) {
+    return _then(_self.copyWith(statusElement: value));
+  });
+}/// Create a copy of DocumentManifest
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$DocumentManifestContent {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  Attachment? get pAttachment => throw _privateConstructorUsedError;
-  Reference? get pReference => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; Attachment? get pAttachment; Reference? get pReference;
+/// Create a copy of DocumentManifestContent
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$DocumentManifestContentCopyWith<DocumentManifestContent> get copyWith => _$DocumentManifestContentCopyWithImpl<DocumentManifestContent>(this as DocumentManifestContent, _$identity);
 
   /// Serializes this DocumentManifestContent to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of DocumentManifestContent
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $DocumentManifestContentCopyWith<DocumentManifestContent> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DocumentManifestContent&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.pAttachment, pAttachment) || other.pAttachment == pAttachment)&&(identical(other.pReference, pReference) || other.pReference == pReference));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),pAttachment,pReference);
+
+@override
+String toString() {
+  return 'DocumentManifestContent(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, pAttachment: $pAttachment, pReference: $pReference)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $DocumentManifestContentCopyWith<$Res> {
-  factory $DocumentManifestContentCopyWith(DocumentManifestContent value,
-          $Res Function(DocumentManifestContent) then) =
-      _$DocumentManifestContentCopyWithImpl<$Res, DocumentManifestContent>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Attachment? pAttachment,
-      Reference? pReference});
+abstract mixin class $DocumentManifestContentCopyWith<$Res>  {
+  factory $DocumentManifestContentCopyWith(DocumentManifestContent value, $Res Function(DocumentManifestContent) _then) = _$DocumentManifestContentCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Attachment? pAttachment, Reference? pReference
+});
 
-  $AttachmentCopyWith<$Res>? get pAttachment;
-  $ReferenceCopyWith<$Res>? get pReference;
+
+$AttachmentCopyWith<$Res>? get pAttachment;$ReferenceCopyWith<$Res>? get pReference;
+
 }
-
 /// @nodoc
-class _$DocumentManifestContentCopyWithImpl<$Res,
-        $Val extends DocumentManifestContent>
+class _$DocumentManifestContentCopyWithImpl<$Res>
     implements $DocumentManifestContentCopyWith<$Res> {
-  _$DocumentManifestContentCopyWithImpl(this._value, this._then);
+  _$DocumentManifestContentCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final DocumentManifestContent _self;
+  final $Res Function(DocumentManifestContent) _then;
 
-  /// Create a copy of DocumentManifestContent
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? pAttachment = freezed,
-    Object? pReference = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      pAttachment: freezed == pAttachment
-          ? _value.pAttachment
-          : pAttachment // ignore: cast_nullable_to_non_nullable
-              as Attachment?,
-      pReference: freezed == pReference
-          ? _value.pReference
-          : pReference // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-    ) as $Val);
+/// Create a copy of DocumentManifestContent
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? pAttachment = freezed,Object? pReference = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,pAttachment: freezed == pAttachment ? _self.pAttachment : pAttachment // ignore: cast_nullable_to_non_nullable
+as Attachment?,pReference: freezed == pReference ? _self.pReference : pReference // ignore: cast_nullable_to_non_nullable
+as Reference?,
+  ));
+}
+/// Create a copy of DocumentManifestContent
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$AttachmentCopyWith<$Res>? get pAttachment {
+    if (_self.pAttachment == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifestContent
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $AttachmentCopyWith<$Res>? get pAttachment {
-    if (_value.pAttachment == null) {
-      return null;
-    }
-
-    return $AttachmentCopyWith<$Res>(_value.pAttachment!, (value) {
-      return _then(_value.copyWith(pAttachment: value) as $Val);
-    });
+  return $AttachmentCopyWith<$Res>(_self.pAttachment!, (value) {
+    return _then(_self.copyWith(pAttachment: value));
+  });
+}/// Create a copy of DocumentManifestContent
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get pReference {
+    if (_self.pReference == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifestContent
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get pReference {
-    if (_value.pReference == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.pReference!, (value) {
-      return _then(_value.copyWith(pReference: value) as $Val);
-    });
-  }
+  return $ReferenceCopyWith<$Res>(_self.pReference!, (value) {
+    return _then(_self.copyWith(pReference: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$DocumentManifestContentImplCopyWith<$Res>
-    implements $DocumentManifestContentCopyWith<$Res> {
-  factory _$$DocumentManifestContentImplCopyWith(
-          _$DocumentManifestContentImpl value,
-          $Res Function(_$DocumentManifestContentImpl) then) =
-      __$$DocumentManifestContentImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Attachment? pAttachment,
-      Reference? pReference});
 
-  @override
-  $AttachmentCopyWith<$Res>? get pAttachment;
-  @override
-  $ReferenceCopyWith<$Res>? get pReference;
+/// Adds pattern-matching-related methods to [DocumentManifestContent].
+extension DocumentManifestContentPatterns on DocumentManifestContent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _DocumentManifestContent value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _DocumentManifestContent() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _DocumentManifestContent value)  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentManifestContent():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _DocumentManifestContent value)?  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentManifestContent() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Attachment? pAttachment,  Reference? pReference)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _DocumentManifestContent() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.pAttachment,_that.pReference);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Attachment? pAttachment,  Reference? pReference)  $default,) {final _that = this;
+switch (_that) {
+case _DocumentManifestContent():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.pAttachment,_that.pReference);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Attachment? pAttachment,  Reference? pReference)?  $default,) {final _that = this;
+switch (_that) {
+case _DocumentManifestContent() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.pAttachment,_that.pReference);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$DocumentManifestContentImplCopyWithImpl<$Res>
-    extends _$DocumentManifestContentCopyWithImpl<$Res,
-        _$DocumentManifestContentImpl>
-    implements _$$DocumentManifestContentImplCopyWith<$Res> {
-  __$$DocumentManifestContentImplCopyWithImpl(
-      _$DocumentManifestContentImpl _value,
-      $Res Function(_$DocumentManifestContentImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of DocumentManifestContent
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? pAttachment = freezed,
-    Object? pReference = freezed,
-  }) {
-    return _then(_$DocumentManifestContentImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      pAttachment: freezed == pAttachment
-          ? _value.pAttachment
-          : pAttachment // ignore: cast_nullable_to_non_nullable
-              as Attachment?,
-      pReference: freezed == pReference
-          ? _value.pReference
-          : pReference // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$DocumentManifestContentImpl extends _DocumentManifestContent {
-  const _$DocumentManifestContentImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      this.pAttachment,
-      this.pReference})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        super._();
 
-  factory _$DocumentManifestContentImpl.fromJson(Map<String, dynamic> json) =>
-      _$$DocumentManifestContentImplFromJson(json);
+class _DocumentManifestContent extends DocumentManifestContent {
+  const _DocumentManifestContent({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, this.pAttachment, this.pReference}): _extension_ = extension_,_modifierExtension = modifierExtension,super._();
+  factory _DocumentManifestContent.fromJson(Map<String, dynamic> json) => _$DocumentManifestContentFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Attachment? pAttachment;
-  @override
-  final Reference? pReference;
-
-  @override
-  String toString() {
-    return 'DocumentManifestContent(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, pAttachment: $pAttachment, pReference: $pReference)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$DocumentManifestContentImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.pAttachment, pAttachment) ||
-                other.pAttachment == pAttachment) &&
-            (identical(other.pReference, pReference) ||
-                other.pReference == pReference));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      pAttachment,
-      pReference);
-
-  /// Create a copy of DocumentManifestContent
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$DocumentManifestContentImplCopyWith<_$DocumentManifestContentImpl>
-      get copyWith => __$$DocumentManifestContentImplCopyWithImpl<
-          _$DocumentManifestContentImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$DocumentManifestContentImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _DocumentManifestContent extends DocumentManifestContent {
-  const factory _DocumentManifestContent(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final Attachment? pAttachment,
-      final Reference? pReference}) = _$DocumentManifestContentImpl;
-  const _DocumentManifestContent._() : super._();
-
-  factory _DocumentManifestContent.fromJson(Map<String, dynamic> json) =
-      _$DocumentManifestContentImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  Attachment? get pAttachment;
-  @override
-  Reference? get pReference;
-
-  /// Create a copy of DocumentManifestContent
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$DocumentManifestContentImplCopyWith<_$DocumentManifestContentImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-DocumentManifestRelated _$DocumentManifestRelatedFromJson(
-    Map<String, dynamic> json) {
-  return _DocumentManifestRelated.fromJson(json);
+@override final  Attachment? pAttachment;
+@override final  Reference? pReference;
+
+/// Create a copy of DocumentManifestContent
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$DocumentManifestContentCopyWith<_DocumentManifestContent> get copyWith => __$DocumentManifestContentCopyWithImpl<_DocumentManifestContent>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$DocumentManifestContentToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DocumentManifestContent&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.pAttachment, pAttachment) || other.pAttachment == pAttachment)&&(identical(other.pReference, pReference) || other.pReference == pReference));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),pAttachment,pReference);
+
+@override
+String toString() {
+  return 'DocumentManifestContent(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, pAttachment: $pAttachment, pReference: $pReference)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$DocumentManifestContentCopyWith<$Res> implements $DocumentManifestContentCopyWith<$Res> {
+  factory _$DocumentManifestContentCopyWith(_DocumentManifestContent value, $Res Function(_DocumentManifestContent) _then) = __$DocumentManifestContentCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Attachment? pAttachment, Reference? pReference
+});
+
+
+@override $AttachmentCopyWith<$Res>? get pAttachment;@override $ReferenceCopyWith<$Res>? get pReference;
+
+}
+/// @nodoc
+class __$DocumentManifestContentCopyWithImpl<$Res>
+    implements _$DocumentManifestContentCopyWith<$Res> {
+  __$DocumentManifestContentCopyWithImpl(this._self, this._then);
+
+  final _DocumentManifestContent _self;
+  final $Res Function(_DocumentManifestContent) _then;
+
+/// Create a copy of DocumentManifestContent
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? pAttachment = freezed,Object? pReference = freezed,}) {
+  return _then(_DocumentManifestContent(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,pAttachment: freezed == pAttachment ? _self.pAttachment : pAttachment // ignore: cast_nullable_to_non_nullable
+as Attachment?,pReference: freezed == pReference ? _self.pReference : pReference // ignore: cast_nullable_to_non_nullable
+as Reference?,
+  ));
+}
+
+/// Create a copy of DocumentManifestContent
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$AttachmentCopyWith<$Res>? get pAttachment {
+    if (_self.pAttachment == null) {
+    return null;
+  }
+
+  return $AttachmentCopyWith<$Res>(_self.pAttachment!, (value) {
+    return _then(_self.copyWith(pAttachment: value));
+  });
+}/// Create a copy of DocumentManifestContent
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get pReference {
+    if (_self.pReference == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.pReference!, (value) {
+    return _then(_self.copyWith(pReference: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$DocumentManifestRelated {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  Identifier? get identifier => throw _privateConstructorUsedError;
-  Reference? get ref => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; Identifier? get identifier; Reference? get ref;
+/// Create a copy of DocumentManifestRelated
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$DocumentManifestRelatedCopyWith<DocumentManifestRelated> get copyWith => _$DocumentManifestRelatedCopyWithImpl<DocumentManifestRelated>(this as DocumentManifestRelated, _$identity);
 
   /// Serializes this DocumentManifestRelated to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of DocumentManifestRelated
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $DocumentManifestRelatedCopyWith<DocumentManifestRelated> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DocumentManifestRelated&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.identifier, identifier) || other.identifier == identifier)&&(identical(other.ref, ref) || other.ref == ref));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),identifier,ref);
+
+@override
+String toString() {
+  return 'DocumentManifestRelated(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, identifier: $identifier, ref: $ref)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $DocumentManifestRelatedCopyWith<$Res> {
-  factory $DocumentManifestRelatedCopyWith(DocumentManifestRelated value,
-          $Res Function(DocumentManifestRelated) then) =
-      _$DocumentManifestRelatedCopyWithImpl<$Res, DocumentManifestRelated>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Identifier? identifier,
-      Reference? ref});
+abstract mixin class $DocumentManifestRelatedCopyWith<$Res>  {
+  factory $DocumentManifestRelatedCopyWith(DocumentManifestRelated value, $Res Function(DocumentManifestRelated) _then) = _$DocumentManifestRelatedCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Identifier? identifier, Reference? ref
+});
 
-  $IdentifierCopyWith<$Res>? get identifier;
-  $ReferenceCopyWith<$Res>? get ref;
+
+$IdentifierCopyWith<$Res>? get identifier;$ReferenceCopyWith<$Res>? get ref;
+
 }
-
 /// @nodoc
-class _$DocumentManifestRelatedCopyWithImpl<$Res,
-        $Val extends DocumentManifestRelated>
+class _$DocumentManifestRelatedCopyWithImpl<$Res>
     implements $DocumentManifestRelatedCopyWith<$Res> {
-  _$DocumentManifestRelatedCopyWithImpl(this._value, this._then);
+  _$DocumentManifestRelatedCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final DocumentManifestRelated _self;
+  final $Res Function(DocumentManifestRelated) _then;
 
-  /// Create a copy of DocumentManifestRelated
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? identifier = freezed,
-    Object? ref = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      identifier: freezed == identifier
-          ? _value.identifier
-          : identifier // ignore: cast_nullable_to_non_nullable
-              as Identifier?,
-      ref: freezed == ref
-          ? _value.ref
-          : ref // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-    ) as $Val);
+/// Create a copy of DocumentManifestRelated
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? identifier = freezed,Object? ref = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,identifier: freezed == identifier ? _self.identifier : identifier // ignore: cast_nullable_to_non_nullable
+as Identifier?,ref: freezed == ref ? _self.ref : ref // ignore: cast_nullable_to_non_nullable
+as Reference?,
+  ));
+}
+/// Create a copy of DocumentManifestRelated
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$IdentifierCopyWith<$Res>? get identifier {
+    if (_self.identifier == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifestRelated
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $IdentifierCopyWith<$Res>? get identifier {
-    if (_value.identifier == null) {
-      return null;
-    }
-
-    return $IdentifierCopyWith<$Res>(_value.identifier!, (value) {
-      return _then(_value.copyWith(identifier: value) as $Val);
-    });
+  return $IdentifierCopyWith<$Res>(_self.identifier!, (value) {
+    return _then(_self.copyWith(identifier: value));
+  });
+}/// Create a copy of DocumentManifestRelated
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get ref {
+    if (_self.ref == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentManifestRelated
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get ref {
-    if (_value.ref == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.ref!, (value) {
-      return _then(_value.copyWith(ref: value) as $Val);
-    });
-  }
+  return $ReferenceCopyWith<$Res>(_self.ref!, (value) {
+    return _then(_self.copyWith(ref: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$DocumentManifestRelatedImplCopyWith<$Res>
-    implements $DocumentManifestRelatedCopyWith<$Res> {
-  factory _$$DocumentManifestRelatedImplCopyWith(
-          _$DocumentManifestRelatedImpl value,
-          $Res Function(_$DocumentManifestRelatedImpl) then) =
-      __$$DocumentManifestRelatedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Identifier? identifier,
-      Reference? ref});
 
-  @override
-  $IdentifierCopyWith<$Res>? get identifier;
-  @override
-  $ReferenceCopyWith<$Res>? get ref;
+/// Adds pattern-matching-related methods to [DocumentManifestRelated].
+extension DocumentManifestRelatedPatterns on DocumentManifestRelated {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _DocumentManifestRelated value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _DocumentManifestRelated() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _DocumentManifestRelated value)  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentManifestRelated():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _DocumentManifestRelated value)?  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentManifestRelated() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? identifier,  Reference? ref)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _DocumentManifestRelated() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.identifier,_that.ref);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? identifier,  Reference? ref)  $default,) {final _that = this;
+switch (_that) {
+case _DocumentManifestRelated():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.identifier,_that.ref);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? identifier,  Reference? ref)?  $default,) {final _that = this;
+switch (_that) {
+case _DocumentManifestRelated() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.identifier,_that.ref);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$DocumentManifestRelatedImplCopyWithImpl<$Res>
-    extends _$DocumentManifestRelatedCopyWithImpl<$Res,
-        _$DocumentManifestRelatedImpl>
-    implements _$$DocumentManifestRelatedImplCopyWith<$Res> {
-  __$$DocumentManifestRelatedImplCopyWithImpl(
-      _$DocumentManifestRelatedImpl _value,
-      $Res Function(_$DocumentManifestRelatedImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of DocumentManifestRelated
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? identifier = freezed,
-    Object? ref = freezed,
-  }) {
-    return _then(_$DocumentManifestRelatedImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      identifier: freezed == identifier
-          ? _value.identifier
-          : identifier // ignore: cast_nullable_to_non_nullable
-              as Identifier?,
-      ref: freezed == ref
-          ? _value.ref
-          : ref // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$DocumentManifestRelatedImpl extends _DocumentManifestRelated {
-  const _$DocumentManifestRelatedImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      this.identifier,
-      this.ref})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        super._();
 
-  factory _$DocumentManifestRelatedImpl.fromJson(Map<String, dynamic> json) =>
-      _$$DocumentManifestRelatedImplFromJson(json);
+class _DocumentManifestRelated extends DocumentManifestRelated {
+  const _DocumentManifestRelated({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, this.identifier, this.ref}): _extension_ = extension_,_modifierExtension = modifierExtension,super._();
+  factory _DocumentManifestRelated.fromJson(Map<String, dynamic> json) => _$DocumentManifestRelatedFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Identifier? identifier;
-  @override
-  final Reference? ref;
-
-  @override
-  String toString() {
-    return 'DocumentManifestRelated(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, identifier: $identifier, ref: $ref)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$DocumentManifestRelatedImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.identifier, identifier) ||
-                other.identifier == identifier) &&
-            (identical(other.ref, ref) || other.ref == ref));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      identifier,
-      ref);
-
-  /// Create a copy of DocumentManifestRelated
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$DocumentManifestRelatedImplCopyWith<_$DocumentManifestRelatedImpl>
-      get copyWith => __$$DocumentManifestRelatedImplCopyWithImpl<
-          _$DocumentManifestRelatedImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$DocumentManifestRelatedImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _DocumentManifestRelated extends DocumentManifestRelated {
-  const factory _DocumentManifestRelated(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final Identifier? identifier,
-      final Reference? ref}) = _$DocumentManifestRelatedImpl;
-  const _DocumentManifestRelated._() : super._();
-
-  factory _DocumentManifestRelated.fromJson(Map<String, dynamic> json) =
-      _$DocumentManifestRelatedImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  Identifier? get identifier;
-  @override
-  Reference? get ref;
-
-  /// Create a copy of DocumentManifestRelated
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$DocumentManifestRelatedImplCopyWith<_$DocumentManifestRelatedImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-DocumentReference _$DocumentReferenceFromJson(Map<String, dynamic> json) {
-  return _DocumentReference.fromJson(json);
+@override final  Identifier? identifier;
+@override final  Reference? ref;
+
+/// Create a copy of DocumentManifestRelated
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$DocumentManifestRelatedCopyWith<_DocumentManifestRelated> get copyWith => __$DocumentManifestRelatedCopyWithImpl<_DocumentManifestRelated>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$DocumentManifestRelatedToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DocumentManifestRelated&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.identifier, identifier) || other.identifier == identifier)&&(identical(other.ref, ref) || other.ref == ref));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),identifier,ref);
+
+@override
+String toString() {
+  return 'DocumentManifestRelated(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, identifier: $identifier, ref: $ref)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$DocumentManifestRelatedCopyWith<$Res> implements $DocumentManifestRelatedCopyWith<$Res> {
+  factory _$DocumentManifestRelatedCopyWith(_DocumentManifestRelated value, $Res Function(_DocumentManifestRelated) _then) = __$DocumentManifestRelatedCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Identifier? identifier, Reference? ref
+});
+
+
+@override $IdentifierCopyWith<$Res>? get identifier;@override $ReferenceCopyWith<$Res>? get ref;
+
+}
+/// @nodoc
+class __$DocumentManifestRelatedCopyWithImpl<$Res>
+    implements _$DocumentManifestRelatedCopyWith<$Res> {
+  __$DocumentManifestRelatedCopyWithImpl(this._self, this._then);
+
+  final _DocumentManifestRelated _self;
+  final $Res Function(_DocumentManifestRelated) _then;
+
+/// Create a copy of DocumentManifestRelated
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? identifier = freezed,Object? ref = freezed,}) {
+  return _then(_DocumentManifestRelated(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,identifier: freezed == identifier ? _self.identifier : identifier // ignore: cast_nullable_to_non_nullable
+as Identifier?,ref: freezed == ref ? _self.ref : ref // ignore: cast_nullable_to_non_nullable
+as Reference?,
+  ));
+}
+
+/// Create a copy of DocumentManifestRelated
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$IdentifierCopyWith<$Res>? get identifier {
+    if (_self.identifier == null) {
+    return null;
+  }
+
+  return $IdentifierCopyWith<$Res>(_self.identifier!, (value) {
+    return _then(_self.copyWith(identifier: value));
+  });
+}/// Create a copy of DocumentManifestRelated
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get ref {
+    if (_self.ref == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.ref!, (value) {
+    return _then(_self.copyWith(ref: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$DocumentReference {
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference)
-  Dstu2ResourceType get resourceType => throw _privateConstructorUsedError;
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  int? get dbId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  FhirMeta? get meta => throw _privateConstructorUsedError;
-  FhirUri? get implicitRules => throw _privateConstructorUsedError;
-  @JsonKey(name: '_implicitRules')
-  Element? get implicitRulesElement => throw _privateConstructorUsedError;
-  FhirCode? get language => throw _privateConstructorUsedError;
-  @JsonKey(name: '_language')
-  Element? get languageElement => throw _privateConstructorUsedError;
-  Narrative? get text => throw _privateConstructorUsedError;
-  List<Resource>? get contained => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  Identifier? get masterIdentifier => throw _privateConstructorUsedError;
-  List<Identifier>? get identifier => throw _privateConstructorUsedError;
-  Reference? get subject => throw _privateConstructorUsedError;
-  CodeableConcept get type => throw _privateConstructorUsedError;
-  @JsonKey(name: 'class')
-  CodeableConcept? get class_ => throw _privateConstructorUsedError;
-  List<Reference>? get author => throw _privateConstructorUsedError;
-  Reference? get custodian => throw _privateConstructorUsedError;
-  Reference? get authenticator => throw _privateConstructorUsedError;
-  FhirDateTime? get created => throw _privateConstructorUsedError;
-  FhirInstant get indexed => throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown)
-  DocumentReferenceStatus get status => throw _privateConstructorUsedError;
-  @JsonKey(name: '_status')
-  Element? get statusElement => throw _privateConstructorUsedError;
-  CodeableConcept? get docStatus => throw _privateConstructorUsedError;
-  @JsonKey(name: '_docStatus')
-  Element? get docStatusElement => throw _privateConstructorUsedError;
-  List<DocumentReferenceRelatesTo>? get relatesTo =>
-      throw _privateConstructorUsedError;
-  String? get description => throw _privateConstructorUsedError;
-  @JsonKey(name: '_description')
-  Element? get descriptionElement => throw _privateConstructorUsedError;
-  List<CodeableConcept>? get securityLabel =>
-      throw _privateConstructorUsedError;
-  List<DocumentReferenceContent> get content =>
-      throw _privateConstructorUsedError;
-  DocumentReferenceContext? get context => throw _privateConstructorUsedError;
+
+@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference) Dstu2ResourceType get resourceType;@JsonKey(includeFromJson: true, includeToJson: false) int? get dbId;@JsonKey(name: 'id') FhirId? get fhirId; FhirMeta? get meta; FhirUri? get implicitRules;@JsonKey(name: '_implicitRules') Element? get implicitRulesElement; FhirCode? get language;@JsonKey(name: '_language') Element? get languageElement; Narrative? get text; List<Resource>? get contained;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; Identifier? get masterIdentifier; List<Identifier>? get identifier; Reference? get subject; CodeableConcept get type;@JsonKey(name: 'class') CodeableConcept? get class_; List<Reference>? get author; Reference? get custodian; Reference? get authenticator; FhirDateTime? get created; FhirInstant get indexed;@JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown) DocumentReferenceStatus get status;@JsonKey(name: '_status') Element? get statusElement; CodeableConcept? get docStatus;@JsonKey(name: '_docStatus') Element? get docStatusElement; List<DocumentReferenceRelatesTo>? get relatesTo; String? get description;@JsonKey(name: '_description') Element? get descriptionElement; List<CodeableConcept>? get securityLabel; List<DocumentReferenceContent> get content; DocumentReferenceContext? get context;
+/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$DocumentReferenceCopyWith<DocumentReference> get copyWith => _$DocumentReferenceCopyWithImpl<DocumentReference>(this as DocumentReference, _$identity);
 
   /// Serializes this DocumentReference to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $DocumentReferenceCopyWith<DocumentReference> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DocumentReference&&(identical(other.resourceType, resourceType) || other.resourceType == resourceType)&&(identical(other.dbId, dbId) || other.dbId == dbId)&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&(identical(other.meta, meta) || other.meta == meta)&&(identical(other.implicitRules, implicitRules) || other.implicitRules == implicitRules)&&(identical(other.implicitRulesElement, implicitRulesElement) || other.implicitRulesElement == implicitRulesElement)&&(identical(other.language, language) || other.language == language)&&(identical(other.languageElement, languageElement) || other.languageElement == languageElement)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other.contained, contained)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.masterIdentifier, masterIdentifier) || other.masterIdentifier == masterIdentifier)&&const DeepCollectionEquality().equals(other.identifier, identifier)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.type, type) || other.type == type)&&(identical(other.class_, class_) || other.class_ == class_)&&const DeepCollectionEquality().equals(other.author, author)&&(identical(other.custodian, custodian) || other.custodian == custodian)&&(identical(other.authenticator, authenticator) || other.authenticator == authenticator)&&(identical(other.created, created) || other.created == created)&&(identical(other.indexed, indexed) || other.indexed == indexed)&&(identical(other.status, status) || other.status == status)&&(identical(other.statusElement, statusElement) || other.statusElement == statusElement)&&(identical(other.docStatus, docStatus) || other.docStatus == docStatus)&&(identical(other.docStatusElement, docStatusElement) || other.docStatusElement == docStatusElement)&&const DeepCollectionEquality().equals(other.relatesTo, relatesTo)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&const DeepCollectionEquality().equals(other.securityLabel, securityLabel)&&const DeepCollectionEquality().equals(other.content, content)&&(identical(other.context, context) || other.context == context));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,resourceType,dbId,fhirId,meta,implicitRules,implicitRulesElement,language,languageElement,text,const DeepCollectionEquality().hash(contained),const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),masterIdentifier,const DeepCollectionEquality().hash(identifier),subject,type,class_,const DeepCollectionEquality().hash(author),custodian,authenticator,created,indexed,status,statusElement,docStatus,docStatusElement,const DeepCollectionEquality().hash(relatesTo),description,descriptionElement,const DeepCollectionEquality().hash(securityLabel),const DeepCollectionEquality().hash(content),context]);
+
+@override
+String toString() {
+  return 'DocumentReference(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, masterIdentifier: $masterIdentifier, identifier: $identifier, subject: $subject, type: $type, class_: $class_, author: $author, custodian: $custodian, authenticator: $authenticator, created: $created, indexed: $indexed, status: $status, statusElement: $statusElement, docStatus: $docStatus, docStatusElement: $docStatusElement, relatesTo: $relatesTo, description: $description, descriptionElement: $descriptionElement, securityLabel: $securityLabel, content: $content, context: $context)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $DocumentReferenceCopyWith<$Res> {
-  factory $DocumentReferenceCopyWith(
-          DocumentReference value, $Res Function(DocumentReference) then) =
-      _$DocumentReferenceCopyWithImpl<$Res, DocumentReference>;
-  @useResult
-  $Res call(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference)
-      Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) int? dbId,
-      @JsonKey(name: 'id') FhirId? fhirId,
-      FhirMeta? meta,
-      FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') Element? implicitRulesElement,
-      FhirCode? language,
-      @JsonKey(name: '_language') Element? languageElement,
-      Narrative? text,
-      List<Resource>? contained,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Identifier? masterIdentifier,
-      List<Identifier>? identifier,
-      Reference? subject,
-      CodeableConcept type,
-      @JsonKey(name: 'class') CodeableConcept? class_,
-      List<Reference>? author,
-      Reference? custodian,
-      Reference? authenticator,
-      FhirDateTime? created,
-      FhirInstant indexed,
-      @JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown)
-      DocumentReferenceStatus status,
-      @JsonKey(name: '_status') Element? statusElement,
-      CodeableConcept? docStatus,
-      @JsonKey(name: '_docStatus') Element? docStatusElement,
-      List<DocumentReferenceRelatesTo>? relatesTo,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      List<CodeableConcept>? securityLabel,
-      List<DocumentReferenceContent> content,
-      DocumentReferenceContext? context});
+abstract mixin class $DocumentReferenceCopyWith<$Res>  {
+  factory $DocumentReferenceCopyWith(DocumentReference value, $Res Function(DocumentReference) _then) = _$DocumentReferenceCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference) Dstu2ResourceType resourceType,@JsonKey(includeFromJson: true, includeToJson: false) int? dbId,@JsonKey(name: 'id') FhirId? fhirId, FhirMeta? meta, FhirUri? implicitRules,@JsonKey(name: '_implicitRules') Element? implicitRulesElement, FhirCode? language,@JsonKey(name: '_language') Element? languageElement, Narrative? text, List<Resource>? contained,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Identifier? masterIdentifier, List<Identifier>? identifier, Reference? subject, CodeableConcept type,@JsonKey(name: 'class') CodeableConcept? class_, List<Reference>? author, Reference? custodian, Reference? authenticator, FhirDateTime? created, FhirInstant indexed,@JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown) DocumentReferenceStatus status,@JsonKey(name: '_status') Element? statusElement, CodeableConcept? docStatus,@JsonKey(name: '_docStatus') Element? docStatusElement, List<DocumentReferenceRelatesTo>? relatesTo, String? description,@JsonKey(name: '_description') Element? descriptionElement, List<CodeableConcept>? securityLabel, List<DocumentReferenceContent> content, DocumentReferenceContext? context
+});
 
-  $FhirMetaCopyWith<$Res>? get meta;
-  $ElementCopyWith<$Res>? get implicitRulesElement;
-  $ElementCopyWith<$Res>? get languageElement;
-  $NarrativeCopyWith<$Res>? get text;
-  $IdentifierCopyWith<$Res>? get masterIdentifier;
-  $ReferenceCopyWith<$Res>? get subject;
-  $CodeableConceptCopyWith<$Res> get type;
-  $CodeableConceptCopyWith<$Res>? get class_;
-  $ReferenceCopyWith<$Res>? get custodian;
-  $ReferenceCopyWith<$Res>? get authenticator;
-  $ElementCopyWith<$Res>? get statusElement;
-  $CodeableConceptCopyWith<$Res>? get docStatus;
-  $ElementCopyWith<$Res>? get docStatusElement;
-  $ElementCopyWith<$Res>? get descriptionElement;
-  $DocumentReferenceContextCopyWith<$Res>? get context;
+
+$FhirMetaCopyWith<$Res>? get meta;$ElementCopyWith<$Res>? get implicitRulesElement;$ElementCopyWith<$Res>? get languageElement;$NarrativeCopyWith<$Res>? get text;$IdentifierCopyWith<$Res>? get masterIdentifier;$ReferenceCopyWith<$Res>? get subject;$CodeableConceptCopyWith<$Res> get type;$CodeableConceptCopyWith<$Res>? get class_;$ReferenceCopyWith<$Res>? get custodian;$ReferenceCopyWith<$Res>? get authenticator;$ElementCopyWith<$Res>? get statusElement;$CodeableConceptCopyWith<$Res>? get docStatus;$ElementCopyWith<$Res>? get docStatusElement;$ElementCopyWith<$Res>? get descriptionElement;$DocumentReferenceContextCopyWith<$Res>? get context;
+
 }
-
 /// @nodoc
-class _$DocumentReferenceCopyWithImpl<$Res, $Val extends DocumentReference>
+class _$DocumentReferenceCopyWithImpl<$Res>
     implements $DocumentReferenceCopyWith<$Res> {
-  _$DocumentReferenceCopyWithImpl(this._value, this._then);
+  _$DocumentReferenceCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final DocumentReference _self;
+  final $Res Function(DocumentReference) _then;
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? resourceType = null,
-    Object? dbId = freezed,
-    Object? fhirId = freezed,
-    Object? meta = freezed,
-    Object? implicitRules = freezed,
-    Object? implicitRulesElement = freezed,
-    Object? language = freezed,
-    Object? languageElement = freezed,
-    Object? text = freezed,
-    Object? contained = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? masterIdentifier = freezed,
-    Object? identifier = freezed,
-    Object? subject = freezed,
-    Object? type = null,
-    Object? class_ = freezed,
-    Object? author = freezed,
-    Object? custodian = freezed,
-    Object? authenticator = freezed,
-    Object? created = freezed,
-    Object? indexed = null,
-    Object? status = null,
-    Object? statusElement = freezed,
-    Object? docStatus = freezed,
-    Object? docStatusElement = freezed,
-    Object? relatesTo = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? securityLabel = freezed,
-    Object? content = null,
-    Object? context = freezed,
-  }) {
-    return _then(_value.copyWith(
-      resourceType: null == resourceType
-          ? _value.resourceType
-          : resourceType // ignore: cast_nullable_to_non_nullable
-              as Dstu2ResourceType,
-      dbId: freezed == dbId
-          ? _value.dbId
-          : dbId // ignore: cast_nullable_to_non_nullable
-              as int?,
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      meta: freezed == meta
-          ? _value.meta
-          : meta // ignore: cast_nullable_to_non_nullable
-              as FhirMeta?,
-      implicitRules: freezed == implicitRules
-          ? _value.implicitRules
-          : implicitRules // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      implicitRulesElement: freezed == implicitRulesElement
-          ? _value.implicitRulesElement
-          : implicitRulesElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      languageElement: freezed == languageElement
-          ? _value.languageElement
-          : languageElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as Narrative?,
-      contained: freezed == contained
-          ? _value.contained
-          : contained // ignore: cast_nullable_to_non_nullable
-              as List<Resource>?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      masterIdentifier: freezed == masterIdentifier
-          ? _value.masterIdentifier
-          : masterIdentifier // ignore: cast_nullable_to_non_nullable
-              as Identifier?,
-      identifier: freezed == identifier
-          ? _value.identifier
-          : identifier // ignore: cast_nullable_to_non_nullable
-              as List<Identifier>?,
-      subject: freezed == subject
-          ? _value.subject
-          : subject // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept,
-      class_: freezed == class_
-          ? _value.class_
-          : class_ // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      author: freezed == author
-          ? _value.author
-          : author // ignore: cast_nullable_to_non_nullable
-              as List<Reference>?,
-      custodian: freezed == custodian
-          ? _value.custodian
-          : custodian // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      authenticator: freezed == authenticator
-          ? _value.authenticator
-          : authenticator // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      created: freezed == created
-          ? _value.created
-          : created // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime?,
-      indexed: null == indexed
-          ? _value.indexed
-          : indexed // ignore: cast_nullable_to_non_nullable
-              as FhirInstant,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as DocumentReferenceStatus,
-      statusElement: freezed == statusElement
-          ? _value.statusElement
-          : statusElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      docStatus: freezed == docStatus
-          ? _value.docStatus
-          : docStatus // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      docStatusElement: freezed == docStatusElement
-          ? _value.docStatusElement
-          : docStatusElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      relatesTo: freezed == relatesTo
-          ? _value.relatesTo
-          : relatesTo // ignore: cast_nullable_to_non_nullable
-              as List<DocumentReferenceRelatesTo>?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      securityLabel: freezed == securityLabel
-          ? _value.securityLabel
-          : securityLabel // ignore: cast_nullable_to_non_nullable
-              as List<CodeableConcept>?,
-      content: null == content
-          ? _value.content
-          : content // ignore: cast_nullable_to_non_nullable
-              as List<DocumentReferenceContent>,
-      context: freezed == context
-          ? _value.context
-          : context // ignore: cast_nullable_to_non_nullable
-              as DocumentReferenceContext?,
-    ) as $Val);
+/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? resourceType = null,Object? dbId = freezed,Object? fhirId = freezed,Object? meta = freezed,Object? implicitRules = freezed,Object? implicitRulesElement = freezed,Object? language = freezed,Object? languageElement = freezed,Object? text = freezed,Object? contained = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? masterIdentifier = freezed,Object? identifier = freezed,Object? subject = freezed,Object? type = null,Object? class_ = freezed,Object? author = freezed,Object? custodian = freezed,Object? authenticator = freezed,Object? created = freezed,Object? indexed = null,Object? status = null,Object? statusElement = freezed,Object? docStatus = freezed,Object? docStatusElement = freezed,Object? relatesTo = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? securityLabel = freezed,Object? content = null,Object? context = freezed,}) {
+  return _then(_self.copyWith(
+resourceType: null == resourceType ? _self.resourceType : resourceType // ignore: cast_nullable_to_non_nullable
+as Dstu2ResourceType,dbId: freezed == dbId ? _self.dbId : dbId // ignore: cast_nullable_to_non_nullable
+as int?,fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,meta: freezed == meta ? _self.meta : meta // ignore: cast_nullable_to_non_nullable
+as FhirMeta?,implicitRules: freezed == implicitRules ? _self.implicitRules : implicitRules // ignore: cast_nullable_to_non_nullable
+as FhirUri?,implicitRulesElement: freezed == implicitRulesElement ? _self.implicitRulesElement : implicitRulesElement // ignore: cast_nullable_to_non_nullable
+as Element?,language: freezed == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
+as FhirCode?,languageElement: freezed == languageElement ? _self.languageElement : languageElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as Narrative?,contained: freezed == contained ? _self.contained : contained // ignore: cast_nullable_to_non_nullable
+as List<Resource>?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,masterIdentifier: freezed == masterIdentifier ? _self.masterIdentifier : masterIdentifier // ignore: cast_nullable_to_non_nullable
+as Identifier?,identifier: freezed == identifier ? _self.identifier : identifier // ignore: cast_nullable_to_non_nullable
+as List<Identifier>?,subject: freezed == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
+as Reference?,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as CodeableConcept,class_: freezed == class_ ? _self.class_ : class_ // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,author: freezed == author ? _self.author : author // ignore: cast_nullable_to_non_nullable
+as List<Reference>?,custodian: freezed == custodian ? _self.custodian : custodian // ignore: cast_nullable_to_non_nullable
+as Reference?,authenticator: freezed == authenticator ? _self.authenticator : authenticator // ignore: cast_nullable_to_non_nullable
+as Reference?,created: freezed == created ? _self.created : created // ignore: cast_nullable_to_non_nullable
+as FhirDateTime?,indexed: null == indexed ? _self.indexed : indexed // ignore: cast_nullable_to_non_nullable
+as FhirInstant,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as DocumentReferenceStatus,statusElement: freezed == statusElement ? _self.statusElement : statusElement // ignore: cast_nullable_to_non_nullable
+as Element?,docStatus: freezed == docStatus ? _self.docStatus : docStatus // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,docStatusElement: freezed == docStatusElement ? _self.docStatusElement : docStatusElement // ignore: cast_nullable_to_non_nullable
+as Element?,relatesTo: freezed == relatesTo ? _self.relatesTo : relatesTo // ignore: cast_nullable_to_non_nullable
+as List<DocumentReferenceRelatesTo>?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,securityLabel: freezed == securityLabel ? _self.securityLabel : securityLabel // ignore: cast_nullable_to_non_nullable
+as List<CodeableConcept>?,content: null == content ? _self.content : content // ignore: cast_nullable_to_non_nullable
+as List<DocumentReferenceContent>,context: freezed == context ? _self.context : context // ignore: cast_nullable_to_non_nullable
+as DocumentReferenceContext?,
+  ));
+}
+/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirMetaCopyWith<$Res>? get meta {
+    if (_self.meta == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $FhirMetaCopyWith<$Res>? get meta {
-    if (_value.meta == null) {
-      return null;
-    }
-
-    return $FhirMetaCopyWith<$Res>(_value.meta!, (value) {
-      return _then(_value.copyWith(meta: value) as $Val);
-    });
+  return $FhirMetaCopyWith<$Res>(_self.meta!, (value) {
+    return _then(_self.copyWith(meta: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get implicitRulesElement {
+    if (_self.implicitRulesElement == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get implicitRulesElement {
-    if (_value.implicitRulesElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.implicitRulesElement!, (value) {
-      return _then(_value.copyWith(implicitRulesElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.implicitRulesElement!, (value) {
+    return _then(_self.copyWith(implicitRulesElement: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get languageElement {
+    if (_self.languageElement == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get languageElement {
-    if (_value.languageElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.languageElement!, (value) {
-      return _then(_value.copyWith(languageElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.languageElement!, (value) {
+    return _then(_self.copyWith(languageElement: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NarrativeCopyWith<$Res>? get text {
+    if (_self.text == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $NarrativeCopyWith<$Res>? get text {
-    if (_value.text == null) {
-      return null;
-    }
-
-    return $NarrativeCopyWith<$Res>(_value.text!, (value) {
-      return _then(_value.copyWith(text: value) as $Val);
-    });
+  return $NarrativeCopyWith<$Res>(_self.text!, (value) {
+    return _then(_self.copyWith(text: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$IdentifierCopyWith<$Res>? get masterIdentifier {
+    if (_self.masterIdentifier == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $IdentifierCopyWith<$Res>? get masterIdentifier {
-    if (_value.masterIdentifier == null) {
-      return null;
-    }
-
-    return $IdentifierCopyWith<$Res>(_value.masterIdentifier!, (value) {
-      return _then(_value.copyWith(masterIdentifier: value) as $Val);
-    });
+  return $IdentifierCopyWith<$Res>(_self.masterIdentifier!, (value) {
+    return _then(_self.copyWith(masterIdentifier: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get subject {
+    if (_self.subject == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get subject {
-    if (_value.subject == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.subject!, (value) {
-      return _then(_value.copyWith(subject: value) as $Val);
-    });
+  return $ReferenceCopyWith<$Res>(_self.subject!, (value) {
+    return _then(_self.copyWith(subject: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res> get type {
+  
+  return $CodeableConceptCopyWith<$Res>(_self.type, (value) {
+    return _then(_self.copyWith(type: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get class_ {
+    if (_self.class_ == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res> get type {
-    return $CodeableConceptCopyWith<$Res>(_value.type, (value) {
-      return _then(_value.copyWith(type: value) as $Val);
-    });
+  return $CodeableConceptCopyWith<$Res>(_self.class_!, (value) {
+    return _then(_self.copyWith(class_: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get custodian {
+    if (_self.custodian == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get class_ {
-    if (_value.class_ == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.class_!, (value) {
-      return _then(_value.copyWith(class_: value) as $Val);
-    });
+  return $ReferenceCopyWith<$Res>(_self.custodian!, (value) {
+    return _then(_self.copyWith(custodian: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get authenticator {
+    if (_self.authenticator == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get custodian {
-    if (_value.custodian == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.custodian!, (value) {
-      return _then(_value.copyWith(custodian: value) as $Val);
-    });
+  return $ReferenceCopyWith<$Res>(_self.authenticator!, (value) {
+    return _then(_self.copyWith(authenticator: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get statusElement {
+    if (_self.statusElement == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get authenticator {
-    if (_value.authenticator == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.authenticator!, (value) {
-      return _then(_value.copyWith(authenticator: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.statusElement!, (value) {
+    return _then(_self.copyWith(statusElement: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get docStatus {
+    if (_self.docStatus == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get statusElement {
-    if (_value.statusElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.statusElement!, (value) {
-      return _then(_value.copyWith(statusElement: value) as $Val);
-    });
+  return $CodeableConceptCopyWith<$Res>(_self.docStatus!, (value) {
+    return _then(_self.copyWith(docStatus: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get docStatusElement {
+    if (_self.docStatusElement == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get docStatus {
-    if (_value.docStatus == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.docStatus!, (value) {
-      return _then(_value.copyWith(docStatus: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.docStatusElement!, (value) {
+    return _then(_self.copyWith(docStatusElement: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get docStatusElement {
-    if (_value.docStatusElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.docStatusElement!, (value) {
-      return _then(_value.copyWith(docStatusElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$DocumentReferenceContextCopyWith<$Res>? get context {
+    if (_self.context == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get descriptionElement {
-    if (_value.descriptionElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.descriptionElement!, (value) {
-      return _then(_value.copyWith(descriptionElement: value) as $Val);
-    });
-  }
-
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $DocumentReferenceContextCopyWith<$Res>? get context {
-    if (_value.context == null) {
-      return null;
-    }
-
-    return $DocumentReferenceContextCopyWith<$Res>(_value.context!, (value) {
-      return _then(_value.copyWith(context: value) as $Val);
-    });
-  }
+  return $DocumentReferenceContextCopyWith<$Res>(_self.context!, (value) {
+    return _then(_self.copyWith(context: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$DocumentReferenceImplCopyWith<$Res>
-    implements $DocumentReferenceCopyWith<$Res> {
-  factory _$$DocumentReferenceImplCopyWith(_$DocumentReferenceImpl value,
-          $Res Function(_$DocumentReferenceImpl) then) =
-      __$$DocumentReferenceImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference)
-      Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) int? dbId,
-      @JsonKey(name: 'id') FhirId? fhirId,
-      FhirMeta? meta,
-      FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') Element? implicitRulesElement,
-      FhirCode? language,
-      @JsonKey(name: '_language') Element? languageElement,
-      Narrative? text,
-      List<Resource>? contained,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Identifier? masterIdentifier,
-      List<Identifier>? identifier,
-      Reference? subject,
-      CodeableConcept type,
-      @JsonKey(name: 'class') CodeableConcept? class_,
-      List<Reference>? author,
-      Reference? custodian,
-      Reference? authenticator,
-      FhirDateTime? created,
-      FhirInstant indexed,
-      @JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown)
-      DocumentReferenceStatus status,
-      @JsonKey(name: '_status') Element? statusElement,
-      CodeableConcept? docStatus,
-      @JsonKey(name: '_docStatus') Element? docStatusElement,
-      List<DocumentReferenceRelatesTo>? relatesTo,
-      String? description,
-      @JsonKey(name: '_description') Element? descriptionElement,
-      List<CodeableConcept>? securityLabel,
-      List<DocumentReferenceContent> content,
-      DocumentReferenceContext? context});
 
-  @override
-  $FhirMetaCopyWith<$Res>? get meta;
-  @override
-  $ElementCopyWith<$Res>? get implicitRulesElement;
-  @override
-  $ElementCopyWith<$Res>? get languageElement;
-  @override
-  $NarrativeCopyWith<$Res>? get text;
-  @override
-  $IdentifierCopyWith<$Res>? get masterIdentifier;
-  @override
-  $ReferenceCopyWith<$Res>? get subject;
-  @override
-  $CodeableConceptCopyWith<$Res> get type;
-  @override
-  $CodeableConceptCopyWith<$Res>? get class_;
-  @override
-  $ReferenceCopyWith<$Res>? get custodian;
-  @override
-  $ReferenceCopyWith<$Res>? get authenticator;
-  @override
-  $ElementCopyWith<$Res>? get statusElement;
-  @override
-  $CodeableConceptCopyWith<$Res>? get docStatus;
-  @override
-  $ElementCopyWith<$Res>? get docStatusElement;
-  @override
-  $ElementCopyWith<$Res>? get descriptionElement;
-  @override
-  $DocumentReferenceContextCopyWith<$Res>? get context;
+/// Adds pattern-matching-related methods to [DocumentReference].
+extension DocumentReferencePatterns on DocumentReference {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _DocumentReference value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _DocumentReference() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _DocumentReference value)  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentReference():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _DocumentReference value)?  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentReference() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? masterIdentifier,  List<Identifier>? identifier,  Reference? subject,  CodeableConcept type, @JsonKey(name: 'class')  CodeableConcept? class_,  List<Reference>? author,  Reference? custodian,  Reference? authenticator,  FhirDateTime? created,  FhirInstant indexed, @JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown)  DocumentReferenceStatus status, @JsonKey(name: '_status')  Element? statusElement,  CodeableConcept? docStatus, @JsonKey(name: '_docStatus')  Element? docStatusElement,  List<DocumentReferenceRelatesTo>? relatesTo,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  List<CodeableConcept>? securityLabel,  List<DocumentReferenceContent> content,  DocumentReferenceContext? context)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _DocumentReference() when $default != null:
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.masterIdentifier,_that.identifier,_that.subject,_that.type,_that.class_,_that.author,_that.custodian,_that.authenticator,_that.created,_that.indexed,_that.status,_that.statusElement,_that.docStatus,_that.docStatusElement,_that.relatesTo,_that.description,_that.descriptionElement,_that.securityLabel,_that.content,_that.context);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? masterIdentifier,  List<Identifier>? identifier,  Reference? subject,  CodeableConcept type, @JsonKey(name: 'class')  CodeableConcept? class_,  List<Reference>? author,  Reference? custodian,  Reference? authenticator,  FhirDateTime? created,  FhirInstant indexed, @JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown)  DocumentReferenceStatus status, @JsonKey(name: '_status')  Element? statusElement,  CodeableConcept? docStatus, @JsonKey(name: '_docStatus')  Element? docStatusElement,  List<DocumentReferenceRelatesTo>? relatesTo,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  List<CodeableConcept>? securityLabel,  List<DocumentReferenceContent> content,  DocumentReferenceContext? context)  $default,) {final _that = this;
+switch (_that) {
+case _DocumentReference():
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.masterIdentifier,_that.identifier,_that.subject,_that.type,_that.class_,_that.author,_that.custodian,_that.authenticator,_that.created,_that.indexed,_that.status,_that.statusElement,_that.docStatus,_that.docStatusElement,_that.relatesTo,_that.description,_that.descriptionElement,_that.securityLabel,_that.content,_that.context);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? masterIdentifier,  List<Identifier>? identifier,  Reference? subject,  CodeableConcept type, @JsonKey(name: 'class')  CodeableConcept? class_,  List<Reference>? author,  Reference? custodian,  Reference? authenticator,  FhirDateTime? created,  FhirInstant indexed, @JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown)  DocumentReferenceStatus status, @JsonKey(name: '_status')  Element? statusElement,  CodeableConcept? docStatus, @JsonKey(name: '_docStatus')  Element? docStatusElement,  List<DocumentReferenceRelatesTo>? relatesTo,  String? description, @JsonKey(name: '_description')  Element? descriptionElement,  List<CodeableConcept>? securityLabel,  List<DocumentReferenceContent> content,  DocumentReferenceContext? context)?  $default,) {final _that = this;
+switch (_that) {
+case _DocumentReference() when $default != null:
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.masterIdentifier,_that.identifier,_that.subject,_that.type,_that.class_,_that.author,_that.custodian,_that.authenticator,_that.created,_that.indexed,_that.status,_that.statusElement,_that.docStatus,_that.docStatusElement,_that.relatesTo,_that.description,_that.descriptionElement,_that.securityLabel,_that.content,_that.context);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$DocumentReferenceImplCopyWithImpl<$Res>
-    extends _$DocumentReferenceCopyWithImpl<$Res, _$DocumentReferenceImpl>
-    implements _$$DocumentReferenceImplCopyWith<$Res> {
-  __$$DocumentReferenceImplCopyWithImpl(_$DocumentReferenceImpl _value,
-      $Res Function(_$DocumentReferenceImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? resourceType = null,
-    Object? dbId = freezed,
-    Object? fhirId = freezed,
-    Object? meta = freezed,
-    Object? implicitRules = freezed,
-    Object? implicitRulesElement = freezed,
-    Object? language = freezed,
-    Object? languageElement = freezed,
-    Object? text = freezed,
-    Object? contained = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? masterIdentifier = freezed,
-    Object? identifier = freezed,
-    Object? subject = freezed,
-    Object? type = null,
-    Object? class_ = freezed,
-    Object? author = freezed,
-    Object? custodian = freezed,
-    Object? authenticator = freezed,
-    Object? created = freezed,
-    Object? indexed = null,
-    Object? status = null,
-    Object? statusElement = freezed,
-    Object? docStatus = freezed,
-    Object? docStatusElement = freezed,
-    Object? relatesTo = freezed,
-    Object? description = freezed,
-    Object? descriptionElement = freezed,
-    Object? securityLabel = freezed,
-    Object? content = null,
-    Object? context = freezed,
-  }) {
-    return _then(_$DocumentReferenceImpl(
-      resourceType: null == resourceType
-          ? _value.resourceType
-          : resourceType // ignore: cast_nullable_to_non_nullable
-              as Dstu2ResourceType,
-      dbId: freezed == dbId
-          ? _value.dbId
-          : dbId // ignore: cast_nullable_to_non_nullable
-              as int?,
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      meta: freezed == meta
-          ? _value.meta
-          : meta // ignore: cast_nullable_to_non_nullable
-              as FhirMeta?,
-      implicitRules: freezed == implicitRules
-          ? _value.implicitRules
-          : implicitRules // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      implicitRulesElement: freezed == implicitRulesElement
-          ? _value.implicitRulesElement
-          : implicitRulesElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      languageElement: freezed == languageElement
-          ? _value.languageElement
-          : languageElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as Narrative?,
-      contained: freezed == contained
-          ? _value._contained
-          : contained // ignore: cast_nullable_to_non_nullable
-              as List<Resource>?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      masterIdentifier: freezed == masterIdentifier
-          ? _value.masterIdentifier
-          : masterIdentifier // ignore: cast_nullable_to_non_nullable
-              as Identifier?,
-      identifier: freezed == identifier
-          ? _value._identifier
-          : identifier // ignore: cast_nullable_to_non_nullable
-              as List<Identifier>?,
-      subject: freezed == subject
-          ? _value.subject
-          : subject // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept,
-      class_: freezed == class_
-          ? _value.class_
-          : class_ // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      author: freezed == author
-          ? _value._author
-          : author // ignore: cast_nullable_to_non_nullable
-              as List<Reference>?,
-      custodian: freezed == custodian
-          ? _value.custodian
-          : custodian // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      authenticator: freezed == authenticator
-          ? _value.authenticator
-          : authenticator // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      created: freezed == created
-          ? _value.created
-          : created // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime?,
-      indexed: null == indexed
-          ? _value.indexed
-          : indexed // ignore: cast_nullable_to_non_nullable
-              as FhirInstant,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as DocumentReferenceStatus,
-      statusElement: freezed == statusElement
-          ? _value.statusElement
-          : statusElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      docStatus: freezed == docStatus
-          ? _value.docStatus
-          : docStatus // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      docStatusElement: freezed == docStatusElement
-          ? _value.docStatusElement
-          : docStatusElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      relatesTo: freezed == relatesTo
-          ? _value._relatesTo
-          : relatesTo // ignore: cast_nullable_to_non_nullable
-              as List<DocumentReferenceRelatesTo>?,
-      description: freezed == description
-          ? _value.description
-          : description // ignore: cast_nullable_to_non_nullable
-              as String?,
-      descriptionElement: freezed == descriptionElement
-          ? _value.descriptionElement
-          : descriptionElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      securityLabel: freezed == securityLabel
-          ? _value._securityLabel
-          : securityLabel // ignore: cast_nullable_to_non_nullable
-              as List<CodeableConcept>?,
-      content: null == content
-          ? _value._content
-          : content // ignore: cast_nullable_to_non_nullable
-              as List<DocumentReferenceContent>,
-      context: freezed == context
-          ? _value.context
-          : context // ignore: cast_nullable_to_non_nullable
-              as DocumentReferenceContext?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$DocumentReferenceImpl extends _DocumentReference {
-  const _$DocumentReferenceImpl(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference)
-      this.resourceType = Dstu2ResourceType.DocumentReference,
-      @JsonKey(includeFromJson: true, includeToJson: false) this.dbId,
-      @JsonKey(name: 'id') this.fhirId,
-      this.meta,
-      this.implicitRules,
-      @JsonKey(name: '_implicitRules') this.implicitRulesElement,
-      this.language,
-      @JsonKey(name: '_language') this.languageElement,
-      this.text,
-      final List<Resource>? contained,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      this.masterIdentifier,
-      final List<Identifier>? identifier,
-      this.subject,
-      required this.type,
-      @JsonKey(name: 'class') this.class_,
-      final List<Reference>? author,
-      this.custodian,
-      this.authenticator,
-      this.created,
-      required this.indexed,
-      @JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown)
-      required this.status,
-      @JsonKey(name: '_status') this.statusElement,
-      this.docStatus,
-      @JsonKey(name: '_docStatus') this.docStatusElement,
-      final List<DocumentReferenceRelatesTo>? relatesTo,
-      this.description,
-      @JsonKey(name: '_description') this.descriptionElement,
-      final List<CodeableConcept>? securityLabel,
-      required final List<DocumentReferenceContent> content,
-      this.context})
-      : _contained = contained,
-        _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _identifier = identifier,
-        _author = author,
-        _relatesTo = relatesTo,
-        _securityLabel = securityLabel,
-        _content = content,
-        super._();
 
-  factory _$DocumentReferenceImpl.fromJson(Map<String, dynamic> json) =>
-      _$$DocumentReferenceImplFromJson(json);
+class _DocumentReference extends DocumentReference {
+  const _DocumentReference({@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference) this.resourceType = Dstu2ResourceType.DocumentReference, @JsonKey(includeFromJson: true, includeToJson: false) this.dbId, @JsonKey(name: 'id') this.fhirId, this.meta, this.implicitRules, @JsonKey(name: '_implicitRules') this.implicitRulesElement, this.language, @JsonKey(name: '_language') this.languageElement, this.text, final  List<Resource>? contained, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, this.masterIdentifier, final  List<Identifier>? identifier, this.subject, required this.type, @JsonKey(name: 'class') this.class_, final  List<Reference>? author, this.custodian, this.authenticator, this.created, required this.indexed, @JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown) required this.status, @JsonKey(name: '_status') this.statusElement, this.docStatus, @JsonKey(name: '_docStatus') this.docStatusElement, final  List<DocumentReferenceRelatesTo>? relatesTo, this.description, @JsonKey(name: '_description') this.descriptionElement, final  List<CodeableConcept>? securityLabel, required final  List<DocumentReferenceContent> content, this.context}): _contained = contained,_extension_ = extension_,_modifierExtension = modifierExtension,_identifier = identifier,_author = author,_relatesTo = relatesTo,_securityLabel = securityLabel,_content = content,super._();
+  factory _DocumentReference.fromJson(Map<String, dynamic> json) => _$DocumentReferenceFromJson(json);
 
-  @override
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference)
-  final Dstu2ResourceType resourceType;
-  @override
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  final int? dbId;
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  @override
-  final FhirMeta? meta;
-  @override
-  final FhirUri? implicitRules;
-  @override
-  @JsonKey(name: '_implicitRules')
-  final Element? implicitRulesElement;
-  @override
-  final FhirCode? language;
-  @override
-  @JsonKey(name: '_language')
-  final Element? languageElement;
-  @override
-  final Narrative? text;
-  final List<Resource>? _contained;
-  @override
-  List<Resource>? get contained {
-    final value = _contained;
-    if (value == null) return null;
-    if (_contained is EqualUnmodifiableListView) return _contained;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Identifier? masterIdentifier;
-  final List<Identifier>? _identifier;
-  @override
-  List<Identifier>? get identifier {
-    final value = _identifier;
-    if (value == null) return null;
-    if (_identifier is EqualUnmodifiableListView) return _identifier;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Reference? subject;
-  @override
-  final CodeableConcept type;
-  @override
-  @JsonKey(name: 'class')
-  final CodeableConcept? class_;
-  final List<Reference>? _author;
-  @override
-  List<Reference>? get author {
-    final value = _author;
-    if (value == null) return null;
-    if (_author is EqualUnmodifiableListView) return _author;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Reference? custodian;
-  @override
-  final Reference? authenticator;
-  @override
-  final FhirDateTime? created;
-  @override
-  final FhirInstant indexed;
-  @override
-  @JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown)
-  final DocumentReferenceStatus status;
-  @override
-  @JsonKey(name: '_status')
-  final Element? statusElement;
-  @override
-  final CodeableConcept? docStatus;
-  @override
-  @JsonKey(name: '_docStatus')
-  final Element? docStatusElement;
-  final List<DocumentReferenceRelatesTo>? _relatesTo;
-  @override
-  List<DocumentReferenceRelatesTo>? get relatesTo {
-    final value = _relatesTo;
-    if (value == null) return null;
-    if (_relatesTo is EqualUnmodifiableListView) return _relatesTo;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final String? description;
-  @override
-  @JsonKey(name: '_description')
-  final Element? descriptionElement;
-  final List<CodeableConcept>? _securityLabel;
-  @override
-  List<CodeableConcept>? get securityLabel {
-    final value = _securityLabel;
-    if (value == null) return null;
-    if (_securityLabel is EqualUnmodifiableListView) return _securityLabel;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<DocumentReferenceContent> _content;
-  @override
-  List<DocumentReferenceContent> get content {
-    if (_content is EqualUnmodifiableListView) return _content;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_content);
-  }
-
-  @override
-  final DocumentReferenceContext? context;
-
-  @override
-  String toString() {
-    return 'DocumentReference(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, masterIdentifier: $masterIdentifier, identifier: $identifier, subject: $subject, type: $type, class_: $class_, author: $author, custodian: $custodian, authenticator: $authenticator, created: $created, indexed: $indexed, status: $status, statusElement: $statusElement, docStatus: $docStatus, docStatusElement: $docStatusElement, relatesTo: $relatesTo, description: $description, descriptionElement: $descriptionElement, securityLabel: $securityLabel, content: $content, context: $context)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$DocumentReferenceImpl &&
-            (identical(other.resourceType, resourceType) ||
-                other.resourceType == resourceType) &&
-            (identical(other.dbId, dbId) || other.dbId == dbId) &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            (identical(other.meta, meta) || other.meta == meta) &&
-            (identical(other.implicitRules, implicitRules) ||
-                other.implicitRules == implicitRules) &&
-            (identical(other.implicitRulesElement, implicitRulesElement) ||
-                other.implicitRulesElement == implicitRulesElement) &&
-            (identical(other.language, language) ||
-                other.language == language) &&
-            (identical(other.languageElement, languageElement) ||
-                other.languageElement == languageElement) &&
-            (identical(other.text, text) || other.text == text) &&
-            const DeepCollectionEquality()
-                .equals(other._contained, _contained) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.masterIdentifier, masterIdentifier) ||
-                other.masterIdentifier == masterIdentifier) &&
-            const DeepCollectionEquality()
-                .equals(other._identifier, _identifier) &&
-            (identical(other.subject, subject) || other.subject == subject) &&
-            (identical(other.type, type) || other.type == type) &&
-            (identical(other.class_, class_) || other.class_ == class_) &&
-            const DeepCollectionEquality().equals(other._author, _author) &&
-            (identical(other.custodian, custodian) ||
-                other.custodian == custodian) &&
-            (identical(other.authenticator, authenticator) ||
-                other.authenticator == authenticator) &&
-            (identical(other.created, created) || other.created == created) &&
-            (identical(other.indexed, indexed) || other.indexed == indexed) &&
-            (identical(other.status, status) || other.status == status) &&
-            (identical(other.statusElement, statusElement) ||
-                other.statusElement == statusElement) &&
-            (identical(other.docStatus, docStatus) ||
-                other.docStatus == docStatus) &&
-            (identical(other.docStatusElement, docStatusElement) ||
-                other.docStatusElement == docStatusElement) &&
-            const DeepCollectionEquality()
-                .equals(other._relatesTo, _relatesTo) &&
-            (identical(other.description, description) ||
-                other.description == description) &&
-            (identical(other.descriptionElement, descriptionElement) ||
-                other.descriptionElement == descriptionElement) &&
-            const DeepCollectionEquality()
-                .equals(other._securityLabel, _securityLabel) &&
-            const DeepCollectionEquality().equals(other._content, _content) &&
-            (identical(other.context, context) || other.context == context));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hashAll([
-        runtimeType,
-        resourceType,
-        dbId,
-        fhirId,
-        meta,
-        implicitRules,
-        implicitRulesElement,
-        language,
-        languageElement,
-        text,
-        const DeepCollectionEquality().hash(_contained),
-        const DeepCollectionEquality().hash(_extension_),
-        const DeepCollectionEquality().hash(_modifierExtension),
-        masterIdentifier,
-        const DeepCollectionEquality().hash(_identifier),
-        subject,
-        type,
-        class_,
-        const DeepCollectionEquality().hash(_author),
-        custodian,
-        authenticator,
-        created,
-        indexed,
-        status,
-        statusElement,
-        docStatus,
-        docStatusElement,
-        const DeepCollectionEquality().hash(_relatesTo),
-        description,
-        descriptionElement,
-        const DeepCollectionEquality().hash(_securityLabel),
-        const DeepCollectionEquality().hash(_content),
-        context
-      ]);
-
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$DocumentReferenceImplCopyWith<_$DocumentReferenceImpl> get copyWith =>
-      __$$DocumentReferenceImplCopyWithImpl<_$DocumentReferenceImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$DocumentReferenceImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference) final  Dstu2ResourceType resourceType;
+@override@JsonKey(includeFromJson: true, includeToJson: false) final  int? dbId;
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+@override final  FhirMeta? meta;
+@override final  FhirUri? implicitRules;
+@override@JsonKey(name: '_implicitRules') final  Element? implicitRulesElement;
+@override final  FhirCode? language;
+@override@JsonKey(name: '_language') final  Element? languageElement;
+@override final  Narrative? text;
+ final  List<Resource>? _contained;
+@override List<Resource>? get contained {
+  final value = _contained;
+  if (value == null) return null;
+  if (_contained is EqualUnmodifiableListView) return _contained;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _DocumentReference extends DocumentReference {
-  const factory _DocumentReference(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference)
-      final Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) final int? dbId,
-      @JsonKey(name: 'id') final FhirId? fhirId,
-      final FhirMeta? meta,
-      final FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') final Element? implicitRulesElement,
-      final FhirCode? language,
-      @JsonKey(name: '_language') final Element? languageElement,
-      final Narrative? text,
-      final List<Resource>? contained,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final Identifier? masterIdentifier,
-      final List<Identifier>? identifier,
-      final Reference? subject,
-      required final CodeableConcept type,
-      @JsonKey(name: 'class') final CodeableConcept? class_,
-      final List<Reference>? author,
-      final Reference? custodian,
-      final Reference? authenticator,
-      final FhirDateTime? created,
-      required final FhirInstant indexed,
-      @JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown)
-      required final DocumentReferenceStatus status,
-      @JsonKey(name: '_status') final Element? statusElement,
-      final CodeableConcept? docStatus,
-      @JsonKey(name: '_docStatus') final Element? docStatusElement,
-      final List<DocumentReferenceRelatesTo>? relatesTo,
-      final String? description,
-      @JsonKey(name: '_description') final Element? descriptionElement,
-      final List<CodeableConcept>? securityLabel,
-      required final List<DocumentReferenceContent> content,
-      final DocumentReferenceContext? context}) = _$DocumentReferenceImpl;
-  const _DocumentReference._() : super._();
-
-  factory _DocumentReference.fromJson(Map<String, dynamic> json) =
-      _$DocumentReferenceImpl.fromJson;
-
-  @override
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference)
-  Dstu2ResourceType get resourceType;
-  @override
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  int? get dbId;
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  FhirMeta? get meta;
-  @override
-  FhirUri? get implicitRules;
-  @override
-  @JsonKey(name: '_implicitRules')
-  Element? get implicitRulesElement;
-  @override
-  FhirCode? get language;
-  @override
-  @JsonKey(name: '_language')
-  Element? get languageElement;
-  @override
-  Narrative? get text;
-  @override
-  List<Resource>? get contained;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  Identifier? get masterIdentifier;
-  @override
-  List<Identifier>? get identifier;
-  @override
-  Reference? get subject;
-  @override
-  CodeableConcept get type;
-  @override
-  @JsonKey(name: 'class')
-  CodeableConcept? get class_;
-  @override
-  List<Reference>? get author;
-  @override
-  Reference? get custodian;
-  @override
-  Reference? get authenticator;
-  @override
-  FhirDateTime? get created;
-  @override
-  FhirInstant get indexed;
-  @override
-  @JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown)
-  DocumentReferenceStatus get status;
-  @override
-  @JsonKey(name: '_status')
-  Element? get statusElement;
-  @override
-  CodeableConcept? get docStatus;
-  @override
-  @JsonKey(name: '_docStatus')
-  Element? get docStatusElement;
-  @override
-  List<DocumentReferenceRelatesTo>? get relatesTo;
-  @override
-  String? get description;
-  @override
-  @JsonKey(name: '_description')
-  Element? get descriptionElement;
-  @override
-  List<CodeableConcept>? get securityLabel;
-  @override
-  List<DocumentReferenceContent> get content;
-  @override
-  DocumentReferenceContext? get context;
-
-  /// Create a copy of DocumentReference
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$DocumentReferenceImplCopyWith<_$DocumentReferenceImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-DocumentReferenceRelatesTo _$DocumentReferenceRelatesToFromJson(
-    Map<String, dynamic> json) {
-  return _DocumentReferenceRelatesTo.fromJson(json);
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+@override final  Identifier? masterIdentifier;
+ final  List<Identifier>? _identifier;
+@override List<Identifier>? get identifier {
+  final value = _identifier;
+  if (value == null) return null;
+  if (_identifier is EqualUnmodifiableListView) return _identifier;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  Reference? subject;
+@override final  CodeableConcept type;
+@override@JsonKey(name: 'class') final  CodeableConcept? class_;
+ final  List<Reference>? _author;
+@override List<Reference>? get author {
+  final value = _author;
+  if (value == null) return null;
+  if (_author is EqualUnmodifiableListView) return _author;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  Reference? custodian;
+@override final  Reference? authenticator;
+@override final  FhirDateTime? created;
+@override final  FhirInstant indexed;
+@override@JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown) final  DocumentReferenceStatus status;
+@override@JsonKey(name: '_status') final  Element? statusElement;
+@override final  CodeableConcept? docStatus;
+@override@JsonKey(name: '_docStatus') final  Element? docStatusElement;
+ final  List<DocumentReferenceRelatesTo>? _relatesTo;
+@override List<DocumentReferenceRelatesTo>? get relatesTo {
+  final value = _relatesTo;
+  if (value == null) return null;
+  if (_relatesTo is EqualUnmodifiableListView) return _relatesTo;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  String? description;
+@override@JsonKey(name: '_description') final  Element? descriptionElement;
+ final  List<CodeableConcept>? _securityLabel;
+@override List<CodeableConcept>? get securityLabel {
+  final value = _securityLabel;
+  if (value == null) return null;
+  if (_securityLabel is EqualUnmodifiableListView) return _securityLabel;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+ final  List<DocumentReferenceContent> _content;
+@override List<DocumentReferenceContent> get content {
+  if (_content is EqualUnmodifiableListView) return _content;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_content);
+}
+
+@override final  DocumentReferenceContext? context;
+
+/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$DocumentReferenceCopyWith<_DocumentReference> get copyWith => __$DocumentReferenceCopyWithImpl<_DocumentReference>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$DocumentReferenceToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DocumentReference&&(identical(other.resourceType, resourceType) || other.resourceType == resourceType)&&(identical(other.dbId, dbId) || other.dbId == dbId)&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&(identical(other.meta, meta) || other.meta == meta)&&(identical(other.implicitRules, implicitRules) || other.implicitRules == implicitRules)&&(identical(other.implicitRulesElement, implicitRulesElement) || other.implicitRulesElement == implicitRulesElement)&&(identical(other.language, language) || other.language == language)&&(identical(other.languageElement, languageElement) || other.languageElement == languageElement)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other._contained, _contained)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.masterIdentifier, masterIdentifier) || other.masterIdentifier == masterIdentifier)&&const DeepCollectionEquality().equals(other._identifier, _identifier)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.type, type) || other.type == type)&&(identical(other.class_, class_) || other.class_ == class_)&&const DeepCollectionEquality().equals(other._author, _author)&&(identical(other.custodian, custodian) || other.custodian == custodian)&&(identical(other.authenticator, authenticator) || other.authenticator == authenticator)&&(identical(other.created, created) || other.created == created)&&(identical(other.indexed, indexed) || other.indexed == indexed)&&(identical(other.status, status) || other.status == status)&&(identical(other.statusElement, statusElement) || other.statusElement == statusElement)&&(identical(other.docStatus, docStatus) || other.docStatus == docStatus)&&(identical(other.docStatusElement, docStatusElement) || other.docStatusElement == docStatusElement)&&const DeepCollectionEquality().equals(other._relatesTo, _relatesTo)&&(identical(other.description, description) || other.description == description)&&(identical(other.descriptionElement, descriptionElement) || other.descriptionElement == descriptionElement)&&const DeepCollectionEquality().equals(other._securityLabel, _securityLabel)&&const DeepCollectionEquality().equals(other._content, _content)&&(identical(other.context, context) || other.context == context));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,resourceType,dbId,fhirId,meta,implicitRules,implicitRulesElement,language,languageElement,text,const DeepCollectionEquality().hash(_contained),const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),masterIdentifier,const DeepCollectionEquality().hash(_identifier),subject,type,class_,const DeepCollectionEquality().hash(_author),custodian,authenticator,created,indexed,status,statusElement,docStatus,docStatusElement,const DeepCollectionEquality().hash(_relatesTo),description,descriptionElement,const DeepCollectionEquality().hash(_securityLabel),const DeepCollectionEquality().hash(_content),context]);
+
+@override
+String toString() {
+  return 'DocumentReference(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, masterIdentifier: $masterIdentifier, identifier: $identifier, subject: $subject, type: $type, class_: $class_, author: $author, custodian: $custodian, authenticator: $authenticator, created: $created, indexed: $indexed, status: $status, statusElement: $statusElement, docStatus: $docStatus, docStatusElement: $docStatusElement, relatesTo: $relatesTo, description: $description, descriptionElement: $descriptionElement, securityLabel: $securityLabel, content: $content, context: $context)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$DocumentReferenceCopyWith<$Res> implements $DocumentReferenceCopyWith<$Res> {
+  factory _$DocumentReferenceCopyWith(_DocumentReference value, $Res Function(_DocumentReference) _then) = __$DocumentReferenceCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(unknownEnumValue: Dstu2ResourceType.DocumentReference) Dstu2ResourceType resourceType,@JsonKey(includeFromJson: true, includeToJson: false) int? dbId,@JsonKey(name: 'id') FhirId? fhirId, FhirMeta? meta, FhirUri? implicitRules,@JsonKey(name: '_implicitRules') Element? implicitRulesElement, FhirCode? language,@JsonKey(name: '_language') Element? languageElement, Narrative? text, List<Resource>? contained,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Identifier? masterIdentifier, List<Identifier>? identifier, Reference? subject, CodeableConcept type,@JsonKey(name: 'class') CodeableConcept? class_, List<Reference>? author, Reference? custodian, Reference? authenticator, FhirDateTime? created, FhirInstant indexed,@JsonKey(unknownEnumValue: DocumentReferenceStatus.unknown) DocumentReferenceStatus status,@JsonKey(name: '_status') Element? statusElement, CodeableConcept? docStatus,@JsonKey(name: '_docStatus') Element? docStatusElement, List<DocumentReferenceRelatesTo>? relatesTo, String? description,@JsonKey(name: '_description') Element? descriptionElement, List<CodeableConcept>? securityLabel, List<DocumentReferenceContent> content, DocumentReferenceContext? context
+});
+
+
+@override $FhirMetaCopyWith<$Res>? get meta;@override $ElementCopyWith<$Res>? get implicitRulesElement;@override $ElementCopyWith<$Res>? get languageElement;@override $NarrativeCopyWith<$Res>? get text;@override $IdentifierCopyWith<$Res>? get masterIdentifier;@override $ReferenceCopyWith<$Res>? get subject;@override $CodeableConceptCopyWith<$Res> get type;@override $CodeableConceptCopyWith<$Res>? get class_;@override $ReferenceCopyWith<$Res>? get custodian;@override $ReferenceCopyWith<$Res>? get authenticator;@override $ElementCopyWith<$Res>? get statusElement;@override $CodeableConceptCopyWith<$Res>? get docStatus;@override $ElementCopyWith<$Res>? get docStatusElement;@override $ElementCopyWith<$Res>? get descriptionElement;@override $DocumentReferenceContextCopyWith<$Res>? get context;
+
+}
+/// @nodoc
+class __$DocumentReferenceCopyWithImpl<$Res>
+    implements _$DocumentReferenceCopyWith<$Res> {
+  __$DocumentReferenceCopyWithImpl(this._self, this._then);
+
+  final _DocumentReference _self;
+  final $Res Function(_DocumentReference) _then;
+
+/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? resourceType = null,Object? dbId = freezed,Object? fhirId = freezed,Object? meta = freezed,Object? implicitRules = freezed,Object? implicitRulesElement = freezed,Object? language = freezed,Object? languageElement = freezed,Object? text = freezed,Object? contained = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? masterIdentifier = freezed,Object? identifier = freezed,Object? subject = freezed,Object? type = null,Object? class_ = freezed,Object? author = freezed,Object? custodian = freezed,Object? authenticator = freezed,Object? created = freezed,Object? indexed = null,Object? status = null,Object? statusElement = freezed,Object? docStatus = freezed,Object? docStatusElement = freezed,Object? relatesTo = freezed,Object? description = freezed,Object? descriptionElement = freezed,Object? securityLabel = freezed,Object? content = null,Object? context = freezed,}) {
+  return _then(_DocumentReference(
+resourceType: null == resourceType ? _self.resourceType : resourceType // ignore: cast_nullable_to_non_nullable
+as Dstu2ResourceType,dbId: freezed == dbId ? _self.dbId : dbId // ignore: cast_nullable_to_non_nullable
+as int?,fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,meta: freezed == meta ? _self.meta : meta // ignore: cast_nullable_to_non_nullable
+as FhirMeta?,implicitRules: freezed == implicitRules ? _self.implicitRules : implicitRules // ignore: cast_nullable_to_non_nullable
+as FhirUri?,implicitRulesElement: freezed == implicitRulesElement ? _self.implicitRulesElement : implicitRulesElement // ignore: cast_nullable_to_non_nullable
+as Element?,language: freezed == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
+as FhirCode?,languageElement: freezed == languageElement ? _self.languageElement : languageElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as Narrative?,contained: freezed == contained ? _self._contained : contained // ignore: cast_nullable_to_non_nullable
+as List<Resource>?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,masterIdentifier: freezed == masterIdentifier ? _self.masterIdentifier : masterIdentifier // ignore: cast_nullable_to_non_nullable
+as Identifier?,identifier: freezed == identifier ? _self._identifier : identifier // ignore: cast_nullable_to_non_nullable
+as List<Identifier>?,subject: freezed == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
+as Reference?,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as CodeableConcept,class_: freezed == class_ ? _self.class_ : class_ // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,author: freezed == author ? _self._author : author // ignore: cast_nullable_to_non_nullable
+as List<Reference>?,custodian: freezed == custodian ? _self.custodian : custodian // ignore: cast_nullable_to_non_nullable
+as Reference?,authenticator: freezed == authenticator ? _self.authenticator : authenticator // ignore: cast_nullable_to_non_nullable
+as Reference?,created: freezed == created ? _self.created : created // ignore: cast_nullable_to_non_nullable
+as FhirDateTime?,indexed: null == indexed ? _self.indexed : indexed // ignore: cast_nullable_to_non_nullable
+as FhirInstant,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as DocumentReferenceStatus,statusElement: freezed == statusElement ? _self.statusElement : statusElement // ignore: cast_nullable_to_non_nullable
+as Element?,docStatus: freezed == docStatus ? _self.docStatus : docStatus // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,docStatusElement: freezed == docStatusElement ? _self.docStatusElement : docStatusElement // ignore: cast_nullable_to_non_nullable
+as Element?,relatesTo: freezed == relatesTo ? _self._relatesTo : relatesTo // ignore: cast_nullable_to_non_nullable
+as List<DocumentReferenceRelatesTo>?,description: freezed == description ? _self.description : description // ignore: cast_nullable_to_non_nullable
+as String?,descriptionElement: freezed == descriptionElement ? _self.descriptionElement : descriptionElement // ignore: cast_nullable_to_non_nullable
+as Element?,securityLabel: freezed == securityLabel ? _self._securityLabel : securityLabel // ignore: cast_nullable_to_non_nullable
+as List<CodeableConcept>?,content: null == content ? _self._content : content // ignore: cast_nullable_to_non_nullable
+as List<DocumentReferenceContent>,context: freezed == context ? _self.context : context // ignore: cast_nullable_to_non_nullable
+as DocumentReferenceContext?,
+  ));
+}
+
+/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirMetaCopyWith<$Res>? get meta {
+    if (_self.meta == null) {
+    return null;
+  }
+
+  return $FhirMetaCopyWith<$Res>(_self.meta!, (value) {
+    return _then(_self.copyWith(meta: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get implicitRulesElement {
+    if (_self.implicitRulesElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.implicitRulesElement!, (value) {
+    return _then(_self.copyWith(implicitRulesElement: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get languageElement {
+    if (_self.languageElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.languageElement!, (value) {
+    return _then(_self.copyWith(languageElement: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NarrativeCopyWith<$Res>? get text {
+    if (_self.text == null) {
+    return null;
+  }
+
+  return $NarrativeCopyWith<$Res>(_self.text!, (value) {
+    return _then(_self.copyWith(text: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$IdentifierCopyWith<$Res>? get masterIdentifier {
+    if (_self.masterIdentifier == null) {
+    return null;
+  }
+
+  return $IdentifierCopyWith<$Res>(_self.masterIdentifier!, (value) {
+    return _then(_self.copyWith(masterIdentifier: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get subject {
+    if (_self.subject == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.subject!, (value) {
+    return _then(_self.copyWith(subject: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res> get type {
+  
+  return $CodeableConceptCopyWith<$Res>(_self.type, (value) {
+    return _then(_self.copyWith(type: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get class_ {
+    if (_self.class_ == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.class_!, (value) {
+    return _then(_self.copyWith(class_: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get custodian {
+    if (_self.custodian == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.custodian!, (value) {
+    return _then(_self.copyWith(custodian: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get authenticator {
+    if (_self.authenticator == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.authenticator!, (value) {
+    return _then(_self.copyWith(authenticator: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get statusElement {
+    if (_self.statusElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.statusElement!, (value) {
+    return _then(_self.copyWith(statusElement: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get docStatus {
+    if (_self.docStatus == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.docStatus!, (value) {
+    return _then(_self.copyWith(docStatus: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get docStatusElement {
+    if (_self.docStatusElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.docStatusElement!, (value) {
+    return _then(_self.copyWith(docStatusElement: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get descriptionElement {
+    if (_self.descriptionElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.descriptionElement!, (value) {
+    return _then(_self.copyWith(descriptionElement: value));
+  });
+}/// Create a copy of DocumentReference
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$DocumentReferenceContextCopyWith<$Res>? get context {
+    if (_self.context == null) {
+    return null;
+  }
+
+  return $DocumentReferenceContextCopyWith<$Res>(_self.context!, (value) {
+    return _then(_self.copyWith(context: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$DocumentReferenceRelatesTo {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: RelatesToCode.unknown)
-  RelatesToCode get code => throw _privateConstructorUsedError;
-  @JsonKey(name: '_code')
-  Element? get codeElement => throw _privateConstructorUsedError;
-  Reference get target => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension;@JsonKey(unknownEnumValue: RelatesToCode.unknown) RelatesToCode get code;@JsonKey(name: '_code') Element? get codeElement; Reference get target;
+/// Create a copy of DocumentReferenceRelatesTo
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$DocumentReferenceRelatesToCopyWith<DocumentReferenceRelatesTo> get copyWith => _$DocumentReferenceRelatesToCopyWithImpl<DocumentReferenceRelatesTo>(this as DocumentReferenceRelatesTo, _$identity);
 
   /// Serializes this DocumentReferenceRelatesTo to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of DocumentReferenceRelatesTo
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $DocumentReferenceRelatesToCopyWith<DocumentReferenceRelatesTo>
-      get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DocumentReferenceRelatesTo&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement)&&(identical(other.target, target) || other.target == target));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),code,codeElement,target);
+
+@override
+String toString() {
+  return 'DocumentReferenceRelatesTo(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, code: $code, codeElement: $codeElement, target: $target)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $DocumentReferenceRelatesToCopyWith<$Res> {
-  factory $DocumentReferenceRelatesToCopyWith(DocumentReferenceRelatesTo value,
-          $Res Function(DocumentReferenceRelatesTo) then) =
-      _$DocumentReferenceRelatesToCopyWithImpl<$Res,
-          DocumentReferenceRelatesTo>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(unknownEnumValue: RelatesToCode.unknown) RelatesToCode code,
-      @JsonKey(name: '_code') Element? codeElement,
-      Reference target});
+abstract mixin class $DocumentReferenceRelatesToCopyWith<$Res>  {
+  factory $DocumentReferenceRelatesToCopyWith(DocumentReferenceRelatesTo value, $Res Function(DocumentReferenceRelatesTo) _then) = _$DocumentReferenceRelatesToCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(unknownEnumValue: RelatesToCode.unknown) RelatesToCode code,@JsonKey(name: '_code') Element? codeElement, Reference target
+});
 
-  $ElementCopyWith<$Res>? get codeElement;
-  $ReferenceCopyWith<$Res> get target;
+
+$ElementCopyWith<$Res>? get codeElement;$ReferenceCopyWith<$Res> get target;
+
 }
-
 /// @nodoc
-class _$DocumentReferenceRelatesToCopyWithImpl<$Res,
-        $Val extends DocumentReferenceRelatesTo>
+class _$DocumentReferenceRelatesToCopyWithImpl<$Res>
     implements $DocumentReferenceRelatesToCopyWith<$Res> {
-  _$DocumentReferenceRelatesToCopyWithImpl(this._value, this._then);
+  _$DocumentReferenceRelatesToCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final DocumentReferenceRelatesTo _self;
+  final $Res Function(DocumentReferenceRelatesTo) _then;
 
-  /// Create a copy of DocumentReferenceRelatesTo
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? code = null,
-    Object? codeElement = freezed,
-    Object? target = null,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      code: null == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as RelatesToCode,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      target: null == target
-          ? _value.target
-          : target // ignore: cast_nullable_to_non_nullable
-              as Reference,
-    ) as $Val);
+/// Create a copy of DocumentReferenceRelatesTo
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? code = null,Object? codeElement = freezed,Object? target = null,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,code: null == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as RelatesToCode,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,target: null == target ? _self.target : target // ignore: cast_nullable_to_non_nullable
+as Reference,
+  ));
+}
+/// Create a copy of DocumentReferenceRelatesTo
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReferenceRelatesTo
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get codeElement {
-    if (_value.codeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.codeElement!, (value) {
-      return _then(_value.copyWith(codeElement: value) as $Val);
-    });
-  }
-
-  /// Create a copy of DocumentReferenceRelatesTo
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res> get target {
-    return $ReferenceCopyWith<$Res>(_value.target, (value) {
-      return _then(_value.copyWith(target: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}/// Create a copy of DocumentReferenceRelatesTo
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res> get target {
+  
+  return $ReferenceCopyWith<$Res>(_self.target, (value) {
+    return _then(_self.copyWith(target: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$DocumentReferenceRelatesToImplCopyWith<$Res>
-    implements $DocumentReferenceRelatesToCopyWith<$Res> {
-  factory _$$DocumentReferenceRelatesToImplCopyWith(
-          _$DocumentReferenceRelatesToImpl value,
-          $Res Function(_$DocumentReferenceRelatesToImpl) then) =
-      __$$DocumentReferenceRelatesToImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(unknownEnumValue: RelatesToCode.unknown) RelatesToCode code,
-      @JsonKey(name: '_code') Element? codeElement,
-      Reference target});
 
-  @override
-  $ElementCopyWith<$Res>? get codeElement;
-  @override
-  $ReferenceCopyWith<$Res> get target;
+/// Adds pattern-matching-related methods to [DocumentReferenceRelatesTo].
+extension DocumentReferenceRelatesToPatterns on DocumentReferenceRelatesTo {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _DocumentReferenceRelatesTo value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _DocumentReferenceRelatesTo() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _DocumentReferenceRelatesTo value)  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentReferenceRelatesTo():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _DocumentReferenceRelatesTo value)?  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentReferenceRelatesTo() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(unknownEnumValue: RelatesToCode.unknown)  RelatesToCode code, @JsonKey(name: '_code')  Element? codeElement,  Reference target)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _DocumentReferenceRelatesTo() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.code,_that.codeElement,_that.target);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(unknownEnumValue: RelatesToCode.unknown)  RelatesToCode code, @JsonKey(name: '_code')  Element? codeElement,  Reference target)  $default,) {final _that = this;
+switch (_that) {
+case _DocumentReferenceRelatesTo():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.code,_that.codeElement,_that.target);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(unknownEnumValue: RelatesToCode.unknown)  RelatesToCode code, @JsonKey(name: '_code')  Element? codeElement,  Reference target)?  $default,) {final _that = this;
+switch (_that) {
+case _DocumentReferenceRelatesTo() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.code,_that.codeElement,_that.target);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$DocumentReferenceRelatesToImplCopyWithImpl<$Res>
-    extends _$DocumentReferenceRelatesToCopyWithImpl<$Res,
-        _$DocumentReferenceRelatesToImpl>
-    implements _$$DocumentReferenceRelatesToImplCopyWith<$Res> {
-  __$$DocumentReferenceRelatesToImplCopyWithImpl(
-      _$DocumentReferenceRelatesToImpl _value,
-      $Res Function(_$DocumentReferenceRelatesToImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of DocumentReferenceRelatesTo
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? code = null,
-    Object? codeElement = freezed,
-    Object? target = null,
-  }) {
-    return _then(_$DocumentReferenceRelatesToImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      code: null == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as RelatesToCode,
-      codeElement: freezed == codeElement
-          ? _value.codeElement
-          : codeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      target: null == target
-          ? _value.target
-          : target // ignore: cast_nullable_to_non_nullable
-              as Reference,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$DocumentReferenceRelatesToImpl extends _DocumentReferenceRelatesTo {
-  const _$DocumentReferenceRelatesToImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      @JsonKey(unknownEnumValue: RelatesToCode.unknown) required this.code,
-      @JsonKey(name: '_code') this.codeElement,
-      required this.target})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        super._();
 
-  factory _$DocumentReferenceRelatesToImpl.fromJson(
-          Map<String, dynamic> json) =>
-      _$$DocumentReferenceRelatesToImplFromJson(json);
+class _DocumentReferenceRelatesTo extends DocumentReferenceRelatesTo {
+  const _DocumentReferenceRelatesTo({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, @JsonKey(unknownEnumValue: RelatesToCode.unknown) required this.code, @JsonKey(name: '_code') this.codeElement, required this.target}): _extension_ = extension_,_modifierExtension = modifierExtension,super._();
+  factory _DocumentReferenceRelatesTo.fromJson(Map<String, dynamic> json) => _$DocumentReferenceRelatesToFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  @JsonKey(unknownEnumValue: RelatesToCode.unknown)
-  final RelatesToCode code;
-  @override
-  @JsonKey(name: '_code')
-  final Element? codeElement;
-  @override
-  final Reference target;
-
-  @override
-  String toString() {
-    return 'DocumentReferenceRelatesTo(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, code: $code, codeElement: $codeElement, target: $target)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$DocumentReferenceRelatesToImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.code, code) || other.code == code) &&
-            (identical(other.codeElement, codeElement) ||
-                other.codeElement == codeElement) &&
-            (identical(other.target, target) || other.target == target));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      code,
-      codeElement,
-      target);
-
-  /// Create a copy of DocumentReferenceRelatesTo
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$DocumentReferenceRelatesToImplCopyWith<_$DocumentReferenceRelatesToImpl>
-      get copyWith => __$$DocumentReferenceRelatesToImplCopyWithImpl<
-          _$DocumentReferenceRelatesToImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$DocumentReferenceRelatesToImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _DocumentReferenceRelatesTo extends DocumentReferenceRelatesTo {
-  const factory _DocumentReferenceRelatesTo(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      @JsonKey(unknownEnumValue: RelatesToCode.unknown)
-      required final RelatesToCode code,
-      @JsonKey(name: '_code') final Element? codeElement,
-      required final Reference target}) = _$DocumentReferenceRelatesToImpl;
-  const _DocumentReferenceRelatesTo._() : super._();
-
-  factory _DocumentReferenceRelatesTo.fromJson(Map<String, dynamic> json) =
-      _$DocumentReferenceRelatesToImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  @JsonKey(unknownEnumValue: RelatesToCode.unknown)
-  RelatesToCode get code;
-  @override
-  @JsonKey(name: '_code')
-  Element? get codeElement;
-  @override
-  Reference get target;
-
-  /// Create a copy of DocumentReferenceRelatesTo
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$DocumentReferenceRelatesToImplCopyWith<_$DocumentReferenceRelatesToImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-DocumentReferenceContent _$DocumentReferenceContentFromJson(
-    Map<String, dynamic> json) {
-  return _DocumentReferenceContent.fromJson(json);
+@override@JsonKey(unknownEnumValue: RelatesToCode.unknown) final  RelatesToCode code;
+@override@JsonKey(name: '_code') final  Element? codeElement;
+@override final  Reference target;
+
+/// Create a copy of DocumentReferenceRelatesTo
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$DocumentReferenceRelatesToCopyWith<_DocumentReferenceRelatesTo> get copyWith => __$DocumentReferenceRelatesToCopyWithImpl<_DocumentReferenceRelatesTo>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$DocumentReferenceRelatesToToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DocumentReferenceRelatesTo&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.code, code) || other.code == code)&&(identical(other.codeElement, codeElement) || other.codeElement == codeElement)&&(identical(other.target, target) || other.target == target));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),code,codeElement,target);
+
+@override
+String toString() {
+  return 'DocumentReferenceRelatesTo(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, code: $code, codeElement: $codeElement, target: $target)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$DocumentReferenceRelatesToCopyWith<$Res> implements $DocumentReferenceRelatesToCopyWith<$Res> {
+  factory _$DocumentReferenceRelatesToCopyWith(_DocumentReferenceRelatesTo value, $Res Function(_DocumentReferenceRelatesTo) _then) = __$DocumentReferenceRelatesToCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(unknownEnumValue: RelatesToCode.unknown) RelatesToCode code,@JsonKey(name: '_code') Element? codeElement, Reference target
+});
+
+
+@override $ElementCopyWith<$Res>? get codeElement;@override $ReferenceCopyWith<$Res> get target;
+
+}
+/// @nodoc
+class __$DocumentReferenceRelatesToCopyWithImpl<$Res>
+    implements _$DocumentReferenceRelatesToCopyWith<$Res> {
+  __$DocumentReferenceRelatesToCopyWithImpl(this._self, this._then);
+
+  final _DocumentReferenceRelatesTo _self;
+  final $Res Function(_DocumentReferenceRelatesTo) _then;
+
+/// Create a copy of DocumentReferenceRelatesTo
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? code = null,Object? codeElement = freezed,Object? target = null,}) {
+  return _then(_DocumentReferenceRelatesTo(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,code: null == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as RelatesToCode,codeElement: freezed == codeElement ? _self.codeElement : codeElement // ignore: cast_nullable_to_non_nullable
+as Element?,target: null == target ? _self.target : target // ignore: cast_nullable_to_non_nullable
+as Reference,
+  ));
+}
+
+/// Create a copy of DocumentReferenceRelatesTo
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get codeElement {
+    if (_self.codeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.codeElement!, (value) {
+    return _then(_self.copyWith(codeElement: value));
+  });
+}/// Create a copy of DocumentReferenceRelatesTo
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res> get target {
+  
+  return $ReferenceCopyWith<$Res>(_self.target, (value) {
+    return _then(_self.copyWith(target: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$DocumentReferenceContent {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  Attachment get attachment => throw _privateConstructorUsedError;
-  List<Coding>? get format => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; Attachment get attachment; List<Coding>? get format;
+/// Create a copy of DocumentReferenceContent
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$DocumentReferenceContentCopyWith<DocumentReferenceContent> get copyWith => _$DocumentReferenceContentCopyWithImpl<DocumentReferenceContent>(this as DocumentReferenceContent, _$identity);
 
   /// Serializes this DocumentReferenceContent to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of DocumentReferenceContent
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $DocumentReferenceContentCopyWith<DocumentReferenceContent> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DocumentReferenceContent&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.attachment, attachment) || other.attachment == attachment)&&const DeepCollectionEquality().equals(other.format, format));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),attachment,const DeepCollectionEquality().hash(format));
+
+@override
+String toString() {
+  return 'DocumentReferenceContent(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, attachment: $attachment, format: $format)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $DocumentReferenceContentCopyWith<$Res> {
-  factory $DocumentReferenceContentCopyWith(DocumentReferenceContent value,
-          $Res Function(DocumentReferenceContent) then) =
-      _$DocumentReferenceContentCopyWithImpl<$Res, DocumentReferenceContent>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Attachment attachment,
-      List<Coding>? format});
+abstract mixin class $DocumentReferenceContentCopyWith<$Res>  {
+  factory $DocumentReferenceContentCopyWith(DocumentReferenceContent value, $Res Function(DocumentReferenceContent) _then) = _$DocumentReferenceContentCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Attachment attachment, List<Coding>? format
+});
 
-  $AttachmentCopyWith<$Res> get attachment;
+
+$AttachmentCopyWith<$Res> get attachment;
+
 }
-
 /// @nodoc
-class _$DocumentReferenceContentCopyWithImpl<$Res,
-        $Val extends DocumentReferenceContent>
+class _$DocumentReferenceContentCopyWithImpl<$Res>
     implements $DocumentReferenceContentCopyWith<$Res> {
-  _$DocumentReferenceContentCopyWithImpl(this._value, this._then);
+  _$DocumentReferenceContentCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final DocumentReferenceContent _self;
+  final $Res Function(DocumentReferenceContent) _then;
 
-  /// Create a copy of DocumentReferenceContent
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? attachment = null,
-    Object? format = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      attachment: null == attachment
-          ? _value.attachment
-          : attachment // ignore: cast_nullable_to_non_nullable
-              as Attachment,
-      format: freezed == format
-          ? _value.format
-          : format // ignore: cast_nullable_to_non_nullable
-              as List<Coding>?,
-    ) as $Val);
-  }
-
-  /// Create a copy of DocumentReferenceContent
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $AttachmentCopyWith<$Res> get attachment {
-    return $AttachmentCopyWith<$Res>(_value.attachment, (value) {
-      return _then(_value.copyWith(attachment: value) as $Val);
-    });
-  }
+/// Create a copy of DocumentReferenceContent
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? attachment = null,Object? format = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,attachment: null == attachment ? _self.attachment : attachment // ignore: cast_nullable_to_non_nullable
+as Attachment,format: freezed == format ? _self.format : format // ignore: cast_nullable_to_non_nullable
+as List<Coding>?,
+  ));
+}
+/// Create a copy of DocumentReferenceContent
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$AttachmentCopyWith<$Res> get attachment {
+  
+  return $AttachmentCopyWith<$Res>(_self.attachment, (value) {
+    return _then(_self.copyWith(attachment: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$DocumentReferenceContentImplCopyWith<$Res>
-    implements $DocumentReferenceContentCopyWith<$Res> {
-  factory _$$DocumentReferenceContentImplCopyWith(
-          _$DocumentReferenceContentImpl value,
-          $Res Function(_$DocumentReferenceContentImpl) then) =
-      __$$DocumentReferenceContentImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Attachment attachment,
-      List<Coding>? format});
 
-  @override
-  $AttachmentCopyWith<$Res> get attachment;
+/// Adds pattern-matching-related methods to [DocumentReferenceContent].
+extension DocumentReferenceContentPatterns on DocumentReferenceContent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _DocumentReferenceContent value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _DocumentReferenceContent() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _DocumentReferenceContent value)  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentReferenceContent():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _DocumentReferenceContent value)?  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentReferenceContent() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Attachment attachment,  List<Coding>? format)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _DocumentReferenceContent() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.attachment,_that.format);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Attachment attachment,  List<Coding>? format)  $default,) {final _that = this;
+switch (_that) {
+case _DocumentReferenceContent():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.attachment,_that.format);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Attachment attachment,  List<Coding>? format)?  $default,) {final _that = this;
+switch (_that) {
+case _DocumentReferenceContent() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.attachment,_that.format);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$DocumentReferenceContentImplCopyWithImpl<$Res>
-    extends _$DocumentReferenceContentCopyWithImpl<$Res,
-        _$DocumentReferenceContentImpl>
-    implements _$$DocumentReferenceContentImplCopyWith<$Res> {
-  __$$DocumentReferenceContentImplCopyWithImpl(
-      _$DocumentReferenceContentImpl _value,
-      $Res Function(_$DocumentReferenceContentImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of DocumentReferenceContent
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? attachment = null,
-    Object? format = freezed,
-  }) {
-    return _then(_$DocumentReferenceContentImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      attachment: null == attachment
-          ? _value.attachment
-          : attachment // ignore: cast_nullable_to_non_nullable
-              as Attachment,
-      format: freezed == format
-          ? _value._format
-          : format // ignore: cast_nullable_to_non_nullable
-              as List<Coding>?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$DocumentReferenceContentImpl extends _DocumentReferenceContent {
-  const _$DocumentReferenceContentImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required this.attachment,
-      final List<Coding>? format})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _format = format,
-        super._();
 
-  factory _$DocumentReferenceContentImpl.fromJson(Map<String, dynamic> json) =>
-      _$$DocumentReferenceContentImplFromJson(json);
+class _DocumentReferenceContent extends DocumentReferenceContent {
+  const _DocumentReferenceContent({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, required this.attachment, final  List<Coding>? format}): _extension_ = extension_,_modifierExtension = modifierExtension,_format = format,super._();
+  factory _DocumentReferenceContent.fromJson(Map<String, dynamic> json) => _$DocumentReferenceContentFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Attachment attachment;
-  final List<Coding>? _format;
-  @override
-  List<Coding>? get format {
-    final value = _format;
-    if (value == null) return null;
-    if (_format is EqualUnmodifiableListView) return _format;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  String toString() {
-    return 'DocumentReferenceContent(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, attachment: $attachment, format: $format)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$DocumentReferenceContentImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.attachment, attachment) ||
-                other.attachment == attachment) &&
-            const DeepCollectionEquality().equals(other._format, _format));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      attachment,
-      const DeepCollectionEquality().hash(_format));
-
-  /// Create a copy of DocumentReferenceContent
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$DocumentReferenceContentImplCopyWith<_$DocumentReferenceContentImpl>
-      get copyWith => __$$DocumentReferenceContentImplCopyWithImpl<
-          _$DocumentReferenceContentImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$DocumentReferenceContentImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _DocumentReferenceContent extends DocumentReferenceContent {
-  const factory _DocumentReferenceContent(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      required final Attachment attachment,
-      final List<Coding>? format}) = _$DocumentReferenceContentImpl;
-  const _DocumentReferenceContent._() : super._();
-
-  factory _DocumentReferenceContent.fromJson(Map<String, dynamic> json) =
-      _$DocumentReferenceContentImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  Attachment get attachment;
-  @override
-  List<Coding>? get format;
-
-  /// Create a copy of DocumentReferenceContent
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$DocumentReferenceContentImplCopyWith<_$DocumentReferenceContentImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-DocumentReferenceContext _$DocumentReferenceContextFromJson(
-    Map<String, dynamic> json) {
-  return _DocumentReferenceContext.fromJson(json);
+@override final  Attachment attachment;
+ final  List<Coding>? _format;
+@override List<Coding>? get format {
+  final value = _format;
+  if (value == null) return null;
+  if (_format is EqualUnmodifiableListView) return _format;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+
+/// Create a copy of DocumentReferenceContent
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$DocumentReferenceContentCopyWith<_DocumentReferenceContent> get copyWith => __$DocumentReferenceContentCopyWithImpl<_DocumentReferenceContent>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$DocumentReferenceContentToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DocumentReferenceContent&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.attachment, attachment) || other.attachment == attachment)&&const DeepCollectionEquality().equals(other._format, _format));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),attachment,const DeepCollectionEquality().hash(_format));
+
+@override
+String toString() {
+  return 'DocumentReferenceContent(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, attachment: $attachment, format: $format)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$DocumentReferenceContentCopyWith<$Res> implements $DocumentReferenceContentCopyWith<$Res> {
+  factory _$DocumentReferenceContentCopyWith(_DocumentReferenceContent value, $Res Function(_DocumentReferenceContent) _then) = __$DocumentReferenceContentCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Attachment attachment, List<Coding>? format
+});
+
+
+@override $AttachmentCopyWith<$Res> get attachment;
+
+}
+/// @nodoc
+class __$DocumentReferenceContentCopyWithImpl<$Res>
+    implements _$DocumentReferenceContentCopyWith<$Res> {
+  __$DocumentReferenceContentCopyWithImpl(this._self, this._then);
+
+  final _DocumentReferenceContent _self;
+  final $Res Function(_DocumentReferenceContent) _then;
+
+/// Create a copy of DocumentReferenceContent
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? attachment = null,Object? format = freezed,}) {
+  return _then(_DocumentReferenceContent(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,attachment: null == attachment ? _self.attachment : attachment // ignore: cast_nullable_to_non_nullable
+as Attachment,format: freezed == format ? _self._format : format // ignore: cast_nullable_to_non_nullable
+as List<Coding>?,
+  ));
+}
+
+/// Create a copy of DocumentReferenceContent
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$AttachmentCopyWith<$Res> get attachment {
+  
+  return $AttachmentCopyWith<$Res>(_self.attachment, (value) {
+    return _then(_self.copyWith(attachment: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$DocumentReferenceContext {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  Reference? get encounter => throw _privateConstructorUsedError;
-  List<CodeableConcept>? get event => throw _privateConstructorUsedError;
-  Period? get period => throw _privateConstructorUsedError;
-  CodeableConcept? get facilityType => throw _privateConstructorUsedError;
-  CodeableConcept? get practiceSetting => throw _privateConstructorUsedError;
-  Reference? get sourcePatientInfo => throw _privateConstructorUsedError;
-  List<DocumentReferenceContextRelated>? get related =>
-      throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; Reference? get encounter; List<CodeableConcept>? get event; Period? get period; CodeableConcept? get facilityType; CodeableConcept? get practiceSetting; Reference? get sourcePatientInfo; List<DocumentReferenceContextRelated>? get related;
+/// Create a copy of DocumentReferenceContext
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$DocumentReferenceContextCopyWith<DocumentReferenceContext> get copyWith => _$DocumentReferenceContextCopyWithImpl<DocumentReferenceContext>(this as DocumentReferenceContext, _$identity);
 
   /// Serializes this DocumentReferenceContext to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of DocumentReferenceContext
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $DocumentReferenceContextCopyWith<DocumentReferenceContext> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DocumentReferenceContext&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.encounter, encounter) || other.encounter == encounter)&&const DeepCollectionEquality().equals(other.event, event)&&(identical(other.period, period) || other.period == period)&&(identical(other.facilityType, facilityType) || other.facilityType == facilityType)&&(identical(other.practiceSetting, practiceSetting) || other.practiceSetting == practiceSetting)&&(identical(other.sourcePatientInfo, sourcePatientInfo) || other.sourcePatientInfo == sourcePatientInfo)&&const DeepCollectionEquality().equals(other.related, related));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),encounter,const DeepCollectionEquality().hash(event),period,facilityType,practiceSetting,sourcePatientInfo,const DeepCollectionEquality().hash(related));
+
+@override
+String toString() {
+  return 'DocumentReferenceContext(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, encounter: $encounter, event: $event, period: $period, facilityType: $facilityType, practiceSetting: $practiceSetting, sourcePatientInfo: $sourcePatientInfo, related: $related)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $DocumentReferenceContextCopyWith<$Res> {
-  factory $DocumentReferenceContextCopyWith(DocumentReferenceContext value,
-          $Res Function(DocumentReferenceContext) then) =
-      _$DocumentReferenceContextCopyWithImpl<$Res, DocumentReferenceContext>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Reference? encounter,
-      List<CodeableConcept>? event,
-      Period? period,
-      CodeableConcept? facilityType,
-      CodeableConcept? practiceSetting,
-      Reference? sourcePatientInfo,
-      List<DocumentReferenceContextRelated>? related});
+abstract mixin class $DocumentReferenceContextCopyWith<$Res>  {
+  factory $DocumentReferenceContextCopyWith(DocumentReferenceContext value, $Res Function(DocumentReferenceContext) _then) = _$DocumentReferenceContextCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Reference? encounter, List<CodeableConcept>? event, Period? period, CodeableConcept? facilityType, CodeableConcept? practiceSetting, Reference? sourcePatientInfo, List<DocumentReferenceContextRelated>? related
+});
 
-  $ReferenceCopyWith<$Res>? get encounter;
-  $PeriodCopyWith<$Res>? get period;
-  $CodeableConceptCopyWith<$Res>? get facilityType;
-  $CodeableConceptCopyWith<$Res>? get practiceSetting;
-  $ReferenceCopyWith<$Res>? get sourcePatientInfo;
+
+$ReferenceCopyWith<$Res>? get encounter;$PeriodCopyWith<$Res>? get period;$CodeableConceptCopyWith<$Res>? get facilityType;$CodeableConceptCopyWith<$Res>? get practiceSetting;$ReferenceCopyWith<$Res>? get sourcePatientInfo;
+
 }
-
 /// @nodoc
-class _$DocumentReferenceContextCopyWithImpl<$Res,
-        $Val extends DocumentReferenceContext>
+class _$DocumentReferenceContextCopyWithImpl<$Res>
     implements $DocumentReferenceContextCopyWith<$Res> {
-  _$DocumentReferenceContextCopyWithImpl(this._value, this._then);
+  _$DocumentReferenceContextCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final DocumentReferenceContext _self;
+  final $Res Function(DocumentReferenceContext) _then;
 
-  /// Create a copy of DocumentReferenceContext
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? encounter = freezed,
-    Object? event = freezed,
-    Object? period = freezed,
-    Object? facilityType = freezed,
-    Object? practiceSetting = freezed,
-    Object? sourcePatientInfo = freezed,
-    Object? related = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      encounter: freezed == encounter
-          ? _value.encounter
-          : encounter // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      event: freezed == event
-          ? _value.event
-          : event // ignore: cast_nullable_to_non_nullable
-              as List<CodeableConcept>?,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as Period?,
-      facilityType: freezed == facilityType
-          ? _value.facilityType
-          : facilityType // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      practiceSetting: freezed == practiceSetting
-          ? _value.practiceSetting
-          : practiceSetting // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      sourcePatientInfo: freezed == sourcePatientInfo
-          ? _value.sourcePatientInfo
-          : sourcePatientInfo // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      related: freezed == related
-          ? _value.related
-          : related // ignore: cast_nullable_to_non_nullable
-              as List<DocumentReferenceContextRelated>?,
-    ) as $Val);
+/// Create a copy of DocumentReferenceContext
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? encounter = freezed,Object? event = freezed,Object? period = freezed,Object? facilityType = freezed,Object? practiceSetting = freezed,Object? sourcePatientInfo = freezed,Object? related = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,encounter: freezed == encounter ? _self.encounter : encounter // ignore: cast_nullable_to_non_nullable
+as Reference?,event: freezed == event ? _self.event : event // ignore: cast_nullable_to_non_nullable
+as List<CodeableConcept>?,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as Period?,facilityType: freezed == facilityType ? _self.facilityType : facilityType // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,practiceSetting: freezed == practiceSetting ? _self.practiceSetting : practiceSetting // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,sourcePatientInfo: freezed == sourcePatientInfo ? _self.sourcePatientInfo : sourcePatientInfo // ignore: cast_nullable_to_non_nullable
+as Reference?,related: freezed == related ? _self.related : related // ignore: cast_nullable_to_non_nullable
+as List<DocumentReferenceContextRelated>?,
+  ));
+}
+/// Create a copy of DocumentReferenceContext
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get encounter {
+    if (_self.encounter == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReferenceContext
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get encounter {
-    if (_value.encounter == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.encounter!, (value) {
-      return _then(_value.copyWith(encounter: value) as $Val);
-    });
+  return $ReferenceCopyWith<$Res>(_self.encounter!, (value) {
+    return _then(_self.copyWith(encounter: value));
+  });
+}/// Create a copy of DocumentReferenceContext
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<$Res>? get period {
+    if (_self.period == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReferenceContext
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $PeriodCopyWith<$Res>? get period {
-    if (_value.period == null) {
-      return null;
-    }
-
-    return $PeriodCopyWith<$Res>(_value.period!, (value) {
-      return _then(_value.copyWith(period: value) as $Val);
-    });
+  return $PeriodCopyWith<$Res>(_self.period!, (value) {
+    return _then(_self.copyWith(period: value));
+  });
+}/// Create a copy of DocumentReferenceContext
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get facilityType {
+    if (_self.facilityType == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReferenceContext
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get facilityType {
-    if (_value.facilityType == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.facilityType!, (value) {
-      return _then(_value.copyWith(facilityType: value) as $Val);
-    });
+  return $CodeableConceptCopyWith<$Res>(_self.facilityType!, (value) {
+    return _then(_self.copyWith(facilityType: value));
+  });
+}/// Create a copy of DocumentReferenceContext
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get practiceSetting {
+    if (_self.practiceSetting == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReferenceContext
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get practiceSetting {
-    if (_value.practiceSetting == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.practiceSetting!, (value) {
-      return _then(_value.copyWith(practiceSetting: value) as $Val);
-    });
+  return $CodeableConceptCopyWith<$Res>(_self.practiceSetting!, (value) {
+    return _then(_self.copyWith(practiceSetting: value));
+  });
+}/// Create a copy of DocumentReferenceContext
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get sourcePatientInfo {
+    if (_self.sourcePatientInfo == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReferenceContext
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get sourcePatientInfo {
-    if (_value.sourcePatientInfo == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.sourcePatientInfo!, (value) {
-      return _then(_value.copyWith(sourcePatientInfo: value) as $Val);
-    });
-  }
+  return $ReferenceCopyWith<$Res>(_self.sourcePatientInfo!, (value) {
+    return _then(_self.copyWith(sourcePatientInfo: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$DocumentReferenceContextImplCopyWith<$Res>
-    implements $DocumentReferenceContextCopyWith<$Res> {
-  factory _$$DocumentReferenceContextImplCopyWith(
-          _$DocumentReferenceContextImpl value,
-          $Res Function(_$DocumentReferenceContextImpl) then) =
-      __$$DocumentReferenceContextImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Reference? encounter,
-      List<CodeableConcept>? event,
-      Period? period,
-      CodeableConcept? facilityType,
-      CodeableConcept? practiceSetting,
-      Reference? sourcePatientInfo,
-      List<DocumentReferenceContextRelated>? related});
 
-  @override
-  $ReferenceCopyWith<$Res>? get encounter;
-  @override
-  $PeriodCopyWith<$Res>? get period;
-  @override
-  $CodeableConceptCopyWith<$Res>? get facilityType;
-  @override
-  $CodeableConceptCopyWith<$Res>? get practiceSetting;
-  @override
-  $ReferenceCopyWith<$Res>? get sourcePatientInfo;
+/// Adds pattern-matching-related methods to [DocumentReferenceContext].
+extension DocumentReferenceContextPatterns on DocumentReferenceContext {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _DocumentReferenceContext value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _DocumentReferenceContext() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _DocumentReferenceContext value)  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentReferenceContext():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _DocumentReferenceContext value)?  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentReferenceContext() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Reference? encounter,  List<CodeableConcept>? event,  Period? period,  CodeableConcept? facilityType,  CodeableConcept? practiceSetting,  Reference? sourcePatientInfo,  List<DocumentReferenceContextRelated>? related)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _DocumentReferenceContext() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.encounter,_that.event,_that.period,_that.facilityType,_that.practiceSetting,_that.sourcePatientInfo,_that.related);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Reference? encounter,  List<CodeableConcept>? event,  Period? period,  CodeableConcept? facilityType,  CodeableConcept? practiceSetting,  Reference? sourcePatientInfo,  List<DocumentReferenceContextRelated>? related)  $default,) {final _that = this;
+switch (_that) {
+case _DocumentReferenceContext():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.encounter,_that.event,_that.period,_that.facilityType,_that.practiceSetting,_that.sourcePatientInfo,_that.related);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Reference? encounter,  List<CodeableConcept>? event,  Period? period,  CodeableConcept? facilityType,  CodeableConcept? practiceSetting,  Reference? sourcePatientInfo,  List<DocumentReferenceContextRelated>? related)?  $default,) {final _that = this;
+switch (_that) {
+case _DocumentReferenceContext() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.encounter,_that.event,_that.period,_that.facilityType,_that.practiceSetting,_that.sourcePatientInfo,_that.related);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$DocumentReferenceContextImplCopyWithImpl<$Res>
-    extends _$DocumentReferenceContextCopyWithImpl<$Res,
-        _$DocumentReferenceContextImpl>
-    implements _$$DocumentReferenceContextImplCopyWith<$Res> {
-  __$$DocumentReferenceContextImplCopyWithImpl(
-      _$DocumentReferenceContextImpl _value,
-      $Res Function(_$DocumentReferenceContextImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of DocumentReferenceContext
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? encounter = freezed,
-    Object? event = freezed,
-    Object? period = freezed,
-    Object? facilityType = freezed,
-    Object? practiceSetting = freezed,
-    Object? sourcePatientInfo = freezed,
-    Object? related = freezed,
-  }) {
-    return _then(_$DocumentReferenceContextImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      encounter: freezed == encounter
-          ? _value.encounter
-          : encounter // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      event: freezed == event
-          ? _value._event
-          : event // ignore: cast_nullable_to_non_nullable
-              as List<CodeableConcept>?,
-      period: freezed == period
-          ? _value.period
-          : period // ignore: cast_nullable_to_non_nullable
-              as Period?,
-      facilityType: freezed == facilityType
-          ? _value.facilityType
-          : facilityType // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      practiceSetting: freezed == practiceSetting
-          ? _value.practiceSetting
-          : practiceSetting // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      sourcePatientInfo: freezed == sourcePatientInfo
-          ? _value.sourcePatientInfo
-          : sourcePatientInfo // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      related: freezed == related
-          ? _value._related
-          : related // ignore: cast_nullable_to_non_nullable
-              as List<DocumentReferenceContextRelated>?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$DocumentReferenceContextImpl extends _DocumentReferenceContext {
-  const _$DocumentReferenceContextImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      this.encounter,
-      final List<CodeableConcept>? event,
-      this.period,
-      this.facilityType,
-      this.practiceSetting,
-      this.sourcePatientInfo,
-      final List<DocumentReferenceContextRelated>? related})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _event = event,
-        _related = related,
-        super._();
 
-  factory _$DocumentReferenceContextImpl.fromJson(Map<String, dynamic> json) =>
-      _$$DocumentReferenceContextImplFromJson(json);
+class _DocumentReferenceContext extends DocumentReferenceContext {
+  const _DocumentReferenceContext({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, this.encounter, final  List<CodeableConcept>? event, this.period, this.facilityType, this.practiceSetting, this.sourcePatientInfo, final  List<DocumentReferenceContextRelated>? related}): _extension_ = extension_,_modifierExtension = modifierExtension,_event = event,_related = related,super._();
+  factory _DocumentReferenceContext.fromJson(Map<String, dynamic> json) => _$DocumentReferenceContextFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Reference? encounter;
-  final List<CodeableConcept>? _event;
-  @override
-  List<CodeableConcept>? get event {
-    final value = _event;
-    if (value == null) return null;
-    if (_event is EqualUnmodifiableListView) return _event;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Period? period;
-  @override
-  final CodeableConcept? facilityType;
-  @override
-  final CodeableConcept? practiceSetting;
-  @override
-  final Reference? sourcePatientInfo;
-  final List<DocumentReferenceContextRelated>? _related;
-  @override
-  List<DocumentReferenceContextRelated>? get related {
-    final value = _related;
-    if (value == null) return null;
-    if (_related is EqualUnmodifiableListView) return _related;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  String toString() {
-    return 'DocumentReferenceContext(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, encounter: $encounter, event: $event, period: $period, facilityType: $facilityType, practiceSetting: $practiceSetting, sourcePatientInfo: $sourcePatientInfo, related: $related)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$DocumentReferenceContextImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.encounter, encounter) ||
-                other.encounter == encounter) &&
-            const DeepCollectionEquality().equals(other._event, _event) &&
-            (identical(other.period, period) || other.period == period) &&
-            (identical(other.facilityType, facilityType) ||
-                other.facilityType == facilityType) &&
-            (identical(other.practiceSetting, practiceSetting) ||
-                other.practiceSetting == practiceSetting) &&
-            (identical(other.sourcePatientInfo, sourcePatientInfo) ||
-                other.sourcePatientInfo == sourcePatientInfo) &&
-            const DeepCollectionEquality().equals(other._related, _related));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      encounter,
-      const DeepCollectionEquality().hash(_event),
-      period,
-      facilityType,
-      practiceSetting,
-      sourcePatientInfo,
-      const DeepCollectionEquality().hash(_related));
-
-  /// Create a copy of DocumentReferenceContext
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$DocumentReferenceContextImplCopyWith<_$DocumentReferenceContextImpl>
-      get copyWith => __$$DocumentReferenceContextImplCopyWithImpl<
-          _$DocumentReferenceContextImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$DocumentReferenceContextImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _DocumentReferenceContext extends DocumentReferenceContext {
-  const factory _DocumentReferenceContext(
-          {@JsonKey(name: 'id') final FhirId? fhirId,
-          @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-          final List<FhirExtension>? modifierExtension,
-          final Reference? encounter,
-          final List<CodeableConcept>? event,
-          final Period? period,
-          final CodeableConcept? facilityType,
-          final CodeableConcept? practiceSetting,
-          final Reference? sourcePatientInfo,
-          final List<DocumentReferenceContextRelated>? related}) =
-      _$DocumentReferenceContextImpl;
-  const _DocumentReferenceContext._() : super._();
-
-  factory _DocumentReferenceContext.fromJson(Map<String, dynamic> json) =
-      _$DocumentReferenceContextImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  Reference? get encounter;
-  @override
-  List<CodeableConcept>? get event;
-  @override
-  Period? get period;
-  @override
-  CodeableConcept? get facilityType;
-  @override
-  CodeableConcept? get practiceSetting;
-  @override
-  Reference? get sourcePatientInfo;
-  @override
-  List<DocumentReferenceContextRelated>? get related;
-
-  /// Create a copy of DocumentReferenceContext
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$DocumentReferenceContextImplCopyWith<_$DocumentReferenceContextImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-DocumentReferenceContextRelated _$DocumentReferenceContextRelatedFromJson(
-    Map<String, dynamic> json) {
-  return _DocumentReferenceContextRelated.fromJson(json);
+@override final  Reference? encounter;
+ final  List<CodeableConcept>? _event;
+@override List<CodeableConcept>? get event {
+  final value = _event;
+  if (value == null) return null;
+  if (_event is EqualUnmodifiableListView) return _event;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+@override final  Period? period;
+@override final  CodeableConcept? facilityType;
+@override final  CodeableConcept? practiceSetting;
+@override final  Reference? sourcePatientInfo;
+ final  List<DocumentReferenceContextRelated>? _related;
+@override List<DocumentReferenceContextRelated>? get related {
+  final value = _related;
+  if (value == null) return null;
+  if (_related is EqualUnmodifiableListView) return _related;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+
+/// Create a copy of DocumentReferenceContext
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$DocumentReferenceContextCopyWith<_DocumentReferenceContext> get copyWith => __$DocumentReferenceContextCopyWithImpl<_DocumentReferenceContext>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$DocumentReferenceContextToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DocumentReferenceContext&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.encounter, encounter) || other.encounter == encounter)&&const DeepCollectionEquality().equals(other._event, _event)&&(identical(other.period, period) || other.period == period)&&(identical(other.facilityType, facilityType) || other.facilityType == facilityType)&&(identical(other.practiceSetting, practiceSetting) || other.practiceSetting == practiceSetting)&&(identical(other.sourcePatientInfo, sourcePatientInfo) || other.sourcePatientInfo == sourcePatientInfo)&&const DeepCollectionEquality().equals(other._related, _related));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),encounter,const DeepCollectionEquality().hash(_event),period,facilityType,practiceSetting,sourcePatientInfo,const DeepCollectionEquality().hash(_related));
+
+@override
+String toString() {
+  return 'DocumentReferenceContext(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, encounter: $encounter, event: $event, period: $period, facilityType: $facilityType, practiceSetting: $practiceSetting, sourcePatientInfo: $sourcePatientInfo, related: $related)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$DocumentReferenceContextCopyWith<$Res> implements $DocumentReferenceContextCopyWith<$Res> {
+  factory _$DocumentReferenceContextCopyWith(_DocumentReferenceContext value, $Res Function(_DocumentReferenceContext) _then) = __$DocumentReferenceContextCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Reference? encounter, List<CodeableConcept>? event, Period? period, CodeableConcept? facilityType, CodeableConcept? practiceSetting, Reference? sourcePatientInfo, List<DocumentReferenceContextRelated>? related
+});
+
+
+@override $ReferenceCopyWith<$Res>? get encounter;@override $PeriodCopyWith<$Res>? get period;@override $CodeableConceptCopyWith<$Res>? get facilityType;@override $CodeableConceptCopyWith<$Res>? get practiceSetting;@override $ReferenceCopyWith<$Res>? get sourcePatientInfo;
+
+}
+/// @nodoc
+class __$DocumentReferenceContextCopyWithImpl<$Res>
+    implements _$DocumentReferenceContextCopyWith<$Res> {
+  __$DocumentReferenceContextCopyWithImpl(this._self, this._then);
+
+  final _DocumentReferenceContext _self;
+  final $Res Function(_DocumentReferenceContext) _then;
+
+/// Create a copy of DocumentReferenceContext
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? encounter = freezed,Object? event = freezed,Object? period = freezed,Object? facilityType = freezed,Object? practiceSetting = freezed,Object? sourcePatientInfo = freezed,Object? related = freezed,}) {
+  return _then(_DocumentReferenceContext(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,encounter: freezed == encounter ? _self.encounter : encounter // ignore: cast_nullable_to_non_nullable
+as Reference?,event: freezed == event ? _self._event : event // ignore: cast_nullable_to_non_nullable
+as List<CodeableConcept>?,period: freezed == period ? _self.period : period // ignore: cast_nullable_to_non_nullable
+as Period?,facilityType: freezed == facilityType ? _self.facilityType : facilityType // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,practiceSetting: freezed == practiceSetting ? _self.practiceSetting : practiceSetting // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,sourcePatientInfo: freezed == sourcePatientInfo ? _self.sourcePatientInfo : sourcePatientInfo // ignore: cast_nullable_to_non_nullable
+as Reference?,related: freezed == related ? _self._related : related // ignore: cast_nullable_to_non_nullable
+as List<DocumentReferenceContextRelated>?,
+  ));
+}
+
+/// Create a copy of DocumentReferenceContext
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get encounter {
+    if (_self.encounter == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.encounter!, (value) {
+    return _then(_self.copyWith(encounter: value));
+  });
+}/// Create a copy of DocumentReferenceContext
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$PeriodCopyWith<$Res>? get period {
+    if (_self.period == null) {
+    return null;
+  }
+
+  return $PeriodCopyWith<$Res>(_self.period!, (value) {
+    return _then(_self.copyWith(period: value));
+  });
+}/// Create a copy of DocumentReferenceContext
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get facilityType {
+    if (_self.facilityType == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.facilityType!, (value) {
+    return _then(_self.copyWith(facilityType: value));
+  });
+}/// Create a copy of DocumentReferenceContext
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get practiceSetting {
+    if (_self.practiceSetting == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.practiceSetting!, (value) {
+    return _then(_self.copyWith(practiceSetting: value));
+  });
+}/// Create a copy of DocumentReferenceContext
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get sourcePatientInfo {
+    if (_self.sourcePatientInfo == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.sourcePatientInfo!, (value) {
+    return _then(_self.copyWith(sourcePatientInfo: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$DocumentReferenceContextRelated {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  Identifier? get identifier => throw _privateConstructorUsedError;
-  Reference? get ref => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; Identifier? get identifier; Reference? get ref;
+/// Create a copy of DocumentReferenceContextRelated
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$DocumentReferenceContextRelatedCopyWith<DocumentReferenceContextRelated> get copyWith => _$DocumentReferenceContextRelatedCopyWithImpl<DocumentReferenceContextRelated>(this as DocumentReferenceContextRelated, _$identity);
 
   /// Serializes this DocumentReferenceContextRelated to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of DocumentReferenceContextRelated
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $DocumentReferenceContextRelatedCopyWith<DocumentReferenceContextRelated>
-      get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DocumentReferenceContextRelated&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&(identical(other.identifier, identifier) || other.identifier == identifier)&&(identical(other.ref, ref) || other.ref == ref));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),identifier,ref);
+
+@override
+String toString() {
+  return 'DocumentReferenceContextRelated(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, identifier: $identifier, ref: $ref)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $DocumentReferenceContextRelatedCopyWith<$Res> {
-  factory $DocumentReferenceContextRelatedCopyWith(
-          DocumentReferenceContextRelated value,
-          $Res Function(DocumentReferenceContextRelated) then) =
-      _$DocumentReferenceContextRelatedCopyWithImpl<$Res,
-          DocumentReferenceContextRelated>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Identifier? identifier,
-      Reference? ref});
+abstract mixin class $DocumentReferenceContextRelatedCopyWith<$Res>  {
+  factory $DocumentReferenceContextRelatedCopyWith(DocumentReferenceContextRelated value, $Res Function(DocumentReferenceContextRelated) _then) = _$DocumentReferenceContextRelatedCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Identifier? identifier, Reference? ref
+});
 
-  $IdentifierCopyWith<$Res>? get identifier;
-  $ReferenceCopyWith<$Res>? get ref;
+
+$IdentifierCopyWith<$Res>? get identifier;$ReferenceCopyWith<$Res>? get ref;
+
 }
-
 /// @nodoc
-class _$DocumentReferenceContextRelatedCopyWithImpl<$Res,
-        $Val extends DocumentReferenceContextRelated>
+class _$DocumentReferenceContextRelatedCopyWithImpl<$Res>
     implements $DocumentReferenceContextRelatedCopyWith<$Res> {
-  _$DocumentReferenceContextRelatedCopyWithImpl(this._value, this._then);
+  _$DocumentReferenceContextRelatedCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final DocumentReferenceContextRelated _self;
+  final $Res Function(DocumentReferenceContextRelated) _then;
 
-  /// Create a copy of DocumentReferenceContextRelated
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? identifier = freezed,
-    Object? ref = freezed,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      identifier: freezed == identifier
-          ? _value.identifier
-          : identifier // ignore: cast_nullable_to_non_nullable
-              as Identifier?,
-      ref: freezed == ref
-          ? _value.ref
-          : ref // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-    ) as $Val);
+/// Create a copy of DocumentReferenceContextRelated
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? identifier = freezed,Object? ref = freezed,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,identifier: freezed == identifier ? _self.identifier : identifier // ignore: cast_nullable_to_non_nullable
+as Identifier?,ref: freezed == ref ? _self.ref : ref // ignore: cast_nullable_to_non_nullable
+as Reference?,
+  ));
+}
+/// Create a copy of DocumentReferenceContextRelated
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$IdentifierCopyWith<$Res>? get identifier {
+    if (_self.identifier == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReferenceContextRelated
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $IdentifierCopyWith<$Res>? get identifier {
-    if (_value.identifier == null) {
-      return null;
-    }
-
-    return $IdentifierCopyWith<$Res>(_value.identifier!, (value) {
-      return _then(_value.copyWith(identifier: value) as $Val);
-    });
+  return $IdentifierCopyWith<$Res>(_self.identifier!, (value) {
+    return _then(_self.copyWith(identifier: value));
+  });
+}/// Create a copy of DocumentReferenceContextRelated
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get ref {
+    if (_self.ref == null) {
+    return null;
   }
 
-  /// Create a copy of DocumentReferenceContextRelated
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get ref {
-    if (_value.ref == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.ref!, (value) {
-      return _then(_value.copyWith(ref: value) as $Val);
-    });
-  }
+  return $ReferenceCopyWith<$Res>(_self.ref!, (value) {
+    return _then(_self.copyWith(ref: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$DocumentReferenceContextRelatedImplCopyWith<$Res>
-    implements $DocumentReferenceContextRelatedCopyWith<$Res> {
-  factory _$$DocumentReferenceContextRelatedImplCopyWith(
-          _$DocumentReferenceContextRelatedImpl value,
-          $Res Function(_$DocumentReferenceContextRelatedImpl) then) =
-      __$$DocumentReferenceContextRelatedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      Identifier? identifier,
-      Reference? ref});
 
-  @override
-  $IdentifierCopyWith<$Res>? get identifier;
-  @override
-  $ReferenceCopyWith<$Res>? get ref;
+/// Adds pattern-matching-related methods to [DocumentReferenceContextRelated].
+extension DocumentReferenceContextRelatedPatterns on DocumentReferenceContextRelated {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _DocumentReferenceContextRelated value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _DocumentReferenceContextRelated() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _DocumentReferenceContextRelated value)  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentReferenceContextRelated():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _DocumentReferenceContextRelated value)?  $default,){
+final _that = this;
+switch (_that) {
+case _DocumentReferenceContextRelated() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? identifier,  Reference? ref)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _DocumentReferenceContextRelated() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.identifier,_that.ref);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? identifier,  Reference? ref)  $default,) {final _that = this;
+switch (_that) {
+case _DocumentReferenceContextRelated():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.identifier,_that.ref);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  Identifier? identifier,  Reference? ref)?  $default,) {final _that = this;
+switch (_that) {
+case _DocumentReferenceContextRelated() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.identifier,_that.ref);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$DocumentReferenceContextRelatedImplCopyWithImpl<$Res>
-    extends _$DocumentReferenceContextRelatedCopyWithImpl<$Res,
-        _$DocumentReferenceContextRelatedImpl>
-    implements _$$DocumentReferenceContextRelatedImplCopyWith<$Res> {
-  __$$DocumentReferenceContextRelatedImplCopyWithImpl(
-      _$DocumentReferenceContextRelatedImpl _value,
-      $Res Function(_$DocumentReferenceContextRelatedImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of DocumentReferenceContextRelated
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? identifier = freezed,
-    Object? ref = freezed,
-  }) {
-    return _then(_$DocumentReferenceContextRelatedImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      identifier: freezed == identifier
-          ? _value.identifier
-          : identifier // ignore: cast_nullable_to_non_nullable
-              as Identifier?,
-      ref: freezed == ref
-          ? _value.ref
-          : ref // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$DocumentReferenceContextRelatedImpl
-    extends _DocumentReferenceContextRelated {
-  const _$DocumentReferenceContextRelatedImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      this.identifier,
-      this.ref})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        super._();
 
-  factory _$DocumentReferenceContextRelatedImpl.fromJson(
-          Map<String, dynamic> json) =>
-      _$$DocumentReferenceContextRelatedImplFromJson(json);
+class _DocumentReferenceContextRelated extends DocumentReferenceContextRelated {
+  const _DocumentReferenceContextRelated({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, this.identifier, this.ref}): _extension_ = extension_,_modifierExtension = modifierExtension,super._();
+  factory _DocumentReferenceContextRelated.fromJson(Map<String, dynamic> json) => _$DocumentReferenceContextRelatedFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final Identifier? identifier;
-  @override
-  final Reference? ref;
-
-  @override
-  String toString() {
-    return 'DocumentReferenceContextRelated(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, identifier: $identifier, ref: $ref)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$DocumentReferenceContextRelatedImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            (identical(other.identifier, identifier) ||
-                other.identifier == identifier) &&
-            (identical(other.ref, ref) || other.ref == ref));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      identifier,
-      ref);
-
-  /// Create a copy of DocumentReferenceContextRelated
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$DocumentReferenceContextRelatedImplCopyWith<
-          _$DocumentReferenceContextRelatedImpl>
-      get copyWith => __$$DocumentReferenceContextRelatedImplCopyWithImpl<
-          _$DocumentReferenceContextRelatedImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$DocumentReferenceContextRelatedImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _DocumentReferenceContextRelated
-    extends DocumentReferenceContextRelated {
-  const factory _DocumentReferenceContextRelated(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final Identifier? identifier,
-      final Reference? ref}) = _$DocumentReferenceContextRelatedImpl;
-  const _DocumentReferenceContextRelated._() : super._();
-
-  factory _DocumentReferenceContextRelated.fromJson(Map<String, dynamic> json) =
-      _$DocumentReferenceContextRelatedImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  Identifier? get identifier;
-  @override
-  Reference? get ref;
-
-  /// Create a copy of DocumentReferenceContextRelated
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$DocumentReferenceContextRelatedImplCopyWith<
-          _$DocumentReferenceContextRelatedImpl>
-      get copyWith => throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-FhirList _$FhirListFromJson(Map<String, dynamic> json) {
-  return _FhirList.fromJson(json);
+@override final  Identifier? identifier;
+@override final  Reference? ref;
+
+/// Create a copy of DocumentReferenceContextRelated
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$DocumentReferenceContextRelatedCopyWith<_DocumentReferenceContextRelated> get copyWith => __$DocumentReferenceContextRelatedCopyWithImpl<_DocumentReferenceContextRelated>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$DocumentReferenceContextRelatedToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DocumentReferenceContextRelated&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&(identical(other.identifier, identifier) || other.identifier == identifier)&&(identical(other.ref, ref) || other.ref == ref));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),identifier,ref);
+
+@override
+String toString() {
+  return 'DocumentReferenceContextRelated(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, identifier: $identifier, ref: $ref)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$DocumentReferenceContextRelatedCopyWith<$Res> implements $DocumentReferenceContextRelatedCopyWith<$Res> {
+  factory _$DocumentReferenceContextRelatedCopyWith(_DocumentReferenceContextRelated value, $Res Function(_DocumentReferenceContextRelated) _then) = __$DocumentReferenceContextRelatedCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, Identifier? identifier, Reference? ref
+});
+
+
+@override $IdentifierCopyWith<$Res>? get identifier;@override $ReferenceCopyWith<$Res>? get ref;
+
+}
+/// @nodoc
+class __$DocumentReferenceContextRelatedCopyWithImpl<$Res>
+    implements _$DocumentReferenceContextRelatedCopyWith<$Res> {
+  __$DocumentReferenceContextRelatedCopyWithImpl(this._self, this._then);
+
+  final _DocumentReferenceContextRelated _self;
+  final $Res Function(_DocumentReferenceContextRelated) _then;
+
+/// Create a copy of DocumentReferenceContextRelated
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? identifier = freezed,Object? ref = freezed,}) {
+  return _then(_DocumentReferenceContextRelated(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,identifier: freezed == identifier ? _self.identifier : identifier // ignore: cast_nullable_to_non_nullable
+as Identifier?,ref: freezed == ref ? _self.ref : ref // ignore: cast_nullable_to_non_nullable
+as Reference?,
+  ));
+}
+
+/// Create a copy of DocumentReferenceContextRelated
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$IdentifierCopyWith<$Res>? get identifier {
+    if (_self.identifier == null) {
+    return null;
+  }
+
+  return $IdentifierCopyWith<$Res>(_self.identifier!, (value) {
+    return _then(_self.copyWith(identifier: value));
+  });
+}/// Create a copy of DocumentReferenceContextRelated
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get ref {
+    if (_self.ref == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.ref!, (value) {
+    return _then(_self.copyWith(ref: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$FhirList {
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList)
-  Dstu2ResourceType get resourceType => throw _privateConstructorUsedError;
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  int? get dbId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  FhirMeta? get meta => throw _privateConstructorUsedError;
-  FhirUri? get implicitRules => throw _privateConstructorUsedError;
-  @JsonKey(name: '_implicitRules')
-  Element? get implicitRulesElement => throw _privateConstructorUsedError;
-  FhirCode? get language => throw _privateConstructorUsedError;
-  @JsonKey(name: '_language')
-  Element? get languageElement => throw _privateConstructorUsedError;
-  Narrative? get text => throw _privateConstructorUsedError;
-  List<Resource>? get contained => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  List<Identifier>? get identifier => throw _privateConstructorUsedError;
-  String? get title => throw _privateConstructorUsedError;
-  @JsonKey(name: '_title')
-  Element? get titleElement => throw _privateConstructorUsedError;
-  CodeableConcept? get code => throw _privateConstructorUsedError;
-  Reference? get subject => throw _privateConstructorUsedError;
-  Reference? get source => throw _privateConstructorUsedError;
-  Reference? get encounter => throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: ListStatus.unknown)
-  ListStatus get status => throw _privateConstructorUsedError;
-  @JsonKey(name: '_status')
-  Element? get statusElement => throw _privateConstructorUsedError;
-  FhirDateTime? get date => throw _privateConstructorUsedError;
-  @JsonKey(name: '_date')
-  Element? get dateElement => throw _privateConstructorUsedError;
-  CodeableConcept? get orderedBy => throw _privateConstructorUsedError;
-  @JsonKey(unknownEnumValue: ListMode.unknown)
-  ListMode get mode => throw _privateConstructorUsedError;
-  @JsonKey(name: '_mode')
-  Element? get modeElement => throw _privateConstructorUsedError;
-  String? get note => throw _privateConstructorUsedError;
-  List<FhirListEntry>? get entry => throw _privateConstructorUsedError;
-  CodeableConcept? get emptyReason => throw _privateConstructorUsedError;
+
+@JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList) Dstu2ResourceType get resourceType;@JsonKey(includeFromJson: true, includeToJson: false) int? get dbId;@JsonKey(name: 'id') FhirId? get fhirId; FhirMeta? get meta; FhirUri? get implicitRules;@JsonKey(name: '_implicitRules') Element? get implicitRulesElement; FhirCode? get language;@JsonKey(name: '_language') Element? get languageElement; Narrative? get text; List<Resource>? get contained;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension; List<Identifier>? get identifier; String? get title;@JsonKey(name: '_title') Element? get titleElement; CodeableConcept? get code; Reference? get subject; Reference? get source; Reference? get encounter;@JsonKey(unknownEnumValue: ListStatus.unknown) ListStatus get status;@JsonKey(name: '_status') Element? get statusElement; FhirDateTime? get date;@JsonKey(name: '_date') Element? get dateElement; CodeableConcept? get orderedBy;@JsonKey(unknownEnumValue: ListMode.unknown) ListMode get mode;@JsonKey(name: '_mode') Element? get modeElement; String? get note; List<FhirListEntry>? get entry; CodeableConcept? get emptyReason;
+/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$FhirListCopyWith<FhirList> get copyWith => _$FhirListCopyWithImpl<FhirList>(this as FhirList, _$identity);
 
   /// Serializes this FhirList to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $FhirListCopyWith<FhirList> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FhirList&&(identical(other.resourceType, resourceType) || other.resourceType == resourceType)&&(identical(other.dbId, dbId) || other.dbId == dbId)&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&(identical(other.meta, meta) || other.meta == meta)&&(identical(other.implicitRules, implicitRules) || other.implicitRules == implicitRules)&&(identical(other.implicitRulesElement, implicitRulesElement) || other.implicitRulesElement == implicitRulesElement)&&(identical(other.language, language) || other.language == language)&&(identical(other.languageElement, languageElement) || other.languageElement == languageElement)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other.contained, contained)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&const DeepCollectionEquality().equals(other.identifier, identifier)&&(identical(other.title, title) || other.title == title)&&(identical(other.titleElement, titleElement) || other.titleElement == titleElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.source, source) || other.source == source)&&(identical(other.encounter, encounter) || other.encounter == encounter)&&(identical(other.status, status) || other.status == status)&&(identical(other.statusElement, statusElement) || other.statusElement == statusElement)&&(identical(other.date, date) || other.date == date)&&(identical(other.dateElement, dateElement) || other.dateElement == dateElement)&&(identical(other.orderedBy, orderedBy) || other.orderedBy == orderedBy)&&(identical(other.mode, mode) || other.mode == mode)&&(identical(other.modeElement, modeElement) || other.modeElement == modeElement)&&(identical(other.note, note) || other.note == note)&&const DeepCollectionEquality().equals(other.entry, entry)&&(identical(other.emptyReason, emptyReason) || other.emptyReason == emptyReason));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,resourceType,dbId,fhirId,meta,implicitRules,implicitRulesElement,language,languageElement,text,const DeepCollectionEquality().hash(contained),const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),const DeepCollectionEquality().hash(identifier),title,titleElement,code,subject,source,encounter,status,statusElement,date,dateElement,orderedBy,mode,modeElement,note,const DeepCollectionEquality().hash(entry),emptyReason]);
+
+@override
+String toString() {
+  return 'FhirList(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, identifier: $identifier, title: $title, titleElement: $titleElement, code: $code, subject: $subject, source: $source, encounter: $encounter, status: $status, statusElement: $statusElement, date: $date, dateElement: $dateElement, orderedBy: $orderedBy, mode: $mode, modeElement: $modeElement, note: $note, entry: $entry, emptyReason: $emptyReason)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $FhirListCopyWith<$Res> {
-  factory $FhirListCopyWith(FhirList value, $Res Function(FhirList) then) =
-      _$FhirListCopyWithImpl<$Res, FhirList>;
-  @useResult
-  $Res call(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList)
-      Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) int? dbId,
-      @JsonKey(name: 'id') FhirId? fhirId,
-      FhirMeta? meta,
-      FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') Element? implicitRulesElement,
-      FhirCode? language,
-      @JsonKey(name: '_language') Element? languageElement,
-      Narrative? text,
-      List<Resource>? contained,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      List<Identifier>? identifier,
-      String? title,
-      @JsonKey(name: '_title') Element? titleElement,
-      CodeableConcept? code,
-      Reference? subject,
-      Reference? source,
-      Reference? encounter,
-      @JsonKey(unknownEnumValue: ListStatus.unknown) ListStatus status,
-      @JsonKey(name: '_status') Element? statusElement,
-      FhirDateTime? date,
-      @JsonKey(name: '_date') Element? dateElement,
-      CodeableConcept? orderedBy,
-      @JsonKey(unknownEnumValue: ListMode.unknown) ListMode mode,
-      @JsonKey(name: '_mode') Element? modeElement,
-      String? note,
-      List<FhirListEntry>? entry,
-      CodeableConcept? emptyReason});
+abstract mixin class $FhirListCopyWith<$Res>  {
+  factory $FhirListCopyWith(FhirList value, $Res Function(FhirList) _then) = _$FhirListCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList) Dstu2ResourceType resourceType,@JsonKey(includeFromJson: true, includeToJson: false) int? dbId,@JsonKey(name: 'id') FhirId? fhirId, FhirMeta? meta, FhirUri? implicitRules,@JsonKey(name: '_implicitRules') Element? implicitRulesElement, FhirCode? language,@JsonKey(name: '_language') Element? languageElement, Narrative? text, List<Resource>? contained,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, List<Identifier>? identifier, String? title,@JsonKey(name: '_title') Element? titleElement, CodeableConcept? code, Reference? subject, Reference? source, Reference? encounter,@JsonKey(unknownEnumValue: ListStatus.unknown) ListStatus status,@JsonKey(name: '_status') Element? statusElement, FhirDateTime? date,@JsonKey(name: '_date') Element? dateElement, CodeableConcept? orderedBy,@JsonKey(unknownEnumValue: ListMode.unknown) ListMode mode,@JsonKey(name: '_mode') Element? modeElement, String? note, List<FhirListEntry>? entry, CodeableConcept? emptyReason
+});
 
-  $FhirMetaCopyWith<$Res>? get meta;
-  $ElementCopyWith<$Res>? get implicitRulesElement;
-  $ElementCopyWith<$Res>? get languageElement;
-  $NarrativeCopyWith<$Res>? get text;
-  $ElementCopyWith<$Res>? get titleElement;
-  $CodeableConceptCopyWith<$Res>? get code;
-  $ReferenceCopyWith<$Res>? get subject;
-  $ReferenceCopyWith<$Res>? get source;
-  $ReferenceCopyWith<$Res>? get encounter;
-  $ElementCopyWith<$Res>? get statusElement;
-  $ElementCopyWith<$Res>? get dateElement;
-  $CodeableConceptCopyWith<$Res>? get orderedBy;
-  $ElementCopyWith<$Res>? get modeElement;
-  $CodeableConceptCopyWith<$Res>? get emptyReason;
+
+$FhirMetaCopyWith<$Res>? get meta;$ElementCopyWith<$Res>? get implicitRulesElement;$ElementCopyWith<$Res>? get languageElement;$NarrativeCopyWith<$Res>? get text;$ElementCopyWith<$Res>? get titleElement;$CodeableConceptCopyWith<$Res>? get code;$ReferenceCopyWith<$Res>? get subject;$ReferenceCopyWith<$Res>? get source;$ReferenceCopyWith<$Res>? get encounter;$ElementCopyWith<$Res>? get statusElement;$ElementCopyWith<$Res>? get dateElement;$CodeableConceptCopyWith<$Res>? get orderedBy;$ElementCopyWith<$Res>? get modeElement;$CodeableConceptCopyWith<$Res>? get emptyReason;
+
 }
-
 /// @nodoc
-class _$FhirListCopyWithImpl<$Res, $Val extends FhirList>
+class _$FhirListCopyWithImpl<$Res>
     implements $FhirListCopyWith<$Res> {
-  _$FhirListCopyWithImpl(this._value, this._then);
+  _$FhirListCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final FhirList _self;
+  final $Res Function(FhirList) _then;
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? resourceType = null,
-    Object? dbId = freezed,
-    Object? fhirId = freezed,
-    Object? meta = freezed,
-    Object? implicitRules = freezed,
-    Object? implicitRulesElement = freezed,
-    Object? language = freezed,
-    Object? languageElement = freezed,
-    Object? text = freezed,
-    Object? contained = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? identifier = freezed,
-    Object? title = freezed,
-    Object? titleElement = freezed,
-    Object? code = freezed,
-    Object? subject = freezed,
-    Object? source = freezed,
-    Object? encounter = freezed,
-    Object? status = null,
-    Object? statusElement = freezed,
-    Object? date = freezed,
-    Object? dateElement = freezed,
-    Object? orderedBy = freezed,
-    Object? mode = null,
-    Object? modeElement = freezed,
-    Object? note = freezed,
-    Object? entry = freezed,
-    Object? emptyReason = freezed,
-  }) {
-    return _then(_value.copyWith(
-      resourceType: null == resourceType
-          ? _value.resourceType
-          : resourceType // ignore: cast_nullable_to_non_nullable
-              as Dstu2ResourceType,
-      dbId: freezed == dbId
-          ? _value.dbId
-          : dbId // ignore: cast_nullable_to_non_nullable
-              as int?,
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      meta: freezed == meta
-          ? _value.meta
-          : meta // ignore: cast_nullable_to_non_nullable
-              as FhirMeta?,
-      implicitRules: freezed == implicitRules
-          ? _value.implicitRules
-          : implicitRules // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      implicitRulesElement: freezed == implicitRulesElement
-          ? _value.implicitRulesElement
-          : implicitRulesElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      languageElement: freezed == languageElement
-          ? _value.languageElement
-          : languageElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as Narrative?,
-      contained: freezed == contained
-          ? _value.contained
-          : contained // ignore: cast_nullable_to_non_nullable
-              as List<Resource>?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      identifier: freezed == identifier
-          ? _value.identifier
-          : identifier // ignore: cast_nullable_to_non_nullable
-              as List<Identifier>?,
-      title: freezed == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String?,
-      titleElement: freezed == titleElement
-          ? _value.titleElement
-          : titleElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      subject: freezed == subject
-          ? _value.subject
-          : subject // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      source: freezed == source
-          ? _value.source
-          : source // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      encounter: freezed == encounter
-          ? _value.encounter
-          : encounter // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as ListStatus,
-      statusElement: freezed == statusElement
-          ? _value.statusElement
-          : statusElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      date: freezed == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime?,
-      dateElement: freezed == dateElement
-          ? _value.dateElement
-          : dateElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      orderedBy: freezed == orderedBy
-          ? _value.orderedBy
-          : orderedBy // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      mode: null == mode
-          ? _value.mode
-          : mode // ignore: cast_nullable_to_non_nullable
-              as ListMode,
-      modeElement: freezed == modeElement
-          ? _value.modeElement
-          : modeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      note: freezed == note
-          ? _value.note
-          : note // ignore: cast_nullable_to_non_nullable
-              as String?,
-      entry: freezed == entry
-          ? _value.entry
-          : entry // ignore: cast_nullable_to_non_nullable
-              as List<FhirListEntry>?,
-      emptyReason: freezed == emptyReason
-          ? _value.emptyReason
-          : emptyReason // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-    ) as $Val);
+/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? resourceType = null,Object? dbId = freezed,Object? fhirId = freezed,Object? meta = freezed,Object? implicitRules = freezed,Object? implicitRulesElement = freezed,Object? language = freezed,Object? languageElement = freezed,Object? text = freezed,Object? contained = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? identifier = freezed,Object? title = freezed,Object? titleElement = freezed,Object? code = freezed,Object? subject = freezed,Object? source = freezed,Object? encounter = freezed,Object? status = null,Object? statusElement = freezed,Object? date = freezed,Object? dateElement = freezed,Object? orderedBy = freezed,Object? mode = null,Object? modeElement = freezed,Object? note = freezed,Object? entry = freezed,Object? emptyReason = freezed,}) {
+  return _then(_self.copyWith(
+resourceType: null == resourceType ? _self.resourceType : resourceType // ignore: cast_nullable_to_non_nullable
+as Dstu2ResourceType,dbId: freezed == dbId ? _self.dbId : dbId // ignore: cast_nullable_to_non_nullable
+as int?,fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,meta: freezed == meta ? _self.meta : meta // ignore: cast_nullable_to_non_nullable
+as FhirMeta?,implicitRules: freezed == implicitRules ? _self.implicitRules : implicitRules // ignore: cast_nullable_to_non_nullable
+as FhirUri?,implicitRulesElement: freezed == implicitRulesElement ? _self.implicitRulesElement : implicitRulesElement // ignore: cast_nullable_to_non_nullable
+as Element?,language: freezed == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
+as FhirCode?,languageElement: freezed == languageElement ? _self.languageElement : languageElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as Narrative?,contained: freezed == contained ? _self.contained : contained // ignore: cast_nullable_to_non_nullable
+as List<Resource>?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,identifier: freezed == identifier ? _self.identifier : identifier // ignore: cast_nullable_to_non_nullable
+as List<Identifier>?,title: freezed == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String?,titleElement: freezed == titleElement ? _self.titleElement : titleElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,subject: freezed == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
+as Reference?,source: freezed == source ? _self.source : source // ignore: cast_nullable_to_non_nullable
+as Reference?,encounter: freezed == encounter ? _self.encounter : encounter // ignore: cast_nullable_to_non_nullable
+as Reference?,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as ListStatus,statusElement: freezed == statusElement ? _self.statusElement : statusElement // ignore: cast_nullable_to_non_nullable
+as Element?,date: freezed == date ? _self.date : date // ignore: cast_nullable_to_non_nullable
+as FhirDateTime?,dateElement: freezed == dateElement ? _self.dateElement : dateElement // ignore: cast_nullable_to_non_nullable
+as Element?,orderedBy: freezed == orderedBy ? _self.orderedBy : orderedBy // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,mode: null == mode ? _self.mode : mode // ignore: cast_nullable_to_non_nullable
+as ListMode,modeElement: freezed == modeElement ? _self.modeElement : modeElement // ignore: cast_nullable_to_non_nullable
+as Element?,note: freezed == note ? _self.note : note // ignore: cast_nullable_to_non_nullable
+as String?,entry: freezed == entry ? _self.entry : entry // ignore: cast_nullable_to_non_nullable
+as List<FhirListEntry>?,emptyReason: freezed == emptyReason ? _self.emptyReason : emptyReason // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,
+  ));
+}
+/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirMetaCopyWith<$Res>? get meta {
+    if (_self.meta == null) {
+    return null;
   }
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $FhirMetaCopyWith<$Res>? get meta {
-    if (_value.meta == null) {
-      return null;
-    }
-
-    return $FhirMetaCopyWith<$Res>(_value.meta!, (value) {
-      return _then(_value.copyWith(meta: value) as $Val);
-    });
+  return $FhirMetaCopyWith<$Res>(_self.meta!, (value) {
+    return _then(_self.copyWith(meta: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get implicitRulesElement {
+    if (_self.implicitRulesElement == null) {
+    return null;
   }
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get implicitRulesElement {
-    if (_value.implicitRulesElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.implicitRulesElement!, (value) {
-      return _then(_value.copyWith(implicitRulesElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.implicitRulesElement!, (value) {
+    return _then(_self.copyWith(implicitRulesElement: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get languageElement {
+    if (_self.languageElement == null) {
+    return null;
   }
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get languageElement {
-    if (_value.languageElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.languageElement!, (value) {
-      return _then(_value.copyWith(languageElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.languageElement!, (value) {
+    return _then(_self.copyWith(languageElement: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NarrativeCopyWith<$Res>? get text {
+    if (_self.text == null) {
+    return null;
   }
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $NarrativeCopyWith<$Res>? get text {
-    if (_value.text == null) {
-      return null;
-    }
-
-    return $NarrativeCopyWith<$Res>(_value.text!, (value) {
-      return _then(_value.copyWith(text: value) as $Val);
-    });
+  return $NarrativeCopyWith<$Res>(_self.text!, (value) {
+    return _then(_self.copyWith(text: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get titleElement {
+    if (_self.titleElement == null) {
+    return null;
   }
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get titleElement {
-    if (_value.titleElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.titleElement!, (value) {
-      return _then(_value.copyWith(titleElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.titleElement!, (value) {
+    return _then(_self.copyWith(titleElement: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get code {
+    if (_self.code == null) {
+    return null;
   }
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get code {
-    if (_value.code == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.code!, (value) {
-      return _then(_value.copyWith(code: value) as $Val);
-    });
+  return $CodeableConceptCopyWith<$Res>(_self.code!, (value) {
+    return _then(_self.copyWith(code: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get subject {
+    if (_self.subject == null) {
+    return null;
   }
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get subject {
-    if (_value.subject == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.subject!, (value) {
-      return _then(_value.copyWith(subject: value) as $Val);
-    });
+  return $ReferenceCopyWith<$Res>(_self.subject!, (value) {
+    return _then(_self.copyWith(subject: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get source {
+    if (_self.source == null) {
+    return null;
   }
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get source {
-    if (_value.source == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.source!, (value) {
-      return _then(_value.copyWith(source: value) as $Val);
-    });
+  return $ReferenceCopyWith<$Res>(_self.source!, (value) {
+    return _then(_self.copyWith(source: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get encounter {
+    if (_self.encounter == null) {
+    return null;
   }
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res>? get encounter {
-    if (_value.encounter == null) {
-      return null;
-    }
-
-    return $ReferenceCopyWith<$Res>(_value.encounter!, (value) {
-      return _then(_value.copyWith(encounter: value) as $Val);
-    });
+  return $ReferenceCopyWith<$Res>(_self.encounter!, (value) {
+    return _then(_self.copyWith(encounter: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get statusElement {
+    if (_self.statusElement == null) {
+    return null;
   }
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get statusElement {
-    if (_value.statusElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.statusElement!, (value) {
-      return _then(_value.copyWith(statusElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.statusElement!, (value) {
+    return _then(_self.copyWith(statusElement: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dateElement {
+    if (_self.dateElement == null) {
+    return null;
   }
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get dateElement {
-    if (_value.dateElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.dateElement!, (value) {
-      return _then(_value.copyWith(dateElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.dateElement!, (value) {
+    return _then(_self.copyWith(dateElement: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get orderedBy {
+    if (_self.orderedBy == null) {
+    return null;
   }
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get orderedBy {
-    if (_value.orderedBy == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.orderedBy!, (value) {
-      return _then(_value.copyWith(orderedBy: value) as $Val);
-    });
+  return $CodeableConceptCopyWith<$Res>(_self.orderedBy!, (value) {
+    return _then(_self.copyWith(orderedBy: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get modeElement {
+    if (_self.modeElement == null) {
+    return null;
   }
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get modeElement {
-    if (_value.modeElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.modeElement!, (value) {
-      return _then(_value.copyWith(modeElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.modeElement!, (value) {
+    return _then(_self.copyWith(modeElement: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get emptyReason {
+    if (_self.emptyReason == null) {
+    return null;
   }
 
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get emptyReason {
-    if (_value.emptyReason == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.emptyReason!, (value) {
-      return _then(_value.copyWith(emptyReason: value) as $Val);
-    });
-  }
+  return $CodeableConceptCopyWith<$Res>(_self.emptyReason!, (value) {
+    return _then(_self.copyWith(emptyReason: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$FhirListImplCopyWith<$Res>
-    implements $FhirListCopyWith<$Res> {
-  factory _$$FhirListImplCopyWith(
-          _$FhirListImpl value, $Res Function(_$FhirListImpl) then) =
-      __$$FhirListImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList)
-      Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) int? dbId,
-      @JsonKey(name: 'id') FhirId? fhirId,
-      FhirMeta? meta,
-      FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') Element? implicitRulesElement,
-      FhirCode? language,
-      @JsonKey(name: '_language') Element? languageElement,
-      Narrative? text,
-      List<Resource>? contained,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      List<Identifier>? identifier,
-      String? title,
-      @JsonKey(name: '_title') Element? titleElement,
-      CodeableConcept? code,
-      Reference? subject,
-      Reference? source,
-      Reference? encounter,
-      @JsonKey(unknownEnumValue: ListStatus.unknown) ListStatus status,
-      @JsonKey(name: '_status') Element? statusElement,
-      FhirDateTime? date,
-      @JsonKey(name: '_date') Element? dateElement,
-      CodeableConcept? orderedBy,
-      @JsonKey(unknownEnumValue: ListMode.unknown) ListMode mode,
-      @JsonKey(name: '_mode') Element? modeElement,
-      String? note,
-      List<FhirListEntry>? entry,
-      CodeableConcept? emptyReason});
 
-  @override
-  $FhirMetaCopyWith<$Res>? get meta;
-  @override
-  $ElementCopyWith<$Res>? get implicitRulesElement;
-  @override
-  $ElementCopyWith<$Res>? get languageElement;
-  @override
-  $NarrativeCopyWith<$Res>? get text;
-  @override
-  $ElementCopyWith<$Res>? get titleElement;
-  @override
-  $CodeableConceptCopyWith<$Res>? get code;
-  @override
-  $ReferenceCopyWith<$Res>? get subject;
-  @override
-  $ReferenceCopyWith<$Res>? get source;
-  @override
-  $ReferenceCopyWith<$Res>? get encounter;
-  @override
-  $ElementCopyWith<$Res>? get statusElement;
-  @override
-  $ElementCopyWith<$Res>? get dateElement;
-  @override
-  $CodeableConceptCopyWith<$Res>? get orderedBy;
-  @override
-  $ElementCopyWith<$Res>? get modeElement;
-  @override
-  $CodeableConceptCopyWith<$Res>? get emptyReason;
+/// Adds pattern-matching-related methods to [FhirList].
+extension FhirListPatterns on FhirList {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _FhirList value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _FhirList() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _FhirList value)  $default,){
+final _that = this;
+switch (_that) {
+case _FhirList():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _FhirList value)?  $default,){
+final _that = this;
+switch (_that) {
+case _FhirList() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<Identifier>? identifier,  String? title, @JsonKey(name: '_title')  Element? titleElement,  CodeableConcept? code,  Reference? subject,  Reference? source,  Reference? encounter, @JsonKey(unknownEnumValue: ListStatus.unknown)  ListStatus status, @JsonKey(name: '_status')  Element? statusElement,  FhirDateTime? date, @JsonKey(name: '_date')  Element? dateElement,  CodeableConcept? orderedBy, @JsonKey(unknownEnumValue: ListMode.unknown)  ListMode mode, @JsonKey(name: '_mode')  Element? modeElement,  String? note,  List<FhirListEntry>? entry,  CodeableConcept? emptyReason)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _FhirList() when $default != null:
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.identifier,_that.title,_that.titleElement,_that.code,_that.subject,_that.source,_that.encounter,_that.status,_that.statusElement,_that.date,_that.dateElement,_that.orderedBy,_that.mode,_that.modeElement,_that.note,_that.entry,_that.emptyReason);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<Identifier>? identifier,  String? title, @JsonKey(name: '_title')  Element? titleElement,  CodeableConcept? code,  Reference? subject,  Reference? source,  Reference? encounter, @JsonKey(unknownEnumValue: ListStatus.unknown)  ListStatus status, @JsonKey(name: '_status')  Element? statusElement,  FhirDateTime? date, @JsonKey(name: '_date')  Element? dateElement,  CodeableConcept? orderedBy, @JsonKey(unknownEnumValue: ListMode.unknown)  ListMode mode, @JsonKey(name: '_mode')  Element? modeElement,  String? note,  List<FhirListEntry>? entry,  CodeableConcept? emptyReason)  $default,) {final _that = this;
+switch (_that) {
+case _FhirList():
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.identifier,_that.title,_that.titleElement,_that.code,_that.subject,_that.source,_that.encounter,_that.status,_that.statusElement,_that.date,_that.dateElement,_that.orderedBy,_that.mode,_that.modeElement,_that.note,_that.entry,_that.emptyReason);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList)  Dstu2ResourceType resourceType, @JsonKey(includeFromJson: true, includeToJson: false)  int? dbId, @JsonKey(name: 'id')  FhirId? fhirId,  FhirMeta? meta,  FhirUri? implicitRules, @JsonKey(name: '_implicitRules')  Element? implicitRulesElement,  FhirCode? language, @JsonKey(name: '_language')  Element? languageElement,  Narrative? text,  List<Resource>? contained, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension,  List<Identifier>? identifier,  String? title, @JsonKey(name: '_title')  Element? titleElement,  CodeableConcept? code,  Reference? subject,  Reference? source,  Reference? encounter, @JsonKey(unknownEnumValue: ListStatus.unknown)  ListStatus status, @JsonKey(name: '_status')  Element? statusElement,  FhirDateTime? date, @JsonKey(name: '_date')  Element? dateElement,  CodeableConcept? orderedBy, @JsonKey(unknownEnumValue: ListMode.unknown)  ListMode mode, @JsonKey(name: '_mode')  Element? modeElement,  String? note,  List<FhirListEntry>? entry,  CodeableConcept? emptyReason)?  $default,) {final _that = this;
+switch (_that) {
+case _FhirList() when $default != null:
+return $default(_that.resourceType,_that.dbId,_that.fhirId,_that.meta,_that.implicitRules,_that.implicitRulesElement,_that.language,_that.languageElement,_that.text,_that.contained,_that.extension_,_that.modifierExtension,_that.identifier,_that.title,_that.titleElement,_that.code,_that.subject,_that.source,_that.encounter,_that.status,_that.statusElement,_that.date,_that.dateElement,_that.orderedBy,_that.mode,_that.modeElement,_that.note,_that.entry,_that.emptyReason);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$FhirListImplCopyWithImpl<$Res>
-    extends _$FhirListCopyWithImpl<$Res, _$FhirListImpl>
-    implements _$$FhirListImplCopyWith<$Res> {
-  __$$FhirListImplCopyWithImpl(
-      _$FhirListImpl _value, $Res Function(_$FhirListImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? resourceType = null,
-    Object? dbId = freezed,
-    Object? fhirId = freezed,
-    Object? meta = freezed,
-    Object? implicitRules = freezed,
-    Object? implicitRulesElement = freezed,
-    Object? language = freezed,
-    Object? languageElement = freezed,
-    Object? text = freezed,
-    Object? contained = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? identifier = freezed,
-    Object? title = freezed,
-    Object? titleElement = freezed,
-    Object? code = freezed,
-    Object? subject = freezed,
-    Object? source = freezed,
-    Object? encounter = freezed,
-    Object? status = null,
-    Object? statusElement = freezed,
-    Object? date = freezed,
-    Object? dateElement = freezed,
-    Object? orderedBy = freezed,
-    Object? mode = null,
-    Object? modeElement = freezed,
-    Object? note = freezed,
-    Object? entry = freezed,
-    Object? emptyReason = freezed,
-  }) {
-    return _then(_$FhirListImpl(
-      resourceType: null == resourceType
-          ? _value.resourceType
-          : resourceType // ignore: cast_nullable_to_non_nullable
-              as Dstu2ResourceType,
-      dbId: freezed == dbId
-          ? _value.dbId
-          : dbId // ignore: cast_nullable_to_non_nullable
-              as int?,
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      meta: freezed == meta
-          ? _value.meta
-          : meta // ignore: cast_nullable_to_non_nullable
-              as FhirMeta?,
-      implicitRules: freezed == implicitRules
-          ? _value.implicitRules
-          : implicitRules // ignore: cast_nullable_to_non_nullable
-              as FhirUri?,
-      implicitRulesElement: freezed == implicitRulesElement
-          ? _value.implicitRulesElement
-          : implicitRulesElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      language: freezed == language
-          ? _value.language
-          : language // ignore: cast_nullable_to_non_nullable
-              as FhirCode?,
-      languageElement: freezed == languageElement
-          ? _value.languageElement
-          : languageElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      text: freezed == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as Narrative?,
-      contained: freezed == contained
-          ? _value._contained
-          : contained // ignore: cast_nullable_to_non_nullable
-              as List<Resource>?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      identifier: freezed == identifier
-          ? _value._identifier
-          : identifier // ignore: cast_nullable_to_non_nullable
-              as List<Identifier>?,
-      title: freezed == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String?,
-      titleElement: freezed == titleElement
-          ? _value.titleElement
-          : titleElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      code: freezed == code
-          ? _value.code
-          : code // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      subject: freezed == subject
-          ? _value.subject
-          : subject // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      source: freezed == source
-          ? _value.source
-          : source // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      encounter: freezed == encounter
-          ? _value.encounter
-          : encounter // ignore: cast_nullable_to_non_nullable
-              as Reference?,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as ListStatus,
-      statusElement: freezed == statusElement
-          ? _value.statusElement
-          : statusElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      date: freezed == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime?,
-      dateElement: freezed == dateElement
-          ? _value.dateElement
-          : dateElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      orderedBy: freezed == orderedBy
-          ? _value.orderedBy
-          : orderedBy // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      mode: null == mode
-          ? _value.mode
-          : mode // ignore: cast_nullable_to_non_nullable
-              as ListMode,
-      modeElement: freezed == modeElement
-          ? _value.modeElement
-          : modeElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      note: freezed == note
-          ? _value.note
-          : note // ignore: cast_nullable_to_non_nullable
-              as String?,
-      entry: freezed == entry
-          ? _value._entry
-          : entry // ignore: cast_nullable_to_non_nullable
-              as List<FhirListEntry>?,
-      emptyReason: freezed == emptyReason
-          ? _value.emptyReason
-          : emptyReason // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$FhirListImpl extends _FhirList {
-  const _$FhirListImpl(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList)
-      this.resourceType = Dstu2ResourceType.FhirList,
-      @JsonKey(includeFromJson: true, includeToJson: false) this.dbId,
-      @JsonKey(name: 'id') this.fhirId,
-      this.meta,
-      this.implicitRules,
-      @JsonKey(name: '_implicitRules') this.implicitRulesElement,
-      this.language,
-      @JsonKey(name: '_language') this.languageElement,
-      this.text,
-      final List<Resource>? contained,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final List<Identifier>? identifier,
-      this.title,
-      @JsonKey(name: '_title') this.titleElement,
-      this.code,
-      this.subject,
-      this.source,
-      this.encounter,
-      @JsonKey(unknownEnumValue: ListStatus.unknown) required this.status,
-      @JsonKey(name: '_status') this.statusElement,
-      this.date,
-      @JsonKey(name: '_date') this.dateElement,
-      this.orderedBy,
-      @JsonKey(unknownEnumValue: ListMode.unknown) required this.mode,
-      @JsonKey(name: '_mode') this.modeElement,
-      this.note,
-      final List<FhirListEntry>? entry,
-      this.emptyReason})
-      : _contained = contained,
-        _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _identifier = identifier,
-        _entry = entry,
-        super._();
 
-  factory _$FhirListImpl.fromJson(Map<String, dynamic> json) =>
-      _$$FhirListImplFromJson(json);
+class _FhirList extends FhirList {
+  const _FhirList({@JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList) this.resourceType = Dstu2ResourceType.FhirList, @JsonKey(includeFromJson: true, includeToJson: false) this.dbId, @JsonKey(name: 'id') this.fhirId, this.meta, this.implicitRules, @JsonKey(name: '_implicitRules') this.implicitRulesElement, this.language, @JsonKey(name: '_language') this.languageElement, this.text, final  List<Resource>? contained, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, final  List<Identifier>? identifier, this.title, @JsonKey(name: '_title') this.titleElement, this.code, this.subject, this.source, this.encounter, @JsonKey(unknownEnumValue: ListStatus.unknown) required this.status, @JsonKey(name: '_status') this.statusElement, this.date, @JsonKey(name: '_date') this.dateElement, this.orderedBy, @JsonKey(unknownEnumValue: ListMode.unknown) required this.mode, @JsonKey(name: '_mode') this.modeElement, this.note, final  List<FhirListEntry>? entry, this.emptyReason}): _contained = contained,_extension_ = extension_,_modifierExtension = modifierExtension,_identifier = identifier,_entry = entry,super._();
+  factory _FhirList.fromJson(Map<String, dynamic> json) => _$FhirListFromJson(json);
 
-  @override
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList)
-  final Dstu2ResourceType resourceType;
-  @override
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  final int? dbId;
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  @override
-  final FhirMeta? meta;
-  @override
-  final FhirUri? implicitRules;
-  @override
-  @JsonKey(name: '_implicitRules')
-  final Element? implicitRulesElement;
-  @override
-  final FhirCode? language;
-  @override
-  @JsonKey(name: '_language')
-  final Element? languageElement;
-  @override
-  final Narrative? text;
-  final List<Resource>? _contained;
-  @override
-  List<Resource>? get contained {
-    final value = _contained;
-    if (value == null) return null;
-    if (_contained is EqualUnmodifiableListView) return _contained;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<Identifier>? _identifier;
-  @override
-  List<Identifier>? get identifier {
-    final value = _identifier;
-    if (value == null) return null;
-    if (_identifier is EqualUnmodifiableListView) return _identifier;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final String? title;
-  @override
-  @JsonKey(name: '_title')
-  final Element? titleElement;
-  @override
-  final CodeableConcept? code;
-  @override
-  final Reference? subject;
-  @override
-  final Reference? source;
-  @override
-  final Reference? encounter;
-  @override
-  @JsonKey(unknownEnumValue: ListStatus.unknown)
-  final ListStatus status;
-  @override
-  @JsonKey(name: '_status')
-  final Element? statusElement;
-  @override
-  final FhirDateTime? date;
-  @override
-  @JsonKey(name: '_date')
-  final Element? dateElement;
-  @override
-  final CodeableConcept? orderedBy;
-  @override
-  @JsonKey(unknownEnumValue: ListMode.unknown)
-  final ListMode mode;
-  @override
-  @JsonKey(name: '_mode')
-  final Element? modeElement;
-  @override
-  final String? note;
-  final List<FhirListEntry>? _entry;
-  @override
-  List<FhirListEntry>? get entry {
-    final value = _entry;
-    if (value == null) return null;
-    if (_entry is EqualUnmodifiableListView) return _entry;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final CodeableConcept? emptyReason;
-
-  @override
-  String toString() {
-    return 'FhirList(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, identifier: $identifier, title: $title, titleElement: $titleElement, code: $code, subject: $subject, source: $source, encounter: $encounter, status: $status, statusElement: $statusElement, date: $date, dateElement: $dateElement, orderedBy: $orderedBy, mode: $mode, modeElement: $modeElement, note: $note, entry: $entry, emptyReason: $emptyReason)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$FhirListImpl &&
-            (identical(other.resourceType, resourceType) ||
-                other.resourceType == resourceType) &&
-            (identical(other.dbId, dbId) || other.dbId == dbId) &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            (identical(other.meta, meta) || other.meta == meta) &&
-            (identical(other.implicitRules, implicitRules) ||
-                other.implicitRules == implicitRules) &&
-            (identical(other.implicitRulesElement, implicitRulesElement) ||
-                other.implicitRulesElement == implicitRulesElement) &&
-            (identical(other.language, language) ||
-                other.language == language) &&
-            (identical(other.languageElement, languageElement) ||
-                other.languageElement == languageElement) &&
-            (identical(other.text, text) || other.text == text) &&
-            const DeepCollectionEquality()
-                .equals(other._contained, _contained) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            const DeepCollectionEquality()
-                .equals(other._identifier, _identifier) &&
-            (identical(other.title, title) || other.title == title) &&
-            (identical(other.titleElement, titleElement) ||
-                other.titleElement == titleElement) &&
-            (identical(other.code, code) || other.code == code) &&
-            (identical(other.subject, subject) || other.subject == subject) &&
-            (identical(other.source, source) || other.source == source) &&
-            (identical(other.encounter, encounter) ||
-                other.encounter == encounter) &&
-            (identical(other.status, status) || other.status == status) &&
-            (identical(other.statusElement, statusElement) ||
-                other.statusElement == statusElement) &&
-            (identical(other.date, date) || other.date == date) &&
-            (identical(other.dateElement, dateElement) ||
-                other.dateElement == dateElement) &&
-            (identical(other.orderedBy, orderedBy) ||
-                other.orderedBy == orderedBy) &&
-            (identical(other.mode, mode) || other.mode == mode) &&
-            (identical(other.modeElement, modeElement) ||
-                other.modeElement == modeElement) &&
-            (identical(other.note, note) || other.note == note) &&
-            const DeepCollectionEquality().equals(other._entry, _entry) &&
-            (identical(other.emptyReason, emptyReason) ||
-                other.emptyReason == emptyReason));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hashAll([
-        runtimeType,
-        resourceType,
-        dbId,
-        fhirId,
-        meta,
-        implicitRules,
-        implicitRulesElement,
-        language,
-        languageElement,
-        text,
-        const DeepCollectionEquality().hash(_contained),
-        const DeepCollectionEquality().hash(_extension_),
-        const DeepCollectionEquality().hash(_modifierExtension),
-        const DeepCollectionEquality().hash(_identifier),
-        title,
-        titleElement,
-        code,
-        subject,
-        source,
-        encounter,
-        status,
-        statusElement,
-        date,
-        dateElement,
-        orderedBy,
-        mode,
-        modeElement,
-        note,
-        const DeepCollectionEquality().hash(_entry),
-        emptyReason
-      ]);
-
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$FhirListImplCopyWith<_$FhirListImpl> get copyWith =>
-      __$$FhirListImplCopyWithImpl<_$FhirListImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$FhirListImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList) final  Dstu2ResourceType resourceType;
+@override@JsonKey(includeFromJson: true, includeToJson: false) final  int? dbId;
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+@override final  FhirMeta? meta;
+@override final  FhirUri? implicitRules;
+@override@JsonKey(name: '_implicitRules') final  Element? implicitRulesElement;
+@override final  FhirCode? language;
+@override@JsonKey(name: '_language') final  Element? languageElement;
+@override final  Narrative? text;
+ final  List<Resource>? _contained;
+@override List<Resource>? get contained {
+  final value = _contained;
+  if (value == null) return null;
+  if (_contained is EqualUnmodifiableListView) return _contained;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _FhirList extends FhirList {
-  const factory _FhirList(
-      {@JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList)
-      final Dstu2ResourceType resourceType,
-      @JsonKey(includeFromJson: true, includeToJson: false) final int? dbId,
-      @JsonKey(name: 'id') final FhirId? fhirId,
-      final FhirMeta? meta,
-      final FhirUri? implicitRules,
-      @JsonKey(name: '_implicitRules') final Element? implicitRulesElement,
-      final FhirCode? language,
-      @JsonKey(name: '_language') final Element? languageElement,
-      final Narrative? text,
-      final List<Resource>? contained,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      final List<Identifier>? identifier,
-      final String? title,
-      @JsonKey(name: '_title') final Element? titleElement,
-      final CodeableConcept? code,
-      final Reference? subject,
-      final Reference? source,
-      final Reference? encounter,
-      @JsonKey(unknownEnumValue: ListStatus.unknown)
-      required final ListStatus status,
-      @JsonKey(name: '_status') final Element? statusElement,
-      final FhirDateTime? date,
-      @JsonKey(name: '_date') final Element? dateElement,
-      final CodeableConcept? orderedBy,
-      @JsonKey(unknownEnumValue: ListMode.unknown) required final ListMode mode,
-      @JsonKey(name: '_mode') final Element? modeElement,
-      final String? note,
-      final List<FhirListEntry>? entry,
-      final CodeableConcept? emptyReason}) = _$FhirListImpl;
-  const _FhirList._() : super._();
-
-  factory _FhirList.fromJson(Map<String, dynamic> json) =
-      _$FhirListImpl.fromJson;
-
-  @override
-  @JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList)
-  Dstu2ResourceType get resourceType;
-  @override
-  @JsonKey(includeFromJson: true, includeToJson: false)
-  int? get dbId;
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  FhirMeta? get meta;
-  @override
-  FhirUri? get implicitRules;
-  @override
-  @JsonKey(name: '_implicitRules')
-  Element? get implicitRulesElement;
-  @override
-  FhirCode? get language;
-  @override
-  @JsonKey(name: '_language')
-  Element? get languageElement;
-  @override
-  Narrative? get text;
-  @override
-  List<Resource>? get contained;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  List<Identifier>? get identifier;
-  @override
-  String? get title;
-  @override
-  @JsonKey(name: '_title')
-  Element? get titleElement;
-  @override
-  CodeableConcept? get code;
-  @override
-  Reference? get subject;
-  @override
-  Reference? get source;
-  @override
-  Reference? get encounter;
-  @override
-  @JsonKey(unknownEnumValue: ListStatus.unknown)
-  ListStatus get status;
-  @override
-  @JsonKey(name: '_status')
-  Element? get statusElement;
-  @override
-  FhirDateTime? get date;
-  @override
-  @JsonKey(name: '_date')
-  Element? get dateElement;
-  @override
-  CodeableConcept? get orderedBy;
-  @override
-  @JsonKey(unknownEnumValue: ListMode.unknown)
-  ListMode get mode;
-  @override
-  @JsonKey(name: '_mode')
-  Element? get modeElement;
-  @override
-  String? get note;
-  @override
-  List<FhirListEntry>? get entry;
-  @override
-  CodeableConcept? get emptyReason;
-
-  /// Create a copy of FhirList
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$FhirListImplCopyWith<_$FhirListImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-FhirListEntry _$FhirListEntryFromJson(Map<String, dynamic> json) {
-  return _FhirListEntry.fromJson(json);
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+ final  List<Identifier>? _identifier;
+@override List<Identifier>? get identifier {
+  final value = _identifier;
+  if (value == null) return null;
+  if (_identifier is EqualUnmodifiableListView) return _identifier;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  String? title;
+@override@JsonKey(name: '_title') final  Element? titleElement;
+@override final  CodeableConcept? code;
+@override final  Reference? subject;
+@override final  Reference? source;
+@override final  Reference? encounter;
+@override@JsonKey(unknownEnumValue: ListStatus.unknown) final  ListStatus status;
+@override@JsonKey(name: '_status') final  Element? statusElement;
+@override final  FhirDateTime? date;
+@override@JsonKey(name: '_date') final  Element? dateElement;
+@override final  CodeableConcept? orderedBy;
+@override@JsonKey(unknownEnumValue: ListMode.unknown) final  ListMode mode;
+@override@JsonKey(name: '_mode') final  Element? modeElement;
+@override final  String? note;
+ final  List<FhirListEntry>? _entry;
+@override List<FhirListEntry>? get entry {
+  final value = _entry;
+  if (value == null) return null;
+  if (_entry is EqualUnmodifiableListView) return _entry;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  CodeableConcept? emptyReason;
+
+/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$FhirListCopyWith<_FhirList> get copyWith => __$FhirListCopyWithImpl<_FhirList>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$FhirListToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FhirList&&(identical(other.resourceType, resourceType) || other.resourceType == resourceType)&&(identical(other.dbId, dbId) || other.dbId == dbId)&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&(identical(other.meta, meta) || other.meta == meta)&&(identical(other.implicitRules, implicitRules) || other.implicitRules == implicitRules)&&(identical(other.implicitRulesElement, implicitRulesElement) || other.implicitRulesElement == implicitRulesElement)&&(identical(other.language, language) || other.language == language)&&(identical(other.languageElement, languageElement) || other.languageElement == languageElement)&&(identical(other.text, text) || other.text == text)&&const DeepCollectionEquality().equals(other._contained, _contained)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&const DeepCollectionEquality().equals(other._identifier, _identifier)&&(identical(other.title, title) || other.title == title)&&(identical(other.titleElement, titleElement) || other.titleElement == titleElement)&&(identical(other.code, code) || other.code == code)&&(identical(other.subject, subject) || other.subject == subject)&&(identical(other.source, source) || other.source == source)&&(identical(other.encounter, encounter) || other.encounter == encounter)&&(identical(other.status, status) || other.status == status)&&(identical(other.statusElement, statusElement) || other.statusElement == statusElement)&&(identical(other.date, date) || other.date == date)&&(identical(other.dateElement, dateElement) || other.dateElement == dateElement)&&(identical(other.orderedBy, orderedBy) || other.orderedBy == orderedBy)&&(identical(other.mode, mode) || other.mode == mode)&&(identical(other.modeElement, modeElement) || other.modeElement == modeElement)&&(identical(other.note, note) || other.note == note)&&const DeepCollectionEquality().equals(other._entry, _entry)&&(identical(other.emptyReason, emptyReason) || other.emptyReason == emptyReason));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hashAll([runtimeType,resourceType,dbId,fhirId,meta,implicitRules,implicitRulesElement,language,languageElement,text,const DeepCollectionEquality().hash(_contained),const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),const DeepCollectionEquality().hash(_identifier),title,titleElement,code,subject,source,encounter,status,statusElement,date,dateElement,orderedBy,mode,modeElement,note,const DeepCollectionEquality().hash(_entry),emptyReason]);
+
+@override
+String toString() {
+  return 'FhirList(resourceType: $resourceType, dbId: $dbId, fhirId: $fhirId, meta: $meta, implicitRules: $implicitRules, implicitRulesElement: $implicitRulesElement, language: $language, languageElement: $languageElement, text: $text, contained: $contained, extension_: $extension_, modifierExtension: $modifierExtension, identifier: $identifier, title: $title, titleElement: $titleElement, code: $code, subject: $subject, source: $source, encounter: $encounter, status: $status, statusElement: $statusElement, date: $date, dateElement: $dateElement, orderedBy: $orderedBy, mode: $mode, modeElement: $modeElement, note: $note, entry: $entry, emptyReason: $emptyReason)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$FhirListCopyWith<$Res> implements $FhirListCopyWith<$Res> {
+  factory _$FhirListCopyWith(_FhirList value, $Res Function(_FhirList) _then) = __$FhirListCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(unknownEnumValue: Dstu2ResourceType.FhirList) Dstu2ResourceType resourceType,@JsonKey(includeFromJson: true, includeToJson: false) int? dbId,@JsonKey(name: 'id') FhirId? fhirId, FhirMeta? meta, FhirUri? implicitRules,@JsonKey(name: '_implicitRules') Element? implicitRulesElement, FhirCode? language,@JsonKey(name: '_language') Element? languageElement, Narrative? text, List<Resource>? contained,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension, List<Identifier>? identifier, String? title,@JsonKey(name: '_title') Element? titleElement, CodeableConcept? code, Reference? subject, Reference? source, Reference? encounter,@JsonKey(unknownEnumValue: ListStatus.unknown) ListStatus status,@JsonKey(name: '_status') Element? statusElement, FhirDateTime? date,@JsonKey(name: '_date') Element? dateElement, CodeableConcept? orderedBy,@JsonKey(unknownEnumValue: ListMode.unknown) ListMode mode,@JsonKey(name: '_mode') Element? modeElement, String? note, List<FhirListEntry>? entry, CodeableConcept? emptyReason
+});
+
+
+@override $FhirMetaCopyWith<$Res>? get meta;@override $ElementCopyWith<$Res>? get implicitRulesElement;@override $ElementCopyWith<$Res>? get languageElement;@override $NarrativeCopyWith<$Res>? get text;@override $ElementCopyWith<$Res>? get titleElement;@override $CodeableConceptCopyWith<$Res>? get code;@override $ReferenceCopyWith<$Res>? get subject;@override $ReferenceCopyWith<$Res>? get source;@override $ReferenceCopyWith<$Res>? get encounter;@override $ElementCopyWith<$Res>? get statusElement;@override $ElementCopyWith<$Res>? get dateElement;@override $CodeableConceptCopyWith<$Res>? get orderedBy;@override $ElementCopyWith<$Res>? get modeElement;@override $CodeableConceptCopyWith<$Res>? get emptyReason;
+
+}
+/// @nodoc
+class __$FhirListCopyWithImpl<$Res>
+    implements _$FhirListCopyWith<$Res> {
+  __$FhirListCopyWithImpl(this._self, this._then);
+
+  final _FhirList _self;
+  final $Res Function(_FhirList) _then;
+
+/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? resourceType = null,Object? dbId = freezed,Object? fhirId = freezed,Object? meta = freezed,Object? implicitRules = freezed,Object? implicitRulesElement = freezed,Object? language = freezed,Object? languageElement = freezed,Object? text = freezed,Object? contained = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? identifier = freezed,Object? title = freezed,Object? titleElement = freezed,Object? code = freezed,Object? subject = freezed,Object? source = freezed,Object? encounter = freezed,Object? status = null,Object? statusElement = freezed,Object? date = freezed,Object? dateElement = freezed,Object? orderedBy = freezed,Object? mode = null,Object? modeElement = freezed,Object? note = freezed,Object? entry = freezed,Object? emptyReason = freezed,}) {
+  return _then(_FhirList(
+resourceType: null == resourceType ? _self.resourceType : resourceType // ignore: cast_nullable_to_non_nullable
+as Dstu2ResourceType,dbId: freezed == dbId ? _self.dbId : dbId // ignore: cast_nullable_to_non_nullable
+as int?,fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,meta: freezed == meta ? _self.meta : meta // ignore: cast_nullable_to_non_nullable
+as FhirMeta?,implicitRules: freezed == implicitRules ? _self.implicitRules : implicitRules // ignore: cast_nullable_to_non_nullable
+as FhirUri?,implicitRulesElement: freezed == implicitRulesElement ? _self.implicitRulesElement : implicitRulesElement // ignore: cast_nullable_to_non_nullable
+as Element?,language: freezed == language ? _self.language : language // ignore: cast_nullable_to_non_nullable
+as FhirCode?,languageElement: freezed == languageElement ? _self.languageElement : languageElement // ignore: cast_nullable_to_non_nullable
+as Element?,text: freezed == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as Narrative?,contained: freezed == contained ? _self._contained : contained // ignore: cast_nullable_to_non_nullable
+as List<Resource>?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,identifier: freezed == identifier ? _self._identifier : identifier // ignore: cast_nullable_to_non_nullable
+as List<Identifier>?,title: freezed == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String?,titleElement: freezed == titleElement ? _self.titleElement : titleElement // ignore: cast_nullable_to_non_nullable
+as Element?,code: freezed == code ? _self.code : code // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,subject: freezed == subject ? _self.subject : subject // ignore: cast_nullable_to_non_nullable
+as Reference?,source: freezed == source ? _self.source : source // ignore: cast_nullable_to_non_nullable
+as Reference?,encounter: freezed == encounter ? _self.encounter : encounter // ignore: cast_nullable_to_non_nullable
+as Reference?,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as ListStatus,statusElement: freezed == statusElement ? _self.statusElement : statusElement // ignore: cast_nullable_to_non_nullable
+as Element?,date: freezed == date ? _self.date : date // ignore: cast_nullable_to_non_nullable
+as FhirDateTime?,dateElement: freezed == dateElement ? _self.dateElement : dateElement // ignore: cast_nullable_to_non_nullable
+as Element?,orderedBy: freezed == orderedBy ? _self.orderedBy : orderedBy // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,mode: null == mode ? _self.mode : mode // ignore: cast_nullable_to_non_nullable
+as ListMode,modeElement: freezed == modeElement ? _self.modeElement : modeElement // ignore: cast_nullable_to_non_nullable
+as Element?,note: freezed == note ? _self.note : note // ignore: cast_nullable_to_non_nullable
+as String?,entry: freezed == entry ? _self._entry : entry // ignore: cast_nullable_to_non_nullable
+as List<FhirListEntry>?,emptyReason: freezed == emptyReason ? _self.emptyReason : emptyReason // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,
+  ));
+}
+
+/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$FhirMetaCopyWith<$Res>? get meta {
+    if (_self.meta == null) {
+    return null;
+  }
+
+  return $FhirMetaCopyWith<$Res>(_self.meta!, (value) {
+    return _then(_self.copyWith(meta: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get implicitRulesElement {
+    if (_self.implicitRulesElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.implicitRulesElement!, (value) {
+    return _then(_self.copyWith(implicitRulesElement: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get languageElement {
+    if (_self.languageElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.languageElement!, (value) {
+    return _then(_self.copyWith(languageElement: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NarrativeCopyWith<$Res>? get text {
+    if (_self.text == null) {
+    return null;
+  }
+
+  return $NarrativeCopyWith<$Res>(_self.text!, (value) {
+    return _then(_self.copyWith(text: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get titleElement {
+    if (_self.titleElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.titleElement!, (value) {
+    return _then(_self.copyWith(titleElement: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get code {
+    if (_self.code == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.code!, (value) {
+    return _then(_self.copyWith(code: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get subject {
+    if (_self.subject == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.subject!, (value) {
+    return _then(_self.copyWith(subject: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get source {
+    if (_self.source == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.source!, (value) {
+    return _then(_self.copyWith(source: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res>? get encounter {
+    if (_self.encounter == null) {
+    return null;
+  }
+
+  return $ReferenceCopyWith<$Res>(_self.encounter!, (value) {
+    return _then(_self.copyWith(encounter: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get statusElement {
+    if (_self.statusElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.statusElement!, (value) {
+    return _then(_self.copyWith(statusElement: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dateElement {
+    if (_self.dateElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.dateElement!, (value) {
+    return _then(_self.copyWith(dateElement: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get orderedBy {
+    if (_self.orderedBy == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.orderedBy!, (value) {
+    return _then(_self.copyWith(orderedBy: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get modeElement {
+    if (_self.modeElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.modeElement!, (value) {
+    return _then(_self.copyWith(modeElement: value));
+  });
+}/// Create a copy of FhirList
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get emptyReason {
+    if (_self.emptyReason == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.emptyReason!, (value) {
+    return _then(_self.copyWith(emptyReason: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$FhirListEntry {
-  @JsonKey(name: 'id')
-  FhirId? get fhirId => throw _privateConstructorUsedError;
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ => throw _privateConstructorUsedError;
-  List<FhirExtension>? get modifierExtension =>
-      throw _privateConstructorUsedError;
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments => throw _privateConstructorUsedError;
-  CodeableConcept? get flag => throw _privateConstructorUsedError;
-  FhirBoolean? get deleted => throw _privateConstructorUsedError;
-  @JsonKey(name: '_deleted')
-  Element? get deletedElement => throw _privateConstructorUsedError;
-  FhirDateTime? get date => throw _privateConstructorUsedError;
-  @JsonKey(name: '_date')
-  Element? get dateElement => throw _privateConstructorUsedError;
-  Reference get item => throw _privateConstructorUsedError;
+
+@JsonKey(name: 'id') FhirId? get fhirId;@JsonKey(name: 'extension') List<FhirExtension>? get extension_; List<FhirExtension>? get modifierExtension;@JsonKey(name: 'fhir_comments') List<String>? get fhirComments; CodeableConcept? get flag; FhirBoolean? get deleted;@JsonKey(name: '_deleted') Element? get deletedElement; FhirDateTime? get date;@JsonKey(name: '_date') Element? get dateElement; Reference get item;
+/// Create a copy of FhirListEntry
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$FhirListEntryCopyWith<FhirListEntry> get copyWith => _$FhirListEntryCopyWithImpl<FhirListEntry>(this as FhirListEntry, _$identity);
 
   /// Serializes this FhirListEntry to a JSON map.
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
+  Map<String, dynamic> toJson();
 
-  /// Create a copy of FhirListEntry
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  $FhirListEntryCopyWith<FhirListEntry> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is FhirListEntry&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other.extension_, extension_)&&const DeepCollectionEquality().equals(other.modifierExtension, modifierExtension)&&const DeepCollectionEquality().equals(other.fhirComments, fhirComments)&&(identical(other.flag, flag) || other.flag == flag)&&(identical(other.deleted, deleted) || other.deleted == deleted)&&(identical(other.deletedElement, deletedElement) || other.deletedElement == deletedElement)&&(identical(other.date, date) || other.date == date)&&(identical(other.dateElement, dateElement) || other.dateElement == dateElement)&&(identical(other.item, item) || other.item == item));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(extension_),const DeepCollectionEquality().hash(modifierExtension),const DeepCollectionEquality().hash(fhirComments),flag,deleted,deletedElement,date,dateElement,item);
+
+@override
+String toString() {
+  return 'FhirListEntry(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, flag: $flag, deleted: $deleted, deletedElement: $deletedElement, date: $date, dateElement: $dateElement, item: $item)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $FhirListEntryCopyWith<$Res> {
-  factory $FhirListEntryCopyWith(
-          FhirListEntry value, $Res Function(FhirListEntry) then) =
-      _$FhirListEntryCopyWithImpl<$Res, FhirListEntry>;
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') List<String>? fhirComments,
-      CodeableConcept? flag,
-      FhirBoolean? deleted,
-      @JsonKey(name: '_deleted') Element? deletedElement,
-      FhirDateTime? date,
-      @JsonKey(name: '_date') Element? dateElement,
-      Reference item});
+abstract mixin class $FhirListEntryCopyWith<$Res>  {
+  factory $FhirListEntryCopyWith(FhirListEntry value, $Res Function(FhirListEntry) _then) = _$FhirListEntryCopyWithImpl;
+@useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(name: 'fhir_comments') List<String>? fhirComments, CodeableConcept? flag, FhirBoolean? deleted,@JsonKey(name: '_deleted') Element? deletedElement, FhirDateTime? date,@JsonKey(name: '_date') Element? dateElement, Reference item
+});
 
-  $CodeableConceptCopyWith<$Res>? get flag;
-  $ElementCopyWith<$Res>? get deletedElement;
-  $ElementCopyWith<$Res>? get dateElement;
-  $ReferenceCopyWith<$Res> get item;
+
+$CodeableConceptCopyWith<$Res>? get flag;$ElementCopyWith<$Res>? get deletedElement;$ElementCopyWith<$Res>? get dateElement;$ReferenceCopyWith<$Res> get item;
+
 }
-
 /// @nodoc
-class _$FhirListEntryCopyWithImpl<$Res, $Val extends FhirListEntry>
+class _$FhirListEntryCopyWithImpl<$Res>
     implements $FhirListEntryCopyWith<$Res> {
-  _$FhirListEntryCopyWithImpl(this._value, this._then);
+  _$FhirListEntryCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final FhirListEntry _self;
+  final $Res Function(FhirListEntry) _then;
 
-  /// Create a copy of FhirListEntry
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? fhirComments = freezed,
-    Object? flag = freezed,
-    Object? deleted = freezed,
-    Object? deletedElement = freezed,
-    Object? date = freezed,
-    Object? dateElement = freezed,
-    Object? item = null,
-  }) {
-    return _then(_value.copyWith(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value.extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value.modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      fhirComments: freezed == fhirComments
-          ? _value.fhirComments
-          : fhirComments // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      flag: freezed == flag
-          ? _value.flag
-          : flag // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      deleted: freezed == deleted
-          ? _value.deleted
-          : deleted // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      deletedElement: freezed == deletedElement
-          ? _value.deletedElement
-          : deletedElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      date: freezed == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime?,
-      dateElement: freezed == dateElement
-          ? _value.dateElement
-          : dateElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      item: null == item
-          ? _value.item
-          : item // ignore: cast_nullable_to_non_nullable
-              as Reference,
-    ) as $Val);
+/// Create a copy of FhirListEntry
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? fhirComments = freezed,Object? flag = freezed,Object? deleted = freezed,Object? deletedElement = freezed,Object? date = freezed,Object? dateElement = freezed,Object? item = null,}) {
+  return _then(_self.copyWith(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self.extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self.modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,fhirComments: freezed == fhirComments ? _self.fhirComments : fhirComments // ignore: cast_nullable_to_non_nullable
+as List<String>?,flag: freezed == flag ? _self.flag : flag // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,deleted: freezed == deleted ? _self.deleted : deleted // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,deletedElement: freezed == deletedElement ? _self.deletedElement : deletedElement // ignore: cast_nullable_to_non_nullable
+as Element?,date: freezed == date ? _self.date : date // ignore: cast_nullable_to_non_nullable
+as FhirDateTime?,dateElement: freezed == dateElement ? _self.dateElement : dateElement // ignore: cast_nullable_to_non_nullable
+as Element?,item: null == item ? _self.item : item // ignore: cast_nullable_to_non_nullable
+as Reference,
+  ));
+}
+/// Create a copy of FhirListEntry
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get flag {
+    if (_self.flag == null) {
+    return null;
   }
 
-  /// Create a copy of FhirListEntry
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $CodeableConceptCopyWith<$Res>? get flag {
-    if (_value.flag == null) {
-      return null;
-    }
-
-    return $CodeableConceptCopyWith<$Res>(_value.flag!, (value) {
-      return _then(_value.copyWith(flag: value) as $Val);
-    });
+  return $CodeableConceptCopyWith<$Res>(_self.flag!, (value) {
+    return _then(_self.copyWith(flag: value));
+  });
+}/// Create a copy of FhirListEntry
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get deletedElement {
+    if (_self.deletedElement == null) {
+    return null;
   }
 
-  /// Create a copy of FhirListEntry
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get deletedElement {
-    if (_value.deletedElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.deletedElement!, (value) {
-      return _then(_value.copyWith(deletedElement: value) as $Val);
-    });
+  return $ElementCopyWith<$Res>(_self.deletedElement!, (value) {
+    return _then(_self.copyWith(deletedElement: value));
+  });
+}/// Create a copy of FhirListEntry
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dateElement {
+    if (_self.dateElement == null) {
+    return null;
   }
 
-  /// Create a copy of FhirListEntry
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ElementCopyWith<$Res>? get dateElement {
-    if (_value.dateElement == null) {
-      return null;
-    }
-
-    return $ElementCopyWith<$Res>(_value.dateElement!, (value) {
-      return _then(_value.copyWith(dateElement: value) as $Val);
-    });
-  }
-
-  /// Create a copy of FhirListEntry
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @pragma('vm:prefer-inline')
-  $ReferenceCopyWith<$Res> get item {
-    return $ReferenceCopyWith<$Res>(_value.item, (value) {
-      return _then(_value.copyWith(item: value) as $Val);
-    });
-  }
+  return $ElementCopyWith<$Res>(_self.dateElement!, (value) {
+    return _then(_self.copyWith(dateElement: value));
+  });
+}/// Create a copy of FhirListEntry
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res> get item {
+  
+  return $ReferenceCopyWith<$Res>(_self.item, (value) {
+    return _then(_self.copyWith(item: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$FhirListEntryImplCopyWith<$Res>
-    implements $FhirListEntryCopyWith<$Res> {
-  factory _$$FhirListEntryImplCopyWith(
-          _$FhirListEntryImpl value, $Res Function(_$FhirListEntryImpl) then) =
-      __$$FhirListEntryImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {@JsonKey(name: 'id') FhirId? fhirId,
-      @JsonKey(name: 'extension') List<FhirExtension>? extension_,
-      List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') List<String>? fhirComments,
-      CodeableConcept? flag,
-      FhirBoolean? deleted,
-      @JsonKey(name: '_deleted') Element? deletedElement,
-      FhirDateTime? date,
-      @JsonKey(name: '_date') Element? dateElement,
-      Reference item});
 
-  @override
-  $CodeableConceptCopyWith<$Res>? get flag;
-  @override
-  $ElementCopyWith<$Res>? get deletedElement;
-  @override
-  $ElementCopyWith<$Res>? get dateElement;
-  @override
-  $ReferenceCopyWith<$Res> get item;
+/// Adds pattern-matching-related methods to [FhirListEntry].
+extension FhirListEntryPatterns on FhirListEntry {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _FhirListEntry value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _FhirListEntry() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _FhirListEntry value)  $default,){
+final _that = this;
+switch (_that) {
+case _FhirListEntry():
+return $default(_that);}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _FhirListEntry value)?  $default,){
+final _that = this;
+switch (_that) {
+case _FhirListEntry() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  CodeableConcept? flag,  FhirBoolean? deleted, @JsonKey(name: '_deleted')  Element? deletedElement,  FhirDateTime? date, @JsonKey(name: '_date')  Element? dateElement,  Reference item)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _FhirListEntry() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.flag,_that.deleted,_that.deletedElement,_that.date,_that.dateElement,_that.item);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  CodeableConcept? flag,  FhirBoolean? deleted, @JsonKey(name: '_deleted')  Element? deletedElement,  FhirDateTime? date, @JsonKey(name: '_date')  Element? dateElement,  Reference item)  $default,) {final _that = this;
+switch (_that) {
+case _FhirListEntry():
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.flag,_that.deleted,_that.deletedElement,_that.date,_that.dateElement,_that.item);}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function(@JsonKey(name: 'id')  FhirId? fhirId, @JsonKey(name: 'extension')  List<FhirExtension>? extension_,  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments')  List<String>? fhirComments,  CodeableConcept? flag,  FhirBoolean? deleted, @JsonKey(name: '_deleted')  Element? deletedElement,  FhirDateTime? date, @JsonKey(name: '_date')  Element? dateElement,  Reference item)?  $default,) {final _that = this;
+switch (_that) {
+case _FhirListEntry() when $default != null:
+return $default(_that.fhirId,_that.extension_,_that.modifierExtension,_that.fhirComments,_that.flag,_that.deleted,_that.deletedElement,_that.date,_that.dateElement,_that.item);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$FhirListEntryImplCopyWithImpl<$Res>
-    extends _$FhirListEntryCopyWithImpl<$Res, _$FhirListEntryImpl>
-    implements _$$FhirListEntryImplCopyWith<$Res> {
-  __$$FhirListEntryImplCopyWithImpl(
-      _$FhirListEntryImpl _value, $Res Function(_$FhirListEntryImpl) _then)
-      : super(_value, _then);
-
-  /// Create a copy of FhirListEntry
-  /// with the given fields replaced by the non-null parameter values.
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? fhirId = freezed,
-    Object? extension_ = freezed,
-    Object? modifierExtension = freezed,
-    Object? fhirComments = freezed,
-    Object? flag = freezed,
-    Object? deleted = freezed,
-    Object? deletedElement = freezed,
-    Object? date = freezed,
-    Object? dateElement = freezed,
-    Object? item = null,
-  }) {
-    return _then(_$FhirListEntryImpl(
-      fhirId: freezed == fhirId
-          ? _value.fhirId
-          : fhirId // ignore: cast_nullable_to_non_nullable
-              as FhirId?,
-      extension_: freezed == extension_
-          ? _value._extension_
-          : extension_ // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      modifierExtension: freezed == modifierExtension
-          ? _value._modifierExtension
-          : modifierExtension // ignore: cast_nullable_to_non_nullable
-              as List<FhirExtension>?,
-      fhirComments: freezed == fhirComments
-          ? _value._fhirComments
-          : fhirComments // ignore: cast_nullable_to_non_nullable
-              as List<String>?,
-      flag: freezed == flag
-          ? _value.flag
-          : flag // ignore: cast_nullable_to_non_nullable
-              as CodeableConcept?,
-      deleted: freezed == deleted
-          ? _value.deleted
-          : deleted // ignore: cast_nullable_to_non_nullable
-              as FhirBoolean?,
-      deletedElement: freezed == deletedElement
-          ? _value.deletedElement
-          : deletedElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      date: freezed == date
-          ? _value.date
-          : date // ignore: cast_nullable_to_non_nullable
-              as FhirDateTime?,
-      dateElement: freezed == dateElement
-          ? _value.dateElement
-          : dateElement // ignore: cast_nullable_to_non_nullable
-              as Element?,
-      item: null == item
-          ? _value.item
-          : item // ignore: cast_nullable_to_non_nullable
-              as Reference,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$FhirListEntryImpl extends _FhirListEntry {
-  const _$FhirListEntryImpl(
-      {@JsonKey(name: 'id') this.fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') final List<String>? fhirComments,
-      this.flag,
-      this.deleted,
-      @JsonKey(name: '_deleted') this.deletedElement,
-      this.date,
-      @JsonKey(name: '_date') this.dateElement,
-      required this.item})
-      : _extension_ = extension_,
-        _modifierExtension = modifierExtension,
-        _fhirComments = fhirComments,
-        super._();
 
-  factory _$FhirListEntryImpl.fromJson(Map<String, dynamic> json) =>
-      _$$FhirListEntryImplFromJson(json);
+class _FhirListEntry extends FhirListEntry {
+  const _FhirListEntry({@JsonKey(name: 'id') this.fhirId, @JsonKey(name: 'extension') final  List<FhirExtension>? extension_, final  List<FhirExtension>? modifierExtension, @JsonKey(name: 'fhir_comments') final  List<String>? fhirComments, this.flag, this.deleted, @JsonKey(name: '_deleted') this.deletedElement, this.date, @JsonKey(name: '_date') this.dateElement, required this.item}): _extension_ = extension_,_modifierExtension = modifierExtension,_fhirComments = fhirComments,super._();
+  factory _FhirListEntry.fromJson(Map<String, dynamic> json) => _$FhirListEntryFromJson(json);
 
-  @override
-  @JsonKey(name: 'id')
-  final FhirId? fhirId;
-  final List<FhirExtension>? _extension_;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_ {
-    final value = _extension_;
-    if (value == null) return null;
-    if (_extension_ is EqualUnmodifiableListView) return _extension_;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<FhirExtension>? _modifierExtension;
-  @override
-  List<FhirExtension>? get modifierExtension {
-    final value = _modifierExtension;
-    if (value == null) return null;
-    if (_modifierExtension is EqualUnmodifiableListView)
-      return _modifierExtension;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  final List<String>? _fhirComments;
-  @override
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments {
-    final value = _fhirComments;
-    if (value == null) return null;
-    if (_fhirComments is EqualUnmodifiableListView) return _fhirComments;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(value);
-  }
-
-  @override
-  final CodeableConcept? flag;
-  @override
-  final FhirBoolean? deleted;
-  @override
-  @JsonKey(name: '_deleted')
-  final Element? deletedElement;
-  @override
-  final FhirDateTime? date;
-  @override
-  @JsonKey(name: '_date')
-  final Element? dateElement;
-  @override
-  final Reference item;
-
-  @override
-  String toString() {
-    return 'FhirListEntry(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, flag: $flag, deleted: $deleted, deletedElement: $deletedElement, date: $date, dateElement: $dateElement, item: $item)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$FhirListEntryImpl &&
-            (identical(other.fhirId, fhirId) || other.fhirId == fhirId) &&
-            const DeepCollectionEquality()
-                .equals(other._extension_, _extension_) &&
-            const DeepCollectionEquality()
-                .equals(other._modifierExtension, _modifierExtension) &&
-            const DeepCollectionEquality()
-                .equals(other._fhirComments, _fhirComments) &&
-            (identical(other.flag, flag) || other.flag == flag) &&
-            (identical(other.deleted, deleted) || other.deleted == deleted) &&
-            (identical(other.deletedElement, deletedElement) ||
-                other.deletedElement == deletedElement) &&
-            (identical(other.date, date) || other.date == date) &&
-            (identical(other.dateElement, dateElement) ||
-                other.dateElement == dateElement) &&
-            (identical(other.item, item) || other.item == item));
-  }
-
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      fhirId,
-      const DeepCollectionEquality().hash(_extension_),
-      const DeepCollectionEquality().hash(_modifierExtension),
-      const DeepCollectionEquality().hash(_fhirComments),
-      flag,
-      deleted,
-      deletedElement,
-      date,
-      dateElement,
-      item);
-
-  /// Create a copy of FhirListEntry
-  /// with the given fields replaced by the non-null parameter values.
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$FhirListEntryImplCopyWith<_$FhirListEntryImpl> get copyWith =>
-      __$$FhirListEntryImplCopyWithImpl<_$FhirListEntryImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$FhirListEntryImplToJson(
-      this,
-    );
-  }
+@override@JsonKey(name: 'id') final  FhirId? fhirId;
+ final  List<FhirExtension>? _extension_;
+@override@JsonKey(name: 'extension') List<FhirExtension>? get extension_ {
+  final value = _extension_;
+  if (value == null) return null;
+  if (_extension_ is EqualUnmodifiableListView) return _extension_;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
 
-abstract class _FhirListEntry extends FhirListEntry {
-  const factory _FhirListEntry(
-      {@JsonKey(name: 'id') final FhirId? fhirId,
-      @JsonKey(name: 'extension') final List<FhirExtension>? extension_,
-      final List<FhirExtension>? modifierExtension,
-      @JsonKey(name: 'fhir_comments') final List<String>? fhirComments,
-      final CodeableConcept? flag,
-      final FhirBoolean? deleted,
-      @JsonKey(name: '_deleted') final Element? deletedElement,
-      final FhirDateTime? date,
-      @JsonKey(name: '_date') final Element? dateElement,
-      required final Reference item}) = _$FhirListEntryImpl;
-  const _FhirListEntry._() : super._();
-
-  factory _FhirListEntry.fromJson(Map<String, dynamic> json) =
-      _$FhirListEntryImpl.fromJson;
-
-  @override
-  @JsonKey(name: 'id')
-  FhirId? get fhirId;
-  @override
-  @JsonKey(name: 'extension')
-  List<FhirExtension>? get extension_;
-  @override
-  List<FhirExtension>? get modifierExtension;
-  @override
-  @JsonKey(name: 'fhir_comments')
-  List<String>? get fhirComments;
-  @override
-  CodeableConcept? get flag;
-  @override
-  FhirBoolean? get deleted;
-  @override
-  @JsonKey(name: '_deleted')
-  Element? get deletedElement;
-  @override
-  FhirDateTime? get date;
-  @override
-  @JsonKey(name: '_date')
-  Element? get dateElement;
-  @override
-  Reference get item;
-
-  /// Create a copy of FhirListEntry
-  /// with the given fields replaced by the non-null parameter values.
-  @override
-  @JsonKey(includeFromJson: false, includeToJson: false)
-  _$$FhirListEntryImplCopyWith<_$FhirListEntryImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<FhirExtension>? _modifierExtension;
+@override List<FhirExtension>? get modifierExtension {
+  final value = _modifierExtension;
+  if (value == null) return null;
+  if (_modifierExtension is EqualUnmodifiableListView) return _modifierExtension;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
 }
+
+ final  List<String>? _fhirComments;
+@override@JsonKey(name: 'fhir_comments') List<String>? get fhirComments {
+  final value = _fhirComments;
+  if (value == null) return null;
+  if (_fhirComments is EqualUnmodifiableListView) return _fhirComments;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(value);
+}
+
+@override final  CodeableConcept? flag;
+@override final  FhirBoolean? deleted;
+@override@JsonKey(name: '_deleted') final  Element? deletedElement;
+@override final  FhirDateTime? date;
+@override@JsonKey(name: '_date') final  Element? dateElement;
+@override final  Reference item;
+
+/// Create a copy of FhirListEntry
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$FhirListEntryCopyWith<_FhirListEntry> get copyWith => __$FhirListEntryCopyWithImpl<_FhirListEntry>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$FhirListEntryToJson(this, );
+}
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _FhirListEntry&&(identical(other.fhirId, fhirId) || other.fhirId == fhirId)&&const DeepCollectionEquality().equals(other._extension_, _extension_)&&const DeepCollectionEquality().equals(other._modifierExtension, _modifierExtension)&&const DeepCollectionEquality().equals(other._fhirComments, _fhirComments)&&(identical(other.flag, flag) || other.flag == flag)&&(identical(other.deleted, deleted) || other.deleted == deleted)&&(identical(other.deletedElement, deletedElement) || other.deletedElement == deletedElement)&&(identical(other.date, date) || other.date == date)&&(identical(other.dateElement, dateElement) || other.dateElement == dateElement)&&(identical(other.item, item) || other.item == item));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,fhirId,const DeepCollectionEquality().hash(_extension_),const DeepCollectionEquality().hash(_modifierExtension),const DeepCollectionEquality().hash(_fhirComments),flag,deleted,deletedElement,date,dateElement,item);
+
+@override
+String toString() {
+  return 'FhirListEntry(fhirId: $fhirId, extension_: $extension_, modifierExtension: $modifierExtension, fhirComments: $fhirComments, flag: $flag, deleted: $deleted, deletedElement: $deletedElement, date: $date, dateElement: $dateElement, item: $item)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$FhirListEntryCopyWith<$Res> implements $FhirListEntryCopyWith<$Res> {
+  factory _$FhirListEntryCopyWith(_FhirListEntry value, $Res Function(_FhirListEntry) _then) = __$FhirListEntryCopyWithImpl;
+@override @useResult
+$Res call({
+@JsonKey(name: 'id') FhirId? fhirId,@JsonKey(name: 'extension') List<FhirExtension>? extension_, List<FhirExtension>? modifierExtension,@JsonKey(name: 'fhir_comments') List<String>? fhirComments, CodeableConcept? flag, FhirBoolean? deleted,@JsonKey(name: '_deleted') Element? deletedElement, FhirDateTime? date,@JsonKey(name: '_date') Element? dateElement, Reference item
+});
+
+
+@override $CodeableConceptCopyWith<$Res>? get flag;@override $ElementCopyWith<$Res>? get deletedElement;@override $ElementCopyWith<$Res>? get dateElement;@override $ReferenceCopyWith<$Res> get item;
+
+}
+/// @nodoc
+class __$FhirListEntryCopyWithImpl<$Res>
+    implements _$FhirListEntryCopyWith<$Res> {
+  __$FhirListEntryCopyWithImpl(this._self, this._then);
+
+  final _FhirListEntry _self;
+  final $Res Function(_FhirListEntry) _then;
+
+/// Create a copy of FhirListEntry
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? fhirId = freezed,Object? extension_ = freezed,Object? modifierExtension = freezed,Object? fhirComments = freezed,Object? flag = freezed,Object? deleted = freezed,Object? deletedElement = freezed,Object? date = freezed,Object? dateElement = freezed,Object? item = null,}) {
+  return _then(_FhirListEntry(
+fhirId: freezed == fhirId ? _self.fhirId : fhirId // ignore: cast_nullable_to_non_nullable
+as FhirId?,extension_: freezed == extension_ ? _self._extension_ : extension_ // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,modifierExtension: freezed == modifierExtension ? _self._modifierExtension : modifierExtension // ignore: cast_nullable_to_non_nullable
+as List<FhirExtension>?,fhirComments: freezed == fhirComments ? _self._fhirComments : fhirComments // ignore: cast_nullable_to_non_nullable
+as List<String>?,flag: freezed == flag ? _self.flag : flag // ignore: cast_nullable_to_non_nullable
+as CodeableConcept?,deleted: freezed == deleted ? _self.deleted : deleted // ignore: cast_nullable_to_non_nullable
+as FhirBoolean?,deletedElement: freezed == deletedElement ? _self.deletedElement : deletedElement // ignore: cast_nullable_to_non_nullable
+as Element?,date: freezed == date ? _self.date : date // ignore: cast_nullable_to_non_nullable
+as FhirDateTime?,dateElement: freezed == dateElement ? _self.dateElement : dateElement // ignore: cast_nullable_to_non_nullable
+as Element?,item: null == item ? _self.item : item // ignore: cast_nullable_to_non_nullable
+as Reference,
+  ));
+}
+
+/// Create a copy of FhirListEntry
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CodeableConceptCopyWith<$Res>? get flag {
+    if (_self.flag == null) {
+    return null;
+  }
+
+  return $CodeableConceptCopyWith<$Res>(_self.flag!, (value) {
+    return _then(_self.copyWith(flag: value));
+  });
+}/// Create a copy of FhirListEntry
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get deletedElement {
+    if (_self.deletedElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.deletedElement!, (value) {
+    return _then(_self.copyWith(deletedElement: value));
+  });
+}/// Create a copy of FhirListEntry
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ElementCopyWith<$Res>? get dateElement {
+    if (_self.dateElement == null) {
+    return null;
+  }
+
+  return $ElementCopyWith<$Res>(_self.dateElement!, (value) {
+    return _then(_self.copyWith(dateElement: value));
+  });
+}/// Create a copy of FhirListEntry
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReferenceCopyWith<$Res> get item {
+  
+  return $ReferenceCopyWith<$Res>(_self.item, (value) {
+    return _then(_self.copyWith(item: value));
+  });
+}
+}
+
+// dart format on

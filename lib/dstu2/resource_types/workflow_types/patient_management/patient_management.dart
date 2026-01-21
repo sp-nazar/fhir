@@ -91,7 +91,7 @@ class Encounter with Resource, _$Encounter {
 }
 
 @freezed
-class EncounterStatusHistory with _$EncounterStatusHistory {
+sealed class EncounterStatusHistory with _$EncounterStatusHistory {
   const EncounterStatusHistory._();
   const factory EncounterStatusHistory({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -139,7 +139,7 @@ class EncounterStatusHistory with _$EncounterStatusHistory {
 }
 
 @freezed
-class EncounterParticipant with _$EncounterParticipant {
+sealed class EncounterParticipant with _$EncounterParticipant {
   const EncounterParticipant._();
   const factory EncounterParticipant({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -186,7 +186,7 @@ class EncounterParticipant with _$EncounterParticipant {
 }
 
 @freezed
-class EncounterHospitalization with _$EncounterHospitalization {
+sealed class EncounterHospitalization with _$EncounterHospitalization {
   const EncounterHospitalization._();
   const factory EncounterHospitalization({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -242,7 +242,7 @@ class EncounterHospitalization with _$EncounterHospitalization {
 }
 
 @freezed
-class EncounterLocation with _$EncounterLocation {
+sealed class EncounterLocation with _$EncounterLocation {
   const EncounterLocation._();
   const factory EncounterLocation({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -357,7 +357,7 @@ class EpisodeOfCare with Resource, _$EpisodeOfCare {
 }
 
 @freezed
-class EpisodeOfCareStatusHistory with _$EpisodeOfCareStatusHistory {
+sealed class EpisodeOfCareStatusHistory with _$EpisodeOfCareStatusHistory {
   const EpisodeOfCareStatusHistory._();
   const factory EpisodeOfCareStatusHistory({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -406,7 +406,7 @@ class EpisodeOfCareStatusHistory with _$EpisodeOfCareStatusHistory {
 }
 
 @freezed
-class EpisodeOfCareCareTeam with _$EpisodeOfCareCareTeam {
+sealed class EpisodeOfCareCareTeam with _$EpisodeOfCareCareTeam {
   const EpisodeOfCareCareTeam._();
   const factory EpisodeOfCareCareTeam({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -523,7 +523,7 @@ class Communication with Resource, _$Communication {
 }
 
 @freezed
-class CommunicationPayload with _$CommunicationPayload {
+sealed class CommunicationPayload with _$CommunicationPayload {
   const CommunicationPayload._();
   const factory CommunicationPayload({
     @JsonKey(name: 'id') FhirId? fhirId,

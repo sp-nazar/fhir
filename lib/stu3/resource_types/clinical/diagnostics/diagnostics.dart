@@ -152,7 +152,7 @@ class DiagnosticReport with Resource, _$DiagnosticReport {
 }
 
 @freezed
-class DiagnosticReportPerformer with _$DiagnosticReportPerformer {
+sealed class DiagnosticReportPerformer with _$DiagnosticReportPerformer {
   const DiagnosticReportPerformer._();
   const factory DiagnosticReportPerformer({
     CodeableConcept? role,
@@ -195,7 +195,7 @@ class DiagnosticReportPerformer with _$DiagnosticReportPerformer {
 }
 
 @freezed
-class DiagnosticReportImage with _$DiagnosticReportImage {
+sealed class DiagnosticReportImage with _$DiagnosticReportImage {
   const DiagnosticReportImage._();
   const factory DiagnosticReportImage({
     String? comment,
@@ -300,7 +300,7 @@ class ImagingManifest with Resource, _$ImagingManifest {
 }
 
 @freezed
-class ImagingManifestStudy with _$ImagingManifestStudy {
+sealed class ImagingManifestStudy with _$ImagingManifestStudy {
   const ImagingManifestStudy._();
   const factory ImagingManifestStudy({
     FhirId? uid,
@@ -346,7 +346,7 @@ class ImagingManifestStudy with _$ImagingManifestStudy {
 }
 
 @freezed
-class ImagingManifestSeries with _$ImagingManifestSeries {
+sealed class ImagingManifestSeries with _$ImagingManifestSeries {
   const ImagingManifestSeries._();
   const factory ImagingManifestSeries({
     FhirId? uid,
@@ -391,7 +391,7 @@ class ImagingManifestSeries with _$ImagingManifestSeries {
 }
 
 @freezed
-class ImagingManifestInstance with _$ImagingManifestInstance {
+sealed class ImagingManifestInstance with _$ImagingManifestInstance {
   const ImagingManifestInstance._();
   const factory ImagingManifestInstance({
     String? sopClass,
@@ -514,7 +514,7 @@ class ImagingStudy with Resource, _$ImagingStudy {
 }
 
 @freezed
-class ImagingStudySeries with _$ImagingStudySeries {
+sealed class ImagingStudySeries with _$ImagingStudySeries {
   const ImagingStudySeries._();
   const factory ImagingStudySeries({
     FhirId? uid,
@@ -573,7 +573,7 @@ class ImagingStudySeries with _$ImagingStudySeries {
 }
 
 @freezed
-class ImagingStudyInstance with _$ImagingStudyInstance {
+sealed class ImagingStudyInstance with _$ImagingStudyInstance {
   const ImagingStudyInstance._();
   const factory ImagingStudyInstance({
     FhirId? uid,
@@ -715,7 +715,7 @@ class Observation with Resource, _$Observation {
 }
 
 @freezed
-class ObservationReferenceRange with _$ObservationReferenceRange {
+sealed class ObservationReferenceRange with _$ObservationReferenceRange {
   const ObservationReferenceRange._();
   const factory ObservationReferenceRange({
     Quantity? low,
@@ -763,7 +763,7 @@ class ObservationReferenceRange with _$ObservationReferenceRange {
 }
 
 @freezed
-class ObservationRelated with _$ObservationRelated {
+sealed class ObservationRelated with _$ObservationRelated {
   const ObservationRelated._();
   const factory ObservationRelated({
     ObservationRelatedType? type,
@@ -807,7 +807,7 @@ class ObservationRelated with _$ObservationRelated {
 }
 
 @freezed
-class ObservationComponent with _$ObservationComponent {
+sealed class ObservationComponent with _$ObservationComponent {
   const ObservationComponent._();
   const factory ObservationComponent({
     required CodeableConcept code,
@@ -931,7 +931,7 @@ class QuestionnaireResponse with Resource, _$QuestionnaireResponse {
 }
 
 @freezed
-class QuestionnaireResponseItem with _$QuestionnaireResponseItem {
+sealed class QuestionnaireResponseItem with _$QuestionnaireResponseItem {
   const QuestionnaireResponseItem._();
   const factory QuestionnaireResponseItem({
     String? linkId,
@@ -981,7 +981,7 @@ class QuestionnaireResponseItem with _$QuestionnaireResponseItem {
 }
 
 @freezed
-class QuestionnaireResponseAnswer with _$QuestionnaireResponseAnswer {
+sealed class QuestionnaireResponseAnswer with _$QuestionnaireResponseAnswer {
   const QuestionnaireResponseAnswer._();
   const factory QuestionnaireResponseAnswer({
     FhirBoolean? valueBoolean,
@@ -1115,7 +1115,7 @@ class Sequence with Resource, _$Sequence {
 }
 
 @freezed
-class SequenceReferenceSeq with _$SequenceReferenceSeq {
+sealed class SequenceReferenceSeq with _$SequenceReferenceSeq {
   const SequenceReferenceSeq._();
   const factory SequenceReferenceSeq({
     CodeableConcept? chromosome,
@@ -1169,7 +1169,7 @@ class SequenceReferenceSeq with _$SequenceReferenceSeq {
 }
 
 @freezed
-class SequenceVariant with _$SequenceVariant {
+sealed class SequenceVariant with _$SequenceVariant {
   const SequenceVariant._();
   const factory SequenceVariant({
     FhirDecimal? start,
@@ -1221,7 +1221,7 @@ class SequenceVariant with _$SequenceVariant {
 }
 
 @freezed
-class SequenceQuality with _$SequenceQuality {
+sealed class SequenceQuality with _$SequenceQuality {
   const SequenceQuality._();
   const factory SequenceQuality({
     SequenceQualityType? type,
@@ -1287,7 +1287,7 @@ class SequenceQuality with _$SequenceQuality {
 }
 
 @freezed
-class SequenceRepository with _$SequenceRepository {
+sealed class SequenceRepository with _$SequenceRepository {
   const SequenceRepository._();
   const factory SequenceRepository({
     SequenceRepositoryType? type,
@@ -1407,7 +1407,7 @@ class Specimen with Resource, _$Specimen {
 }
 
 @freezed
-class SpecimenCollection with _$SpecimenCollection {
+sealed class SpecimenCollection with _$SpecimenCollection {
   const SpecimenCollection._();
   const factory SpecimenCollection({
     Reference? collector,
@@ -1455,7 +1455,7 @@ class SpecimenCollection with _$SpecimenCollection {
 }
 
 @freezed
-class SpecimenProcessing with _$SpecimenProcessing {
+sealed class SpecimenProcessing with _$SpecimenProcessing {
   const SpecimenProcessing._();
   const factory SpecimenProcessing({
     String? description,
@@ -1503,7 +1503,7 @@ class SpecimenProcessing with _$SpecimenProcessing {
 }
 
 @freezed
-class SpecimenContainer with _$SpecimenContainer {
+sealed class SpecimenContainer with _$SpecimenContainer {
   const SpecimenContainer._();
   const factory SpecimenContainer({
     List<Identifier>? identifier,

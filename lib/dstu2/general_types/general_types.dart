@@ -15,7 +15,7 @@ part 'general_types.freezed.dart';
 part 'general_types.g.dart';
 
 @freezed
-class Period with _$Period {
+sealed class Period with _$Period {
   const Period._();
   const factory Period({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -62,7 +62,7 @@ class Period with _$Period {
 }
 
 @freezed
-class Coding with _$Coding {
+sealed class Coding with _$Coding {
   const Coding._();
   const factory Coding({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -115,7 +115,7 @@ class Coding with _$Coding {
 }
 
 @freezed
-class Range with _$Range {
+sealed class Range with _$Range {
   const Range._();
   const factory Range({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -158,7 +158,7 @@ class Range with _$Range {
 }
 
 @freezed
-class Quantity with _$Quantity {
+sealed class Quantity with _$Quantity {
   const Quantity._();
   const factory Quantity({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -213,7 +213,7 @@ class Quantity with _$Quantity {
 }
 
 @freezed
-class Attachment with _$Attachment {
+sealed class Attachment with _$Attachment {
   const Attachment._();
   const factory Attachment({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -273,7 +273,7 @@ class Attachment with _$Attachment {
 }
 
 @freezed
-class Ratio with _$Ratio {
+sealed class Ratio with _$Ratio {
   const Ratio._();
   const factory Ratio({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -316,7 +316,7 @@ class Ratio with _$Ratio {
 }
 
 @freezed
-class Annotation with _$Annotation {
+sealed class Annotation with _$Annotation {
   const Annotation._();
   const factory Annotation({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -367,7 +367,7 @@ class Annotation with _$Annotation {
 }
 
 @freezed
-class SampledData with _$SampledData {
+sealed class SampledData with _$SampledData {
   const SampledData._();
   const factory SampledData({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -423,7 +423,7 @@ class SampledData with _$SampledData {
 }
 
 @freezed
-class CodeableConcept with _$CodeableConcept {
+sealed class CodeableConcept with _$CodeableConcept {
   const CodeableConcept._();
   const factory CodeableConcept({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -470,7 +470,7 @@ class CodeableConcept with _$CodeableConcept {
 }
 
 @freezed
-class Identifier with _$Identifier {
+sealed class Identifier with _$Identifier {
   const Identifier._();
   const factory Identifier({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -523,7 +523,7 @@ class Identifier with _$Identifier {
 }
 
 @freezed
-class Signature with _$Signature {
+sealed class Signature with _$Signature {
   const Signature._();
   const factory Signature({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -577,7 +577,7 @@ class Signature with _$Signature {
 }
 
 @freezed
-class Timing with _$Timing {
+sealed class Timing with _$Timing {
   const Timing._();
   const factory Timing({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -624,7 +624,7 @@ class Timing with _$Timing {
 }
 
 @freezed
-class Address with _$Address {
+sealed class Address with _$Address {
   const Address._();
   const factory Address({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -709,7 +709,7 @@ class Address with _$Address {
 }
 
 @freezed
-class HumanName with _$HumanName {
+sealed class HumanName with _$HumanName {
   const HumanName._();
   const factory HumanName({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -780,7 +780,7 @@ class HumanName with _$HumanName {
 }
 
 @freezed
-class ContactPoint with _$ContactPoint {
+sealed class ContactPoint with _$ContactPoint {
   const ContactPoint._();
   const factory ContactPoint({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -845,7 +845,7 @@ class ContactPoint with _$ContactPoint {
 }
 
 @freezed
-class TimingRepeat with _$TimingRepeat {
+sealed class TimingRepeat with _$TimingRepeat {
   const TimingRepeat._();
   const factory TimingRepeat({
     @JsonKey(name: 'id') FhirId? fhirId,

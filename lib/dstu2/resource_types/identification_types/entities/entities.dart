@@ -200,7 +200,7 @@ class Location with Resource, _$Location {
 }
 
 @freezed
-class LocationPosition with _$LocationPosition {
+sealed class LocationPosition with _$LocationPosition {
   const LocationPosition._();
   const factory LocationPosition({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -310,7 +310,7 @@ class Substance with Resource, _$Substance {
 }
 
 @freezed
-class SubstanceInstance with _$SubstanceInstance {
+sealed class SubstanceInstance with _$SubstanceInstance {
   const SubstanceInstance._();
   const factory SubstanceInstance({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -358,7 +358,7 @@ class SubstanceInstance with _$SubstanceInstance {
 }
 
 @freezed
-class SubstanceIngredient with _$SubstanceIngredient {
+sealed class SubstanceIngredient with _$SubstanceIngredient {
   const SubstanceIngredient._();
   const factory SubstanceIngredient({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -785,7 +785,7 @@ class Person with Resource, _$Person {
 }
 
 @freezed
-class PersonLink with _$PersonLink {
+sealed class PersonLink with _$PersonLink {
   const PersonLink._();
   const factory PersonLink({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -905,7 +905,7 @@ class Contract with Resource, _$Contract {
 }
 
 @freezed
-class ContractActor with _$ContractActor {
+sealed class ContractActor with _$ContractActor {
   const ContractActor._();
   const factory ContractActor({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -951,7 +951,7 @@ class ContractActor with _$ContractActor {
 }
 
 @freezed
-class ContractValuedItem with _$ContractValuedItem {
+sealed class ContractValuedItem with _$ContractValuedItem {
   const ContractValuedItem._();
   const factory ContractValuedItem({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1008,7 +1008,7 @@ class ContractValuedItem with _$ContractValuedItem {
 }
 
 @freezed
-class ContractSigner with _$ContractSigner {
+sealed class ContractSigner with _$ContractSigner {
   const ContractSigner._();
   const factory ContractSigner({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1055,7 +1055,7 @@ class ContractSigner with _$ContractSigner {
 }
 
 @freezed
-class ContractTerm with _$ContractTerm {
+sealed class ContractTerm with _$ContractTerm {
   const ContractTerm._();
   const factory ContractTerm({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1113,7 +1113,7 @@ class ContractTerm with _$ContractTerm {
 }
 
 @freezed
-class ContractTermActor with _$ContractTermActor {
+sealed class ContractTermActor with _$ContractTermActor {
   const ContractTermActor._();
   const factory ContractTermActor({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1159,7 +1159,7 @@ class ContractTermActor with _$ContractTermActor {
 }
 
 @freezed
-class ContractFriendly with _$ContractFriendly {
+sealed class ContractFriendly with _$ContractFriendly {
   const ContractFriendly._();
   const factory ContractFriendly({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1205,7 +1205,7 @@ class ContractFriendly with _$ContractFriendly {
 }
 
 @freezed
-class ContractLegal with _$ContractLegal {
+sealed class ContractLegal with _$ContractLegal {
   const ContractLegal._();
   const factory ContractLegal({
     @JsonKey(name: 'id') FhirId? fhirId,
@@ -1251,7 +1251,7 @@ class ContractLegal with _$ContractLegal {
 }
 
 @freezed
-class ContractRule with _$ContractRule {
+sealed class ContractRule with _$ContractRule {
   const ContractRule._();
   const factory ContractRule({
     @JsonKey(name: 'id') FhirId? fhirId,

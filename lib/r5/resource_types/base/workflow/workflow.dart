@@ -515,7 +515,7 @@ class Appointment with Resource, _$Appointment {
 ///  practitioner(s), related person(s) and/or device(s) for a specific
 ///  date/time. This may result in one or more Encounter(s).
 @freezed
-class AppointmentParticipant with _$AppointmentParticipant {
+sealed class AppointmentParticipant with _$AppointmentParticipant {
   /// [AppointmentParticipant] A booking of a healthcare event among
   ///  patient(s), practitioner(s), related person(s) and/or device(s) for a
   ///  specific date/time. This may result in one or more Encounter(s).
@@ -657,7 +657,7 @@ class AppointmentParticipant with _$AppointmentParticipant {
 ///  patient(s), practitioner(s), related person(s) and/or device(s) for a
 ///  specific date/time. This may result in one or more Encounter(s).
 @freezed
-class AppointmentRecurrenceTemplate with _$AppointmentRecurrenceTemplate {
+sealed class AppointmentRecurrenceTemplate with _$AppointmentRecurrenceTemplate {
   /// [AppointmentRecurrenceTemplate] A booking of a healthcare event among
   ///  patient(s), practitioner(s), related person(s) and/or device(s) for a
   ///  specific date/time. This may result in one or more Encounter(s).
@@ -852,7 +852,7 @@ class AppointmentRecurrenceTemplate with _$AppointmentRecurrenceTemplate {
 ///  patient(s), practitioner(s), related person(s) and/or device(s) for a
 ///  specific date/time. This may result in one or more Encounter(s).
 @freezed
-class AppointmentWeeklyTemplate with _$AppointmentWeeklyTemplate {
+sealed class AppointmentWeeklyTemplate with _$AppointmentWeeklyTemplate {
   /// [AppointmentWeeklyTemplate] A booking of a healthcare event among
   ///  patient(s), practitioner(s), related person(s) and/or device(s) for a
   ///  specific date/time. This may result in one or more Encounter(s).
@@ -1048,7 +1048,7 @@ class AppointmentWeeklyTemplate with _$AppointmentWeeklyTemplate {
 ///  patient(s), practitioner(s), related person(s) and/or device(s) for a
 ///  specific date/time. This may result in one or more Encounter(s).
 @freezed
-class AppointmentMonthlyTemplate with _$AppointmentMonthlyTemplate {
+sealed class AppointmentMonthlyTemplate with _$AppointmentMonthlyTemplate {
   /// [AppointmentMonthlyTemplate] A booking of a healthcare event among
   ///  patient(s), practitioner(s), related person(s) and/or device(s) for a
   ///  specific date/time. This may result in one or more Encounter(s).
@@ -1189,7 +1189,7 @@ class AppointmentMonthlyTemplate with _$AppointmentMonthlyTemplate {
 ///  patient(s), practitioner(s), related person(s) and/or device(s) for a
 ///  specific date/time. This may result in one or more Encounter(s).
 @freezed
-class AppointmentYearlyTemplate with _$AppointmentYearlyTemplate {
+sealed class AppointmentYearlyTemplate with _$AppointmentYearlyTemplate {
   /// [AppointmentYearlyTemplate] A booking of a healthcare event among
   ///  patient(s), practitioner(s), related person(s) and/or device(s) for a
   ///  specific date/time. This may result in one or more Encounter(s).
@@ -2601,7 +2601,7 @@ class Task with Resource, _$Task {
 
 /// [TaskPerformer] A task to be performed.
 @freezed
-class TaskPerformer with _$TaskPerformer {
+sealed class TaskPerformer with _$TaskPerformer {
   /// [TaskPerformer] A task to be performed.
   const TaskPerformer._();
 
@@ -2710,7 +2710,7 @@ class TaskPerformer with _$TaskPerformer {
 
 /// [TaskRestriction] A task to be performed.
 @freezed
-class TaskRestriction with _$TaskRestriction {
+sealed class TaskRestriction with _$TaskRestriction {
   /// [TaskRestriction] A task to be performed.
   const TaskRestriction._();
 
@@ -2835,7 +2835,7 @@ class TaskRestriction with _$TaskRestriction {
 
 /// [TaskInput] A task to be performed.
 @freezed
-class TaskInput with _$TaskInput {
+sealed class TaskInput with _$TaskInput {
   /// [TaskInput] A task to be performed.
   const TaskInput._();
 
@@ -3323,7 +3323,7 @@ class TaskInput with _$TaskInput {
 
 /// [TaskOutput] A task to be performed.
 @freezed
-class TaskOutput with _$TaskOutput {
+sealed class TaskOutput with _$TaskOutput {
   /// [TaskOutput] A task to be performed.
   const TaskOutput._();
 
@@ -4267,7 +4267,7 @@ class Transport with Resource, _$Transport {
 
 /// [TransportRestriction] Record of transport of item.
 @freezed
-class TransportRestriction with _$TransportRestriction {
+sealed class TransportRestriction with _$TransportRestriction {
   /// [TransportRestriction] Record of transport of item.
   const TransportRestriction._();
 
@@ -4388,7 +4388,7 @@ class TransportRestriction with _$TransportRestriction {
 
 /// [TransportInput] Record of transport of item.
 @freezed
-class TransportInput with _$TransportInput {
+sealed class TransportInput with _$TransportInput {
   /// [TransportInput] Record of transport of item.
   const TransportInput._();
 
@@ -4876,7 +4876,7 @@ class TransportInput with _$TransportInput {
 
 /// [TransportOutput] Record of transport of item.
 @freezed
-class TransportOutput with _$TransportOutput {
+sealed class TransportOutput with _$TransportOutput {
   /// [TransportOutput] Record of transport of item.
   const TransportOutput._();
 
@@ -5658,7 +5658,7 @@ class VerificationResult with Resource, _$VerificationResult {
 /// [VerificationResultPrimarySource] Describes validation requirements,
 ///  source(s), status and dates for one or more elements.
 @freezed
-class VerificationResultPrimarySource with _$VerificationResultPrimarySource {
+sealed class VerificationResultPrimarySource with _$VerificationResultPrimarySource {
   /// [VerificationResultPrimarySource] Describes validation requirements,
   ///  source(s), status and dates for one or more elements.
   const VerificationResultPrimarySource._();
@@ -5814,7 +5814,7 @@ class VerificationResultPrimarySource with _$VerificationResultPrimarySource {
 /// [VerificationResultAttestation] Describes validation requirements,
 ///  source(s), status and dates for one or more elements.
 @freezed
-class VerificationResultAttestation with _$VerificationResultAttestation {
+sealed class VerificationResultAttestation with _$VerificationResultAttestation {
   /// [VerificationResultAttestation] Describes validation requirements,
   ///  source(s), status and dates for one or more elements.
   const VerificationResultAttestation._();
@@ -5992,7 +5992,7 @@ class VerificationResultAttestation with _$VerificationResultAttestation {
 /// [VerificationResultValidator] Describes validation requirements, source(s),
 ///  status and dates for one or more elements.
 @freezed
-class VerificationResultValidator with _$VerificationResultValidator {
+sealed class VerificationResultValidator with _$VerificationResultValidator {
   /// [VerificationResultValidator] Describes validation requirements,
   ///  source(s), status and dates for one or more elements.
   const VerificationResultValidator._();

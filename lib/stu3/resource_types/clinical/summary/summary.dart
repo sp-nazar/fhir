@@ -87,7 +87,7 @@ class AdverseEvent with Resource, _$AdverseEvent {
 }
 
 @freezed
-class AdverseEventSuspectEntity with _$AdverseEventSuspectEntity {
+sealed class AdverseEventSuspectEntity with _$AdverseEventSuspectEntity {
   const AdverseEventSuspectEntity._();
   const factory AdverseEventSuspectEntity({
     required Reference instance,
@@ -219,7 +219,7 @@ class AllergyIntolerance with Resource, _$AllergyIntolerance {
 }
 
 @freezed
-class AllergyIntoleranceReaction with _$AllergyIntoleranceReaction {
+sealed class AllergyIntoleranceReaction with _$AllergyIntoleranceReaction {
   const AllergyIntoleranceReaction._();
   const factory AllergyIntoleranceReaction({
     CodeableConcept? substance,
@@ -349,7 +349,7 @@ class ClinicalImpression with Resource, _$ClinicalImpression {
 }
 
 @freezed
-class ClinicalImpressionInvestigation with _$ClinicalImpressionInvestigation {
+sealed class ClinicalImpressionInvestigation with _$ClinicalImpressionInvestigation {
   const ClinicalImpressionInvestigation._();
   const factory ClinicalImpressionInvestigation({
     required CodeableConcept code,
@@ -393,7 +393,7 @@ class ClinicalImpressionInvestigation with _$ClinicalImpressionInvestigation {
 }
 
 @freezed
-class ClinicalImpressionFinding with _$ClinicalImpressionFinding {
+sealed class ClinicalImpressionFinding with _$ClinicalImpressionFinding {
   const ClinicalImpressionFinding._();
   const factory ClinicalImpressionFinding({
     CodeableConcept? itemCodeableConcept,
@@ -524,7 +524,7 @@ class Condition with Resource, _$Condition {
 }
 
 @freezed
-class ConditionStage with _$ConditionStage {
+sealed class ConditionStage with _$ConditionStage {
   const ConditionStage._();
   const factory ConditionStage({
     CodeableConcept? summary,
@@ -567,7 +567,7 @@ class ConditionStage with _$ConditionStage {
 }
 
 @freezed
-class ConditionEvidence with _$ConditionEvidence {
+sealed class ConditionEvidence with _$ConditionEvidence {
   const ConditionEvidence._();
   const factory ConditionEvidence({
     List<CodeableConcept>? code,
@@ -679,7 +679,7 @@ class DetectedIssue with Resource, _$DetectedIssue {
 }
 
 @freezed
-class DetectedIssueMitigation with _$DetectedIssueMitigation {
+sealed class DetectedIssueMitigation with _$DetectedIssueMitigation {
   const DetectedIssueMitigation._();
   const factory DetectedIssueMitigation({
     required CodeableConcept action,
@@ -815,7 +815,7 @@ class FamilyMemberHistory with Resource, _$FamilyMemberHistory {
 }
 
 @freezed
-class FamilyMemberHistoryCondition with _$FamilyMemberHistoryCondition {
+sealed class FamilyMemberHistoryCondition with _$FamilyMemberHistoryCondition {
   const FamilyMemberHistoryCondition._();
   const factory FamilyMemberHistoryCondition({
     required CodeableConcept code,
@@ -947,7 +947,7 @@ class Procedure with Resource, _$Procedure {
 }
 
 @freezed
-class ProcedurePerformer with _$ProcedurePerformer {
+sealed class ProcedurePerformer with _$ProcedurePerformer {
   const ProcedurePerformer._();
   const factory ProcedurePerformer({
     CodeableConcept? role,
@@ -991,7 +991,7 @@ class ProcedurePerformer with _$ProcedurePerformer {
 }
 
 @freezed
-class ProcedureFocalDevice with _$ProcedureFocalDevice {
+sealed class ProcedureFocalDevice with _$ProcedureFocalDevice {
   const ProcedureFocalDevice._();
   const factory ProcedureFocalDevice({
     CodeableConcept? action,

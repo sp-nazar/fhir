@@ -623,7 +623,7 @@ class Bundle with Resource, _$Bundle {
 
 /// [BundleLink] A container for a collection of resources.
 @freezed
-class BundleLink with _$BundleLink {
+sealed class BundleLink with _$BundleLink {
   /// [BundleLink] A container for a collection of resources.
   const BundleLink._();
 
@@ -744,7 +744,7 @@ class BundleLink with _$BundleLink {
 
 /// [BundleEntry] A container for a collection of resources.
 @freezed
-class BundleEntry with _$BundleEntry {
+sealed class BundleEntry with _$BundleEntry {
   /// [BundleEntry] A container for a collection of resources.
   const BundleEntry._();
 
@@ -917,7 +917,7 @@ class BundleEntry with _$BundleEntry {
 
 /// [BundleSearch] A container for a collection of resources.
 @freezed
-class BundleSearch with _$BundleSearch {
+sealed class BundleSearch with _$BundleSearch {
   /// [BundleSearch] A container for a collection of resources.
   const BundleSearch._();
 
@@ -1038,7 +1038,7 @@ class BundleSearch with _$BundleSearch {
 
 /// [BundleRequest] A container for a collection of resources.
 @freezed
-class BundleRequest with _$BundleRequest {
+sealed class BundleRequest with _$BundleRequest {
   /// [BundleRequest] A container for a collection of resources.
   const BundleRequest._();
 
@@ -1222,7 +1222,7 @@ class BundleRequest with _$BundleRequest {
 
 /// [BundleResponse] A container for a collection of resources.
 @freezed
-class BundleResponse with _$BundleResponse {
+sealed class BundleResponse with _$BundleResponse {
   /// [BundleResponse] A container for a collection of resources.
   const BundleResponse._();
 
@@ -1585,7 +1585,7 @@ class Linkage with Resource, _$Linkage {
 /// [LinkageItem] Identifies two or more records (resource instances) that
 ///  refer to the same real-world "occurrence".
 @freezed
-class LinkageItem with _$LinkageItem {
+sealed class LinkageItem with _$LinkageItem {
   /// [LinkageItem] Identifies two or more records (resource instances) that
   ///  refer to the same real-world "occurrence".
   const LinkageItem._();
@@ -1983,7 +1983,7 @@ class MessageHeader with Resource, _$MessageHeader {
 ///  are typically transmitted in a bundle in which the MessageHeader resource
 ///  instance is the first resource in the bundle.
 @freezed
-class MessageHeaderDestination with _$MessageHeaderDestination {
+sealed class MessageHeaderDestination with _$MessageHeaderDestination {
   /// [MessageHeaderDestination] The header for a message exchange that is
   ///  either requesting or responding to an action.  The reference(s) that are
   ///  the subject of the action as well as other information related to the
@@ -2133,7 +2133,7 @@ class MessageHeaderDestination with _$MessageHeaderDestination {
 ///  are typically transmitted in a bundle in which the MessageHeader resource
 ///  instance is the first resource in the bundle.
 @freezed
-class MessageHeaderSource with _$MessageHeaderSource {
+sealed class MessageHeaderSource with _$MessageHeaderSource {
   /// [MessageHeaderSource] The header for a message exchange that is either
   ///  requesting or responding to an action.  The reference(s) that are the
   ///  subject of the action as well as other information related to the action
@@ -2335,7 +2335,7 @@ class MessageHeaderSource with _$MessageHeaderSource {
 ///  are typically transmitted in a bundle in which the MessageHeader resource
 ///  instance is the first resource in the bundle.
 @freezed
-class MessageHeaderResponse with _$MessageHeaderResponse {
+sealed class MessageHeaderResponse with _$MessageHeaderResponse {
   /// [MessageHeaderResponse] The header for a message exchange that is either
   ///  requesting or responding to an action.  The reference(s) that are the
   ///  subject of the action as well as other information related to the action
@@ -2648,7 +2648,7 @@ class OperationOutcome with Resource, _$OperationOutcome {
 /// [OperationOutcomeIssue] A collection of error, warning, or information
 ///  messages that result from a system action.
 @freezed
-class OperationOutcomeIssue with _$OperationOutcomeIssue {
+sealed class OperationOutcomeIssue with _$OperationOutcomeIssue {
   /// [OperationOutcomeIssue] A collection of error, warning, or information
   ///  messages that result from a system action.
   const OperationOutcomeIssue._();
@@ -2984,7 +2984,7 @@ class Parameters with Resource, _$Parameters {
 ///  messaging environment).  It is not persisted or allowed to be referenced
 ///  by other resources.
 @freezed
-class ParametersParameter with _$ParametersParameter {
+sealed class ParametersParameter with _$ParametersParameter {
   /// [ParametersParameter] This resource is used to pass information into and
   ///  back from an operation (whether invoked directly from REST or within a
   ///  messaging environment).  It is not persisted or allowed to be referenced
@@ -3942,7 +3942,7 @@ class Subscription with Resource, _$Subscription {
 /// [SubscriptionFilterBy] The subscription resource describes a particular
 ///  client's request to be notified about a SubscriptionTopic.
 @freezed
-class SubscriptionFilterBy with _$SubscriptionFilterBy {
+sealed class SubscriptionFilterBy with _$SubscriptionFilterBy {
   /// [SubscriptionFilterBy] The subscription resource describes a particular
   ///  client's request to be notified about a SubscriptionTopic.
   const SubscriptionFilterBy._();
@@ -4104,7 +4104,7 @@ class SubscriptionFilterBy with _$SubscriptionFilterBy {
 /// [SubscriptionParameter] The subscription resource describes a particular
 ///  client's request to be notified about a SubscriptionTopic.
 @freezed
-class SubscriptionParameter with _$SubscriptionParameter {
+sealed class SubscriptionParameter with _$SubscriptionParameter {
   /// [SubscriptionParameter] The subscription resource describes a particular
   ///  client's request to be notified about a SubscriptionTopic.
   const SubscriptionParameter._();
@@ -5117,7 +5117,7 @@ class SubscriptionTopic with Resource, _$SubscriptionTopic {
 ///  changes or events and annotated with labels useful to filter projections
 ///  from this topic.
 @freezed
-class SubscriptionTopicResourceTrigger with _$SubscriptionTopicResourceTrigger {
+sealed class SubscriptionTopicResourceTrigger with _$SubscriptionTopicResourceTrigger {
   /// [SubscriptionTopicResourceTrigger] Describes a stream of resource state
   ///  changes or events and annotated with labels useful to filter projections
   ///  from this topic.
@@ -5302,7 +5302,7 @@ class SubscriptionTopicResourceTrigger with _$SubscriptionTopicResourceTrigger {
 ///  changes or events and annotated with labels useful to filter projections
 ///  from this topic.
 @freezed
-class SubscriptionTopicQueryCriteria with _$SubscriptionTopicQueryCriteria {
+sealed class SubscriptionTopicQueryCriteria with _$SubscriptionTopicQueryCriteria {
   /// [SubscriptionTopicQueryCriteria] Describes a stream of resource state
   ///  changes or events and annotated with labels useful to filter projections
   ///  from this topic.
@@ -5484,7 +5484,7 @@ class SubscriptionTopicQueryCriteria with _$SubscriptionTopicQueryCriteria {
 ///  changes or events and annotated with labels useful to filter projections
 ///  from this topic.
 @freezed
-class SubscriptionTopicEventTrigger with _$SubscriptionTopicEventTrigger {
+sealed class SubscriptionTopicEventTrigger with _$SubscriptionTopicEventTrigger {
   /// [SubscriptionTopicEventTrigger] Describes a stream of resource state
   ///  changes or events and annotated with labels useful to filter projections
   ///  from this topic.
@@ -5635,7 +5635,7 @@ class SubscriptionTopicEventTrigger with _$SubscriptionTopicEventTrigger {
 ///  or events and annotated with labels useful to filter projections from this
 ///  topic.
 @freezed
-class SubscriptionTopicCanFilterBy with _$SubscriptionTopicCanFilterBy {
+sealed class SubscriptionTopicCanFilterBy with _$SubscriptionTopicCanFilterBy {
   /// [SubscriptionTopicCanFilterBy] Describes a stream of resource state
   ///  changes or events and annotated with labels useful to filter projections
   ///  from this topic.

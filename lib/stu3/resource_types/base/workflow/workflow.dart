@@ -96,7 +96,7 @@ class Appointment with Resource, _$Appointment {
 }
 
 @freezed
-class AppointmentParticipant with _$AppointmentParticipant {
+sealed class AppointmentParticipant with _$AppointmentParticipant {
   const AppointmentParticipant._();
   const factory AppointmentParticipant({
     List<CodeableConcept>? type,
@@ -283,7 +283,7 @@ class ProcessRequest with Resource, _$ProcessRequest {
 }
 
 @freezed
-class ProcessRequestItem with _$ProcessRequestItem {
+sealed class ProcessRequestItem with _$ProcessRequestItem {
   const ProcessRequestItem._();
   const factory ProcessRequestItem({
     FhirId? sequenceLinkId,
@@ -395,7 +395,7 @@ class ProcessResponse with Resource, _$ProcessResponse {
 }
 
 @freezed
-class ProcessResponseProcessNote with _$ProcessResponseProcessNote {
+sealed class ProcessResponseProcessNote with _$ProcessResponseProcessNote {
   const ProcessResponseProcessNote._();
   const factory ProcessResponseProcessNote({
     CodeableConcept? type,
@@ -512,7 +512,7 @@ class RequestGroup with Resource, _$RequestGroup {
 }
 
 @freezed
-class RequestGroupAction with _$RequestGroupAction {
+sealed class RequestGroupAction with _$RequestGroupAction {
   const RequestGroupAction._();
   const factory RequestGroupAction({
     String? label,
@@ -585,7 +585,7 @@ class RequestGroupAction with _$RequestGroupAction {
 }
 
 @freezed
-class RequestGroupCondition with _$RequestGroupCondition {
+sealed class RequestGroupCondition with _$RequestGroupCondition {
   const RequestGroupCondition._();
   const factory RequestGroupCondition({
     String? kind,
@@ -634,7 +634,7 @@ class RequestGroupCondition with _$RequestGroupCondition {
 }
 
 @freezed
-class RequestGroupRelatedAction with _$RequestGroupRelatedAction {
+sealed class RequestGroupRelatedAction with _$RequestGroupRelatedAction {
   const RequestGroupRelatedAction._();
   const factory RequestGroupRelatedAction({
     FhirId? actionId,
@@ -897,7 +897,7 @@ class Task with Resource, _$Task {
 }
 
 @freezed
-class TaskRequester with _$TaskRequester {
+sealed class TaskRequester with _$TaskRequester {
   const TaskRequester._();
   const factory TaskRequester({
     required Reference agent,
@@ -940,7 +940,7 @@ class TaskRequester with _$TaskRequester {
 }
 
 @freezed
-class TaskRestriction with _$TaskRestriction {
+sealed class TaskRestriction with _$TaskRestriction {
   const TaskRestriction._();
   const factory TaskRestriction({
     FhirDecimal? repetitions,
@@ -985,7 +985,7 @@ class TaskRestriction with _$TaskRestriction {
 }
 
 @freezed
-class TaskInput with _$TaskInput {
+sealed class TaskInput with _$TaskInput {
   const TaskInput._();
   const factory TaskInput({
     required CodeableConcept type,
@@ -1097,7 +1097,7 @@ class TaskInput with _$TaskInput {
 }
 
 @freezed
-class TaskOutput with _$TaskOutput {
+sealed class TaskOutput with _$TaskOutput {
   const TaskOutput._();
   const factory TaskOutput({
     required CodeableConcept type,
